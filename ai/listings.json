@@ -40360,23 +40360,21 @@
  },
  "com.madarsoft.fitness": {
   "category": "lifestyle",
-  "date": "2026-11-12",
-  "description": "Fitness app that calculates calories and tracks walking steps. Version 18.8 requires iOS 15.0 or later. This is a patched version with Pro features unlocked. Bundle ID: com.madarsoft.fitness.",
+  "date": "2026-11-28",
+  "description": "Rashaqa is a home workout and diet application. The Pro version features are unlocked, and the premium button can be ignored as all features should work. The app is compatible with iOS 13.0 and later.",
   "features": [
-   "Pro Unlock",
-   "Calorie Counter",
-   "Step Tracker"
+   "Pro Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8155b0e0fc76f8358ac4bb3681253d9f176924895e3137a8da41cb85816a99ea",
-  "subtitle": "Calorie counter & step tracker",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6e229e57761f1d4007cfa91fc0ef44f118b981a299063dabe507b71b2c84c62d",
+  "subtitle": "Home Workout & Diet Tracker",
   "tags": [
+   "workout",
+   "diet",
    "fitness",
-   "calorie",
-   "steps",
-   "tracker",
+   "home",
    "health",
-   "arabic"
+   "pro"
   ]
  },
  "com.madboxgames.thechase": {
@@ -41822,40 +41820,47 @@
   ]
  },
  "com.mikevillarroel.buildbox": {
-  "category": "developer",
-  "date": "2026-11-18",
-  "description": "Compile Swift apps straight from your iPhone using a GitHub Actions backend, then sign them on-device with your own certificate and install them for the full development cycle.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6c6c15b16eaa4a0050fd4260b93e797ec205ddca686a28663d0dfab88f5b5258",
-  "subtitle": "Compile and sign Swift apps on your iPhone",
+  "category": "utilities",
+  "date": "2026-11-28",
+  "description": "BuildBox compiles Swift apps directly from your iPhone using a GitHub Actions backend. It signs apps on-device with your own certificate and installs them, completing the full cycle in one app. It can import any IPA for signing and inject .deb/.zip tweak packages before signing. The app ships as an unsigned IPA. It is free with a donate button.",
+  "features": [
+   "Free",
+   "Donate Button",
+   "GitHub Actions Backend",
+   "Sign any IPA",
+   "Inject tweak packages"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8924ca93bcaf0ff17c39e5b51ac9209490e76297837698efa50671039524bc6b",
+  "subtitle": "Compile Swift apps on iPhone, sign, and install",
   "tags": [
    "swift",
-   "compiler",
-   "github",
-   "sideload",
-   "signing",
-   "developer"
+   "compile",
+   "ipa",
+   "sign",
+   "tweak",
+   "install"
   ]
  },
  "com.mikevillarroel.layers": {
-  "category": "photo-video",
-  "date": "2026-11-03",
-  "description": "Bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions for home screen customization without jailbreak.",
+  "category": "utilities",
+  "date": "2026-11-28",
+  "description": "Layers bakes icon borders, dock tint and depth shadows into your wallpaper at the exact icon-grid positions. This enables home screen customization without jailbreaking. The app is distributed as an unsigned IPA, requiring signing with tools like BuildBox, ESign, SideStore or AltStore. It is free to use, with a donate button.",
   "features": [
-   "No Jailbreak",
-   "Home Screen Customization"
+   "No jailbreak required",
+   "Free with donate button",
+   "Unsigned IPA"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "4ebf0a60f5003cf9e9b574ac02879c2fcacbdd3b0b3afebf7af184076641d4b7",
-  "subtitle": "Bakes icon borders and shadows into wallpaper",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "93a3ec11a12c07a42fa1e48adde10ed9ea3625c2cfe40e84b58e9346aec0baab",
+  "subtitle": "Bake icon borders and dock tint into your wallpaper",
   "tags": [
    "wallpaper",
    "customization",
-   "icons",
-   "grid",
-   "shadows",
-   "no-jailbreak"
+   "home screen",
+   "icon",
+   "dock",
+   "ipa"
   ]
  },
  "com.mikevillarroel.tendiemaker": {
@@ -43688,26 +43693,19 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "Open-source app for iPhone, iPad, and Apple TV. Watch every live stream and VOD at full quality without a subscription. Ad segments recognized by the app are cut before playback; subscribers and Turbo users see no ads. Choose live sources: Bulgaria relay (test), official Twitch, or your own source or proxy. Sign in with Twitch if you want. Built with AI coding assistants and human-reviewed. Bug reports can be submitted via Discord.",
-  "features": [
-   "No Subscription",
-   "Ad Removal",
-   "Custom Sources",
-   "Open Source",
-   "Apple TV Support"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
-  "subtitle": "Watch Twitch without subscription, full quality",
+  "category": "utilities",
+  "date": "2026-11-28",
+  "description": "FastSign is operated by CertFish. It provides an easy way to sideload apps. No additional tweak information is available from the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
+  "subtitle": "Sideload apps easily with FastSign",
   "tags": [
-   "twitch",
-   "streaming",
-   "open-source",
-   "ad-free",
-   "vod",
-   "live"
+   "sideload",
+   "fastsign",
+   "certfish",
+   "install",
+   "ipa"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -58441,24 +58439,24 @@
  },
  "com.sunpad.SunPad": {
   "category": "games",
-  "date": "2026-11-06",
-  "description": "SunPad brings Super Mario Sunshine to iPhone, iPad, Apple silicon Mac, and experimental Apple TV through ahead-of-time recompilation. Featuring Metal rendering, touch controls, controller support, and local game-image import, the app allows you to supply your own supported copy of the game. Built with ModernGekko, Hyperway, ExpansionPak and contributors, and DolRecomp on the RecompCore and Dolphin runtime, SunPad provides the Apple app and Sunshine-specific integration.",
+  "date": "2026-11-28",
+  "description": "SunPad is an app that runs the decompiled code of Super Mario Sunshine natively on iPhone and iPad. It supports touch controls, controller support, rumble, and local game-image import. The app uses the sms-pc-port engine (MIT) which compiles the Super Mario Sunshine decompilation (CC0) as native code, and draws through MoltenVK to Metal. You must supply your own supported copy of the game. SunPad provides the iPhone and iPad app.",
   "features": [
-   "Metal rendering",
-   "Touch controls",
-   "Controller support",
-   "Local game import"
+   "Touch Controls",
+   "Controller Support",
+   "Rumble",
+   "Local Game-Image Import"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a73012fbc91fad2ab8bbafc25ef2b04650df3758d17a7730bf573ea9cf5b7744",
-  "subtitle": "Play Super Mario Sunshine on Apple devices",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2b178e84d29977bd30a845b5bdebaae3af55a36793c692cae8fc8da43f25a15c",
+  "subtitle": "Run Super Mario Sunshine natively on iPhone and iPad",
   "tags": [
-   "mario",
-   "sunshine",
+   "super-mario-sunshine",
+   "nintendo",
    "emulator",
-   "gaming",
-   "recompilation",
-   "nintendo"
+   "decomp",
+   "iphone",
+   "ipad"
   ]
  },
  "com.superbox.ios.merge": {
@@ -77789,25 +77787,25 @@
  },
  "io.github.thatguymcd.dkrr.ios": {
   "category": "games",
-  "date": "2026-11-26",
-  "description": "DKR-R v1.0.16: Start a Speedrunning attempt, watch a replay, or race a ghost from Play. Browse public lobbies, suggest a host, and hand over the lobby without closing it. Cloud Saves sync Vanilla, Modded, and Online Adventure independently. Save Manager keeps slots beside the editor, and Achievements opens the Badge Gallery. Use matching builds for online play. Bring your own legally obtained validation record. Get started: Windows: extract the whole ZIP and start DKR-R.exe. Keep assets, libexec, helpers and licence notices together. Linux / Steam Deck: make the AppImage executable and launch it. Add your original ROM in Play, choose your controls and start.",
+  "date": "2026-11-28",
+  "description": "DKR-R is a game offering casual gameplay and open speedrunning. It features leaderboards, full game and single-track replays, and Discord sign-in. The latest version fixes an online checkpoint crash, improves graphics startup failure reporting, and repairs Linux AppImage updates. The community website provides a homepage, news, expanded player profiles, and optional push notifications. Use matching builds for online play. Bring your own legally obtained game.",
   "features": [
-   "Speedrun mode",
-   "Replay and ghost racing",
-   "Cloud Saves",
-   "Save Manager",
-   "Achievements"
+   "Open Speedrunning",
+   "Leaderboards",
+   "Full game replays",
+   "Single-track replays",
+   "Discord sign-in"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "44fb16ed3e7af54872b4b14f9e680dbf296487f5f65249a1f9dea9fdced397dc",
-  "subtitle": "Speedrun, replay, and race ghosts in DKR-R.",
+  "src_hash": "84d4e7a3f422398ee29ba70287c492fe6697cf648d1f0e144fa6cece74c307e6",
+  "subtitle": "Open Speedrunning, leaderboards, and casual gameplay.",
   "tags": [
-   "speedrun",
-   "replay",
-   "ghost",
-   "lobbies",
-   "cloud saves",
-   "achievements"
+   "speedrunning",
+   "leaderboards",
+   "replays",
+   "discord",
+   "linux",
+   "casual"
   ]
  },
  "io.github.thomasthanos.An1me-Tracker": {
@@ -80995,21 +80993,26 @@
   ]
  },
  "mumu.pduola.WQManager": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "WQManager is an open source iOS data management tool for app backup and cache cleanup. It allows backing up an app's data directory into a verifiable backup and restoring it to the original app. It also lets you clean only the selected app's cache and temporary directories. All operations are local with no accounts, statistics, or cloud access.",
+  "category": "utilities",
+  "date": "2026-11-28",
+  "description": "WQManager is an open-source tool for iOS 26+ that manages app data, backups, and cache cleaning without jailbreak. It can package a selected app's data directory into a verifiable backup and restore it to the same app. It can also clear only the cache and temporary directories of chosen apps. All processing happens on-device; no account, no analytics, no cloud.",
   "features": [
+   "No Jailbreak",
+   "Verifiable Backups",
+   "Cache Cleaning",
+   "On-Device Only",
    "Open Source"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "474ed772b0140aa2e2da325dc481eddf7d5d9990f63c71387db0a7623ccb18b3",
-  "subtitle": "Data Backup and Cache Cleaner",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "73def5f4c6fe71ec0770e335aad1359f9afc008d453d6c0941b4f9500500eeaa",
+  "subtitle": "iOS App Data Backup & Cache Cleaner",
   "tags": [
    "backup",
-   "cleanup",
+   "cache",
+   "cleaner",
    "data",
-   "ios",
-   "app"
+   "manager",
+   "ios"
   ]
  },
  "myndarc.newFitnessApp": {
@@ -85204,20 +85207,25 @@
   ]
  },
  "sh.fhs.ksre": {
-  "category": "developer",
-  "date": "2026-10-28",
-  "description": "This app mirrors the KSRE repository. It is a mirror only and does not accept pull requests on GitHub. To contribute, visit the repository's website. FastSign is operated by CertFish and provides a way to sideload apps.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "71da525a8e5d227418078791b71d43086f0ed61616397e81fc4b4263624afbc8",
-  "subtitle": "Mirror of KSRE repository for sideloading",
+  "category": "games",
+  "date": "2026-11-28",
+  "description": "Katawa Shoujo: Re-Engineered is an open-source project that provides a revamped version of the visual novel Katawa Shoujo. It focuses on accessibility and user-friendly experience. The game supports Simplified Chinese, Traditional Chinese, and Brazilian Portuguese. It features a complete refactor using Ren'Py 8, new accessibility options such as self-voicing and specialized fonts, clean code for fan translators, and a modding framework for mod developers.",
+  "features": [
+   "Self-voicing",
+   "Specialized fonts",
+   "Modding framework",
+   "Multi-language support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "31c285164917b64ae5143c946d5f80e8b863318072f6f6ef42ab59aae7429994",
+  "subtitle": "Revamped visual novel with accessibility features",
   "tags": [
-   "ksre",
-   "mirror",
-   "sideload",
-   "certfish",
-   "fastsign",
-   "repository"
+   "visual novel",
+   "katawa shoujo",
+   "renpy",
+   "accessibility",
+   "open-source",
+   "modding"
   ]
  },
  "sh.mateo.empo": {
@@ -87071,6 +87079,27 @@
    "fullbody",
    "ios",
    "health"
+  ]
+ },
+ "wow.caicai.coda": {
+  "category": "other",
+  "date": "2026-11-28",
+  "description": "Coda is a native SwiftUI music client for Mac, iPhone, and iPad. It allows you to search, favorite, and play music from multiple sources in one interface, including NetEase Cloud Music, QQ Music, KuGou Music, Soda Music, and Bodian Music.",
+  "features": [
+   "Multi-source search",
+   "Favorites management",
+   "Cross-platform support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "62f6b7b91884fe2d176997d198e74a8f9ef8502ede749d1e0ae745d73ea1b210",
+  "subtitle": "Native SwiftUI music client for Mac, iPhone, iPad",
+  "tags": [
+   "music",
+   "swiftui",
+   "mac",
+   "iphone",
+   "ipad",
+   "netease"
   ]
  },
  "ws.hbang.Terminal3": {
