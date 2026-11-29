@@ -22486,24 +22486,26 @@
   ]
  },
  "com.frizzle.sideinstaller": {
-  "category": "developer",
-  "date": "2026-11-05",
-  "description": "SideInstaller installs SideStore and LiveContainer directly on your iPhone running iOS 27. The process runs fully on-device with no computer required. FastSign signing service is operated by CertFish.",
+  "category": "utilities",
+  "date": "2026-11-29",
+  "description": "SideInstaller installs SideStore and LiveContainer directly on your iPhone running iOS 27. The installation process is fully on-device and does not require a PC.",
   "features": [
-   "No PC required",
    "On-device installation",
-   "iOS 27 support"
+   "No PC required",
+   "Installs SideStore",
+   "Installs LiveContainer",
+   "Supports iOS 27"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "b52634e3ea9253695e6de1cba4f83a23224700bcee20627c8c910415838dfc8f",
-  "subtitle": "Install SideStore and LiveContainer on-device",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "813ef06de30eb26f035e0ffd752c57f020846bd48e2aeeed075253de010561fb",
+  "subtitle": "Install SideStore and LiveContainer on iOS 27 on-device",
   "tags": [
-   "sideload",
+   "sideinstaller",
    "sidestore",
    "livecontainer",
-   "ios",
+   "ios27",
    "installer",
-   "certfish"
+   "on-device"
   ]
  },
  "com.frizzlem.sideinstaller": {
@@ -43693,19 +43695,26 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "utilities",
-  "date": "2026-11-28",
-  "description": "FastSign is operated by CertFish. It provides an easy way to sideload apps. No additional tweak information is available from the source.",
-  "features": [],
+  "category": "entertainment",
+  "date": "2026-11-29",
+  "description": "TwitchUnblock is an open-source app for iPhone, iPad and Apple TV. Watch Twitch live streams and VODs at full quality without a subscription, with the real chat. No setup required: install, optionally sign in with Twitch, and watch. The app cuts recognized ad segments before playback, so ads are fewer. Subscribed or on Turbo? No ads at all through your account. Live sources can be ordered: the Bulgaria relay (test), official Twitch, or your own source or proxy. Built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges; bug reports on Discord help a lot.",
+  "features": [
+   "No subscription needed",
+   "Full quality",
+   "Real chat",
+   "Fewer ads",
+   "Open-source"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
-  "subtitle": "Sideload apps easily with FastSign",
+  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
+  "subtitle": "Watch Twitch at full quality with real chat, no subscriptio\u2026",
   "tags": [
-   "sideload",
-   "fastsign",
-   "certfish",
-   "install",
-   "ipa"
+   "twitch",
+   "streaming",
+   "live",
+   "vod",
+   "apple-tv",
+   "open-source"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -85587,22 +85596,26 @@
   ]
  },
  "studio.wannaplay.bowlingjb": {
-  "category": "utilities",
-  "date": "2026-10-20",
-  "description": "BowlingPlus is a tweak for Bowling by Jason Belmonte, made for version 1.907. It fixes two long-running bugs and adds a menu for offline Practice. The app works on a normal, non-jailbroken iPhone. Nothing shows on screen until you shake your phone. Shake again or tap outside the menu to close it. The practice features turn themselves off in online matches, tournaments, and the tutorial. To use, shake to open the menu grouped into cards, tap a card title to fold it, and tap the info icon or a row title to view descriptions.",
+  "category": "other",
+  "date": "2026-11-29",
+  "description": "BowlingPlus is a tweak for Bowling by Jason Belmonte (made for v1.907) that fixes two long-running bugs and adds a menu for offline Practice. It works on a normal, non-jailbroken iPhone. Nothing shows up on screen until you shake your phone. Shake again (or tap outside the menu) to close it. The Practice-only features turn themselves off in online matches, tournaments, and the tutorial, so they do not affect other players.",
   "features": [
-   "Bug fixes",
-   "Offline practice menu"
+   "Fixes two long-running bugs",
+   "Adds Practice menu",
+   "Offline Practice",
+   "Shake to open/close menu",
+   "Auto-disables in online play"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "18cc7a532f0ffe4413ea5dd51fddba12b1f19b8355463bc224142ada8869cc4c",
-  "subtitle": "A tweak for Bowling by Jason Belmonte",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7d2536cf7e508af0cd6318f8d3573ee66010e69653ce9730b353c0501c9ea0ff",
+  "subtitle": "Bug fixes and practice menu for Bowling by Jason Belmonte",
   "tags": [
    "bowling",
    "tweak",
    "practice",
-   "offline",
-   "tools"
+   "menu",
+   "iphone",
+   "bugfix"
   ]
  },
  "syto203.reddit.pp": {
