@@ -23628,17 +23628,21 @@
  },
  "com.getmimo.mimo": {
   "category": "other",
-  "date": "2026-11-26",
-  "description": "Mimo is an app that has been injected with Pro features.",
+  "date": "2026-11-30",
+  "description": "Mimo is an educational app for learning programming and web development. It offers interactive lessons and exercises covering topics such as Python, JavaScript, HTML, CSS, and more. The app provides a structured curriculum for beginners and advanced learners. The app includes a subscription unlock feature, which grants access to additional content.",
   "features": [
-   "Pro"
+   "Subscription Unlocked"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "318dd8a86ee00bdff5693f3f975707f55208fc47577160237f7365a9e1ddba85",
-  "subtitle": "Injected with Pro",
+  "src_hash": "fba42442395117dd56843ec5e3fafdcd4f73e1432516b13eacbbe79f1564c539",
+  "subtitle": "Learn coding with interactive lessons",
   "tags": [
-   "mimo",
-   "pro"
+   "coding",
+   "programming",
+   "learn",
+   "python",
+   "javascript",
+   "html"
   ]
  },
  "com.getmotobit.motobit": {
@@ -38394,23 +38398,25 @@
  },
  "com.leccheck.app": {
   "category": "utilities",
-  "date": "2026-11-19",
-  "description": "Mark every lecture, practice and lab you attend, and see your semester at a glance. Fast, offline-first, and synced live between your phone and computer for free. Available on Android, iPhone, Linux, and Windows. LecCheck 2 is built from scratch with a local SQLite database on every device, redrawing only what changed and syncing individual fields in the background so it is instant, works offline, and never loses edits. View what is on now or next with a live countdown, mark attendance with one tap, and manage your needs marking queue with swipe gestures.",
+  "date": "2026-11-30",
+  "description": "LecCheck lets you mark every lecture, practice, and lab you attend and view your semester at a glance. It works offline-first and syncs live between your phone and computer. Available on Android, iPhone, Linux, and Windows (experimental).\n\nLecCheck 2 is a from-scratch rebuild of v1, using a local SQLite database on each device for fast performance, redrawing only changed elements, and syncing individual fields in the background. It works offline and never loses edits.\n\nFeatures include a Today view showing what's on now or next with a live countdown, one-tap Attended/Missed/Watched status, and a needs-marking queue with swipe gestures and undo.",
   "features": [
-   "Offline first",
+   "Offline-first",
    "Live sync",
-   "One-tap tracking",
-   "Swipe gestures"
+   "One-tap attendance",
+   "Swipe gestures",
+   "Undo"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7d20264ced2cec78eb277d8266b0fd9c123d4040f00fb26f0343c9abf432c96d",
-  "subtitle": "Track lectures, practices, and labs easily",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "22a7470197ff8c14a5397d59eb23afcccfd7974287f6ac8ee9f16f76923369a9",
+  "subtitle": "Track lectures, practices, and labs offline with live sync.",
   "tags": [
    "attendance",
    "tracker",
+   "offline",
+   "sync",
    "semester",
-   "schedule",
-   "offline"
+   "lecture"
   ]
  },
  "com.leemin.Cowabunga": {
@@ -43695,42 +43701,43 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
+  "category": "other",
+  "date": "2026-11-30",
+  "description": "TwitchUnblock is an iOS tweak. No tweak information supplied by the source. Sideload via FastSign (CertFish).",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
+  "subtitle": "TwitchUnblock tweak for iOS",
+  "tags": [
+   "twitch",
+   "unblock",
+   "tweak",
+   "sideload",
+   "ios",
+   "certfish"
+  ]
+ },
+ "com.mxfia19.TwitchUnblock.test": {
   "category": "entertainment",
-  "date": "2026-11-29",
-  "description": "TwitchUnblock is an open-source app for iPhone, iPad and Apple TV. Watch Twitch live streams and VODs at full quality without a subscription, with the real chat. No setup required: install, optionally sign in with Twitch, and watch. The app cuts recognized ad segments before playback, so ads are fewer. Subscribed or on Turbo? No ads at all through your account. Live sources can be ordered: the Bulgaria relay (test), official Twitch, or your own source or proxy. Built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges; bug reports on Discord help a lot.",
+  "date": "2026-11-30",
+  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. It is an open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. It was built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges; bug reports on Discord help a lot.\n\nWatching: No subscription needed: every live and every VOD, at full quality. Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account. Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
   "features": [
+   "Open-source",
    "No subscription needed",
    "Full quality",
    "Real chat",
-   "Fewer ads",
-   "Open-source"
+   "Fewer ads"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
-  "subtitle": "Watch Twitch at full quality with real chat, no subscriptio\u2026",
+  "src_hash": "e12c378d7485870361aaf687e14e135dddf0ee74fed2f53c7c33017db61552e5",
+  "subtitle": "Watch Twitch without a subscription, at full quality, with\u2026",
   "tags": [
    "twitch",
    "streaming",
    "live",
    "vod",
-   "apple-tv",
-   "open-source"
-  ]
- },
- "com.mxfia19.TwitchUnblock.test": {
-  "category": "entertainment",
-  "date": "2026-11-08",
-  "description": "TwitchUnblock is an open-source Twitch client that lets you watch VODs and live streams without a subscription at full quality. It is a native iOS app built with SwiftUI and is also available in your browser. Install it and it works with nothing to configure, no server to set up, and no key to paste. The backend is already hosted and shared by every install. This is a vibe-coded project built with AI coding assistants, prompted, reviewed, and tested by a human, so users should expect rough edges and can report bugs on Discord.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "1836b98c027004a9a2dd7de7f73c5155dd34ade30c1d9a2cc3f2a6133f9fb44b",
-  "subtitle": "Open-source Twitch client for iOS",
-  "tags": [
-   "twitch",
-   "streaming",
-   "vods",
-   "client",
-   "open-source"
+   "chat",
+   "ad-free"
   ]
  },
  "com.mxfia19.TwitchUnblockTV": {
@@ -55481,20 +55488,20 @@
  },
  "com.solveit.lut-studio": {
   "category": "photo-video",
-  "date": "2026-10-29",
-  "description": "LUT Studio is a color grading application for iOS 17.0 and later. Version 3.0.15 includes professional LUT creation, editing, and management tools for photo and video workflows. The app supports importing, exporting, and organizing lookup tables for color correction and creative grading.",
+  "date": "2026-11-30",
+  "description": "LUTStudio is a photo color grading application. The app allows users to apply color grading to their photos. It includes a Pro feature that is unlocked.",
   "features": [
-   "Pro Unlocked"
+   "Pro unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "c69328c90fc73dca469e036bc798cf45bc3944fed575b67ba63bfe28994c1e67",
-  "subtitle": "Professional color grading and LUT management",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "de00993146d7196e32b58fc4286ed145db3d1ece1eb980db1ea560e3a5f78e91",
+  "subtitle": "Photo color grading tool",
   "tags": [
-   "color grading",
    "lut",
-   "video editing",
-   "photo editing",
-   "professional tools"
+   "color",
+   "grading",
+   "photo",
+   "editor"
   ]
  },
  "com.somniumfabri.nuclearday": {
@@ -70186,25 +70193,25 @@
  },
  "com.xycz.simple-live": {
   "category": "entertainment",
-  "date": "2026-11-26",
-  "description": "Simple Live is an open-source live stream aggregation player built with Flutter. It supports live streams and danmaku from Huya, Douyu, Bilibili, Douyin and Kuaishou, and includes built-in public IPTV live sources. Features include follows, tags, history tickets and a danmaku blocklist. Configuration can be imported leased and exported, and synced through a room service, local network or WebDAV.",
+  "date": "2026-11-30",
+  "description": "Simple Live is an open-source live stream aggregator built with Flutter. It supports live streams and chat from Huya, Douyu, Bilibili, Douyin, Kuaishou, and other platforms. It also includes public IPTV live sources. Features include favorites, tags, history, chat word filtering, import/export of settings, and sync via room service, LAN, or WebDAV.",
   "features": [
    "Open Source",
-   "Multi-Platform",
-   "Danmaku Support",
-   "IPTV Sources",
-   "Config Import/Export"
+   "Multi-platform Support",
+   "IPTV Included",
+   "Sync via LAN/WebDAV",
+   "Import/Export Config"
   ],
-  "model": "tokenlab:DeepSeek-V4.1-Flash",
-  "src_hash": "c8b66ee6344a673f68bf3da876e0a7c510130dd87eb8a90f31c80d55cd37e9fd",
-  "subtitle": "Open-source multi-platform live stream viewer",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "79a08f02c06274c741eab4717104afc7cbcca9fe5a04fdc64699acdafc984349",
+  "subtitle": "Multi-platform live stream aggregator with chat and IPTV",
   "tags": [
-   "live stream",
-   "danmaku",
+   "live",
+   "stream",
+   "aggregator",
    "iptv",
-   "open source",
    "flutter",
-   "streaming"
+   "opensource"
   ]
  },
  "com.yadux.Speak4Me": {
@@ -80371,22 +80378,22 @@
   ]
  },
  "me.imgbase.videoday": {
-  "category": "photo-video",
-  "date": "2026-11-09",
-  "description": "VDIT is a video caption editor app. Version 4.2.0 requires iOS 16.0 or later. This is a patched version with subscription features unlocked. Bundle identifier: me.imgbase.videoday.",
+  "category": "other",
+  "date": "2026-11-30",
+  "description": "VDIT is a modified application with subscription features unlocked. This version provides access to premium features without a subscription.",
   "features": [
-   "Patched",
    "Subscription Unlocked"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "70e7b3d0067293e5698cf4f5fae7d7eb5d99ce0d434b5065421deb4714aad312",
-  "subtitle": "Video Caption Editor with subscription unlocked",
+  "src_hash": "9e06a6afe622949f865d828ace4725b4e15b49eb610dc374f8c51a57680ec82b",
+  "subtitle": "VDIT - Subscription Unlocked",
   "tags": [
-   "video",
-   "caption",
-   "editor",
-   "patched",
-   "subscription"
+   "vdit",
+   "subscription",
+   "unlocked",
+   "modified",
+   "premium",
+   "app"
   ]
  },
  "me.keet.HDRezka": {
@@ -80919,25 +80926,25 @@
  },
  "moe.itoapp.ito": {
   "category": "entertainment",
-  "date": "2026-10-30",
-  "description": "Ito is an entertainment app featuring native manga and novel readers, along with video playback. It combines your reading and viewing into one library equipped with local history and backup capabilities. Discover new titles and track your progress through integrations with AniList, MyAnimeList, or MangaBaka. The app supports extensible source plugins complete with search functionality and source settings for customization. Built natively for iOS and iPadOS.",
+  "date": "2026-11-30",
+  "description": "Ito is a native reader for manga and novels, also supporting video playback. It includes a unified library with local reading history and backup features. Discover titles via AniList and track your progress across AniList, MyAnimeList, or MangaBaka. The app supports extensible .ito source plugins for search and custom source settings. It is built from source and requires Xcode 27.1 or later, supporting iOS and iPadOS 15.4 and above.",
   "features": [
-   "Native manga reader",
-   "Novel reader",
+   "Native manga and novel readers",
    "Video playback",
-   "AniList tracking",
-   "Source plugins"
+   "Local history and backups",
+   "AniList discovery and tracking",
+   "Extensible .ito source plugins"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "461f03e8f82581a2dbbc119729dcc843ca51c6dced413c512c785534c8be4065",
-  "subtitle": "Manga, novel and video reader",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7f7c3ae0f771f1404289a61b5e9140f9fdf7e6572c783dbba2ec4d12baeded6f",
+  "subtitle": "Manga and novel reader with video playback",
   "tags": [
    "manga",
    "novel",
    "reader",
-   "anime",
-   "video",
-   "library"
+   "anilist",
+   "tracking",
+   "video"
   ]
  },
  "moye.MeloX": {
@@ -86972,23 +86979,24 @@
   ]
  },
  "wiki.qaq.GhostRemote": {
-  "category": "developer",
-  "date": "2026-10-25",
-  "description": "Ghost Remote provides remote access for iPhone and iPad to connect with devices running iGhostVT. It opens terminals on your other devices and runs none of its own. Built using Ghostty's engine, it features a GPU-drawn terminal, the Ghostty theme catalog, and extra keys on the software keyboard.",
+  "category": "utilities",
+  "date": "2026-11-30",
+  "description": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
   "features": [
-   "Ghostty theme catalog",
-   "GPU-drawn terminal",
-   "Software keyboard extra keys"
+   "Pair with six-digit code",
+   "Local network access",
+   "Remote access via relay"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f3758731ccdac2973bb4ca7647cb64a16826cb4d8abf78f677561f85f70c4db5",
-  "subtitle": "Remote terminal access for devices running iGhostVT",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8c3070e1dab862136606316dbda3551ec2c72e8385460c7efec4d8d92c235bb4",
+  "subtitle": "Remote terminal access for iGhostVT on iPhone, iPad, Mac",
   "tags": [
-   "terminal",
    "remote",
-   "shell",
-   "ghostty",
-   "developer"
+   "terminal",
+   "ighostvt",
+   "network",
+   "relay",
+   "pairing"
   ]
  },
  "wiki.qaq.TrollFools": {
