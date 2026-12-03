@@ -1210,6 +1210,29 @@
    "app"
   ]
  },
+ "app.asxw.s001.ios": {
+  "category": "other",
+  "date": "2026-12-03",
+  "description": "This is a third-party client for the Coolapk community, developed natively with SwiftUI. It supports a Liquid Glass interface, live photos and HDR images, private messaging, favorites synchronization, and keyword filtering.",
+  "features": [
+   "Liquid Glass UI",
+   "Live Photos",
+   "HDR Images",
+   "Private Messaging",
+   "Keyword Filtering"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "15d2942773294af92bc2326187a426dbf77aa2d609b911ee31703123e5cbb682",
+  "subtitle": "Third-party Coolapk client built with SwiftUI",
+  "tags": [
+   "coolapk",
+   "swiftui",
+   "client",
+   "liquid glass",
+   "live photos",
+   "hdr"
+  ]
+ },
  "app.bannrs.ios": {
   "category": "utilities",
   "date": "2026-10-15",
@@ -6515,19 +6538,22 @@
  },
  "com.SideStore.SideStore": {
   "category": "developer",
-  "date": "2026-11-10",
-  "description": "SideStore is an alternative app store for non-jailbroken devices. It allows you to sideload .ipa files and apps from the Files app or other sources without requiring a jailbreak.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a9aa75ed4d2f4f094a1847b1c09ba2e69b6244af294c260a7819c5db5d11ee7f",
-  "subtitle": "Alternative app store for non-jailbroken iOS",
+  "date": "2026-12-03",
+  "description": "SideStore is an untethered, community-driven alternative app store for non-jailbroken iOS devices. It resigns and installs .ipa files with your personal Apple ID and refreshes them in the background, so sideloading no longer requires AltServer.",
+  "features": [
+   "Untethered",
+   "Background refresh",
+   "No AltServer needed"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7ac42f16322f6f01ab60b24a7e05b34a247f7ac001580bb55a15dd0d78abe8ff",
+  "subtitle": "Sideload apps on iOS without a PC",
   "tags": [
-   "alternative",
-   "app-store",
-   "sideload",
+   "sideloading",
    "ipa",
-   "non-jailbroken",
-   "ios"
+   "app-store",
+   "ios",
+   "untethered"
   ]
  },
  "com.SimpleBitStudios.VikingHeroTD": {
@@ -18204,23 +18230,18 @@
   ]
  },
  "com.dopedevelopment.Panels": {
-  "category": "photo-video",
-  "date": "2026-11-13",
-  "description": "SCRL is a photo collage maker application. This version 9.47 has premium features unlocked and is patched. Minimum OS requirements apply.",
+  "category": "utilities",
+  "date": "2026-12-03",
+  "description": "SCRL is an app that comes with the subscription already unlocked.",
   "features": [
-   "Premium Unlocked",
-   "Patched"
+   "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "ec908ccc84231fa187f24e04b47bb8609ec5302133823a50864b00d91aa1d787",
-  "subtitle": "Photo collage maker with premium features unlocked",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b9068e2cbcde9460ea4c3c895d290e332d90692ca9370de192d33203f6c701a3",
+  "subtitle": "Subscription Unlocked",
   "tags": [
-   "photo",
-   "collage",
-   "editor",
-   "premium",
-   "unlocked",
-   "patched"
+   "subscription",
+   "unlocked"
   ]
  },
  "com.doubledaggerstudio.littlekittybigcity": {
@@ -23892,24 +23913,25 @@
  },
  "com.giovlnv.tarotreader": {
   "category": "entertainment",
-  "date": "2026-10-21",
-  "description": "Familiar is a study companion on iPhone for tarot, Lenormand, astrology, numerology, your own systems, and any subject you study. Books become audiobooks read on the phone with text following along, while your notes, readings, and flashcards live next to them. Listen and read books with text following along or read on real pages with listen from here. Think out loud with notes tied to exact passages, highlights, bookmarks, and explanations on demand. Practise by logging readings in the journal for tarot, Lenormand, or your own decks, and keep notes and flashcards for your study subjects.",
+  "date": "2026-12-03",
+  "description": "Familiar is a study companion for tarot, Lenormand, astrology, numerology, and any other subject. It turns books into audiobooks read on the phone, with text following along. Notes, readings, and flashcards are kept next to the books. A small familiar guides the path. Features include listening and reading with synchronized text, notes tied to exact passages, highlights, bookmarks, and questions to Claude. You can log readings in the Journal for tarot, Lenormand, or custom decks, and maintain notes and flashcards for study subjects.",
   "features": [
-   "Audiobooks",
-   "Notes and highlights",
-   "Readings journal",
+   "Listen and read",
+   "Notes tied to passages",
+   "Highlights and bookmarks",
+   "Journal for readings",
    "Flashcards"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7935b8d47955fc9d703a48850efa31a54ec203c9eec628420bd49eda3c317018",
-  "subtitle": "Your study companion for tarot, notes, and audiobooks",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9949ad3f61f28633255a36766950c544ad6b74d4a6c905f85db6d6cb5a242e0e",
+  "subtitle": "Study companion for tarot, Lenormand, astrology, numerology",
   "tags": [
    "tarot",
+   "lenormand",
+   "astrology",
+   "numerology",
    "study",
-   "audiobook",
-   "notes",
-   "flashcards",
-   "astrology"
+   "flashcards"
   ]
  },
  "com.gismart.equalizer2": {
@@ -30565,6 +30587,24 @@
    "opengl",
    "retro",
    "fighting"
+  ]
+ },
+ "com.ilbsoft.irelax": {
+  "category": "lifestyle",
+  "date": "2026-12-03",
+  "description": "BetterSleep provides relaxing sounds and a sleep tracker to help you improve your sleep. The app includes a premium version that is unlocked.",
+  "features": [
+   "Premium Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "51572cc0f145f476d6af675d767728362873f440543c186e91317d25d74a9338",
+  "subtitle": "Relaxing sounds and sleep tracker",
+  "tags": [
+   "sleep",
+   "sounds",
+   "tracker",
+   "relaxation",
+   "premium"
   ]
  },
  "com.ilbsoft.irelaxipad": {
@@ -43922,22 +43962,25 @@
  },
  "com.myfitnesspal.mfp": {
   "category": "other",
-  "date": "2026-11-04",
-  "description": "MyFitnessPal is a calorie counter app with bundle ID com.myfitnesspal.mfp. Version 26.31.0 requires iOS 17.0. The build is patched and includes a subscript modifier.",
+  "date": "2026-12-03",
+  "description": "MyFitnessPal is a calorie counter and diet tracker. The app helps users log their daily food intake and monitor nutrition. It includes a large database of foods to choose from, and features a barcode scanner for easy entry. The app also tracks exercise and weight, and provides personalized goals. The full version with a subscription is unlocked, granting access to all features without a subscription fee.",
   "features": [
-   "Patched",
-   "Subscript"
+   "Subscription Unlocked",
+   "Food Database",
+   "Barcode Scanner",
+   "Exercise Tracker",
+   "Weight Tracking"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "1c8d857585c8af51e7d2e1e7c2e8ba8e18584b76b31f4612d253e56ea6456608",
-  "subtitle": "Calorie Counter & Fitness Tracker",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "de336f4052aa480da370187e27acf3dadd8393d03bf0c10ec436b06464762f96",
+  "subtitle": "Calorie Counter and Diet Tracker",
   "tags": [
-   "calorie",
-   "counter",
+   "calorie counter",
+   "diet",
+   "nutrition",
    "fitness",
-   "tracker",
-   "patched",
-   "subscript"
+   "health",
+   "tracker"
   ]
  },
  "com.mylovelyplanet.mylovelyforests": {
@@ -45388,25 +45431,22 @@
  },
  "com.nightcode.luci": {
   "category": "utilities",
-  "date": "2026-12-01",
-  "description": "YALA (Yet Another LuCI App) is a GPLv3 open-source mobile app for managing OpenWrt routers on Android and iOS without opening a desktop browser. It communicates directly with your router over LuCI JSON-RPC, ubus, and SSH, with no cloud accounts, relay servers, or tracking SDKs.\n\nUse YALA on your home LAN or over VPN to watch live wired and wireless client traffic, cap per-device bandwidth, manage Wi-Fi radios and guest networks, control AdGuard Home DNS filtering, monitor WireGuard, OpenVPN, and Tailscale tunnels, tune SQM/Cake QoS, inspect logread/dmesg logs, run router-side WAN speed tests and diagnostics, switch dual-boot firmware slots, and install opkg or apk packages from your phone o\u2026",
+  "date": "2026-12-03",
+  "description": "YALA (Yet Another LuCI App) is a GPLv3 open-source mobile app for managing OpenWrt routers on Android and iOS without opening a desktop browser. It talks straight to your router over LuCI JSON-RPC, ubus, and SSH, with no cloud accounts, relay servers, or tracking SDKs.\n\nUse YALA on your home LAN or over VPN to watch live wired and wireless client traffic, cap per-device bandwidth, manage Wi-Fi radios and guest networks, control AdGuard Home DNS filtering, monitor WireGuard, OpenVPN, and Tailscale tunnels, tune SQM/Cake QoS, inspect logread/dmesg logs, run router-side WAN speed tests and diagnostics, switch dual-boot firmware slots, and install opkg or apk packages from your phone or tablet.\u2026",
   "features": [
-   "No Cloud Accounts",
-   "No Tracking SDKs",
-   "Open Source (GPLv3)",
-   "SSH Support",
-   "Live Traffic Monitoring"
+   "No cloud accounts",
+   "No tracking SDKs",
+   "Open source (GPLv3)"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "fa718160711f59585dc35c0e7cfe6926ebf7ba64cdddcaf63136895e6d17bbff",
-  "subtitle": "OpenWrt & LuCI Router Manager",
+  "src_hash": "df7c05bdbf094c725b5843cea7577b9f2a1c57358b12243e981eef86d5284342",
+  "subtitle": "Manage OpenWrt routers from your phone",
   "tags": [
    "openwrt",
-   "luci",
    "router",
-   "network",
-   "vpn",
-   "ssh"
+   "luci",
+   "ssh",
+   "vpn"
   ]
  },
  "com.niko.PocketWidgetsApp": {
@@ -61258,24 +61298,25 @@
  },
  "com.tumoflip.unleashedcompanion": {
   "category": "utilities",
-  "date": "2026-11-08",
-  "description": "TumoCompanion is a native iOS companion app for Flipper Zero. Connect over Bluetooth LE or USB for live control, App Bridge, screen mirror, and RPC actions. Browse the SD card, create folders, upload files and entire folders, multi-select and move items in bulk, and perform one-tap macOS junk cleanup. Additional features include Sub-GHz and NFC support, a Sber smart-relay failsafe, Marauder log analysis, ESP32 firmware flashing, and live Claude Code status on your Flipper. The app includes customizable themes and app-icon styles.",
+  "date": "2026-12-03",
+  "description": "Native iOS companion for Flipper Zero running Tumoflip firmware. Includes BLE and USB SD file access, screen control, firmware and API-gated FAP installation, Dolphin Gallery, Sub-GHz and NFC workflows, TumoSurvey, Marauder analysis, ESP32 flashing and App Bridge integrations.",
   "features": [
-   "BLE and USB support",
-   "Screen mirror",
-   "SD file access",
-   "Firmware flashing",
-   "Customizable themes"
+   "BLE and USB SD file access",
+   "Screen control",
+   "Firmware and FAP installation",
+   "Dolphin Gallery",
+   "Sub-GHz and NFC workflows"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "593145907545d2b56de8ee966d59ea6dcd9a2d036e4306c3304058aba81cdee5",
-  "subtitle": "Native iOS companion for Flipper Zero devices",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4e4fc117c6776947a3893ef6ba57aaffa0cfe56d8f662eedc6cbcf38de74e498",
+  "subtitle": "Companion app for Flipper Zero with Tumoflip firmware",
   "tags": [
-   "flipper",
-   "companion",
-   "bluetooth",
-   "utilities",
-   "tools"
+   "flipper zero",
+   "tumoflip",
+   "ble",
+   "usb",
+   "sub-ghz",
+   "nfc"
   ]
  },
  "com.turner.pocketmorties": {
@@ -70041,22 +70082,26 @@
   ]
  },
  "com.xitrix.iTorrent2": {
-  "category": "developer",
-  "date": "2026-10-28",
-  "description": "iTorrent is a torrent client for iOS featuring Files app support. Download files directly to your device and manage your torrents on the go with this dedicated iOS application.",
+  "category": "utilities",
+  "date": "2026-12-03",
+  "description": "iTorrent is a torrent client for iOS with Files app support. Features include background downloading, Live Activity and Dynamic Island progress bar, downloading to external drives, sequential download, adding torrent files from the Share menu, adding magnet links from Safari, storing files in Files app, file sharing directly from the app, downloading torrents by URL or magnet, notifications on download completion, Web/WebDAV server, selecting file download priority, dark theme, color personalization, and RSS feed.",
   "features": [
-   "Files app support",
-   "Torrent downloading"
+   "Background Downloads",
+   "Live Activity",
+   "Dynamic Island Progress",
+   "External Drive Support",
+   "Dark Theme"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4ae933ee6152955ed4941fbd64d474864009ecaeb72a904f7a0f2c69c8e1be45",
-  "subtitle": "Ordinary torrent client for iOS",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4197b9c01b1b837766229f9388e16c0571a575fb7ced05f84f66a6f3189addc5",
+  "subtitle": "Torrent client with Files app support and background downlo\u2026",
   "tags": [
    "torrent",
-   "downloader",
+   "download",
    "files",
-   "client",
-   "p2p"
+   "webdav",
+   "magnet",
+   "background"
   ]
  },
  "com.xoumb.mp3.video.player": {
@@ -70309,24 +70354,22 @@
   ]
  },
  "com.yazio.ios.YAZIO": {
-  "category": "lifestyle",
-  "date": "2026-11-13",
-  "description": "AI-powered calorie tracking app by Yazio. Version 26.31.0 requires iOS 16.0 or later. This is a patched build with subscription modifier applied. Bundle identifier: com.yazio.ios.YAZIO.",
+  "category": "other",
+  "date": "2026-12-03",
+  "description": "YAZIO is a calorie counter and nutrition tracker. The app provides features for tracking food intake, counting calories, and logging physical activity. It offers diet plans and health tips to help users achieve their fitness goals. The app includes a subscription that unlocks all features.",
   "features": [
-   "AI Calorie Tracking",
-   "Patched",
-   "Subscription Modified"
+   "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "939defdcf997dad7d4b5c44f1802df59cb26e0a1c4aa664a6060d089d43d9323",
-  "subtitle": "AI Calorie Tracker by Yazio",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cc147129fb468ce3d7059b59b7bcaccbf1b0ef8dd4b1509a819a9f3838af6212",
+  "subtitle": "Nutrition tracking and diet planning",
   "tags": [
-   "calorie",
-   "tracker",
-   "ai",
-   "health",
+   "calorie counter",
+   "nutrition",
+   "diet",
    "fitness",
-   "yazio"
+   "tracking",
+   "health"
   ]
  },
  "com.yeeet.food": {
@@ -78322,24 +78365,25 @@
  },
  "io.nekohasekai.screensharing": {
   "category": "utilities",
-  "date": "2026-11-27",
-  "description": "Screen Sharing enables remote screen access across iOS, Android, and macOS. The app includes RDP protocol support. Nightly builds are available for macOS via the app settings. Published on the iOS App Store and Google Play. Homebrew distribution is also provided. Future plans include F-Droid publication and potential Linux and Windows support.",
+  "date": "2026-12-03",
+  "description": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
   "features": [
-   "Cross-platform",
-   "RDP Support",
-   "Nightly Builds",
-   "Homebrew"
+   "Free",
+   "Open-source",
+   "Optimized for Mac screen shari",
+   "Supports VNC",
+   "Supports RDP"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a9badb612c7db6c95eed7585a135f70767e81d5dfe55c4ed126ebb7bbbbed0c2",
-  "subtitle": "Cross-platform screen sharing with RDP support",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "301a368988185456672217e4d3d0d4e63d895fa32d857135df9ee90663f8be99",
+  "subtitle": "Free open-source remote desktop client for Mac and VNC/RDP",
   "tags": [
-   "screen sharing",
    "remote desktop",
+   "vnc",
    "rdp",
-   "cross-platform",
-   "macos",
-   "ios"
+   "screen sharing",
+   "mac",
+   "open source"
   ]
  },
  "io.nekohasekai.swipt": {
@@ -79416,22 +79460,20 @@
  },
  "jp.naver.linecamera": {
   "category": "photo-video",
-  "date": "2026-11-03",
-  "description": "LINE Camera is a photo editing application version 18.4.7 requiring iOS 16.0 or later. This patched release includes the subscription unlocked modifier. Bundle identifier: jp.naver.linecamera.",
+  "date": "2026-12-03",
+  "description": "LINECamera is a camera and photo editing app. The app includes a subscription that is unlocked, giving access to premium features. No further details are provided in the source data.",
   "features": [
-   "Subscription Unlocked",
-   "Patched"
+   "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "5cf66acea203b9897b84e446829daf0075fffa396f0785eecd84fd58c2d9b487",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7873dbc23d4cf7786970ed5c8237f3a44ffb0ed180b1789e291becd7ee62f9e7",
   "subtitle": "Photo editor with subscription unlocked",
   "tags": [
-   "photo editor",
-   "line camera",
-   "subscription unlocked",
-   "patched",
-   "ios 16",
-   "camera"
+   "camera",
+   "photo",
+   "editor",
+   "subscription",
+   "unlocked"
   ]
  },
  "jp.ne.ibis.ibisPaint": {
@@ -84731,18 +84773,25 @@
  },
  "ru.nonamedude.iTorrent": {
   "category": "utilities",
-  "date": "2026-10-28",
-  "description": "iTorrent is a torrent client designed for iOS 9.3 and newer versions. Manage and download torrent files directly on your iOS device.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "60bfbe4e9d1e69683702a3cc620a631179c1dfe6c6e01206441dbe258a452630",
-  "subtitle": "Torrent client for iOS",
+  "date": "2026-12-03",
+  "description": "iTorrent is a torrent client for iOS with Files app support. It allows downloading in the background, sequential downloads for watching videos while loading, adding torrent files from the Share menu, adding magnet links directly from Safari, storing files in the Files app (iOS 11+), sharing files directly from the app, downloading torrents by link or magnet, sending notifications when downloads complete, selecting files to download, and changing the UI to dark theme. It includes an FTP server (unstable). Localizations: English, Russian, Turkish.",
+  "features": [
+   "Background downloads",
+   "Sequential download",
+   "Share menu support",
+   "Magnet link support",
+   "Dark theme"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c7b21d7ea7d98333fa16132a5e913ec3252f8cb11d07a7ef99484f7f6f8a0a41",
+  "subtitle": "Torrent client with Files app support",
   "tags": [
    "torrent",
-   "client",
    "download",
    "files",
-   "utilities"
+   "magnet",
+   "ios",
+   "background"
   ]
  },
  "ru.redrocksound.audio.plugins.eq1.ios": {
@@ -84870,26 +84919,26 @@
   ]
  },
  "ryuk2.anoxclan.com": {
-  "category": "developer",
-  "date": "2026-11-26",
-  "description": "RyukSign is an on-device app signer and installer for iOS, derived from Feather. It allows signing and installing apps using a .p12 or .mobileprovision pair, managing tweaks such as .dylib, .deb, .framework, .bundle, and .appex. File transfer is done over HTTP or WebDAV, and app updates can be tracked. All operations are performed on-device.",
+  "category": "utilities",
+  "date": "2026-12-03",
+  "description": "RyukSign is an on-device app signer and installer for iOS, derived from Feather (by claration). It allows signing and installing apps using a .p12 and .mobileprovision pair. Manage tweaks (.dylib, .deb, .framework, .bundle, .appex). Transfer files over HTTP/WebDAV. Track app updates. All operations are performed entirely on-device.",
   "features": [
-   "On-device Signing",
-   "App Installer",
-   "Tweak Manager",
-   "File Transfer",
-   "Update Tracking"
+   "On-device signing",
+   "App installation",
+   "Tweak management",
+   "HTTP/WebDAV transfer",
+   "Update tracking"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "9d09b20907c0a367c856cf1488b9ec1120e4bdac8e0d8dc025218b20b659457d",
-  "subtitle": "On-device app signer",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6c961ca38fc9c25e03c3c01e256bd2aff46b40497a2f8e917807cd200e215797",
+  "subtitle": "Sign and install apps on-device with certificates",
   "tags": [
-   "signing",
-   "install",
-   "update",
-   "tweak",
-   "file",
-   "track"
+   "signer",
+   "installer",
+   "ios",
+   "tweaks",
+   "webdav",
+   "updates"
   ]
  },
  "sa.com.istoria": {
