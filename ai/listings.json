@@ -1173,25 +1173,25 @@
  },
  "app.anich": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "AniCh is a multi-platform anime danmaku application. It supports multiple anime sources, super-resolution, danmaku filtering, follow management, and offline caching. The iOS installation package provided here is unsigned and requires self-signing.",
+  "date": "2026-12-04",
+  "description": "AniCh\u662f\u4e00\u6b3e\u652f\u6301\u8d85\u5206\u8fa8\u7387\u3001\u591a\u5e73\u53f0\u3001\u591a\u756a\u5267\u6e90\u4e0e\u591a\u5f39\u5e55\u7684\u5728\u7ebf\u52a8\u6f2b\u64ad\u653e\u5e94\u7528\uff0c\u63d0\u4f9b\u9ad8\u6e05\u65e0\u5e7f\u544a\u89c2\u770b\u4f53\u9a8c\u3002\u5e94\u7528\u5185\u5305\u542b\u756a\u5267\u7d22\u5f15\u4e0e\u641c\u7d22\u529f\u80fd\uff0c\u652f\u6301\u500d\u901f\u64ad\u653e\u3001\u89c2\u770b\u8bb0\u5f55\u3001\u8ffd\u756a\u7ba1\u7406\u3001\u5f39\u5e55\u8fc7\u6ee4\u4e0e\u4e3e\u62a5\u3001\u5206\u96c6\u8bc4\u8bba\u4ee5\u53ca\u79bb\u7ebf\u7f13\u5b58\u3002",
   "features": [
-   "Multiple anime sources",
-   "Super-resolution",
-   "Danmaku filtering",
-   "Follow management",
-   "Offline caching"
+   "\u8d85\u5206\u8fa8\u7387",
+   "\u591a\u756a\u5267\u6e90",
+   "\u591a\u5f39\u5e55",
+   "\u500d\u901f\u64ad\u653e",
+   "\u79bb\u7ebf\u7f13\u5b58"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0209213dae7cae31981e52879067bd8cef62910a3cbbf9d180b2fcfded8dbdfc",
-  "subtitle": "Multi-platform anime danmaku app with multiple sources",
+  "src_hash": "040549695f12b7c0b4257cb28a5e06baa469a1a96d6286c06a450d28012e6490",
+  "subtitle": "\u9ad8\u6e05\u65e0\u5e7f\u544a\u5728\u7ebf\u52a8\u6f2b\u64ad\u653e\u5e94\u7528",
   "tags": [
-   "anime",
-   "danmaku",
-   "video",
-   "offline",
-   "filter",
-   "follow"
+   "\u52a8\u6f2b",
+   "\u5728\u7ebf\u64ad\u653e",
+   "\u5f39\u5e55",
+   "\u756a\u5267",
+   "\u8ffd\u756a",
+   "\u7f13\u5b58"
   ]
  },
  "app.aplusai": {
@@ -1211,26 +1211,26 @@
   ]
  },
  "app.asxw.s001.ios": {
-  "category": "other",
-  "date": "2026-12-03",
-  "description": "This is a third-party client for the Coolapk community, developed natively with SwiftUI. It supports a Liquid Glass interface, live photos and HDR images, private messaging, favorites synchronization, and keyword filtering.",
+  "category": "social",
+  "date": "2026-12-04",
+  "description": "Swift C001APK is a third-party client for Coolapk, developed with native SwiftUI. It supports the Liquid Glass interface, live photos, HDR images, private messages, favorites syncing, and keyword filtering.",
   "features": [
    "Liquid Glass UI",
    "Live Photos",
    "HDR Images",
-   "Private Messaging",
+   "Favorites Syncing",
    "Keyword Filtering"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "15d2942773294af92bc2326187a426dbf77aa2d609b911ee31703123e5cbb682",
-  "subtitle": "Third-party Coolapk client built with SwiftUI",
+  "src_hash": "3842062b6e7059b30ee0469688ad24c89033c98ee3add92893a108cb85c73a7c",
+  "subtitle": "Third-party Coolapk client with Liquid Glass UI",
   "tags": [
    "coolapk",
    "swiftui",
    "client",
-   "liquid glass",
-   "live photos",
-   "hdr"
+   "social",
+   "liquid-glass",
+   "filters"
   ]
  },
  "app.bannrs.ios": {
@@ -1727,26 +1727,26 @@
   ]
  },
  "app.lightnovel.shelf": {
-  "category": "other",
-  "date": "2026-11-26",
-  "description": "LightNovelShelf is the official Flutter client for iOS, iPadOS, and Android. It provides bookshelf management, online reading, page-turn animation, dual-page reading, and automatic updates.",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "LightNovelShelf is the official Flutter client for iOS, iPadOS, and Android. It provides bookshelf management, online reading, page-turn animations, two-page reading, and automatic updates.",
   "features": [
    "Bookshelf Management",
    "Online Reading",
-   "Page-turn Animation",
-   "Dual-page Reading",
-   "Auto-update"
+   "Page-turn Animations",
+   "Two-page Reading",
+   "Automatic Updates"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "975e3b85f813b634ef927646380de78e3cff1927702a2a41d51a2e4546bbd386",
-  "subtitle": "Official Flutter light novel reader",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "af01a0563124edee332677acc69a06771650a28e743b1352e8091056c0a80a04",
+  "subtitle": "Official Flutter client for iOS, iPadOS, and Android",
   "tags": [
    "lightnovel",
-   "reader",
+   "bookshelf",
+   "reading",
    "flutter",
    "ios",
-   "android",
-   "bookshelf"
+   "android"
   ]
  },
  "app.linkwarden": {
@@ -1902,19 +1902,24 @@
  },
  "app.naviamp.ios": {
   "category": "entertainment",
-  "date": "2026-11-26",
-  "description": "Naviamp is an independent third\u2011party client for Navidrome music servers. It runs on macOS (Mac App Store), Windows (Microsoft Store), and offers beta builds for macOS and iOS via TestFlight. On Linux it is distributed as a signed Flatpak from GitHub Pages, with additional DEB, RPM, and portable ZIP packages. The app is not affiliated with or endorsed by the Navidrome project.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "c31d14cfc0206f07cfe798c071448200b687a24f8e2734d9d62dcc2d6afdca0d",
-  "subtitle": "Third-party Navidrome music client",
+  "date": "2026-12-04",
+  "description": "Naviamp is an independent third-party client for Navidrome, a music streaming server. It lets you play music from your chosen server. It is not affiliated with or endorsed by the Navidrome project. Available for macOS (Mac App Store), Windows (Microsoft Store), and Linux (official x86_64 Flatpak, runs on X11 or XWayland, includes Java, version 2.12.0). Beta builds are available through TestFlight for macOS and iOS. Linux DEB, RPM, and portable ZIP downloads are available from GitHub Releases.",
+  "features": [
+   "Third-party Navidrome client",
+   "macOS, Windows, Linux support",
+   "Flatpak includes Java",
+   "Beta builds via TestFlight"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9a1f478dc03ff672cf385b43657a2fba18b8921180bd4568e362e94cabc38f01",
+  "subtitle": "Independent music player for Navidrome servers",
   "tags": [
-   "navidrome",
    "music",
-   "client",
-   "cross-platform",
-   "flatpak",
-   "testflight"
+   "navidrome",
+   "player",
+   "macos",
+   "windows",
+   "linux"
   ]
  },
  "app.netfish.ios": {
@@ -15711,25 +15716,20 @@
   ]
  },
  "com.coolapk.desktop": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "CoolapkDesktop is an unofficial third-party client for the Coolapk platform, built with Tauri 2, Vue 3, and Rust. It supports browsing feeds, searching, favoriting, and direct messaging.",
-  "features": [
-   "Browse Feeds",
-   "Search",
-   "Favorite",
-   "Direct Messaging"
-  ],
+  "category": "social",
+  "date": "2026-12-04",
+  "description": "\u57fa\u4e8e Tauri 2\u3001Vue 3 \u548c Rust \u5f00\u53d1\u7684\u975e\u5b98\u65b9\u9177\u5b89\u7b2c\u4e09\u65b9\u5ba2\u6237\u7aef\u3002\u652f\u6301\u6d4f\u89c8\u52a8\u6001\u3001\u641c\u7d22\u3001\u6536\u85cf\u3001\u79c1\u4fe1\u7b49\u529f\u80fd\u3002",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2bf976e830917a541328bd91da979b9019111e4fc2dbff0b010450067daadf3f",
-  "subtitle": "Third-party Coolapk client for desktop",
+  "src_hash": "70aabfc48e8f9b1a83a1b9611c7dbd96166e66235404df77c6e2a298f91e0f6f",
+  "subtitle": "\u975e\u5b98\u65b9\u9177\u5b89\u5ba2\u6237\u7aef\uff0c\u652f\u6301\u52a8\u6001\u6d4f\u89c8\u4e0e\u79c1\u4fe1",
   "tags": [
    "coolapk",
    "client",
-   "desktop",
    "tauri",
    "vue",
-   "rust"
+   "rust",
+   "social"
   ]
  },
  "com.coolstar.taurine": {
@@ -17516,24 +17516,23 @@
  },
  "com.devz.cod4ios": {
   "category": "games",
-  "date": "2026-11-03",
-  "description": "Call of Duty 4: Modern Warfare on iPhone and iPad, based on KisakCOD. COD4iOS includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. This release is version 1.0.3, build 4. The port is in development, so expect bugs and differences between devices and servers. You need your own copy of the original PC game, Call of Duty 4: Modern Warfare (2007). Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data. Requires an iPhone or iPad running iOS or iPadOS 17 or later.",
+  "date": "2026-12-04",
+  "description": "COD4iOS brings Call of Duty 4: Modern Warfare (2007) to iPhone and iPad, based on KisakCOD. It includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. This source release is 1.0.3, build 4. The port is still in development, so expect bugs and differences between devices and servers. You need your own copy of the original PC game; Modern Warfare Remastered files will not work. The source and IPA do not include retail game data.",
   "features": [
-   "Single-player",
-   "CoD4x multiplayer",
+   "Single-player and multiplayer",
    "Touch controls",
-   "Xbox controller support"
+   "Controller support",
+   "CoD4x multiplayer"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "1346a06bf8986e460593b148be0546c5782c215a2d28f88acfbbf723509e53ae",
-  "subtitle": "Play Call of Duty 4 on iPhone and iPad",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b705b981c75ec40b85f1f6f74b6dab0ca0d2f345178c868f2de479e88495552c",
+  "subtitle": "Call of Duty 4: Modern Warfare on iOS",
   "tags": [
    "cod4",
-   "shooter",
-   "multiplayer",
+   "modern warfare",
    "fps",
-   "action",
-   "game"
+   "singleplayer",
+   "multiplayer"
   ]
  },
  "com.devz.mc360": {
@@ -20708,20 +20707,19 @@
   ]
  },
  "com.example.piliplus": {
-  "category": "other",
-  "date": "2026-11-14",
-  "description": "Developed by bggRGjQaUbCoE using Flutter, this is a third-party client for Bilibili.",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "PiliPlus is a third-party client for the Bilibili video platform, developed using Flutter. It provides access to Bilibili content through an alternative interface.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "6d3cbe1c648ed6fe5fa4b0e93f8d034af2ec39f2ba75fec65fd6add2f6861d27",
-  "subtitle": "Flutter-based Bilibili third-party client",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6e27ba21ebb992d29a6068440d89bb99a6b6212708b5cbe0a3d1d85c08f40474",
+  "subtitle": "Third-party Bilibili client built with Flutter",
   "tags": [
-   "flutter",
    "bilibili",
-   "third-party",
+   "flutter",
+   "video",
    "client",
-   "android",
-   "ios"
+   "third-party"
   ]
  },
  "com.example.sqzd": {
@@ -23971,20 +23969,20 @@
   ]
  },
  "com.github.cyrilpeng.veneranext": {
-  "category": "developer",
-  "date": "2026-11-09",
-  "description": "VeneraNext is a Flutter-based cross-platform manga reader that supports local manga files, WebDAV manga sources, and third-party online manga sources. It runs on Android, iOS, Windows, Linux, and macOS.",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "VeneraNext is a cross-platform manga reader built with Flutter. It supports reading local comics, WebDAV comic sources, and third-party online comic sources. Available on Android, iOS, Windows, Linux, and macOS.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "fa2b1196201d21c53f2098ca9a2b9420d314f75539fcb9c75d818b788b876d91",
-  "subtitle": "Cross-platform manga reader for multiple sources",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e602fe2e6c9dcc9d1e36d80b613c09e14d6966108312e72f515587a0aeaf53c0",
+  "subtitle": "Cross-platform manga reader with local, WebDAV & online sou\u2026",
   "tags": [
    "manga",
+   "comic",
    "reader",
-   "flutter",
-   "cross-platform",
    "webdav",
-   "comic"
+   "cross-platform",
+   "flutter"
   ]
  },
  "com.github.kiastr.venera-ssr": {
@@ -30789,18 +30787,20 @@
  },
  "com.impalastudios.drawingcoloringbook": {
   "category": "entertainment",
-  "date": "2026-11-24",
-  "description": "Coloring Book offers a digital sanctuary for relaxation and creativity on iOS. It provides a variety of coloring pages to help you unwind and express yourself.",
-  "features": [],
+  "date": "2026-12-04",
+  "description": "Coloring Book is a drawing and coloring app. This version has the subscription unlocked. If a purchase popup appears, ignore it and restart the app if the subscription isn't active.",
+  "features": [
+   "Subscription Unlocked"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0a07d160896cb002e5b5087c79f544c3ebda64f1a62a87e7c8a3523716e92115",
-  "subtitle": "Relaxing coloring pages for iOS",
+  "src_hash": "d37d54aa40a055f43c80cb10157a6b9d3d6c5c862b5eab9b2238f48c6a1d78de",
+  "subtitle": "Coloring Book with Subscription Unlocked",
   "tags": [
    "coloring",
-   "relaxation",
-   "creativity",
-   "pages",
-   "ios"
+   "drawing",
+   "art",
+   "paint",
+   "book"
   ]
  },
  "com.impalastudios.pianofree": {
@@ -36000,24 +36000,19 @@
  },
  "com.jbdotparty.Erosion": {
   "category": "utilities",
-  "date": "2026-11-25",
-  "description": "Erosion \u662f MobileGestalt \u5de5\u5177\u7bb1\u7684\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316\u7248\u672c\uff0c\u9488\u5bf9 iOS / iPadOS 27.x \u7cfb\u7edf\u914d\u7f6e\u5f3a\u5316\u4e86\u5199\u5165\u4e0e\u5907\u4efd\u6d41\u7a0b\uff0c\u5e76\u90e8\u5206\u652f\u6301 iOS / iPadOS 26.x\u3002\u91cd\u7b7e\u540d\u65f6\u81f3\u5c11\u9700\u8981\u4e00\u4e2a App Group \u6743\u9650\u3002",
-  "features": [
-   "\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316",
-   "\u5f3a\u5316\u5199\u5165\u4e0e\u5907\u4efd\u6d41\u7a0b",
-   "\u652f\u6301 iOS / iPadOS 27.x",
-   "\u90e8\u5206\u652f\u6301 iOS / iPadOS 26.x"
-  ],
+  "date": "2026-12-04",
+  "description": "Erosion \u662f MobileGestalt \u5de5\u5177\u7bb1\u7684\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316\u7248\u672c\uff0c\u9488\u5bf9 iOS / iPadOS 27.x \u7684\u7cfb\u7edf\u914d\u7f6e\u5f3a\u5316\u4e86\u5199\u5165\u4e0e\u5907\u4efd\u6d41\u7a0b\uff0c\u5e76\u90e8\u5206\u652f\u6301 iOS / iPadOS 26.x\u3002\u91cd\u7b7e\u540d\u65f6\u81f3\u5c11\u9700\u8981\u4e00\u4e2a App Group \u6743\u9650\u3002",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d64a110af25cb4d2106433ea26c1ae4bbb6ea8d0440884cadcd11bd8e5e211f9",
-  "subtitle": "\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316 MobileGestalt \u5de5\u5177\u7bb1",
+  "src_hash": "4782b1077c72fc6254f98abcbf5d8a617e2995f771868975b0c197f0a8cc9c61",
+  "subtitle": "\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316\u7684 MobileGestalt \u5de5\u5177\u7bb1",
   "tags": [
    "mobilegestalt",
    "ios",
    "ipados",
-   "\u5907\u4efd",
+   "\u7b80\u4f53\u4e2d\u6587",
    "\u5de5\u5177\u7bb1",
-   "\u7b7e\u540d"
+   "\u914d\u7f6e"
   ]
  },
  "com.jbdotparty.PancakeStore": {
@@ -36087,25 +36082,22 @@
  },
  "com.jeetraj.tdrive": {
   "category": "utilities",
-  "date": "2026-11-27",
-  "description": "TDrive turns your private Telegram storage into a drive you can browse, search, preview, share and mount. It includes an AI assistant, automatic photo backup and client-side encryption. Requires Telegram API credentials from my.telegram.org.",
+  "date": "2026-12-04",
+  "description": "TDrive turns your private Telegram storage into a drive you can browse, search, preview, share and mount. It includes an AI assistant, automatic photo backup, and client-side encryption. Requires Telegram API credentials from my.telegram.org.",
   "features": [
-   "AI assistant",
-   "Automatic photo backup",
    "Client-side encryption",
-   "Browse and search",
-   "Preview and share"
+   "AI assistant",
+   "Automatic photo backup"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8668a637f3d390397b61017c80163d81c07b64f04fc680cf5419209bf5f38e84",
-  "subtitle": "Turn Telegram Storage into a Personal Drive",
+  "src_hash": "11d108be0f4c6542878050b80ea28c3dc37e37f5740c6450e762ba26cf42f102",
+  "subtitle": "Browse, search, and manage your Telegram storage as a drive",
   "tags": [
    "telegram",
-   "drive",
    "storage",
-   "browse",
-   "search",
-   "backup"
+   "drive",
+   "backup",
+   "encryption"
   ]
  },
  "com.jerkgram.ios": {
@@ -36683,6 +36675,27 @@
    "tactics",
    "battle",
    "ios"
+  ]
+ },
+ "com.kaichuan.bilifast": {
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "A third-party client for Bilibili with an interface matching the official app. Includes a built-in BTR download engine that pulls videos from multiple CDN nodes for faster playback. This is an unofficial personal project, not affiliated with Bilibili.",
+  "features": [
+   "Built-in BTR download engine",
+   "Multi-CDN video fetching",
+   "Interface matches official app"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "91354615ea87c96379bb7c11b3464834af96ee2e03cbabf1e3382b7ea51084e1",
+  "subtitle": "Fast video downloads and playback for Bilibili",
+  "tags": [
+   "bilibili",
+   "video",
+   "download",
+   "player",
+   "third-party",
+   "client"
   ]
  },
  "com.kairos.duet": {
@@ -37851,19 +37864,25 @@
   ]
  },
  "com.kuschqin.madeira.steamui": {
-  "category": "utilities",
-  "date": "2026-10-27",
-  "description": "Run Valve's Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. This is an experimental app that requires iOS 26+, JIT, and user-provided Steam files.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "bdddff39d371db75bbba2aab60c51766f04fd9def38166baeb5802df571e815a",
-  "subtitle": "Run Steam Big Picture and Windows games locally",
+  "category": "games",
+  "date": "2026-12-04",
+  "description": "iDeck lets you run Valve\u2019s Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad. It uses Madeira, Wine, FEX, and Metal for compatibility. This app is experimental and requires iOS 26 or later, JIT, and user-provided Steam files.",
+  "features": [
+   "Experimental",
+   "Requires JIT",
+   "Local PC game playback",
+   "Steam Big Picture support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d1cff34ea6136994c7b33c221de5a11203e88c880055b89a821977ac38e70aff",
+  "subtitle": "Run Steam and Windows games on iOS",
   "tags": [
    "steam",
-   "games",
    "windows",
-   "emulator",
-   "utility"
+   "games",
+   "wine",
+   "metal",
+   "ios"
   ]
  },
  "com.kwalee.drawit": {
@@ -39459,25 +39478,26 @@
   ]
  },
  "com.linkpass.kazumi": {
-  "category": "utilities",
-  "date": "2026-11-21",
-  "description": "Kazumi-Swift is an anime collection and online viewing client based on custom rules, featuring danmu support. Developed with native SwiftUI, the interface uses liquid glass material that adapts to system appearance and accessibility settings. It features a built-in mpv playback core with Anime4K real-time super resolution, support for dan dan play danmu, Bangumi tracking binding, schedule, downloads, and WebDAV backup.",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "A client for collecting and watching anime online with custom rules, featuring danmaku comments. Built with native SwiftUI, the interface uses the liquid glass material of iOS 26 and adapts to system appearance and accessibility settings. Includes an integrated mpv playback core and Anime4K real-time upscaling. Supports Dandanplay danmaku, Bangumi tracking, a schedule, downloads, and WebDAV backup.",
   "features": [
-   "Custom rules",
-   "Danmu support",
-   "Anime4K super resolution",
+   "Danmaku comments",
+   "Anime4K upscaling",
    "Bangumi tracking",
+   "Schedule",
    "WebDAV backup"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f24bb41b0837ddc241387fb009a8b9a107ded9f20b54b699f4fea00e61a856b8",
-  "subtitle": "Anime client with custom rules and danmu support",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a77d0babfd795bf6d30c636772d55e79c1bd1eea52e0600d26753c6b3a1d073a",
+  "subtitle": "Custom-rule anime streaming client with danmaku and mpv pla\u2026",
   "tags": [
    "anime",
-   "video",
-   "player",
+   "danmaku",
+   "mpv",
    "streaming",
-   "danmu"
+   "swiftui",
+   "bangumi"
   ]
  },
  "com.liquidcat.space": {
@@ -39585,26 +39605,26 @@
   ]
  },
  "com.liuliuya.PiliNative": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "LiLite is a native third-party Bilibili client built from scratch with SwiftUI/UIKit. It supports dual playback engines (mpv and AVPlayer), danmaku (bullet comments), picture-in-picture, and offline caching. The app is adapted for iOS 26 Liquid Glass design.",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "LiLite is a native third-party Bilibili client built from scratch using SwiftUI and UIKit. It supports two video playback cores: mpv and AVPlayer. Features include danmaku (bullet comments), picture-in-picture playback, and offline caching. The app is designed for iOS 26 with Liquid Glass adaptation.",
   "features": [
-   "Dual playback engines",
+   "mpv/AVPlayer dual cores",
    "Danmaku support",
-   "Picture-in-Picture",
+   "Picture-in-picture",
    "Offline cache",
    "iOS 26 Liquid Glass"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "be1c419e3f107b4d6da89adc4837d61e6e3d0e546ff5c360185b10f7207acd02",
-  "subtitle": "Native third-party Bilibili client with mpv/AVPlayer, danma\u2026",
+  "src_hash": "03778360997ca770d496bb4c43b1210b6f3a7bf4a52aabc8081690ef292e3084",
+  "subtitle": "Native third-party Bilibili client with mpv/AVPlayer dual c\u2026",
   "tags": [
    "bilibili",
    "video",
    "danmaku",
-   "mpv",
-   "avplayer",
-   "offline"
+   "player",
+   "offline",
+   "pip"
   ]
  },
  "com.livingcodelabs.bakerbusiness3": {
@@ -39753,22 +39773,17 @@
   ]
  },
  "com.local.STV": {
-  "category": "utilities",
-  "date": "2026-11-27",
-  "description": "i\u77ed\u5267 is a cross-platform playback and reading framework for iOS/iPadOS 16.0+. The app does not include any built-in sources for videos, books, comics, or channels. It supports importing content via plugins, TVBox configurations, local novels, and Telegram channels. Features include video playback, comic reading, and audiobook-style novel listening.",
-  "features": [
-   "Plugin support",
-   "TVBox config import",
-   "Local novel import",
-   "Telegram channel import"
-  ],
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "i\u77ed\u5267 is a cross-platform playback and reading framework for iOS/iPadOS 16.0 and later. The app itself does not include any video, book, comic, or channel sources. It supports importing content through plugins, TVBox configurations, local novels, and Telegram channels. It provides video playback, comic reading, and audiobook-style novel listening.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e9e61f2e02bf45e451174d67ddbb68f0485bd6c3186a9d170f89c4cd6593e5a7",
-  "subtitle": "Plugin-based player and reader for iOS",
+  "src_hash": "cacfd507f11355eccd2a505883749acebd4a6370501d85bc4d93d50bcc05019a",
+  "subtitle": "Cross-platform player and reader framework",
   "tags": [
    "player",
    "reader",
-   "video",
+   "tvbox",
    "comic",
    "novel",
    "plugin"
@@ -41390,24 +41405,24 @@
  },
  "com.meleepad.MeleePad": {
   "category": "games",
-  "date": "2026-12-01",
-  "description": "MeleePad lets you build a native Apple app from your own supported copy of Super Smash Bros. Melee. It runs on iPhone, iPad, and Apple Silicon Mac. The app uses a native engine built from the completed decompilation of Melee, with touch controls, physical-controller support, and Metal rendering. USA v1.02 runs at 60 FPS on an iPhone 14 and an iPad Pro. Game code is compiled ahead of time, so no JIT is required on iOS or iPadOS. Built with ModernGekko, DolRecomp, and the RecompCore / Dolphin runtime, with Apple integration based on SunPad.",
+  "date": "2026-12-04",
+  "description": "MeleePad brings Super Smash Bros. Melee to iPhone, iPad, and Apple Silicon Mac. It runs the game at 60 FPS with touch controls, controller support, Metal rendering, and Slippi online play. You build it from your own copy of the game. Since version 0.4.0, original Melee on USA v1.02 runs on a native engine built from melee-pc, the completed decompilation of Melee. On an iPhone 14 and an iPad Pro, a 10-minute four-player match held 60 FPS. v1.00, Slippi, Online Play, and the Mac app use the game's PowerPC code, translated ahead of time by DolRecomp and run on ModernGekko, a Dolphin-derived runtime. MeleePad provides the Apple app, controls, and integration.",
   "features": [
+   "60 FPS",
    "Touch Controls",
-   "Physical Controller Support",
+   "Controller Support",
    "Metal Rendering",
-   "No JIT Required",
-   "Runs at 60 FPS"
+   "Slippi Online Play"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c8700cb6a4039a678b7a40f35091fc2ea9992daecb126f23cd6d370a95d9c07e",
-  "subtitle": "Play Super Smash Bros. Melee on iOS with touch and controll\u2026",
+  "src_hash": "2fe0b015be5b172305d95d6982cfc7376789472e84780b4d2b804307d9bbd2a7",
+  "subtitle": "Play Super Smash Bros. Melee on Apple devices at 60 FPS.",
   "tags": [
-   "melee",
    "smash",
+   "melee",
+   "slippi",
    "emulator",
-   "decompilation",
-   "ios",
+   "60fps",
    "controller"
   ]
  },
@@ -43741,20 +43756,26 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "other",
-  "date": "2026-11-30",
-  "description": "TwitchUnblock is an iOS tweak. No tweak information supplied by the source. Sideload via FastSign (CertFish).",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
-  "subtitle": "TwitchUnblock tweak for iOS",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. This open-source app works on iPhone, iPad, and Apple TV. No setup required: install it, optionally sign in with Twitch, and watch. It cuts recognized ad segments before playback. Subscribers or Turbo users see no ads through their account. Choose live sources in your order: Bulgaria relay (test), official Twitch, or your own source or proxy. Vibe-coded project: built with AI coding assistants, prompted, reviewed, and tested by a human. Expect rough edges; bug reports on Discord help a lot.",
+  "features": [
+   "No Subscription Needed",
+   "Full Quality",
+   "Fewer Ads",
+   "Open Source",
+   "Multi-Platform"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
+  "subtitle": "Watch Twitch without a subscription, full quality, real cha\u2026",
   "tags": [
    "twitch",
-   "unblock",
-   "tweak",
-   "sideload",
-   "ios",
-   "certfish"
+   "streaming",
+   "live",
+   "vod",
+   "apple-tv",
+   "open-source"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -44255,6 +44276,23 @@
    "build-tool",
    "sideload",
    "developer"
+  ]
+ },
+ "com.nakiostudio.uhf.ios": {
+  "category": "utilities",
+  "date": "2026-12-04",
+  "description": "UHF is a utility application. The app is injected with premium features, providing an enhanced experience for users.",
+  "features": [
+   "Premium Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9e81b913d8a28d42122ad6863fc5c46ec0c4e3b1b9172720c1ce337cc0302508",
+  "subtitle": "UHF Utility App with Premium Features",
+  "tags": [
+   "uhf",
+   "utility",
+   "premium",
+   "unlocked"
   ]
  },
  "com.nami.hydrationtracker": {
@@ -46693,6 +46731,28 @@
    "ttjb",
    "tested",
    "repo"
+  ]
+ },
+ "com.ooiua.hongguo.ios": {
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "Red Fruit Standalone is a native iOS short drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback are all performed locally on the device. No server deployment or API key configuration is required.",
+  "features": [
+   "Local media decryption",
+   "On-device caching",
+   "No server required",
+   "No API key setup"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7927081dbd66b0b5f01a3fd86f381cee0f1086b670115953b80264c5b05137a6",
+  "subtitle": "Native iOS short drama client with local processing",
+  "tags": [
+   "short drama",
+   "video player",
+   "swiftui",
+   "avfoundation",
+   "offline",
+   "media"
   ]
  },
  "com.ookla.speedtest": {
@@ -50991,19 +51051,24 @@
  },
  "com.rayc.cilicili": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "cilicili \u662f\u4f7f\u7528 SwiftUI \u5f00\u53d1\u7684\u7b2c\u4e09\u65b9 iOS \u5ba2\u6237\u7aef\u5b9e\u9a8c\u9879\u76ee\uff0c\u4e13\u6ce8\u4e8e\u63d0\u4f9b\u66f4\u8f7b\u91cf\u7684 B \u7ad9\u6d4f\u89c8\u3001\u52a8\u6001\u3001\u89c6\u9891\u64ad\u653e\u548c\u5f39\u5e55\u4f53\u9a8c\u3002",
-  "features": [],
+  "date": "2026-12-04",
+  "description": "cilicili is an experimental iOS client developed with SwiftUI, focusing on a lighter experience for browsing content, viewing updates, playing videos, and reading danmaku comments. It is a third-party project and not affiliated with the original platform.",
+  "features": [
+   "SwiftUI-based",
+   "Video playback",
+   "Danmaku support",
+   "Dynamic feed browsing"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "66895f97bac4be42d65291664d2431e9c0fe1a8ed582a63fe41495bd812fd677",
-  "subtitle": "SwiftUI B\u7ad9\u5ba2\u6237\u7aef\u5b9e\u9a8c\u9879\u76ee",
+  "src_hash": "f48eabe77ee00276cd5ff21b367e2eac988fb21ce1d7f9879731b360d84bb6bb",
+  "subtitle": "Lightweight third-party Bilibili client for iOS",
   "tags": [
-   "b\u7ad9",
+   "bilibili",
+   "video",
+   "danmaku",
    "swiftui",
-   "\u89c6\u9891",
-   "\u5f39\u5e55",
-   "\u52a8\u6001",
-   "\u5ba2\u6237\u7aef"
+   "client",
+   "ios"
   ]
  },
  "com.rbc33.fretline": {
@@ -58792,21 +58857,25 @@
  },
  "com.suwayomi.tachideskSorayomi": {
   "category": "entertainment",
-  "date": "2026-11-09",
-  "description": "Tsumiru is a native client for reading manga and manhwa from a Suwayomi-Server instance. It is built for long webtoon reading sessions and supports offline downloads to the device.",
+  "date": "2026-12-04",
+  "description": "Tsumiru is a native client for reading manga and manhwa from a Suwayomi-Server instance. It is built for long webtoon binges, with offline downloads and an on-device catalog. The app includes a rebuilt continuous-scroll webtoon reader, incognito mode, and 13 built-in themes.",
   "features": [
-   "Offline downloads"
+   "Offline Downloads",
+   "On-Device Catalog",
+   "Continuous-Scroll Reader",
+   "Incognito Mode",
+   "13 Built-in Themes"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "73b1ed2e553f2713a550446943da3c6677956f294a38ecf6548e3352a98f0e23",
-  "subtitle": "Manga & manhwa reader for Suwayomi-Server",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "355e3123784652d30216534fcb558d8ba8f4807704351fde6fdacb1386d4a85e",
+  "subtitle": "Read manga & manhwa from your Suwayomi server",
   "tags": [
    "manga",
    "manhwa",
    "webtoon",
    "reader",
-   "offline",
-   "server"
+   "suwayomi",
+   "offline"
   ]
  },
  "com.suwayomi.tachideskSorayomi.tsumiru": {
@@ -59929,17 +59998,25 @@
   ]
  },
  "com.thm.orcaios": {
-  "category": "other",
-  "date": "2026-11-26",
-  "description": "Community-maintained iPhone client for Orca, the agent development environment. Pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal. Features Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "146ebcf405628ff304351fb06a660dc338bb2c15dcffc2266f6bf93777fcc8cd",
-  "subtitle": "Orca Client",
+  "category": "developer",
+  "date": "2026-12-04",
+  "description": "Community-maintained iPhone client for Orca, the agent development environment. Pair with Orca on your Mac to chat with agents, follow their tool calls, and run commands in an embedded Ghostty terminal. Supports Live Activities, Picture in Picture, and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
+  "features": [
+   "Live Activities",
+   "Picture in Picture",
+   "Push Notifications",
+   "Embedded Ghostty Terminal"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d543f13ea3f29ee32ed7ea754ccf51a400d8a23faeced25cec25b0e151bf2ae0",
+  "subtitle": "Companion app for Orca on Mac",
   "tags": [
    "orca",
    "agent",
-   "mac"
+   "development",
+   "terminal",
+   "mac",
+   "client"
   ]
  },
  "com.thomasyoung.dailydadish": {
@@ -61298,25 +61375,25 @@
  },
  "com.tumoflip.unleashedcompanion": {
   "category": "utilities",
-  "date": "2026-12-03",
-  "description": "Native iOS companion for Flipper Zero running Tumoflip firmware. Includes BLE and USB SD file access, screen control, firmware and API-gated FAP installation, Dolphin Gallery, Sub-GHz and NFC workflows, TumoSurvey, Marauder analysis, ESP32 flashing and App Bridge integrations.",
+  "date": "2026-12-04",
+  "description": "TumoCompanion is a native iOS companion for Flipper Zero. It provides BLE and USB SD file access, screen mirroring, Sub-GHz and NFC capabilities, a Sber smart-relay failsafe, Marauder log analysis, ESP32 firmware flashing, and live Claude Code status. The home and relay screens work without a paired Flipper; live-data screens such as device info, files, screen mirror, WiFi/Marauder, AI Radar, and Claude Buddy require a connected device. Features include: connecting over Bluetooth LE for live control, App Bridge, screen mirroring, and RPC actions; browsing the SD card over BLE or USB SD Mode; creating folders; uploading files and whole folders; multi-select and bulk move items; and one-tap m\u2026",
   "features": [
-   "BLE and USB SD file access",
-   "Screen control",
-   "Firmware and FAP installation",
-   "Dolphin Gallery",
-   "Sub-GHz and NFC workflows"
+   "BLE and USB SD access",
+   "Screen mirroring",
+   "Sub-GHz and NFC",
+   "Marauder log analysis",
+   "ESP32 firmware flashing"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "4e4fc117c6776947a3893ef6ba57aaffa0cfe56d8f662eedc6cbcf38de74e498",
-  "subtitle": "Companion app for Flipper Zero with Tumoflip firmware",
+  "src_hash": "593145907545d2b56de8ee966d59ea6dcd9a2d036e4306c3304058aba81cdee5",
+  "subtitle": "Native iOS companion for Flipper Zero",
   "tags": [
    "flipper zero",
-   "tumoflip",
    "ble",
    "usb",
-   "sub-ghz",
-   "nfc"
+   "sd card",
+   "screen mirror",
+   "marauder"
   ]
  },
  "com.turner.pocketmorties": {
@@ -61358,19 +61435,26 @@
   ]
  },
  "com.twindesk.ios": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "TwinDesk lets your iPhone or iPad and a Mac, Windows PC, or Linux computer become one desk. Files, clipboard, notifications, sound, camera and remote control sync over Wi-Fi, USB or Bluetooth. The desktop app on the computer is required.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "1ef6047287486f0baf6adc63ba4c7f967c27436747415d1411a5a3ee8be5a418",
-  "subtitle": "Mirror Your Computer Screen",
+  "category": "utilities",
+  "date": "2026-12-04",
+  "description": "TwinDesk lets you use your iPhone or iPad as a mirror or second display for your Mac, Windows PC, or Linux computer. It also allows you to access files, share the clipboard, receive notifications, use sound and camera, and control the computer remotely. Connection is possible over Wi-Fi, USB, or Bluetooth. The TwinDesk desktop app must be installed on the computer.",
+  "features": [
+   "Second display",
+   "File access",
+   "Clipboard sharing",
+   "Remote control",
+   "Wi-Fi, USB, or Bluetooth"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9d958725ae050f2038fd7c8752e4e674f3ef31cd0613e9a61990499878500075",
+  "subtitle": "Turn your phone and computer into one desk",
   "tags": [
-   "mirror",
-   "screen",
-   "files",
-   "sync",
-   "desk"
+   "remote",
+   "display",
+   "second screen",
+   "clipboard",
+   "file",
+   "control"
   ]
  },
  "com.twitchyfinger.itunes.minilegend": {
@@ -70216,25 +70300,25 @@
  },
  "com.xuegao.theosmobilecompiler": {
   "category": "developer",
-  "date": "2026-11-25",
-  "description": "Dylix is a native iOS plugin development workbench that lets you manage source code and edit code directly on your phone. It uses embedded Clang, LLD, and Logos to generate natively compiled dylib and deb files. An AI assistant can read header files, explain code, and modify projects, subject to permissions.",
+  "date": "2026-12-04",
+  "description": "Dylix is a native iOS plugin development workbench. Manage source code and edit code directly on your phone. It includes embedded Clang, LLD, and Logos to compile dylib and deb files locally. An AI assistant can read header files, explain code, and modify projects, subject to permissions.",
   "features": [
-   "Manage source code on phone",
-   "Edit code on device",
-   "Embedded Clang, LLD, Logos",
-   "Generate dylib and deb",
-   "AI assistant for code tasks"
+   "On-device source management",
+   "Built-in Clang and LLD",
+   "Logos support",
+   "Local dylib and deb compilatio",
+   "AI code assistance"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7059e1e88d4feb6a5e5f53ee5236427202fe8eea6d11b6629afb3ce81108b903",
-  "subtitle": "Native iOS plugin development workbench on phone",
+  "src_hash": "8a19d11ff92d3ecb39055c5e1e8e983c2e7214465a2747b5e2e0af8a9e1f1418",
+  "subtitle": "Native iOS plugin development workbench for on-device coding",
   "tags": [
    "ios",
    "plugin",
-   "development",
-   "clang",
-   "logos",
-   "dylib"
+   "compiler",
+   "dylib",
+   "deb",
+   "ai"
   ]
  },
  "com.xycz.simple-live": {
@@ -70448,20 +70532,22 @@
   ]
  },
  "com.yima.MpjexM3U8": {
-  "category": "other",
-  "date": "2026-10-29",
-  "description": "M3U8 Mpjex is a powerful tool that has revolutionized the way users consume and access media content on their iOS devices.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "77fdedeedbeed89b907f4153a8444ae3f5882e13d348ed26e149278f66154f5f",
-  "subtitle": "Powerful media streaming tool for iOS",
+  "category": "utilities",
+  "date": "2026-12-04",
+  "description": "M3U8 Mpjex is a media player that supports M3U8 playlists. This version has the Pro features unlocked and is patched. It requires TrollStore or a jailbroken device. Minimum iOS version is 15.0.",
+  "features": [
+   "Pro Unlocked",
+   "Patched"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1003dd02a0478af041c83ce25db60c3a79b3260e804e1106fd9e98d2c72f5700",
+  "subtitle": "M3U8 video player with Pro unlocked",
   "tags": [
    "m3u8",
-   "mpjex",
-   "media",
-   "streaming",
-   "ios",
-   "tool"
+   "player",
+   "video",
+   "trollstore",
+   "jailbreak"
   ]
  },
  "com.yingshib.xg": {
@@ -70836,19 +70922,25 @@
  },
  "com.zanzibarr.zanzibarr": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "Zanzibarr turns Usenet into a personal streaming library. Point it at any .nzb and video starts playing in seconds with no download queue, no waiting for the full file, and no disk space sacrificed. You can scrub to the final scene of a 4K remux before first act would have finished downloading. It feels like magic but is really a disciplined engine. New in v2.1: Native Samsung Tizen and LG webOS TV support with separate packages for Tizen 6.0, Tizen 10/2026, and webOS 26 Re:New+.",
+  "date": "2026-12-04",
+  "description": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds \u2014 no download queue, no waiting for the full file, no disk space sacrificed. Scrub to the final scene of a 4K remux before the first act would have finished downloading.\n\nNew in v2.2: fixed a first-segment playback regression where a cache-hit could hold the NNTP cache mutex while scheduling prefetch. The v2.1 startup deadlock that could leave playback stuck on \u201cFetching first segment / Learning layout\u201d is covered by a timeout regression test.",
   "features": [
-   "No Ads"
+   "Plays .nzb videos instantly",
+   "No download queue",
+   "No disk space needed",
+   "Fast scrubbing",
+   "Bug fixes"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "381e1116d2516fa7c259f63c11cad05802ed1cbae5cfd29f49abd95dded40b70",
-  "subtitle": "Stream Zanzibarr files",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f7b4616b61498b9b631edfeb2d104554bd377247e82b247d43662948a69434c4",
+  "subtitle": "Stream Usenet videos instantly",
   "tags": [
    "usenet",
    "streaming",
    "nzb",
-   "videos"
+   "video",
+   "player",
+   "instant"
   ]
  },
  "com.zarz.mornye": {
@@ -74582,25 +74674,25 @@
  },
  "dev.huichen.atlas": {
   "category": "utilities",
-  "date": "2026-11-27",
-  "description": "Account Atlas records which websites and apps are registered or bound to each email or phone number. It supports card view, relationship graphs, privacy masking, and optional end-to-end encrypted synchronization. Data is stored locally by default.",
+  "date": "2026-12-04",
+  "description": "Account Atlas records which websites and apps each email address or phone number is registered with or linked to. It offers card view, relationship graph, privacy masking, and optional end-to-end encrypted sync. By default, data is stored only on the device.",
   "features": [
-   "Card View",
-   "Relationship Graph",
-   "Privacy Masking",
-   "End-to-End Encrypted Sync",
-   "Local Storage"
+   "Card view",
+   "Relationship graph",
+   "Privacy masking",
+   "End-to-end encrypted sync",
+   "Local-only storage"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e77cf8ce60783abceb94d9e3d98bca54a33806a17fb395a144f75ef9b4233e5a",
-  "subtitle": "Track accounts and passwords for emails and phones",
+  "src_hash": "95c6756b35f53fab8fc6fc9cebdd914f4388b461fe61222a728287fb34cdc434",
+  "subtitle": "Track email and phone registrations across sites and apps",
   "tags": [
    "accounts",
-   "emails",
-   "phones",
-   "passwords",
+   "email",
+   "phone",
    "privacy",
-   "sync"
+   "sync",
+   "organizer"
   ]
  },
  "dev.ibuilder.app": {
@@ -74841,23 +74933,23 @@
  },
  "dev.melee.melee-pc.KMT3995P5V": {
   "category": "games",
-  "date": "2026-11-26",
-  "description": "Melee-PC is a native port of Super Smash Bros. Melee (NTSC-U 1.02) built from the decompilation project. It includes modern rendering and quality-of-life options. You must provide your own dump of the original game disc to play; no game data is included.",
+  "date": "2026-12-04",
+  "description": "A native port of Super Smash Bros. Melee (NTSC-U 1.02) built from the decompilation project, with modern rendering and quality-of-life options. You must provide your own dump of the original game disc to play; no game data is included.",
   "features": [
    "Modern rendering",
    "Quality-of-life options",
-   "Requires original disc dump"
+   "Requires game disc dump"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5a24ff2fe114868a182b1a0b352feb19421367cb695ae69614df8a7d0fc3eeef",
-  "subtitle": "Native port of Super Smash Bros. Melee (NTSC-U 1.02) from d\u2026",
+  "src_hash": "43cd29b6f644bac2c7662a160f081e20db6b65908cbc5408f006c421da630761",
+  "subtitle": "Native port of Super Smash Bros. Melee",
   "tags": [
    "melee",
    "smash",
    "port",
-   "decompilation",
-   "fighting",
-   "nintendo"
+   "decomp",
+   "nintendo",
+   "fighting"
   ]
  },
  "dev.mineek.MuffinStoreJailed": {
@@ -77893,23 +77985,24 @@
  },
  "io.github.twoplay.stashtube": {
   "category": "photo-video",
-  "date": "2026-11-06",
-  "description": "StashTube features a feed with large thumbnails, a miniplayer that keeps playing while you browse, performers and studios as channels, a vertical Shorts feed for short portrait videos, and looping scene markers called Loops. It connects directly to your own Stash server through its GraphQL API to stream content. StashTube connects only to the server you enter, with no accounts, analytics, or external services. It is not affiliated with the Stash project.",
+  "date": "2026-12-04",
+  "description": "StashTube is a client for your Stash server. It presents your Stash media in a feed with large thumbnails, a miniplayer that keeps playing while you browse, performers and studios as channels, a vertical Shorts feed, and scene markers as looping clips. It connects only to the Stash server you enter and uses its GraphQL API to play streams directly. It has no account, no analytics, and no other services. It is not affiliated with the Stash project. Available in beta on iOS via TestFlight or AltStore/SideStore. The feed includes sort chips, filters for tags, rating, length, and resolution, and support for Stash's saved filters. After an update, the app shows a summary of what's new.",
   "features": [
-   "Miniplayer",
-   "Shorts feed",
-   "Saved filters",
-   "Looping scenes"
+   "No account",
+   "No analytics",
+   "Beta",
+   "Saved filters"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "234c4a57746cca0f6fd7fb19fb7c55264324e550446eb6eb7148fc20c198911c",
-  "subtitle": "Connect to your own Stash server and browse media",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c44a2a91e0c30dd2d188146eea00c4505bf0adb1475a39b33c8aac7fb38c097d",
+  "subtitle": "Stash client for browsing your Stash server",
   "tags": [
    "stash",
    "video",
-   "stream",
-   "media",
-   "server"
+   "feed",
+   "client",
+   "graphql",
+   "player"
   ]
  },
  "io.github.utopiacosmica.abstract-color-wheel-ios": {
@@ -78365,25 +78458,19 @@
  },
  "io.nekohasekai.screensharing": {
   "category": "utilities",
-  "date": "2026-12-03",
-  "description": "Open Screen Sharing is a free and open-source remote desktop client optimized for Mac screen sharing and public networks, while also offering first-class support for standard VNC and RDP.",
-  "features": [
-   "Free",
-   "Open-source",
-   "Optimized for Mac screen shari",
-   "Supports VNC",
-   "Supports RDP"
-  ],
+  "date": "2026-12-04",
+  "description": "Screen Sharing is a remote desktop client that supports connecting to macOS and Windows computers via RDP. The app is available for purchase on the iOS App Store. It supports macOS and RDP connections. Nightly builds can be accessed by switching to the Nightly track in the App settings of the macOS app. The developer plans to publish the app to F-Droid and consider support for Linux and Windows.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "301a368988185456672217e4d3d0d4e63d895fa32d857135df9ee90663f8be99",
-  "subtitle": "Free open-source remote desktop client for Mac and VNC/RDP",
+  "src_hash": "a9badb612c7db6c95eed7585a135f70767e81d5dfe55c4ed126ebb7bbbbed0c2",
+  "subtitle": "Remote desktop client for iOS",
   "tags": [
-   "remote desktop",
-   "vnc",
+   "remote",
+   "desktop",
    "rdp",
-   "screen sharing",
-   "mac",
-   "open source"
+   "macos",
+   "windows",
+   "client"
   ]
  },
  "io.nekohasekai.swipt": {
@@ -80473,23 +80560,24 @@
  },
  "me.lampu.lampcord": {
   "category": "social",
-  "date": "2026-11-09",
-  "description": "Lampcord is a lightweight Discord client built with Compose Multiplatform for mobile and desktop. It is designed to provide a native, fast, and customizable Discord experience without the resource footprint of Electron or WebViews. The app is currently in beta and under active development. Authentication features include password and token login, remote QR code login, and a multi-account switcher. Messaging tools feature markdown parsing, code highlighting, custom emojis, reactions, stickers, message replies, editing, deletion, pinning, thread views, a local message deletion logger, and slash commands. Voice and media capabilities include voice channels, in-call controls, an image and video\u2026",
+  "date": "2026-12-04",
+  "description": "Lampcord is a chat client currently in beta and under active development, so it may not be ready for daily use. It supports password and token login, remote QR code login, and a multi-account switcher. Messaging features include markdown parsing with code highlighting, custom emojis, reactions, stickers, message replies, editing and deletion, message pinning, thread views, and a local message deletion logger. Voice and media capabilities include voice channels with in-call controls, an image/video viewer and audio player, custom status and activity or rich presence, and video calling with screen share rendering. Notifications are available through Android system notifications and conversati\u2026",
   "features": [
    "Multi-account switcher",
-   "Voice channels",
    "Markdown parsing",
-   "Remote QR login"
+   "Custom emojis & reactions",
+   "Voice channels",
+   "Video calling"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "906a0a7faae783dc135a9b86ec1dd2cd2ec4f8882af0cc8985fa4430ca5a2702",
-  "subtitle": "Lightweight native Discord client for mobile and desktop",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1b6807f25321b0cc4c4f374ba2841661a8d14f86119eaa5d00e86db57839ed91",
+  "subtitle": "Chat client in beta with messaging, voice, and notifications",
   "tags": [
-   "discord",
    "chat",
-   "client",
    "messaging",
    "voice",
+   "video",
+   "notifications",
    "beta"
   ]
  },
@@ -80628,48 +80716,47 @@
   ]
  },
  "me.rrmm.douduo": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "DouDuo is a free, open-source third-party Douyin client. It is not an official app. The client is built with native SwiftUI and supports iPhone Duo foldable screens, iPad, and regular iPhone. The installation package is an unsigned IPA, requiring your own certificate to sign. It is provided for personal learning and communication only.",
+  "category": "social",
+  "date": "2026-12-04",
+  "description": "DouDuo is an open-source, free third-party client for Douyin (not official). Built with native SwiftUI, it supports iPhone Duo foldable screens, iPad, and regular iPhone. The installation package is an unsigned IPA that requires signing with your own certificate. It is intended for personal learning and communication only.",
   "features": [
    "Open Source",
    "Free",
    "Native SwiftUI",
-   "Supports Foldable iPhone Duo",
-   "iPad Support"
+   "Supports Foldable iPhone",
+   "Supports iPad"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e53c93e0f446f8b103c720c9b5b94a4070abec97cf8c2a27a3ef6433927a3683",
-  "subtitle": "Open-source third-party Douyin client for iOS",
+  "src_hash": "ead796632e969c2d4b8edb0d1b02c353eb7d9a60a77e878f9cb8e1c6d09ffcb8",
+  "subtitle": "Open-source third-party Douyin client",
   "tags": [
    "douyin",
    "client",
    "swiftui",
    "open-source",
-   "ipad",
-   "unsigned"
+   "ipa",
+   "third-party"
   ]
  },
  "me.rrmm.hongguo": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "GuoDuo is an open-source, free, unofficial client for Red Fruit short dramas. Built with native SwiftUI, it supports iPhone Duo foldable screens, iPad, and regular iPhones. The installation package is an unsigned IPA and requires signing with your own certificate. For personal learning and communication only.",
+  "date": "2026-12-04",
+  "description": "GuoDuo is an open-source, free, unofficial Red Fruit short drama client. Built with native SwiftUI, it supports iPhone Duo foldable screens, iPad, and regular iPhone. The installation package is an unsigned IPA and requires your own certificate to sign. It is intended for personal learning and communication only.",
   "features": [
-   "Open-source",
+   "Open Source",
    "Free",
    "Native SwiftUI",
-   "Supports iPhone Duo foldable s"
+   "Supports Foldable iPhone"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0d3b6de4dfeaa8a5c24b136ed42d3120bd3446b20e663fc3e35d1c21c4c1533f",
+  "src_hash": "3c3f38b600a8cab060d5d85c678831d281b2634745120f57a0922b7c7cc33624",
   "subtitle": "Open-source free Red Fruit short drama client",
   "tags": [
    "short drama",
    "client",
+   "open source",
    "swiftui",
-   "open-source",
-   "free",
-   "red fruit"
+   "ipa"
   ]
  },
  "me.soongyu.mugunghwautil": {
@@ -81053,18 +81140,18 @@
  },
  "mumu.pduola.WQManager": {
   "category": "utilities",
-  "date": "2026-11-28",
-  "description": "WQManager is an open-source tool for iOS 26+ that manages app data, backups, and cache cleaning without jailbreak. It can package a selected app's data directory into a verifiable backup and restore it to the same app. It can also clear only the cache and temporary directories of chosen apps. All processing happens on-device; no account, no analytics, no cloud.",
+  "date": "2026-12-04",
+  "description": "WQManager is an open-source utility for iOS 26+ that manages app data, creates verifiable backups, and clears caches for individual apps. No jailbreak required. You can package a selected app's data directory into a checksummed backup and restore it back to the app, or simply clear the cache and temporary directories of chosen apps. All processing happens on-device: no account, no analytics, no cloud.",
   "features": [
-   "No Jailbreak",
+   "No Jailbreak Required",
+   "Open Source",
    "Verifiable Backups",
-   "Cache Cleaning",
-   "On-Device Only",
-   "Open Source"
+   "Per-App Cache Cleaning",
+   "On-Device Only"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "73def5f4c6fe71ec0770e335aad1359f9afc008d453d6c0941b4f9500500eeaa",
-  "subtitle": "iOS App Data Backup & Cache Cleaner",
+  "src_hash": "a13b36ed796d9596c3e95caa0373cd9f089a94585edb6e28080ad32a5faa6760",
+  "subtitle": "Local app data manager, backup, and cache cleaner for iOS 2\u2026",
   "tags": [
    "backup",
    "cache",
@@ -83326,25 +83413,25 @@
  },
  "org.masterpiece.player": {
   "category": "utilities",
-  "date": "2026-10-31",
-  "description": "Masterpiece plays sampled pipe organs. It reads Hauptwerk-format sample sets and GrandOrgue organs, draws each instrument's own console, and plays it from the mouse, a MIDI keyboard or a full console. It is an independent implementation written in C++20 and JUCE under the GPL-3.0 license. The application runs standalone and includes VST3, LV2, and macOS Audio Unit plugins.",
+  "date": "2026-12-04",
+  "description": "Masterpiece is a high-performance pipe organ sampler that plays sampled pipe organs from Hauptwerk, GrandOrgue, and jOrgan sample sets. It draws each instrument's own console and allows playing via mouse, MIDI keyboard, or a full console. The application is available as a standalone app, VST3 and LV2 plugins, and an Audio Unit on macOS. It is an independent implementation in C++20 and JUCE, licensed GPL-3.0-only.",
   "features": [
-   "Hauptwerk and GrandOrgue suppo",
-   "MIDI keyboard compatibility",
-   "Standalone application",
-   "VST3 and LV2 plugins",
-   "macOS Audio Unit support"
+   "Plays Hauptwerk, GrandOrgue, a",
+   "Draws each instrument's own co",
+   "Supports mouse, MIDI keyboard,",
+   "Available as standalone, VST3,",
+   "C++20 and JUCE implementation"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c84cb7e196ce2d683cc59c85e7d86854543ae98cdb9af548de54160b1dd16585",
-  "subtitle": "Sampled pipe organ player for Hauptwerk and GrandOrgue",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "21ff7ee159aaab7fc235f498091bcbb7a0c2c91abea59d6ea4f9442e268637da",
+  "subtitle": "High-performance pipe organ sampler for Hauptwerk, GrandOrg\u2026",
   "tags": [
-   "organ",
-   "music",
-   "midi",
-   "audio",
-   "instrument",
-   "plugin"
+   "pipe organ",
+   "sampler",
+   "hauptwerk",
+   "grandorgue",
+   "jorgan",
+   "midi"
   ]
  },
  "org.moonfin.app": {
@@ -83369,26 +83456,26 @@
   ]
  },
  "org.moviepilot.app": {
-  "category": "utilities",
-  "date": "2026-11-26",
-  "description": "MoviePilot iOS client built with system-native navigation, search, and quick-action panel. Business pages, dialogs, and plugin UIs reuse the MoviePilot-Frontend codebase. Requires iOS 26 or later for Liquid Glass effects, swipe-back gesture, card long-press menus, and foreground-background state restoration.",
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "MoviePilot's iOS client uses system-native navigation, search, and quick panels. Business pages, popups, and plugin interfaces reuse MoviePilot-Frontend. Supports iOS 26+ Liquid Glass, swipe-back gestures, card long-press menus, and foreground/background restoration.",
   "features": [
-   "Native Navigation",
-   "Native Search",
-   "Quick Action Panel",
-   "Liquid Glass UI",
-   "Background Restoration"
+   "Native navigation",
+   "Quick panel",
+   "Liquid Glass support",
+   "Swipe-back gesture",
+   "Card long-press menu"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "ac511017dbed57c425d845f22380ce99b013fecac98cd8dab9064a2e0e3d8b17",
-  "subtitle": "Native iOS client for MoviePilot media server",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d00495c8fbb96ae3e35562bc63e47536f8261f4a721762d818c1bfbb3c5b8acd",
+  "subtitle": "Native iOS client for MoviePilot",
   "tags": [
    "moviepilot",
-   "media server",
-   "ios 26",
-   "liquid glass",
-   "frontend",
-   "client"
+   "ios",
+   "client",
+   "navigation",
+   "search",
+   "quick panel"
   ]
  },
  "org.omarchy.flux.ios": {
@@ -84287,22 +84374,21 @@
  },
  "pinterest": {
   "category": "social",
-  "date": "2026-11-03",
-  "description": "This is a tweaked version of Pinterest (v14.30) that enables video downloads and removes sponsored pins. The app is patched for these modifications.",
+  "date": "2026-12-04",
+  "description": "Pinterest is a visual discovery engine for finding ideas and saving them to boards. The app allows users to browse and search for images, videos, and GIFs across various topics like recipes, home decor, fashion, and more. Users can create boards to organize their saved pins and follow other users for inspiration. This version includes access to premium features.",
   "features": [
-   "Download Videos",
-   "Sponsored Pins Removed"
+   "Premium features"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8fbb883cdf851f0da16356a181c520809d0985d0e17e30c24c32974be291237c",
-  "subtitle": "Download videos, remove sponsored pins",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "188ddcc11325da37ce1205419dcf8fab17ccb7b4ca9cb08a4e452d7fe9eebbe7",
+  "subtitle": "Visual discovery and bookmarking tool",
   "tags": [
    "pinterest",
-   "tweak",
-   "download",
-   "video",
-   "ad-free",
-   "social"
+   "visual",
+   "discovery",
+   "bookmark",
+   "boards",
+   "ideas"
   ]
  },
  "pisshill.usprebooter": {
@@ -86077,24 +86163,25 @@
  },
  "tv.danmaku.bilianime": {
   "category": "utilities",
-  "date": "2026-11-24",
-  "description": "BiliSponsorBlock is a plugin for the official Bilibili iOS app. It works by injecting a dylib to provide SponsorBlock segment recognition, alerts, and auto-skip. You can set different handling methods for segments categorized as sponsorship, self-promotion, interaction reminders, intro/outro, and off-topic. Segments are marked on the player progress bar with category colors. Segment data is fetched from the BilibiliSponsorBlock project.",
+  "date": "2026-12-04",
+  "description": "This plugin works with the official Bilibili iOS app by injecting a dylib to provide SponsorBlock segment detection, prompts, and automatic skipping. You can set handling methods for categories like sponsor, self-promotion, interaction reminder, intro/outro, and off-topic segments. Segments are marked on the player progress bar with category colors. Segment data is obtained through the BilibiliSponsorBlock project.",
   "features": [
-   "Auto-skip segments",
-   "Segment color markers",
-   "Category-based settings",
-   "SponsorBlock data integration"
+   "Segment classification",
+   "Auto skip",
+   "Custom handling per category",
+   "Progress bar markers",
+   "Uses BilibiliSponsorBlock data"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7c7ebad3b9bf2138c7d3463de7b334229de79c8e3ce22c602bd95f9007a3eec8",
-  "subtitle": "Bilibili SponsorBlock assistant for iOS",
+  "src_hash": "c134d5d84f9dadc6459331ddd480ead30f9b3a61f2b01e99b1f160d31b2ba30d",
+  "subtitle": "Bilibili SponsorBlock plugin for iOS",
   "tags": [
    "bilibili",
    "sponsorblock",
    "skip",
+   "plugin",
    "video",
-   "ios",
-   "plugin"
+   "ios"
   ]
  },
  "tv.onside.app": {
@@ -86138,25 +86225,22 @@
  },
  "tv.twitch": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "With Twitch Fox you get ad-free streams, the ability to download clips, and plenty more tweak options in Twitch settings. Experience the games you love like never before. Watch live streams and chat with devoted gamers around the world. Catch the action as it happens. Access all the content you care about from frenetic Overwatch matches to soothing Bob Ross art demos. With millions of unique streamers every day, if it\u2019s worth watching, it\u2019s live on Twitch right now. Watch live videos of your favorite games from titles like Minecraft and League of Legends to indie gems. Connect with other gamers in real time with full-featured live chat. Go live with a touch and share your passion. Be part o\u2026",
+  "date": "2026-12-04",
+  "description": "Twitch for iOS with customizable chat, extra emotes, ad blocking and more. Full changelog available on GitHub.",
   "features": [
-   "No Ads",
-   "Download Clips",
-   "Full Chat",
-   "Go Live",
-   "Live Shows"
+   "Ad blocking",
+   "Extra emotes",
+   "Customizable chat"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "29bd4b027d66816ce8e32a161013d15d70ccdf3abe01668e15163a347f0ee3b3",
-  "subtitle": "Ad-Free Twitch for iPhone",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "82608e87d7742ffd36ab84564ad9e32be0b49581f4e2bf2026ecef3a25abf788",
+  "subtitle": "Customizable chat, extra emotes, ad blocking",
   "tags": [
    "twitch",
-   "gaming",
    "chat",
-   "streams",
-   "live",
-   "games"
+   "emotes",
+   "ads",
+   "streaming"
   ]
  },
  "tv.twitch.32.0.twitchcontrol.0.0.7.zerodeadbeef": {
@@ -87153,24 +87237,20 @@
   ]
  },
  "wow.caicai.coda": {
-  "category": "other",
-  "date": "2026-11-28",
-  "description": "Coda is a native SwiftUI music client for Mac, iPhone, and iPad. It allows you to search, favorite, and play music from multiple sources in one interface, including NetEase Cloud Music, QQ Music, KuGou Music, Soda Music, and Bodian Music.",
-  "features": [
-   "Multi-source search",
-   "Favorites management",
-   "Cross-platform support"
-  ],
+  "category": "entertainment",
+  "date": "2026-12-04",
+  "description": "Coda is a native SwiftUI music client for Mac, iPhone, and iPad. It allows you to search, favorite, and play music from multiple sources in one interface, including NetEase Cloud Music, QQ Music, KuGou Music, Qishui Music, and Bodian Music.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "62f6b7b91884fe2d176997d198e74a8f9ef8502ede749d1e0ae745d73ea1b210",
-  "subtitle": "Native SwiftUI music client for Mac, iPhone, iPad",
+  "src_hash": "491fdaf3d6f8faed38730869ef881fae5246fc192b5e059da49126673b3ae19f",
+  "subtitle": "SwiftUI music client for Mac, iPhone, iPad",
   "tags": [
    "music",
    "swiftui",
    "mac",
    "iphone",
    "ipad",
-   "netease"
+   "multi-source"
   ]
  },
  "ws.hbang.Terminal3": {
