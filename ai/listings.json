@@ -3674,8 +3674,8 @@
  },
  "cn.bobochang.sonar": {
   "category": "entertainment",
-  "date": "2026-11-06",
-  "description": "Sonar is a native music player for iOS and macOS. It supports offline local music playback for MP3, FLAC, M4A, and WAV formats with automatic ID3 metadata and synchronized LRC lyrics. The app includes online querying through NetEase via ChKSz, while QQ Music, Kugou, and other sources are temporarily disabled. Existing favorites and backups are preserved, with disabled tracks marked unavailable and excluded from playback. Features include local playlists, JSON backup, synchronized lyrics, and playback queues. The macOS app offers a menu bar library and a notch player, using a top capsule on displays without a notch.",
+  "date": "2026-12-04",
+  "description": "Sonar is a native music player for iOS 17+, macOS 14+, and Android 8.0+. It supports offline local music playback for MP3, FLAC, M4A, and WAV files, with automatic ID3 metadata and synchronized LRC lyrics. Online querying is available through NetEase via ChKSz. QQ Music, Kugou, and other sources are temporarily hidden and disabled. Existing favorites and backups are preserved; tracks from disabled sources are marked unavailable and excluded from playback. It provides local playlists, JSON backup, synchronized lyrics, and playback queues. The Mac app combines a menu bar library with a notch player; displays without a notch use a top capsule. Both surfaces share playback and library state. Th\u2026",
   "features": [
    "Offline playback",
    "Synchronized lyrics",
@@ -3683,16 +3683,16 @@
    "JSON backup",
    "Playback queues"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b0344163050eec0ab4301fd3f76adb1c8c4ca882a723c61582baa48343881ea9",
-  "subtitle": "Native music player for iOS and macOS",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cc59a8473e14e667552d28a6126ff1afa0404c1eb628a46ba111c90d430778d1",
+  "subtitle": "Offline music player for iOS, macOS, Android",
   "tags": [
    "music",
    "player",
-   "audio",
    "offline",
    "lyrics",
-   "playlists"
+   "local",
+   "backup"
   ]
  },
  "cn.bswbw.AppsDump": {
@@ -4656,24 +4656,25 @@
  },
  "com.686udjie.Trop": {
   "category": "entertainment",
-  "date": "2026-11-08",
-  "description": "Trop is a free and open source YouTube Music client for iOS. Stream songs and videos directly from YouTube Music. Enjoy synced lyrics from multiple providers including Musixmatch, Netease, Kugou, LRCLIB, and Genius. Sync your library to manage playlists, albums, artists, and podcasts. Personalize your experience with custom app icons and themes. Features include queue management and listening history. This app contains no ads.",
+  "date": "2026-12-04",
+  "description": "Trop is a free, open source YouTube Music client for iOS. It provides ad-free streaming, synced lyrics, offline downloads, and library sync in a fast, native app. Features include ad-free playback from YouTube Music, time-synced lyrics from multiple sources, library synchronization for playlists, albums, artists, and podcasts, customization with equalizer and themes, and queue management with listening history. Installation requires adding the Trop source and installing the latest stable release. Builds are unsigned and re-signed with your Apple ID. Note: AltStore PAL is not supported. For manual installation, run ./build_ipa.sh to build an unsigned IPA locally, output to build/Trop.ipa.",
   "features": [
-   "No ads",
-   "Stream songs and videos",
+   "Ad-free playback",
    "Synced lyrics",
    "Library sync",
-   "Custom app icons"
+   "Equalizer and themes",
+   "Queue and history"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "717bb7eac0ca0d70295071bc35a9ca5b7c6a8baeb673a9547ea3bedceaa7f967",
-  "subtitle": "Open source YouTube Music client",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "114f5278332eadb02ecd41f833409db4f34b70ad8bf93899ad10b36376ae2c9b",
+  "subtitle": "Free open source YouTube Music client for iOS",
   "tags": [
-   "music",
-   "streaming",
-   "lyrics",
+   "youtube music",
    "client",
-   "audio"
+   "ad-free",
+   "lyrics",
+   "library",
+   "open source"
   ]
  },
  "com.82flex.SFSymbolsPreview": {
@@ -14635,23 +14636,24 @@
  },
  "com.chrissotraidis.ratouch": {
   "category": "games",
-  "date": "2026-11-04",
-  "description": "RAtouch brings the original Red Alert engine to Apple platforms with touch controls designed for real-time strategy gameplay. Tap to select or issue orders, drag to select with one finger, pan the map with two fingers, and pinch to zoom. A hold acts as a right-click, while a native command deck provides keyboard actions and control groups. Campaigns, skirmish AI, movies, music, saves, and simulation rules remain intact. This app does not include commercial game data; you must provide compatible files.",
+  "date": "2026-12-04",
+  "description": "RAtouch brings the original Red Alert engine to iPad and Apple silicon Mac with a touch-first control system. Tap selects or orders, one finger drag-selects, two fingers move the map, and pinch zooms. A hold performs the original right-click. A slim native command deck provides keyboard actions and control groups. Campaigns, skirmish AI, movies, music, saves, production sidebar, hotkeys, and simulation rules remain engine-owned. RAtouch is a fork of Vanilla Conquer, preserving original executable behavior. It replaces OpenAL with SDL2 mixer and supports the Steam 2229840 archive layout.",
   "features": [
-   "Touch optimized controls",
+   "Touch-first controls",
    "Native command deck",
-   "Original engine",
-   "Campaign and skirmish support"
+   "Original engine behavior",
+   "Steam archive support"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "3d6876727abb86d9ce3599dbef94f63e46bf0fe40c891d313b7581b6dd60258b",
-  "subtitle": "Play Red Alert on touch devices",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "acee0c83638a70492de7c0fe023652f8ff1cba05b9cd6fab68be03bf1e104b62",
+  "subtitle": "Original Red Alert engine on iPad and Apple silicon Mac",
   "tags": [
-   "strategy",
+   "red alert",
    "rts",
-   "retro",
-   "port",
-   "tactics"
+   "ipad",
+   "mac",
+   "touch",
+   "vanilla conquer"
   ]
  },
  "com.chrissotraidis.vaultpad": {
@@ -18077,6 +18079,25 @@
    "games"
   ]
  },
+ "com.dmg.carmechanicshopsimulator": {
+  "category": "games",
+  "date": "2026-12-04",
+  "description": "CarMechanicShopSimulator3D is a 3D simulation game where you run a car mechanic shop. The game is injected with unlimited currency, allowing you to purchase tools and parts without worrying about cost. The source data does not provide further details about gameplay, features, or objectives.",
+  "features": [
+   "Unlimited Currency"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "09dc6235d9c47cd9c526bbd825f2ef54f331e08028cefe3bfb36f543fd8103bb",
+  "subtitle": "3D car mechanic simulator with unlimited currency",
+  "tags": [
+   "car",
+   "mechanic",
+   "simulator",
+   "3d",
+   "unlimited",
+   "currency"
+  ]
+ },
  "com.dmg.carsalessimulator": {
   "category": "games",
   "date": "2026-11-22",
@@ -19778,19 +19799,19 @@
  },
  "com.emp0ry.mirushin": {
   "category": "entertainment",
-  "date": "2026-10-30",
-  "description": "MiruShin lets you discover, track, and watch anime, movies, and TV shows in a single app.",
+  "date": "2026-12-04",
+  "description": "MiruShin is a modern Flutter media app that supports discovery, AniList tracking, addons, and smooth playback on desktop and mobile. It is built for media enthusiasts who want a unified experience for finding and enjoying content.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "903dde85ecf8ea4787bb9526f7168c26be180bb7692cf680422e4cc20f423c39",
-  "subtitle": "Discover, track, and watch anime, movies, shows",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3977a237a7ac372ff7a7327497436b3b50a6b86e76544a17e4c70cff809900e7",
+  "subtitle": "Modern Flutter media discovery and tracking app",
   "tags": [
-   "anime",
-   "movies",
-   "shows",
-   "track",
-   "watch",
-   "discover"
+   "media",
+   "anilist",
+   "addons",
+   "playback",
+   "flutter",
+   "discovery"
   ]
  },
  "com.emrecanacer.AILanguage": {
@@ -28773,19 +28794,24 @@
  },
  "com.hentaipark.hentaiPark": {
   "category": "entertainment",
-  "date": "2026-11-19",
-  "description": "HentaiPark is an aggregation client for comics, anime, adult videos, photo sets, novels, and games. It features cross-site search and unified management for reading, watching, and bookmarking. This application is restricted to adults within the scope of local laws. Content is sourced from third-party websites, and the application does not host original site content. The IPA is an unsigned package and requires self-signing for installation. Over-installation must maintain the bundle ID and signing identity.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ebf667d0afe83c0f4b25dfae24f94a79b41e974a0758d2b0e67ad5bcfd8ec132",
-  "subtitle": "Adult content aggregator and manager",
+  "date": "2026-12-04",
+  "description": "HentaiPark is a client that aggregates doujinshi, anime, JAV, photo books, videos, novels, and games from multiple sources. It provides cross-site search and unified management for reading, watching, and bookmarking content. Use is restricted to adults within local legal boundaries. All content is hosted on third-party sites; this app does not host any original content. The IPA is unsigned and requires manual signing for installation. For overwrite installation, maintain the same Bundle ID and signing identity. Licensed under AGPL-3.0.",
+  "features": [
+   "Cross-site search",
+   "Unified bookmark management",
+   "Unsigned IPA for self-signing",
+   "Open source"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "617ed63a9a27d1588e16ea944cad39d948c92ef5e785d889bb23cd97c5cb6ce8",
+  "subtitle": "Adult content aggregator client with cross-site search",
   "tags": [
+   "adult",
    "aggregator",
-   "manga",
+   "doujinshi",
+   "jav",
    "anime",
-   "reader",
-   "games",
-   "client"
+   "books"
   ]
  },
  "com.her75.app": {
@@ -30675,22 +30701,21 @@
   ]
  },
  "com.ilovepdf.www": {
-  "category": "photo-video",
-  "date": "2026-10-30",
-  "description": "Edit and scan PDF documents with this mobile application. This version includes patched modifications with premium features unlocked. Requires iOS 18.0 or later.",
+  "category": "utilities",
+  "date": "2026-12-04",
+  "description": "iLovePDF provides tools to manage PDF files. The premium version is included, unlocking all features. The app allows you to work with PDF documents. The exact capabilities are not described in the source data.",
   "features": [
-   "Premium Unlocked",
-   "Patched"
+   "Premium Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d293e602a353875825981fe613c44257f9a1491bf44ce03a1f414297fee889a7",
-  "subtitle": "PDF Editor and Scanner with Premium Unlocked",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "34eae12bddce3e159915c22b033e707392b020c9204d46fe92fc3b5f817a02b3",
+  "subtitle": "PDF tools with premium features unlocked",
   "tags": [
    "pdf",
-   "editor",
-   "scanner",
+   "tools",
    "documents",
-   "premium"
+   "premium",
+   "editor"
   ]
  },
  "com.iltekin.thundercatch": {
@@ -37508,24 +37533,25 @@
  },
  "com.knightabdo.knightmusic": {
   "category": "entertainment",
-  "date": "2026-11-08",
-  "description": "Duet is an open-source iOS and iPadOS app made of two halves. Knight Music is a native SwiftUI client for Navidrome and OpenSubsonic servers, featuring an offline-first library, beat-matched AutoMix transitions, YouTube Music integration, animated Apple Music lock screen artwork, song recognition, an AI music assistant, widgets, and Siri. Streamora is a personal movie and TV app with a native VLC player and Google Drive sync. Shake the phone to switch between them while each side keeps its exact state.",
+  "date": "2026-12-04",
+  "description": "Orfeo is an open-source app for iOS and iPadOS 26 with two parts. The music side is a native SwiftUI client for Navidrome and other OpenSubsonic servers. It has an offline-first library, beat-matched AutoMix transitions, YouTube Music integration, animated Apple Music artwork on the lock screen, song recognition, an AI music assistant, widgets, and Siri support. The movie side, Streamora, is a personal movie and TV app with a native VLC player and Google Drive sync. Shake the phone to switch between the two sides. Each side keeps its state while you use the other, and both share one lock screen. The app uses one App ID and one SideStore slot.",
   "features": [
    "Open Source",
-   "Offline-first library",
-   "Native VLC player",
-   "Google Drive sync"
+   "Offline Library",
+   "AutoMix",
+   "Google Drive Sync",
+   "AI Assistant"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f5f6cda365fe4a698b6e48e4d3633bfb33d06ad3004a93de3724976c4def9678",
-  "subtitle": "Music player and media app in one",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "47c7c55bc33ebd28aa0c32ff665307824f2ebf6534f4b879a4fd96503a3e689e",
+  "subtitle": "Music and movies in one app",
   "tags": [
    "music",
-   "streaming",
-   "media",
+   "movies",
    "navidrome",
-   "player",
-   "movies"
+   "opensubsonic",
+   "vlc",
+   "streamora"
   ]
  },
  "com.knights.commandoshooting": {
@@ -45753,6 +45779,26 @@
    "trap"
   ]
  },
+ "com.noah.breakzero": {
+  "category": "other",
+  "date": "2026-12-04",
+  "description": "BreakZero is an app that has been modified to include GodMode and unlimited currency. The GodMode feature likely grants invincibility or similar advantages, while unlimited currency provides an infinite in-game resource. No other details are provided.",
+  "features": [
+   "GodMode",
+   "Unlimited Currency"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "05d8c88c515343f0102c7f5f8fa6eeddaf6bf38044b7feee4d1d509bbf936819",
+  "subtitle": "Injected with GodMode and Unlimited Currency",
+  "tags": [
+   "godmode",
+   "unlimited",
+   "currency",
+   "mod",
+   "cheat",
+   "breakzero"
+  ]
+ },
  "com.noahgilmore.transparent-icons": {
   "category": "other",
   "date": "2026-11-08",
@@ -47463,24 +47509,25 @@
  },
  "com.owlens.app": {
   "category": "photo-video",
-  "date": "2026-12-01",
-  "description": "OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls.\n\nVersion 2.2.2 changes:\n\u2022 Photos exports no longer retain a second MOV or GCSV in app storage after successful import. Failed exports are still recovered to Files.\n\u2022 Files exports retain their original MOV and companion GCSV at the selected destination; redundant motion-data copies are no longer created on successful sidecar writes.\n\u2022 Existing local originals are not automatically deleted by upgrading. Review or move them in Files \u2192 On My iPhone \u2192 OwLens before removing them.\n\nVersion 2.2.1 changes:\n\u2022 Phase-preserving ul\u2026",
+  "date": "2026-12-04",
+  "description": "OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls. Version 2.3.0 adds a compact bookmark toggle below the record button that remembers the last camera configuration across launches, with device-aware fallback. Turn it off to start with defaults next time without changing the current shot. Choose AAC (default, lossy) or native Linear PCM (lossless) in the microphone drawer. PCM preserves the capture-delivered sample rate and precision rather than artificially expanding bit depth. Audio format is remembered only while memory is enabled. Separate stereo peak meters and clip\u2026",
   "features": [
+   "Manual camera controls",
    "Bayer RAW still frames",
    "10-bit Log video",
-   "Manual camera controls",
-   "GPU processing"
+   "Lossless PCM audio",
+   "Bookmark camera config"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "44d4c62a27e25337ed686b90425b1d4d9b03ce138cdb04db391002b6a88944f4",
-  "subtitle": "Cinema camera with 10-bit Log video and manual controls",
+  "src_hash": "f532eb4f4b3d74577225ec486253326d1cfb844472e835eaf2a1ea84d32931b0",
+  "subtitle": "Native iOS cinema camera with RAW stills and 10-bit Log vid\u2026",
   "tags": [
+   "cinema",
    "camera",
    "raw",
    "log",
    "video",
-   "cinema",
-   "manual"
+   "audio"
   ]
  },
  "com.oxiwyle.modernage3": {
@@ -61405,12 +61452,25 @@
  "com.tumoflip.unleashedcompanion": {
   "category": "utilities",
   "date": "2026-12-04",
-  "description": "Native iOS companion for Flipper Zero running Tumoflip firmware. Includes BLE and USB SD file access, screen control, firmware and API-gated FAP installation, Dolphin Gallery, Sub-GHz and NFC workflows, TumoSurvey, Marauder analysis, ESP32 flashing and App Bridge integrations.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "4e4fc117c6776947a3893ef6ba57aaffa0cfe56d8f662eedc6cbcf38de74e498",
-  "subtitle": "TumoCompanion",
-  "tags": []
+  "description": "TumoCompanion is a native iOS companion for Flipper Zero. It provides Bluetooth LE connectivity for live control, App Bridge, screen mirror, and RPC actions. You can browse the SD card over BLE or USB SD Mode, create folders, upload files and folders, multi-select and move items in bulk, and perform one-tap cleanup of macOS junk files like ._* and .DS_Store. The app also includes Sub-GHz/NFC functionality, a Sber smart-relay failsafe, Marauder log analysis, ESP32 firmware flashing, and live Claude Code status. Screens include onboarding, home dashboard, relay control, and settings with themes and app-icon styles. Live-data screens such as device info, files, screen mirror, WiFi/Marauder, AI\u2026",
+  "features": [
+   "BLE and USB SD file access",
+   "Screen mirror",
+   "Sub-GHz/NFC support",
+   "Marauder log analysis",
+   "ESP32 firmware flashing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "593145907545d2b56de8ee966d59ea6dcd9a2d036e4306c3304058aba81cdee5",
+  "subtitle": "Native iOS companion for Flipper Zero with BLE/USB file acc\u2026",
+  "tags": [
+   "flipper zero",
+   "ble",
+   "sd card",
+   "sub-ghz",
+   "nfc",
+   "marauder"
+  ]
  },
  "com.turner.pocketmorties": {
   "category": "entertainment",
@@ -80070,6 +80130,25 @@
    "shipping"
   ]
  },
+ "llc.greenfieldlabs.bedtimevsnightmares": {
+  "category": "utilities",
+  "date": "2026-12-04",
+  "description": "Bedtime helps you manage your bedtime routine. The app includes a feature called GodMode that provides unlimited currency. This is a utility for organizing and tracking your sleep schedule.",
+  "features": [
+   "GodMode",
+   "Unlimited Currency"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cf08ed1bc197855c4e28190170285a75ee3c4332ee306937907df33007ec2094",
+  "subtitle": "Custom Bedtime Routine Manager",
+  "tags": [
+   "bedtime",
+   "routine",
+   "sleep",
+   "schedule",
+   "currency"
+  ]
+ },
  "llc.planeenglish.PlaneEnglish": {
   "category": "other",
   "date": "2026-10-15",
@@ -80589,23 +80668,23 @@
  "me.lampu.lampcord": {
   "category": "social",
   "date": "2026-12-04",
-  "description": "Lampcord is a chat client currently in beta and under active development, so it may not be ready for daily use. It supports password and token login, remote QR code login, and a multi-account switcher. Messaging features include markdown parsing with code highlighting, custom emojis, reactions, stickers, message replies, editing and deletion, message pinning, thread views, and a local message deletion logger. Voice and media capabilities include voice channels with in-call controls, an image/video viewer and audio player, custom status and activity or rich presence, and video calling with screen share rendering. Notifications are available through Android system notifications and conversati\u2026",
+  "description": "Lampcord is a third-party open-source client for Discord, currently in beta and may not be ready for day-to-day use. It is not affiliated with, endorsed by, or sponsored by Discord Inc. Using a third-party client may violate Discord's Terms of Service; use at your own risk.\n\nSupports Android, iOS, Windows, macOS, and Linux. Features Material 3 Expressive design with custom themes, Matugen color sync, and font selection. Includes an image/video viewer, audio player, custom status, rich presence, and client-side free Nitro emojis. Provides Android system notifications and conversation bubbles, desktop notifications/toasts, QR remote login, multi-account switcher, and local message deletion lo\u2026",
   "features": [
-   "Multi-account switcher",
-   "Markdown parsing",
-   "Custom emojis & reactions",
-   "Voice channels",
-   "Video calling"
+   "Open Source",
+   "Custom Themes",
+   "Multi-Account Switcher",
+   "QR Remote Login",
+   "Local Message Deletion Logger"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1b6807f25321b0cc4c4f374ba2841661a8d14f86119eaa5d00e86db57839ed91",
-  "subtitle": "Chat client in beta with messaging, voice, and notifications",
+  "src_hash": "75b31374d18ace2a3d3a69e753cc7172cc9b89090349480a9660ca06ffdb31a0",
+  "subtitle": "Third-party open-source Discord client",
   "tags": [
-   "chat",
+   "discord",
+   "client",
+   "open-source",
    "messaging",
-   "voice",
-   "video",
-   "notifications",
+   "social",
    "beta"
   ]
  },
@@ -84555,19 +84634,24 @@
  },
  "pw.msan.mlabeler": {
   "category": "photo-video",
-  "date": "2026-10-31",
-  "description": "mLabeler is a labeling editor designed for singing voice data. It features phoneme and word tiers, notes and pitch editing, and UTAU oto support. Developed with Kotlin and Compose Multiplatform, mLabeler provides a unified tool across desktop and mobile platforms.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash",
-  "src_hash": "564f1f516a10eb93be76eff556c7514be52b95aa31f31eebc8fb066ef6e35220",
+  "date": "2026-12-04",
+  "description": "mLabeler is a labeling editor for singing voice data, supporting phoneme and word tiers, notes and pitch, and UTAU oto. It is built with Kotlin and Compose Multiplatform, sharing one codebase across Windows, macOS, Linux, Android, and iOS. The app is available for download from the developer's site.",
+  "features": [
+   "Phoneme and word tiers",
+   "Notes and pitch",
+   "UTAU oto support",
+   "Cross-platform"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b54138d3d5a94ca3de2df1f11c79169d95a959708c4a2ca8490451f214247e3f",
   "subtitle": "Labeling editor for singing voice data",
   "tags": [
-   "mlabeler",
    "labeling",
    "singing",
-   "audio",
+   "voice",
+   "editor",
    "utau",
-   "pitch"
+   "cross-platform"
   ]
  },
  "qr.code.reader.cs": {
