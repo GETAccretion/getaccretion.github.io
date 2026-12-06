@@ -2734,20 +2734,19 @@
  },
  "at.stefanstangl.CuteWeather": {
   "category": "utilities",
-  "date": "2026-10-18",
-  "description": "CuteWeather is a weather application. This version includes the subscription unlocked feature. The IPA file has been tested and compiled by the TTJB Team.",
+  "date": "2026-12-06",
+  "description": "CuteWeather is a weather application that provides weather information. The app includes a subscription feature that is unlocked.",
   "features": [
-   "Unlocked"
+   "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "958c31b887cf9ea4eb22775d6bd7d172704ade8a801b98f9b767811b57ff8bed",
-  "subtitle": "Weather app with subscription unlocked",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8e9d28f3545dc0766fef372a915f2cdadd6232916caa021dc405267e8729720f",
+  "subtitle": "Weather app with unlocked subscription",
   "tags": [
    "weather",
    "forecast",
    "subscription",
-   "unlocked",
-   "utilities"
+   "unlocked"
   ]
  },
  "at.vucak.impostor": {
@@ -36964,20 +36963,23 @@
   ]
  },
  "com.kdt.livecontainer": {
-  "category": "developer",
-  "date": "2026-11-19",
-  "description": "LiveContainer is a beta application not intended for general use. Created by khanhduytran0 and forked for building purposes. This is a development testing build.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "1293f4c92e21b150c3b64c344cc92496e6f16ea45db7cded01c62c892edca79a",
-  "subtitle": "Beta build for development testing only",
+  "category": "utilities",
+  "date": "2026-12-06",
+  "description": "LiveContainer is an app launcher that runs iOS apps without actually installing them. This build includes a built-in SideStore for refreshing your apps.",
+  "features": [
+   "Built-in SideStore",
+   "No installation required"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2ff11709c3e87858fb8771eebb52a233b9bfb46e1339a28597af3c335135da3f",
+  "subtitle": "Run iOS apps without installation",
   "tags": [
-   "beta",
-   "development",
-   "testing",
-   "fork",
-   "build",
-   "container"
+   "launcher",
+   "ios",
+   "app",
+   "run",
+   "side store",
+   "no install"
   ]
  },
  "com.kdt.livecontainer212": {
@@ -59724,25 +59726,24 @@
  },
  "com.tensaiasobi.app": {
   "category": "games",
-  "date": "2026-11-07",
-  "description": "tensaiasobi gives kids something to do with quick, educational, and fun mini-games designed for short bursts of playtime. Built for young children ages 3 to 8, the app features instant load performance and saves game settings and streaks locally on the device. The kid-friendly user interface is mobile-first with massive tap targets, intuitive interactions, and strictly positive feedback loops with no game over screens. The app is restaurant-safe, muted by default, and relies on visual feedback such as confetti and screen flashes instead of sound effects.",
+  "date": "2026-12-06",
+  "description": "tensaiasobi is a modern, fast web app designed for young children (ages 3-8). It provides quick, educational, and fun mini-games perfect for short bursts of playtime, like waiting at a restaurant. The app loads instantly and runs smoothly thanks to Vite and React. It saves game settings and the child's streaks and milestones locally on the device using localStorage. The interface is mobile-first, with large tap targets and intuitive interactions. There are no game-over screens; feedback is strictly positive, using visual cues like confetti and screen flashes. Sound is muted by default to keep it restaurant-safe.",
   "features": [
    "Instant Load",
-   "Local Progress Tracking",
+   "Progress Tracking",
    "Kid-Friendly UX",
-   "No Game Over Screens",
    "Muted by Default"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "1608b96d92c77882e4e7ff33d7c376c370c7aa8abd21ee7be953e270ee6ca518",
-  "subtitle": "Educational mini-games for young children ages 3 to 8",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d6134e393bea1315cf807abd957f9963e6bdeb9a20b028b41833914250ddc6f2",
+  "subtitle": "Quick educational mini-games for kids ages 3-8",
   "tags": [
    "kids",
-   "games",
    "educational",
-   "toddler",
-   "mini-games",
-   "learning"
+   "minigames",
+   "preschool",
+   "learning",
+   "fun"
   ]
  },
  "com.textasticapp.textastic-universal": {
@@ -61620,24 +61621,24 @@
  },
  "com.tx3stn.atolla": {
   "category": "entertainment",
-  "date": "2026-11-24",
-  "description": "atolla is a music player designed to work with Lidarr. It offers a seamless offline experience: search, scrobbling, playlist creation and editing, and mixes all work without an internet connection. The app features gap-less playback and generates dynamic color palettes from album artwork. The UI is image-focused, showing artist logos. Local waveform generation powers the progress bar. Playlists can be created and edited. The home tab shows recently added, recently played, and various mixes. The artist view displays most played tracks, genre pills that link to the genre view (even offline), and artist bios in a modal. The player includes color palettes from album art, a track waveform progre\u2026",
+  "date": "2026-12-06",
+  "description": "atolla is a music player app with a home tab, artist view, search, and settings. It offers a seamless offline experience: everything that works online also works offline, including search, scrobbling, playlist creation and editing, and mixes. It supports gapless playback and integrates with Lidarr and Playback Reporting. The app generates dynamic colour palettes from album artwork and includes local waveform generation for progress bars. The interface is image-focused, featuring artist logos. Playlists can be created and edited. The player shows colour palettes from album art, a track waveform progress bar, and an artist logo. The home tab displays recently added, recently played, and vario\u2026",
   "features": [
-   "Offline playback",
-   "Gap-less playback",
-   "Dynamic color palettes",
-   "Local waveform generation",
-   "Lidarr integration"
+   "Offline Mode",
+   "Gapless Playback",
+   "Integrations",
+   "Dynamic Palettes",
+   "Waveform"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "474848486fa0ef0be7bf1653ae6ea8999b1399575c48537aff022d7648e50e56",
-  "subtitle": "Music player for Lidarr with offline playback",
+  "src_hash": "d527260e2cac3b72b6ed961e7a7c47a9a58362ff3adff615951161a329cb013a",
+  "subtitle": "A music player app for offline listening and artist discove\u2026",
   "tags": [
    "music",
-   "offline",
-   "lidarr",
    "player",
+   "offline",
    "playlist",
+   "artist",
    "waveform"
   ]
  },
@@ -71014,25 +71015,26 @@
   ]
  },
  "com.zarz.mornye": {
-  "category": "utilities",
-  "date": "2026-12-04",
-  "description": "Mornye is a music player that shows full-screen cover art, displays a detailed audio quality label, and provides a queue. The app is built from the open-source project at github.com/mornyeapp/Mornye. Installation requires downloading the IPA from the GitHub Releases and signing it yourself.",
+  "category": "entertainment",
+  "date": "2026-12-06",
+  "description": "Mornye is a music app built with Flutter and Rust. It offers a full-screen player, hi-res and bit-perfect audio output, and synced word-by-word lyrics. The app supports installable extensions for metadata and audio downloads. Downloads and personal music folders share one local library. It can stream directly from SMB, WebDAV, HTTP, or Subsonic servers to your phone.",
   "features": [
-   "Full-screen cover art",
-   "Audio quality label",
-   "Queue",
-   "Open-source"
+   "Full-screen player",
+   "Hi-res output",
+   "Bit-perfect output",
+   "Synced lyrics",
+   "Server streaming"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a30a97861af8202db156b81e6350b50f3b3fe0d8ecea312bfa660aaaf9a1b4ee",
-  "subtitle": "Full-screen cover art, audio quality, queue",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2a18a8bf69e5bd71428fa00704e1d6a8f2af0b178b6f820e8bc0a0d3af71ef2d",
+  "subtitle": "Full-screen music player with hi-res audio and synced lyrics",
   "tags": [
    "music",
    "player",
-   "cover",
-   "audio",
-   "queue",
-   "open-source"
+   "lyrics",
+   "hi-res",
+   "server",
+   "downloads"
   ]
  },
  "com.zarz.spotiflac": {
