@@ -23832,18 +23832,24 @@
  },
  "com.gigaionllc.airclone": {
   "category": "utilities",
-  "date": "2026-10-19",
-  "description": "Airclone is currently in beta and under active development. The software allows you to set up remotes, suggest features, and build projects. Issues and bug reports are welcomed and encouraged through the settings diagnostics menu, which automatically strips sensitive secrets. For security vulnerabilities, please use the security tab instead of public issues. Discussions are available for questions, ideas, and sharing your setups.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ae310943c07a7e3472e7966c6323f7514713e9df683f820fe821e52be161f39e",
-  "subtitle": "Beta software for remote sync and project building",
+  "date": "2026-12-06",
+  "description": "Airclone 1.0 is the first stable release, following over 70 beta releases across Windows, macOS, Linux, Android, and iOS. It is distributed through multiple stores using one automated release process. From version 1.0 onward, versioning follows semantic versioning: patch releases fix issues, minor releases add features, and major releases change saved remotes, tasks, or settings, with changes documented. Users are encouraged to report issues. The app includes a diagnostics feature under Settings, which generates a problem report that includes version, platform, and package, with secrets stripped. Security issues should be reported via the vulnerability reporting option in the Security tab,\u2026",
+  "features": [
+   "Stable release",
+   "Cross-platform",
+   "Diagnostics report",
+   "Security vulnerability reporti"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ae2967bad14ea7652f40c60cb5211b9a337d29e2fccaef85742f91a367198451",
+  "subtitle": "Stable remote management tool for multiple platforms",
   "tags": [
-   "beta",
-   "sync",
    "remote",
-   "utilities",
-   "developer"
+   "management",
+   "diagnostics",
+   "security",
+   "stable",
+   "cross-platform"
   ]
  },
  "com.gigamow.Wheelz": {
@@ -38499,25 +38505,25 @@
  },
  "com.leccheck.app": {
   "category": "utilities",
-  "date": "2026-11-30",
-  "description": "LecCheck lets you mark every lecture, practice, and lab you attend and view your semester at a glance. It works offline-first and syncs live between your phone and computer. Available on Android, iPhone, Linux, and Windows (experimental).\n\nLecCheck 2 is a from-scratch rebuild of v1, using a local SQLite database on each device for fast performance, redrawing only changed elements, and syncing individual fields in the background. It works offline and never loses edits.\n\nFeatures include a Today view showing what's on now or next with a live countdown, one-tap Attended/Missed/Watched status, and a needs-marking queue with swipe gestures and undo.",
+  "date": "2026-12-06",
+  "description": "LecCheck lets you mark every lecture, practice, and lab you attend, and see your semester at a glance. It is fast, offline-first, and synced live between your phone and computer. Available for Android, iPhone, Linux, and Windows (experimental). LecCheck 2 is a from-scratch rebuild of LecCheck v1. v1 saved the whole app as one JSON blob and rebuilt every screen on each tap; v2 keeps a local SQLite database on every device, redraws only what changed, and syncs individual fields in the background. It is instant, works offline, and never loses edits. The home screen shows what's on now or next with a live countdown, one-tap Attended / Missed / Watched, and a 'needs marking' queue (swipe right =\u2026",
   "features": [
    "Offline-first",
    "Live sync",
-   "One-tap attendance",
-   "Swipe gestures",
+   "One-tap marking",
+   "Needs marking queue",
    "Undo"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "22a7470197ff8c14a5397d59eb23afcccfd7974287f6ac8ee9f16f76923369a9",
-  "subtitle": "Track lectures, practices, and labs offline with live sync.",
+  "src_hash": "af850a20e6084b03d87f9a6afe04bbebe291bc9c66e57dbea47e48d7bbdd6ede",
+  "subtitle": "Track lectures, practice, and labs offline with live sync.",
   "tags": [
+   "lecture",
    "attendance",
    "tracker",
    "offline",
    "sync",
-   "semester",
-   "lecture"
+   "semester"
   ]
  },
  "com.leemin.Cowabunga": {
@@ -56173,19 +56179,19 @@
  },
  "com.spotify.client": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "Taurus is an open-source fork of chroma.pw with built-in Spotify Premium. It offers a redesigned user interface that requires iOS 26, while the legacy UI supports iOS 16.1 and later.",
+  "date": "2026-12-06",
+  "description": "This app is a modified version of Spotify intended for trolling friends. It includes a settings page that can be used for pranks. No other features are specified.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2b73cf2ce065014c7d70b5cc4ffb89c0e5e16c803c589737d69c901e7c4b4e40",
-  "subtitle": "Open-source Spotify client with premium features",
+  "src_hash": "3d0e84a1c35028bda9934c7d3807b15b494955cf475e67626f69bffc6f3f0b67",
+  "subtitle": "Troll your friends with this Spotify build",
   "tags": [
    "spotify",
+   "troll",
+   "prank",
    "music",
-   "premium",
-   "open-source",
-   "ios",
-   "client"
+   "settings",
+   "modified"
   ]
  },
  "com.spotify.client.ios.chroma.pw.0.50.0.beta.not.patched.9.1.78": {
@@ -71015,26 +71021,25 @@
   ]
  },
  "com.zarz.mornye": {
-  "category": "entertainment",
+  "category": "utilities",
   "date": "2026-12-06",
-  "description": "Mornye is a music app built with Flutter and Rust. It offers a full-screen player, hi-res and bit-perfect audio output, and synced word-by-word lyrics. The app supports installable extensions for metadata and audio downloads. Downloads and personal music folders share one local library. It can stream directly from SMB, WebDAV, HTTP, or Subsonic servers to your phone.",
+  "description": "Mornye provides full-screen cover art, a detailed audio quality label, and a queue for managing your playback. The app is open source and can be installed by sideloading the IPA from the official GitHub Release, which requires self-signing.",
   "features": [
-   "Full-screen player",
-   "Hi-res output",
-   "Bit-perfect output",
-   "Synced lyrics",
-   "Server streaming"
+   "Open Source",
+   "Full-screen Cover Art",
+   "Audio Quality Label",
+   "Queue"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2a18a8bf69e5bd71428fa00704e1d6a8f2af0b178b6f820e8bc0a0d3af71ef2d",
-  "subtitle": "Full-screen music player with hi-res audio and synced lyrics",
+  "src_hash": "a30a97861af8202db156b81e6350b50f3b3fe0d8ecea312bfa660aaaf9a1b4ee",
+  "subtitle": "Full-screen cover art, detailed audio quality label, queue",
   "tags": [
-   "music",
+   "audio",
    "player",
-   "lyrics",
-   "hi-res",
-   "server",
-   "downloads"
+   "queue",
+   "cover",
+   "quality",
+   "open-source"
   ]
  },
  "com.zarz.spotiflac": {
@@ -71088,22 +71093,22 @@
  },
  "com.zephyr.breeze": {
   "category": "entertainment",
-  "date": "2026-11-06",
-  "description": "Breeze is a manga reader built with Flutter that provides manga source support through a plugin mechanism. It already supports multiple sources including Picacg, 18comic, E-Hentai, nhentai, CopyManga, and Baozimanga. This application is released under the MPL-2.0 open source license.",
+  "date": "2026-12-06",
+  "description": "Breeze is a cross-platform manga reader built with Flutter. Manga sources are provided as plugins, with a built-in plugin store. Supports local and cloud favorites.",
   "features": [
-   "Open Source",
-   "Plugin Support",
-   "Multiple Sources"
+   "Plugin Store",
+   "Local Favorites",
+   "Cloud Favorites"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "995a055a1628bb9beb464cfed5e6e809604686f4636d220b6f10d74bbac57ea5",
-  "subtitle": "A manga reader built with Flutter",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5248b9e9789bda1b99f89ec5cf19ec7e8f8b8aa0920581f58e537c7f13b624e9",
+  "subtitle": "Cross-platform manga reader with plugin store",
   "tags": [
    "manga",
    "reader",
    "flutter",
-   "comics",
-   "plugin"
+   "plugins",
+   "favorites"
   ]
  },
  "com.zeptolab.thieves": {
@@ -84245,19 +84250,25 @@
  },
  "org.zhaohe.MiniWatts": {
   "category": "utilities",
-  "date": "2026-12-04",
-  "description": "MiniWatts is an open-source battery and charging monitor for iPhone and iPad. It reads detailed battery information using Apple's private APIs. The app is built from the GitHub project by ResistanceTo and requires self-signing for installation.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "782ef55f19486b6b11fe5af8f99a1d4618e6e95e0894a77eb496d41c1cc492ef",
-  "subtitle": "Battery and charging monitor using private APIs",
+  "date": "2026-12-06",
+  "description": "MiniWatts is a battery and charging monitor for iPhone and iPad, built on Apple's private APIs. It reads the device's own power-management sensors to display charger output, the amount of power reaching the cell, power lost as heat, and readings from all temperature sensors during charging. The app is sideload-only and cannot be distributed via the App Store. It contains no network code, so all data stays on your device.",
+  "features": [
+   "Sideload only",
+   "No network code",
+   "Temperature sensor readings",
+   "Charger output display",
+   "Heat loss display"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "acf0ba7d0e7854156443a17006e41a81f66f785514a4345e9b81676123848f2b",
+  "subtitle": "Battery and charging monitor for iPhone and iPad",
   "tags": [
    "battery",
-   "monitor",
    "charging",
-   "open-source",
-   "private-api",
-   "ios"
+   "monitor",
+   "power",
+   "temperature",
+   "sideload"
   ]
  },
  "oss.krtirtho.spotube": {
