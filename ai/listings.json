@@ -30887,6 +30887,27 @@
    "utility"
   ]
  },
+ "com.imxieyi.andarium": {
+  "category": "utilities",
+  "date": "2026-12-07",
+  "description": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
+  "features": [
+   "Native Linux kernel",
+   "Metal graphics",
+   "Optional JIT"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fdaf773701d5faa0bd3e41ba62405267a7866cdcefbd3220007688f62fd60fb2",
+  "subtitle": "Run Android on iPhone and iPad",
+  "tags": [
+   "android",
+   "emulator",
+   "runtime",
+   "linux",
+   "ios",
+   "metal"
+  ]
+ },
  "com.inakitajes.Calisthenial": {
   "category": "lifestyle",
   "date": "2026-11-22",
@@ -36615,25 +36636,25 @@
  },
  "com.juananzzz.resonus": {
   "category": "entertainment",
-  "date": "2026-11-04",
-  "description": "Stream and play music from your Navidrome, OpenSubsonic, Jellyfin or Ampache server, or play files stored directly on your device. Features multi-profile login, multi-library support, and multiple server addresses with automatic switching. Play music in local mode straight from your device or a folder without needing a server. Queue synchronization is available across devices. This experimental iOS build is unsigned and requires sideloading with tools like AltStore or Sideloadly. CarPlay, casting, the equalizer and gapless playback are currently not available on iOS.",
+  "date": "2026-12-07",
+  "description": "Resonus is a music player that works with Navidrome, OpenSubsonic, Jellyfin, or Ampache servers, or with music files stored directly on your device. It supports multi-profile login, multiple libraries, and several server addresses with automatic switching. Queue sync works across devices. Local mode plays music from your device or a folder without a server. The iOS build is experimental, unsigned, and must be sideloaded with AltStore or similar tools. Not available on iOS: CarPlay, casting, equalizer, and gapless playback. Requires Android 7.0 or newer.",
   "features": [
-   "Navidrome and Jellyfin support",
-   "Local music playback",
+   "Multi-server support",
+   "Local mode",
    "Multi-profile login",
-   "Multi-library support",
-   "Queue sync"
+   "Queue sync",
+   "Multi-library support"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e068b7535b29c1d8db703cd006754c35842d82cbac22e4084b228bc08ad458f3",
-  "subtitle": "Stream music from self-hosted servers or local files",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8af2ec374ff9bb277d5f939b86e2e237cdb57959fbba8e748b2dc89f6400bf7d",
+  "subtitle": "Music player for servers and local files",
   "tags": [
    "music",
-   "streaming",
-   "server",
-   "jellyfin",
    "navidrome",
-   "player"
+   "subsonic",
+   "jellyfin",
+   "ampache",
+   "local"
   ]
  },
  "com.julioverne.netflixchecker": {
@@ -43812,26 +43833,20 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. This open-source app works on iPhone, iPad, and Apple TV. No setup required: install it, optionally sign in with Twitch, and watch. It cuts recognized ad segments before playback. Subscribers or Turbo users see no ads through their account. Choose live sources in your order: Bulgaria relay (test), official Twitch, or your own source or proxy. Vibe-coded project: built with AI coding assistants, prompted, reviewed, and tested by a human. Expect rough edges; bug reports on Discord help a lot.",
-  "features": [
-   "No Subscription Needed",
-   "Full Quality",
-   "Fewer Ads",
-   "Open Source",
-   "Multi-Platform"
-  ],
+  "category": "utilities",
+  "date": "2026-12-07",
+  "description": "TwitchUnblock is a utility for sideloading apps. The source provides no tweak information. FastSign is operated by CertFish and offers an easy way to sideload via cert.fish.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
-  "subtitle": "Watch Twitch without a subscription, full quality, real cha\u2026",
+  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
+  "subtitle": "Sideload apps easily",
   "tags": [
-   "twitch",
-   "streaming",
-   "live",
-   "vod",
-   "apple-tv",
-   "open-source"
+   "sideload",
+   "install",
+   "fastsign",
+   "certfish",
+   "utility",
+   "tools"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -43859,25 +43874,25 @@
  },
  "com.mxfia19.TwitchUnblockTV": {
   "category": "entertainment",
-  "date": "2026-11-13",
-  "description": "TwitchUnblock is an open-source Twitch client that lets you watch VODs and live streams without a subscription at full quality. It is a native iOS app built with SwiftUI and is also available in a browser. The project was developed with AI coding assistants and reviewed by a human. No configuration is required, no server setup, and no key to paste; the backend is hosted and shared across all installs. The app is not on the App Store and must be sideloaded.",
+  "date": "2026-12-07",
+  "description": "TwitchUnblock is an open-source app for iPhone, iPad and Apple TV that lets you watch Twitch without a subscription, at full quality, with the real chat. Nothing to set up: install it, sign in with Twitch if you want, and watch. It is a vibe-coded project built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot. Watching features: no subscription needed for every live and every VOD, at full quality; fewer ads, as recognized ad segments are cut before playback; subscribed or on Turbo users get no ads through their account; live sources can be selected in your order, including the Bulgaria relay (test), official Twitch, o\u2026",
   "features": [
-   "Open Source",
-   "No Subscription",
-   "Full Quality",
-   "Zero Config",
-   "Hosted Backend"
+   "No subscription needed",
+   "Full quality",
+   "Real chat",
+   "Fewer ads",
+   "Open source"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "3c9fdd46a9a0f82be8cf41c81a1cc8c4b1e8e824bb110422c5c0738f6f91ba8f",
-  "subtitle": "Open-source Twitch client for VODs and streams",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
+  "subtitle": "Watch Twitch without a subscription, full quality, real cha\u2026",
   "tags": [
    "twitch",
-   "vod",
    "streaming",
-   "open-source",
-   "sideload",
-   "swiftui"
+   "live",
+   "vod",
+   "apple-tv",
+   "ipad"
   ]
  },
  "com.mxfia19.twitchunblock": {
@@ -51187,26 +51202,26 @@
   ]
  },
  "com.readaware.app": {
-  "category": "entertainment",
-  "date": "2026-11-04",
-  "description": "ReadAware is a free, open-source reader for macOS, Windows, Linux, Android, and iOS. It centers on a single agent that can use tools, answer questions in context, and build an evolving memory from books, passages, notes, and conversations. A sandboxed plugin system extends the reader and the agent. Features include sentence-by-sentence reading for focus and ADHD-friendly experience, and the ability to underline, highlight, and write notes without breaking flow.",
+  "category": "other",
+  "date": "2026-12-07",
+  "description": "ReadAware is a free, open-source reader available for macOS, Windows, Linux, Android, and iOS. It centers on a single agent that can use tools, answer questions in context, and build an evolving memory from books, passages, notes, and conversations. A sandboxed plugin system extends the reader and the agent. Features include sentence-by-sentence reading for a calm, focused, ADHD-friendly experience, and the ability to underline, highlight, and write notes without breaking reading flow.",
   "features": [
-   "Free",
    "Open Source",
+   "Cross-platform",
    "Sentence-by-sentence reading",
-   "Highlight & notes",
+   "Agent with tools and memory",
    "Plugin system"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a5decb1b826dfa12b80778bb16a1dbf6100adf8bab7b6b9cd92b03ca9b1c70bd",
-  "subtitle": "Free open-source reader with AI agent",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "23e423f9c4dc0fb907eb299092a6150655f09c32450e82768cee8c025915bdf1",
+  "subtitle": "Open-source reader for macOS, Windows, Linux, Android, and\u2026",
   "tags": [
    "reader",
    "open-source",
-   "ai-agent",
-   "plugins",
-   "cross-platform",
-   "focus"
+   "agent",
+   "macos",
+   "windows",
+   "android"
   ]
  },
  "com.readdle.CalendarsLite": {
@@ -71093,22 +71108,19 @@
  },
  "com.zephyr.breeze": {
   "category": "entertainment",
-  "date": "2026-12-06",
-  "description": "Breeze is a cross-platform manga reader built with Flutter. Manga sources are provided as plugins, with a built-in plugin store. Supports local and cloud favorites.",
-  "features": [
-   "Plugin Store",
-   "Local Favorites",
-   "Cloud Favorites"
-  ],
+  "date": "2026-12-07",
+  "description": "Breeze is a comic reader built with Flutter. It supports multiple comic sources through a plugin mechanism, including Picacomic, Jinman, E-Hentai, nhentai, Copy Manga, and Baozi Manga. The app is open source under the MPL-2.0 license.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5248b9e9789bda1b99f89ec5cf19ec7e8f8b8aa0920581f58e537c7f13b624e9",
-  "subtitle": "Cross-platform manga reader with plugin store",
+  "src_hash": "995a055a1628bb9beb464cfed5e6e809604686f4636d220b6f10d74bbac57ea5",
+  "subtitle": "Comic reader with multiple source support",
   "tags": [
-   "manga",
+   "comic",
    "reader",
+   "manga",
    "flutter",
-   "plugins",
-   "favorites"
+   "open-source",
+   "sources"
   ]
  },
  "com.zeptolab.thieves": {
@@ -84250,25 +84262,18 @@
  },
  "org.zhaohe.MiniWatts": {
   "category": "utilities",
-  "date": "2026-12-06",
-  "description": "MiniWatts is a battery and charging monitor for iPhone and iPad, built on Apple's private APIs. It reads the device's own power-management sensors to display charger output, the amount of power reaching the cell, power lost as heat, and readings from all temperature sensors during charging. The app is sideload-only and cannot be distributed via the App Store. It contains no network code, so all data stays on your device.",
-  "features": [
-   "Sideload only",
-   "No network code",
-   "Temperature sensor readings",
-   "Charger output display",
-   "Heat loss display"
-  ],
+  "date": "2026-12-07",
+  "description": "MiniWatts is a battery and charging monitor for iPhone and iPad built on Apple's private APIs. It reads battery and charging information directly from the system. The app is available for download from the developer's GitHub releases and requires manual signing for installation.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "acf0ba7d0e7854156443a17006e41a81f66f785514a4345e9b81676123848f2b",
+  "src_hash": "782ef55f19486b6b11fe5af8f99a1d4618e6e95e0894a77eb496d41c1cc492ef",
   "subtitle": "Battery and charging monitor for iPhone and iPad",
   "tags": [
    "battery",
    "charging",
    "monitor",
-   "power",
-   "temperature",
-   "sideload"
+   "iphone",
+   "ipad"
   ]
  },
  "oss.krtirtho.spotube": {
