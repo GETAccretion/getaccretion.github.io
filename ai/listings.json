@@ -17514,23 +17514,24 @@
  },
  "com.devz.cod4ios": {
   "category": "games",
-  "date": "2026-12-04",
-  "description": "COD4iOS brings Call of Duty 4: Modern Warfare (2007) to iPhone and iPad, based on KisakCOD. It includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. This source release is 1.0.3, build 4. The port is still in development, so expect bugs and differences between devices and servers. You need your own copy of the original PC game; Modern Warfare Remastered files will not work. The source and IPA do not include retail game data.",
+  "date": "2026-12-07",
+  "description": "COD4iOS is a port of Call of Duty 4: Modern Warfare (2007) for iPhone, iPad, and Android, based on KisakCOD. It includes both single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. The port is still in development, so expect bugs and differences between devices and servers. You need your own copy of the original PC game; Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data.",
   "features": [
-   "Single-player and multiplayer",
+   "Single-player",
+   "CoD4x multiplayer",
    "Touch controls",
-   "Controller support",
-   "CoD4x multiplayer"
+   "Controller support"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b705b981c75ec40b85f1f6f74b6dab0ca0d2f345178c868f2de479e88495552c",
-  "subtitle": "Call of Duty 4: Modern Warfare on iOS",
+  "src_hash": "a9841e13393e99709c873b5e4ccfa2c282d974dfa5b12cc0652153f01055192f",
+  "subtitle": "Play Call of Duty 4 on iOS",
   "tags": [
-   "cod4",
+   "call of duty",
    "modern warfare",
-   "fps",
-   "singleplayer",
-   "multiplayer"
+   "port",
+   "multiplayer",
+   "ios",
+   "android"
   ]
  },
  "com.devz.mc360": {
@@ -18657,6 +18658,28 @@
    "premium",
    "unlocked",
    "modified"
+  ]
+ },
+ "com.duke486.pixez.ipad": {
+  "category": "entertainment",
+  "date": "2026-12-07",
+  "description": "PixAP is a native Pixiv client designed for Apple devices. It supports browsing illustrations, manga, animated images, and novels. The app offers offline viewing, AI translation, privacy filtering, and local statistics.",
+  "features": [
+   "Offline Viewing",
+   "AI Translation",
+   "Privacy Filter",
+   "Local Statistics"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2d357561f7bfd32ab48265ca0a6be9fec1e189f9d9e7f8ff326e0d58fca2bc71",
+  "subtitle": "Native Pixiv client for Apple devices",
+  "tags": [
+   "pixiv",
+   "illustration",
+   "manga",
+   "anime",
+   "novel",
+   "apple"
   ]
  },
  "com.dungeonrandomdefense.google": {
@@ -28148,18 +28171,24 @@
  },
  "com.hammerandchisel.discord": {
   "category": "social",
-  "date": "2026-10-15",
-  "description": "Bunny",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "df4d4b0b09051ddfdbbd82f6ad94ce7f7c3479e7628a83fc950e1f352586fe1a",
-  "subtitle": "Social networking app",
+  "date": "2026-12-07",
+  "description": "Unbound is a client modification for the official Discord mobile app. It allows you to install plugins, themes, fonts, and icon packs without patching the app manually.",
+  "features": [
+   "Install plugins",
+   "Install themes",
+   "Install fonts",
+   "Install icon packs"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "104591b933f58304767ca6466612fcfecc2791f0021a20fec8a5493c2c3f35e9",
+  "subtitle": "Client mod for Discord mobile",
   "tags": [
-   "bunny",
-   "social",
-   "chat",
-   "connect",
-   "messaging"
+   "discord",
+   "mod",
+   "plugins",
+   "themes",
+   "fonts",
+   "icons"
   ]
  },
  "com.hammerandchisel.discord.344.1.rain.tweak.0.10.0.patched": {
@@ -28991,23 +29020,23 @@
  },
  "com.hghubx.app": {
   "category": "entertainment",
-  "date": "2026-11-19",
-  "description": "HGhubX is a third-party client built with Rust and Tauri 2 that offers immersive vertical video playback with a Fluent design interface. The upstream project provides unsigned iOS installation packages that require signing with your own Apple ID, or direct import via TrollStore. Licensed under the PolyForm Noncommercial 1.0.0 license, this app is restricted to personal study and non-commercial use only.",
+  "date": "2026-12-07",
+  "description": "HGhubX is a cross-platform video client built with Tauri 2. It does not include any built-in video sources. Users can connect HGhubX v1 plugins and MacCMS/TVBox site subscriptions on demand. It supports iOS, Android, macOS, Windows, and Linux.",
   "features": [
-   "Fluent design",
-   "Vertical playback",
-   "Rust and Tauri 2",
-   "TrollStore compatible"
+   "Plugin support",
+   "Site subscription",
+   "Cross-platform"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ad141ea826a6b8e47e433cb04ad5434f4d4a6d3c7d5669a45904831026a5fd00",
-  "subtitle": "Immersive vertical video client with Fluent design",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b70f3e61d7fb4bdbaf1bd9db6d214f0738798ccf223003b49d6ce482e885b90c",
+  "subtitle": "Cross-platform video client with plugin support",
   "tags": [
-   "client",
    "video",
-   "fluent",
-   "vertical",
-   "rust"
+   "player",
+   "tauri",
+   "cross-platform",
+   "plugin",
+   "tvbox"
   ]
  },
  "com.hhp.magicEraser": {
@@ -30885,6 +30914,28 @@
    "forecast",
    "app",
    "utility"
+  ]
+ },
+ "com.imxieyi.andarium": {
+  "category": "utilities",
+  "date": "2026-12-07",
+  "description": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
+  "features": [
+   "Real Linux kernel",
+   "Metal graphics",
+   "Optional JIT",
+   "Free Apple ID support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fdaf773701d5faa0bd3e41ba62405267a7866cdcefbd3220007688f62fd60fb2",
+  "subtitle": "Run Android on iPhone and iPad",
+  "tags": [
+   "android",
+   "emulator",
+   "linux",
+   "kernel",
+   "metal",
+   "ios"
   ]
  },
  "com.inakitajes.Calisthenial": {
@@ -36615,25 +36666,25 @@
  },
  "com.juananzzz.resonus": {
   "category": "entertainment",
-  "date": "2026-11-04",
-  "description": "Stream and play music from your Navidrome, OpenSubsonic, Jellyfin or Ampache server, or play files stored directly on your device. Features multi-profile login, multi-library support, and multiple server addresses with automatic switching. Play music in local mode straight from your device or a folder without needing a server. Queue synchronization is available across devices. This experimental iOS build is unsigned and requires sideloading with tools like AltStore or Sideloadly. CarPlay, casting, the equalizer and gapless playback are currently not available on iOS.",
+  "date": "2026-12-07",
+  "description": "Resonus is a music player that works with Navidrome, OpenSubsonic, Jellyfin, or Ampache servers, or with music files stored on your device. It supports multi-profile login, multiple libraries, and several server addresses with automatic switching. Local mode lets you play music directly from your device or a folder without a server. Queue sync works across devices. The iOS build is experimental, unsigned, and must be sideloaded with AltStore or similar tools. It is not available on the App Store or TestFlight. On iOS, CarPlay, casting, equalizer, and gapless playback are not available. Android requires version 7.0 or newer.",
   "features": [
-   "Navidrome and Jellyfin support",
-   "Local music playback",
    "Multi-profile login",
    "Multi-library support",
-   "Queue sync"
+   "Automatic server switching",
+   "Local mode",
+   "Queue sync across devices"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e068b7535b29c1d8db703cd006754c35842d82cbac22e4084b228bc08ad458f3",
-  "subtitle": "Stream music from self-hosted servers or local files",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8af2ec374ff9bb277d5f939b86e2e237cdb57959fbba8e748b2dc89f6400bf7d",
+  "subtitle": "Music player for self-hosted servers and local files",
   "tags": [
    "music",
-   "streaming",
-   "server",
-   "jellyfin",
    "navidrome",
-   "player"
+   "jellyfin",
+   "subsonic",
+   "ampache",
+   "local"
   ]
  },
  "com.julioverne.netflixchecker": {
@@ -41202,19 +41253,19 @@
  },
  "com.maxty.gofitness": {
   "category": "other",
-  "date": "2026-11-27",
-  "description": "ProFit is an app described as \"Injected with Pro\" in its source listing. No further details about functionality or features are provided.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e760fc13ad40fe09bce5f870aa38393961cfd4c6218e09b4d16361fdd90cc2db",
-  "subtitle": "ProFit \u2013 Injected with Pro",
+  "date": "2026-12-07",
+  "description": "ProFit is a fitness tracking application. The app includes a subscription that has been unlocked, providing access to all features.",
+  "features": [
+   "Subscription Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7f58399521f76876b71054edfd045a9bfee94da95b25b41c07c6ff6fb1b1f8d5",
+  "subtitle": "Fitness Tracker with Unlocked Subscription",
   "tags": [
-   "profit",
-   "pro",
-   "injected",
    "fitness",
-   "app",
-   "utility"
+   "tracker",
+   "subscription",
+   "unlocked"
   ]
  },
  "com.mayaiptv.client": {
@@ -43812,26 +43863,19 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. This open-source app works on iPhone, iPad, and Apple TV. No setup required: install it, optionally sign in with Twitch, and watch. It cuts recognized ad segments before playback. Subscribers or Turbo users see no ads through their account. Choose live sources in your order: Bulgaria relay (test), official Twitch, or your own source or proxy. Vibe-coded project: built with AI coding assistants, prompted, reviewed, and tested by a human. Expect rough edges; bug reports on Discord help a lot.",
-  "features": [
-   "No Subscription Needed",
-   "Full Quality",
-   "Fewer Ads",
-   "Open Source",
-   "Multi-Platform"
-  ],
+  "category": "utilities",
+  "date": "2026-12-07",
+  "description": "TwitchUnblock is a sideloading utility that allows users to install apps on iOS devices. The tool is provided by FastSign, which is operated by CertFish. No additional information about the app's features or functionality is provided.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
-  "subtitle": "Watch Twitch without a subscription, full quality, real cha\u2026",
+  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
+  "subtitle": "Sideload tool for iOS",
   "tags": [
-   "twitch",
-   "streaming",
-   "live",
-   "vod",
-   "apple-tv",
-   "open-source"
+   "sideload",
+   "ios",
+   "install",
+   "apps",
+   "tools"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -43859,25 +43903,25 @@
  },
  "com.mxfia19.TwitchUnblockTV": {
   "category": "entertainment",
-  "date": "2026-11-13",
-  "description": "TwitchUnblock is an open-source Twitch client that lets you watch VODs and live streams without a subscription at full quality. It is a native iOS app built with SwiftUI and is also available in a browser. The project was developed with AI coding assistants and reviewed by a human. No configuration is required, no server setup, and no key to paste; the backend is hosted and shared across all installs. The app is not on the App Store and must be sideloaded.",
+  "date": "2026-12-07",
+  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot. No subscription needed: every live and every VOD, at full quality. Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account. Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
   "features": [
-   "Open Source",
    "No Subscription",
    "Full Quality",
-   "Zero Config",
-   "Hosted Backend"
+   "Real Chat",
+   "Fewer Ads",
+   "Open Source"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "3c9fdd46a9a0f82be8cf41c81a1cc8c4b1e8e824bb110422c5c0738f6f91ba8f",
-  "subtitle": "Open-source Twitch client for VODs and streams",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
+  "subtitle": "Watch Twitch live and VODs without a subscription.",
   "tags": [
    "twitch",
-   "vod",
    "streaming",
-   "open-source",
-   "sideload",
-   "swiftui"
+   "vod",
+   "live",
+   "ads",
+   "apple"
   ]
  },
  "com.mxfia19.twitchunblock": {
@@ -51187,26 +51231,26 @@
   ]
  },
  "com.readaware.app": {
-  "category": "entertainment",
-  "date": "2026-11-04",
-  "description": "ReadAware is a free, open-source reader for macOS, Windows, Linux, Android, and iOS. It centers on a single agent that can use tools, answer questions in context, and build an evolving memory from books, passages, notes, and conversations. A sandboxed plugin system extends the reader and the agent. Features include sentence-by-sentence reading for focus and ADHD-friendly experience, and the ability to underline, highlight, and write notes without breaking flow.",
+  "category": "utilities",
+  "date": "2026-12-07",
+  "description": "ReadAware is a free and open-source reader for macOS, Windows, Linux, Android, and iOS. It includes a central agent that can use tools, answer questions in context, and build an evolving memory from books, passages, notes, and conversations. A sandboxed plugin system extends the reader and the agent from the inside.\n\nSentence-by-sentence reading keeps the page calm, focused, and ADHD-friendly. You can underline, highlight, and write notes without breaking your reading flow.",
   "features": [
-   "Free",
    "Open Source",
-   "Sentence-by-sentence reading",
-   "Highlight & notes",
-   "Plugin system"
+   "Cross-Platform",
+   "AI Agent",
+   "Plugin System",
+   "ADHD-Friendly Reading"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a5decb1b826dfa12b80778bb16a1dbf6100adf8bab7b6b9cd92b03ca9b1c70bd",
-  "subtitle": "Free open-source reader with AI agent",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "23e423f9c4dc0fb907eb299092a6150655f09c32450e82768cee8c025915bdf1",
+  "subtitle": "Free, open-source reader with an AI agent and plugins.",
   "tags": [
    "reader",
+   "ai",
    "open-source",
-   "ai-agent",
-   "plugins",
-   "cross-platform",
-   "focus"
+   "books",
+   "notes",
+   "macos"
   ]
  },
  "com.readdle.CalendarsLite": {
@@ -56179,19 +56223,18 @@
  },
  "com.spotify.client": {
   "category": "entertainment",
-  "date": "2026-12-06",
-  "description": "This app is a modified version of Spotify intended for trolling friends. It includes a settings page that can be used for pranks. No other features are specified.",
+  "date": "2026-12-07",
+  "description": "This app is an open-source fork of chroma.pw that includes built-in Spotify Premium. It offers a redesigned UI requiring iOS 26, while a legacy UI supports iOS 16.1 and later.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3d0e84a1c35028bda9934c7d3807b15b494955cf475e67626f69bffc6f3f0b67",
-  "subtitle": "Troll your friends with this Spotify build",
+  "src_hash": "2b73cf2ce065014c7d70b5cc4ffb89c0e5e16c803c589737d69c901e7c4b4e40",
+  "subtitle": "Open-source Spotify Premium client with two UI modes",
   "tags": [
    "spotify",
-   "troll",
-   "prank",
    "music",
-   "settings",
-   "modified"
+   "premium",
+   "open-source",
+   "ios"
   ]
  },
  "com.spotify.client.ios.chroma.pw.0.50.0.beta.not.patched.9.1.78": {
@@ -71093,22 +71136,23 @@
  },
  "com.zephyr.breeze": {
   "category": "entertainment",
-  "date": "2026-12-06",
-  "description": "Breeze is a cross-platform manga reader built with Flutter. Manga sources are provided as plugins, with a built-in plugin store. Supports local and cloud favorites.",
+  "date": "2026-12-07",
+  "description": "Breeze is a comic reader built with Flutter. It supports multiple comic sources through a plugin mechanism, including Picacg, Jinman, E-Hentai, nhentai, Copymanga, and Baozi Comic. The app is open source under the MPL-2.0 license.",
   "features": [
-   "Plugin Store",
-   "Local Favorites",
-   "Cloud Favorites"
+   "Open Source",
+   "Plugin Support",
+   "Multiple Comic Sources"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5248b9e9789bda1b99f89ec5cf19ec7e8f8b8aa0920581f58e537c7f13b624e9",
-  "subtitle": "Cross-platform manga reader with plugin store",
+  "src_hash": "995a055a1628bb9beb464cfed5e6e809604686f4636d220b6f10d74bbac57ea5",
+  "subtitle": "Comic reader with multiple sources via plugins",
   "tags": [
-   "manga",
+   "comic",
    "reader",
    "flutter",
-   "plugins",
-   "favorites"
+   "manga",
+   "open source",
+   "plugins"
   ]
  },
  "com.zeptolab.thieves": {
@@ -78027,25 +78071,25 @@
  },
  "io.github.thatguymcd.dkrr.ios": {
   "category": "games",
-  "date": "2026-11-28",
-  "description": "DKR-R is a game offering casual gameplay and open speedrunning. It features leaderboards, full game and single-track replays, and Discord sign-in. The latest version fixes an online checkpoint crash, improves graphics startup failure reporting, and repairs Linux AppImage updates. The community website provides a homepage, news, expanded player profiles, and optional push notifications. Use matching builds for online play. Bring your own legally obtained game.",
+  "date": "2026-12-07",
+  "description": "DKR-R v1.0.18 adds Custom Soundtracks 1.3.0, letting you set your own music for original courses, all six Adventure hubs, and all ten boss races. Course playlists work in Track Select and offline Adventure and Adventure 2. Import the supplied mod and choose a location in its Details. You can edit Custom Magic Codes in the game under Options > Magic Codes > View Codes. Modding SDK 2.1 includes the soundtrack example. Race your best ghost straight from the finish card, or pause your own replay and choose Take the wheel to practise a section. Track Select also lists custom challenge arenas. The launcher supports Discord sign-in from another device and shows more detail when graphics startup fa\u2026",
   "features": [
-   "Open Speedrunning",
-   "Leaderboards",
-   "Full game replays",
-   "Single-track replays",
-   "Discord sign-in"
+   "Custom Soundtracks",
+   "Custom Magic Codes",
+   "Modding SDK",
+   "Ghost Racing",
+   "Replay Take the Wheel"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "84d4e7a3f422398ee29ba70287c492fe6697cf648d1f0e144fa6cece74c307e6",
-  "subtitle": "Open Speedrunning, leaderboards, and casual gameplay.",
+  "src_hash": "9efc66a956bff63cfa6634631b1056ad18763e00197ac3e6c8e9fcfdf030e120",
+  "subtitle": "Custom soundtracks, ghost racing, and more",
   "tags": [
-   "speedrunning",
-   "leaderboards",
-   "replays",
-   "discord",
-   "linux",
-   "casual"
+   "dkr-r",
+   "racing",
+   "custom soundtracks",
+   "mods",
+   "ghost",
+   "replay"
   ]
  },
  "io.github.thomasthanos.An1me-Tracker": {
@@ -84250,25 +84294,19 @@
  },
  "org.zhaohe.MiniWatts": {
   "category": "utilities",
-  "date": "2026-12-06",
-  "description": "MiniWatts is a battery and charging monitor for iPhone and iPad, built on Apple's private APIs. It reads the device's own power-management sensors to display charger output, the amount of power reaching the cell, power lost as heat, and readings from all temperature sensors during charging. The app is sideload-only and cannot be distributed via the App Store. It contains no network code, so all data stays on your device.",
-  "features": [
-   "Sideload only",
-   "No network code",
-   "Temperature sensor readings",
-   "Charger output display",
-   "Heat loss display"
-  ],
+  "date": "2026-12-07",
+  "description": "MiniWatts is an iPhone and iPad battery and charging monitor built on Apple's private APIs. It reads the battery level, charging status, and other details. The app is based on the open-source project at github.com/ResistanceTo/MiniWatts. The IPA is available from the project's GitHub Release official assets, and you need to sign and install it yourself.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "acf0ba7d0e7854156443a17006e41a81f66f785514a4345e9b81676123848f2b",
+  "src_hash": "782ef55f19486b6b11fe5af8f99a1d4618e6e95e0894a77eb496d41c1cc492ef",
   "subtitle": "Battery and charging monitor for iPhone and iPad",
   "tags": [
    "battery",
-   "charging",
+   "charger",
    "monitor",
-   "power",
-   "temperature",
-   "sideload"
+   "ipad",
+   "iphone",
+   "private-api"
   ]
  },
  "oss.krtirtho.spotube": {
