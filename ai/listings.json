@@ -1837,19 +1837,25 @@
  },
  "app.molinete.aerio": {
   "category": "entertainment",
-  "date": "2026-10-19",
-  "description": "AerioTV is a native IPTV streaming application for iOS, iPadOS, tvOS, and macOS. It connects to Dispatcharr via API Key, Xtream Codes, and M3U playlist servers to deliver live TV, movies, and series with a full electronic program guide when supplied by the user. The Apple and Android apps share one design and feature set. Users can cast from an iPhone to AerioTV on Android TV or use AirPlay to an Apple TV.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b5174cb407458e92d3725fbdb2212c034066f5acd66ab702ef07c92b18dbbbb7",
-  "subtitle": "Native IPTV streaming app for Apple devices",
+  "date": "2026-12-08",
+  "description": "AerioTV is a media player for iPhone, iPad, and tvOS that supports user-configured Dispatcharr, Xtream Codes, and M3U/EPG sources. It provides live TV, video-on-demand, radio, and recording features. The app does not include media or playlists; use only sources you are authorized to access. Requires iOS 18.0 or later.",
+  "features": [
+   "Live TV",
+   "Video-on-demand",
+   "Radio",
+   "Recording",
+   "M3U/EPG support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "328fa5e2fa9a36197221bb2cb61f780b97c87703b73a0593194009d95dd465ce",
+  "subtitle": "Player for Dispatcharr, Xtream Codes, and M3U/EPG sources",
   "tags": [
    "iptv",
-   "streaming",
-   "live tv",
    "m3u",
-   "player",
-   "media"
+   "epg",
+   "live tv",
+   "vod",
+   "radio"
   ]
  },
  "app.monelyze.Budget": {
@@ -2015,6 +2021,22 @@
    "productivity",
    "rest",
    "work"
+  ]
+ },
+ "app.pulso.ios": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Pulso converts videos into animated WebP stickers with synchronized Ogg/Opus audio and sends them directly to WhatsApp.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0cccda2ac5d9ff168773f240512cb3bc8cdb13b66328bd9dba8cd221ee708798",
+  "subtitle": "Convert videos to animated WhatsApp stickers",
+  "tags": [
+   "video",
+   "stickers",
+   "whatsapp",
+   "webp",
+   "audio"
   ]
  },
  "app.quanto.quanto": {
@@ -2568,6 +2590,43 @@
    "love2d",
    "recomp",
    "ios"
+  ]
+ },
+ "app.yorin.ios": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Yorin is an app for reading manga and watching anime. It brings together content for your nights, allowing you to read and watch in a single place. The app provides access to manga and anime content.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2559316a9591d23d62117f2feb299026d81dffb391a936ec0956c5d9481ca43c",
+  "subtitle": "Manga and anime in one app",
+  "tags": [
+   "manga",
+   "anime",
+   "read",
+   "watch",
+   "entertainment"
+  ]
+ },
+ "app.yorin.ios.friends": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Yorin Friends brings manga, anime, and more into a single app, letting you read and watch your favorite content all in one place.",
+  "features": [
+   "Manga reader",
+   "Anime player",
+   "All-in-one content hub"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "332cca4a425def7bb9c28060a9883ffcc98d3de177f2940222da4fc6ebb1711b",
+  "subtitle": "Manga, anime and more in one app",
+  "tags": [
+   "manga",
+   "anime",
+   "reading",
+   "watching",
+   "entertainment",
+   "yorin"
   ]
  },
  "app.youplay.YouPlay": {
@@ -5321,26 +5380,25 @@
   ]
  },
  "com.EduAlexxis.MusicManager": {
-  "category": "entertainment",
-  "date": "2026-11-05",
-  "description": "ByeTunes is a native iOS app that lets you add music files (MP3, M4A, FLAC, WAV) and ringtones directly to your device's media library without a computer connection for each sync. It communicates with the iOS media database to manage music on your terms. Features include direct music injection to Apple Music library, playlist creation and management, metadata editing with auto-fetch from iTunes or Deezer, and no computer needed after initial setup. Ringtone manager with .m4r and .mp3 auto-conversion is currently disabled.",
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "ByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV) directly into your device's media library, without needing a computer for every sync. It communicates directly with the iOS media database, giving you control over your music. Features include direct music injection to add songs to your Apple Music library without a PC, playlist support to create and manage playlists, and metadata editing auto-fetched from iTunes or Deezer. A ringtone manager (iOS 16-18) for injecting custom ringtones (.m4r and .mp3 auto-conversion) is disabled for now. No computer is needed after initial setup. Prerequisites: Xcode version 15 or later and an iOS device running iOS 16.0 or later.",
   "features": [
    "Direct Music Injection",
    "Playlist Support",
-   "No Computer Needed",
-   "Metadata Editing",
-   "Supports MP3/M4A/FLAC/WAV"
+   "No Computer Needed (after setu",
+   "Metadata Editing"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "55c0100d88466af5e95c4fef2070591ae0a2ddf04344125af512902c6c238e8b",
-  "subtitle": "Inject music directly to your library",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "400f56a14f0129218441358afe77bb88a0ed3c834332d4fd423b238b9041d70d",
+  "subtitle": "Inject music and ringtones into your iOS media library with\u2026",
   "tags": [
    "music",
-   "library",
-   "injection",
+   "inject",
+   "ringtones",
    "playlist",
    "metadata",
-   "ringtones"
+   "ios"
   ]
  },
  "com.EnsarEray.bbtf": {
@@ -9339,6 +9397,29 @@
    "utilities"
   ]
  },
+ "com.alzaden.prisim": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Prisim is an open-source iOS browser (iOS 16.0+) built with SwiftUI and WKWebView. It includes 107,000+ ad and tracker rules, auto-rejected cookie banners, anti-fingerprinting, WebRTC blocking, HTTPS-Only mode, Face ID lock, and isolated Private tabs. Supports WebExtensions (iOS 18.4+) via WKWebExtensionController, allowing import of .zip, .xpi, .crx, folders, or installation from Chrome Web Store and Firefox Add-ons links. Features a Browser Task Manager with live memory usage and tab sleeping. Includes Sparkle AI with real Browser Use (DOM reading, clicking, typing, scrolling), supporting free Apple On-Device, Ollama, Local or Custom OpenAI, OpenRouter, DeepSeek, Gemini, Claude, OpenAI, a\u2026",
+  "features": [
+   "Ad & tracker blocking",
+   "Private tabs",
+   "WebExtensions support",
+   "Tab sleeping",
+   "AI browser use"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "66d22b43f4b5685c8135239d317e8e250e25690b27ad8b3885c9b111bc6ced93",
+  "subtitle": "Open-source Safari-styled browser with ad blocking and AI",
+  "tags": [
+   "browser",
+   "adblock",
+   "privacy",
+   "ai",
+   "webextensions",
+   "open-source"
+  ]
+ },
  "com.am.pkstudio": {
   "category": "other",
   "date": "2026-11-02",
@@ -11139,6 +11220,27 @@
    "streaming",
    "unlocked",
    "player"
+  ]
+ },
+ "com.auralyrics.app": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "AuraLyrics is a dynamic lyrics app for iOS. It tracks Apple Music playback, displays lyrics in a Picture-in-Picture floating window, and supports Dynamic Island Live Activities.",
+  "features": [
+   "Apple Music playback tracking",
+   "Picture-in-Picture floating wi",
+   "Dynamic Island Live Activities"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4ab3999b62b802a147bfdd95824b4c4d9274da5885a5cd33f04711a8763b6d8e",
+  "subtitle": "Dynamic lyrics with Apple Music, PiP, and Live Activities",
+  "tags": [
+   "lyrics",
+   "music",
+   "apple music",
+   "picture-in-picture",
+   "live activities",
+   "dynamic island"
   ]
  },
  "com.auramarker.varlens": {
@@ -15005,21 +15107,22 @@
   ]
  },
  "com.cloud-compiler": {
-  "category": "developer",
-  "date": "2026-10-24",
-  "description": "CodeSnack IDE is a mobile development environment for writing and running code. This version includes subscription features unlocked.",
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "CodeSnackIDE is a code editing and testing tool. The app includes a subscription unlock feature.",
   "features": [
    "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ed8a3e3036ea372533bc302c3b93fdcf2142cd2cb4006ac28773d15e6958b08d",
-  "subtitle": "CodeSnack IDE for iOS",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ce4f6dd2468925465ea652d79a1b9f3248e0da0da670e6fe0c0d1dc5e8444f80",
+  "subtitle": "Code editing and testing tool",
   "tags": [
-   "codesnack",
+   "code",
+   "editor",
+   "testing",
    "ide",
-   "compiler",
-   "coding",
-   "developer"
+   "programming",
+   "subscription"
   ]
  },
  "com.clovergames.ayakashirise": {
@@ -17093,6 +17196,24 @@
    "offline",
    "audio",
    "streaming"
+  ]
+ },
+ "com.dedsec.mafia2": {
+  "category": "games",
+  "date": "2026-12-08",
+  "description": "This app is a port of Mafia II. It is injected with all functions unlocked.",
+  "features": [
+   "Unlocked All Functions"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ad1d2fede6482ba41582c486e58c63ed5179edbc454e26b02a74be09969f7df1",
+  "subtitle": "Mafia II Port with All Functions Unlocked",
+  "tags": [
+   "mafia",
+   "ii",
+   "port",
+   "unlocked",
+   "functions"
   ]
  },
  "com.deepgames.release.becamethedevil": {
@@ -20551,25 +20672,24 @@
  },
  "com.example.Mirarr": {
   "category": "entertainment",
-  "date": "2026-11-26",
-  "description": "Mirarr is a movie app that simplifies the process of watching movies and TV shows. It is available on Android, Windows, Linux, iOS, and Web. The app features trending movies and TV shows, separates content by genre, and includes a watchlist, favorites, and rating system. It provides external links to watch or get movies and TV shows, custom searching, and a TV shows ratings table. On Linux, the xdg-user-dirs package is required. The app supports custom styles for special movies and TV shows.",
+  "date": "2026-12-08",
+  "description": "Mirarr is an open-source cross-platform app for movies and TV shows. The official unsigned GitHub Release IPA can be signed by SideStore. Use only with media sources you are authorized to access. Requires iOS 13 or later.",
   "features": [
-   "Trending movies and TV shows",
-   "Separate by genre",
-   "Watchlist, Favorites and Ratin",
-   "Custom searching",
-   "TV shows ratings table"
+   "Open source",
+   "Cross-platform",
+   "Official GitHub release",
+   "SideStore signing supported"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "68f7d008d686f4886b4b8deb7b9df6b0c078dd6ed168c1ef21b01a580fa34cf7",
-  "subtitle": "Streamlined movie and TV show discovery",
+  "src_hash": "e6d0e28560011c288d5cf85560e8a67dd5c0d66d45018ad20778a30bc85a3233",
+  "subtitle": "Open-source cross-platform movie and TV app",
   "tags": [
    "movies",
-   "tv shows",
+   "tv",
    "streaming",
-   "watchlist",
-   "ratings",
-   "discovery"
+   "open-source",
+   "ios",
+   "media"
   ]
  },
  "com.example.acela": {
@@ -20586,6 +20706,34 @@
    "media",
    "testflight",
    "beta"
+  ]
+ },
+ "com.example.alpha": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Alpha is a utility app that performs its core functions as described. It is developed by Dev One.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "432012a94fda703d9375a1f27821eaf2e49c435a647fc6c531c99a0a6416eb65",
+  "subtitle": "Utility app for everyday tasks",
+  "tags": [
+   "utility",
+   "app",
+   "tasks",
+   "alpha"
+  ]
+ },
+ "com.example.beta": {
+  "category": "other",
+  "date": "2026-12-08",
+  "description": "Beta is an app described as an old style entry.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "de408e223ab186f9b9750f67b7ddc34f9e732a4a0c644463e849f2fe0004454c",
+  "subtitle": "Old style entry.",
+  "tags": [
+   "beta",
+   "old style"
   ]
  },
  "com.example.cloudstream": {
@@ -24583,19 +24731,25 @@
  },
  "com.google.ios.youtube": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "YouProEXTRA is a YouTube IPA builder that includes customizable tweaks. It is also known as Youtubemaxxing. The upstream project is hosted on GitHub at github.com/mrdrvt99/YouProEXTRA. The IPA links directly to the project's GitHub Release assets and must be signed before installation.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "6c65e8620a328b33823ffe11ae55a95d6468591349a7c07d4a371e9ea9079f07",
-  "subtitle": "YouTube IPA builder with tweaks",
+  "date": "2026-12-08",
+  "description": "YouProEXTRA is a modified version of YouTube for iOS. It removes ads, supports background playback, allows video downloads, includes iSponsorBlock to skip sponsor segments, offers picture-in-picture mode, and provides various customizable tweaks.",
+  "features": [
+   "No Ads",
+   "Background Playback",
+   "Downloads",
+   "iSponsorBlock",
+   "Picture-in-Picture"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f7f68b1a1ae2c38913da23aa8ba64f6d2b4ed418032a042dc1f3345d6ce58d0a",
+  "subtitle": "Ad-free YouTube mod with background playback and downloads",
   "tags": [
    "youtube",
-   "ipa",
-   "builder",
-   "tweaks",
-   "github",
-   "release"
+   "mod",
+   "adblock",
+   "background",
+   "download",
+   "pip"
   ]
  },
  "com.google.ios.youtube.asjtube.1.4.0": {
@@ -27816,6 +27970,28 @@
    "health"
   ]
  },
+ "com.guohuiyuan.musicdl": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "MusicDL is a cross-platform music search and download app. It is provided as an unsigned iOS IPA for self-signing. Use it only to access content you are authorized to download. The app was automatically discovered and is not security-audited or endorsed. Review the upstream project before installing.",
+  "features": [
+   "Cross-platform",
+   "Music search",
+   "Music download",
+   "Unsigned IPA for self-signing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8d9dde842ea1a96706befadbfa2c6d108013c8330a9c4ebd458225da238c41c7",
+  "subtitle": "Cross-platform music search and download tool for authorize\u2026",
+  "tags": [
+   "music",
+   "download",
+   "search",
+   "ipa",
+   "ios",
+   "self-sign"
+  ]
+ },
  "com.guthookhikes.ATHiker": {
   "category": "utilities",
   "date": "2026-11-03",
@@ -28171,24 +28347,19 @@
  },
  "com.hammerandchisel.discord": {
   "category": "social",
-  "date": "2026-12-07",
-  "description": "Unbound is a client modification for the official Discord mobile app. It allows you to install plugins, themes, fonts, and icon packs without patching the app manually.",
-  "features": [
-   "Install plugins",
-   "Install themes",
-   "Install fonts",
-   "Install icon packs"
-  ],
+  "date": "2026-12-08",
+  "description": "Unofficial Discord client modifications sharing Discord's bundle identifier, so only one can be installed under this ID at a time. The newest listed build is Unbound and includes multiple app extensions that can consume signing App IDs. KettuTweak is an older Discord build and may no longer be compatible with Discord's current service. These projects are not affiliated with Discord; plugins and modified clients carry compatibility, trust and account-policy risks. Back up important app data before replacing an existing Discord installation.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "104591b933f58304767ca6466612fcfecc2791f0021a20fec8a5493c2c3f35e9",
-  "subtitle": "Client mod for Discord mobile",
+  "src_hash": "5dd858fe02098e51f397cc9db1f03e34f2787ae12593abd7edd7be3a32eb6602",
+  "subtitle": "Modified Discord clients with compatibility risks",
   "tags": [
    "discord",
    "mod",
-   "plugins",
-   "themes",
-   "fonts",
-   "icons"
+   "unbound",
+   "kettutweak",
+   "client",
+   "unofficial"
   ]
  },
  "com.hammerandchisel.discord.344.1.rain.tweak.0.10.0.patched": {
@@ -29020,23 +29191,22 @@
  },
  "com.hghubx.app": {
   "category": "entertainment",
-  "date": "2026-12-07",
-  "description": "HGhubX is a cross-platform video client built with Tauri 2. It does not include any built-in video sources. Users can connect HGhubX v1 plugins and MacCMS/TVBox site subscriptions on demand. It supports iOS, Android, macOS, Windows, and Linux.",
+  "date": "2026-12-08",
+  "description": "HGhubX is a third-party client built with Rust and Tauri 2. It features an immersive vertical playback interface with Fluent design. The upstream provides unsigned iOS installation packages, requiring self-signing with an Apple ID; TrollStore can import directly. The upstream license is PolyForm Noncommercial 1.0.0, permitting personal learning and non-commercial use only, prohibiting commercial use.",
   "features": [
-   "Plugin support",
-   "Site subscription",
-   "Cross-platform"
+   "Immersive vertical playback",
+   "Fluent design"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b70f3e61d7fb4bdbaf1bd9db6d214f0738798ccf223003b49d6ce482e885b90c",
-  "subtitle": "Cross-platform video client with plugin support",
+  "src_hash": "ad141ea826a6b8e47e433cb04ad5434f4d4a6d3c7d5669a45904831026a5fd00",
+  "subtitle": "Third-party client with immersive vertical playback",
   "tags": [
-   "video",
-   "player",
+   "client",
+   "rust",
    "tauri",
-   "cross-platform",
-   "plugin",
-   "tvbox"
+   "ios",
+   "vertical",
+   "player"
   ]
  },
  "com.hhp.magicEraser": {
@@ -29337,6 +29507,29 @@
    "mobile game"
   ]
  },
+ "com.homelabarr.app": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Homelabarr is a native iOS app for managing Radarr, Sonarr, Prowlarr, NZBGet, SABnzbd, Lidarr, Tautulli, and Overseerr. It includes inline Prowlarr interactive search inside Radarr and Sonarr, live quality profile and blocklist checking with automatic sorting, and smart release age display showing hours or minutes when under one day. The app offers four live themes (Forest Sage, Midnight Ocean, Obsidian Gold, Crimson Noir) with matching native iOS alternate app icons. A guided first-time setup walkthrough is provided, with the option to skip every step. The app is 100% local, has zero telemetry, and is open source under GPL-3.0.",
+  "features": [
+   "Inline Prowlarr Search",
+   "Live Quality Profiles",
+   "Smart Release Age",
+   "4 Themes",
+   "Open Source"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5cee1ddc07b36ea5b38e333ba4fc8300a04c11acbb3b5e78c77fe9368c721adf",
+  "subtitle": "Manage your media automation stack from iOS",
+  "tags": [
+   "radarr",
+   "sonarr",
+   "prowlarr",
+   "nzbget",
+   "sabnzbd",
+   "media"
+  ]
+ },
  "com.homesweethome.SimilarPhotos": {
   "category": "photo-video",
   "date": "2026-11-05",
@@ -29538,6 +29731,29 @@
    "mobilegestalt",
    "region",
    "config"
+  ]
+ },
+ "com.huami.wclab": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "\u5728 iPhone \u4e0a\u5f00\u5173\u5fae\u4fe1\u7684\u7070\u5ea6\u5b9e\u9a8c\uff1a\u4e0d\u6ce8\u5165\u3001\u4e0d\u91cd\u7b7e\u5fae\u4fe1\uff0c\u4e5f\u4e0d\u9700\u8981\u8d8a\u72f1\uff0c\u6539\u7684\u662f\u5fae\u4fe1\u672c\u5730\u7684\u5b9e\u9a8c\u7f13\u5b58\u3002\u652f\u6301\u7cbe\u9009\u5b9e\u9a8c\u5206\u7c7b\u5f00\u5173\u3001\u8fdc\u7a0b\u6e05\u5355\u540c\u6b65\u3001\u7070\u5ea6\u914d\u7f6e\u5bfc\u5165\u5bfc\u51fa\u3001\u952e\u503c\u67e5\u770b\u4e0e\u8fd8\u539f\u3001\u5907\u4efd\uff08\u6700\u591a 15 \u4efd\uff09\u3001\u70ed\u66f4\u65b0\u7ba1\u7406\uff0c\u4ee5\u53ca\u591a\u5f00\u4e0e\u591a\u8d26\u53f7\u6279\u91cf\u5199\u5165\u3002",
+  "features": [
+   "\u65e0\u9700\u8d8a\u72f1",
+   "\u8fdc\u7a0b\u6e05\u5355\u540c\u6b65",
+   "\u5bfc\u5165\u5bfc\u51fa\u914d\u7f6e",
+   "\u591a\u8d26\u53f7\u6279\u91cf\u5199\u5165",
+   "\u5907\u4efd\u6700\u591a15\u4efd"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "46ee79b384a70134aca412fb460907886954c9a1f545a8b37e93e1a781dcfae4",
+  "subtitle": "\u5fae\u4fe1\u7070\u5ea6\u5b9e\u9a8c\u5f00\u5173\u5de5\u5177",
+  "tags": [
+   "\u5fae\u4fe1",
+   "\u5b9e\u9a8c",
+   "\u7070\u5ea6",
+   "\u5de5\u5177",
+   "\u5907\u4efd",
+   "\u914d\u7f6e"
   ]
  },
  "com.huamu013.ZhihuMinusMinus": {
@@ -37021,22 +37237,22 @@
  },
  "com.kdt.livecontainer": {
   "category": "utilities",
-  "date": "2026-12-06",
-  "description": "LiveContainer is an app launcher that runs iOS apps without actually installing them. This build includes a built-in SideStore for refreshing your apps.",
+  "date": "2026-12-08",
+  "description": "Run unsigned iOS apps in a container without installing them. This is the nightly preview IPA and may be less stable than a tagged release. Standalone installation requires SideStore 0.6.2+ or AltStore 2.2.1+. Requires iOS 15 or later.",
   "features": [
-   "Built-in SideStore",
-   "No installation required"
+   "No installation needed",
+   "Nightly preview"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2ff11709c3e87858fb8771eebb52a233b9bfb46e1339a28597af3c335135da3f",
-  "subtitle": "Run iOS apps without installation",
+  "src_hash": "5194f0fe9088bb53fa0aef0b22caafd0596d813aeda1c4ba9cd2c620a9345fb3",
+  "subtitle": "Run unsigned iOS apps in a container",
   "tags": [
-   "launcher",
+   "container",
+   "unsigned",
    "ios",
-   "app",
-   "run",
-   "side store",
-   "no install"
+   "apps",
+   "nightly",
+   "preview"
   ]
  },
  "com.kdt.livecontainer212": {
@@ -37486,6 +37702,52 @@
    "productivity",
    "documents",
    "spreadsheets"
+  ]
+ },
+ "com.kinogo.app": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "KinoGo provides a native app for watching movies and series from kinogo-films.vip. It includes a catalog, search, seasons and episodes, automatic selection of a working player with the best quality, downloading episodes for offline viewing, and resume playback.",
+  "features": [
+   "Catalog",
+   "Search",
+   "Seasons and episodes",
+   "Auto player selection",
+   "Download for offline"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5d1472f4d50336fd22910ffd12662e79c64c82bd3441e8607179c2125c280ac1",
+  "subtitle": "Movies and series from kinogo-films.vip in a native app",
+  "tags": [
+   "movies",
+   "series",
+   "kinogo",
+   "online",
+   "streaming",
+   "offline"
+  ]
+ },
+ "com.kinogo.kinogo": {
+  "category": "other",
+  "date": "2026-12-08",
+  "description": "Vzor is an unofficial client for the website kinogo-films.vip. It provides a catalog, search, and an mpv player with options for audio track and quality. It includes a 'My' section and history with synchronization, as well as downloads and video transfer between your devices. The app does not store or distribute video; all content is loaded from the website and its players.",
+  "features": [
+   "Catalog",
+   "Search",
+   "MPV player",
+   "Downloads",
+   "Sync history"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "219ff68f6fc63dff5b1adf2ed6d22464882ded5eb5a61394219792ae0aae8ff1",
+  "subtitle": "Unofficial client for Kinogo with player and downloads",
+  "tags": [
+   "kinogo",
+   "client",
+   "video",
+   "player",
+   "downloads",
+   "catalog"
   ]
  },
  "com.kiragan.blastjam": {
@@ -41252,20 +41514,21 @@
   ]
  },
  "com.maxty.gofitness": {
-  "category": "other",
-  "date": "2026-12-07",
-  "description": "ProFit is a fitness tracking application. The app includes a subscription that has been unlocked, providing access to all features.",
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "ProFit is a fitness tracking application designed to help users monitor their workouts and progress. The app is described as 'injected with Pro', indicating it includes a Pro version feature set.",
   "features": [
-   "Subscription Unlocked"
+   "Pro Version"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7f58399521f76876b71054edfd045a9bfee94da95b25b41c07c6ff6fb1b1f8d5",
-  "subtitle": "Fitness Tracker with Unlocked Subscription",
+  "src_hash": "e760fc13ad40fe09bce5f870aa38393961cfd4c6218e09b4d16361fdd90cc2db",
+  "subtitle": "Professional Fitness Tracking App",
   "tags": [
    "fitness",
-   "tracker",
-   "subscription",
-   "unlocked"
+   "tracking",
+   "workout",
+   "progress",
+   "pro"
   ]
  },
  "com.mayaiptv.client": {
@@ -42203,25 +42466,23 @@
  },
  "com.minh-ton.Reynard": {
   "category": "utilities",
-  "date": "2026-11-27",
-  "description": "Reynard is a Gecko-based web browser for iOS 13+. It uses the Gecko engine, the same as Firefox desktop and Android. It supports Firefox add-ons, including ad-blocking extensions and privacy features like Enhanced Tracking Protection and DNS over HTTPS. The project is open for contributions and feedback from developers.",
+  "date": "2026-12-08",
+  "description": "Reynard is a web browser for iOS that uses the Gecko engine, providing desktop-class rendering and support for extensions. It requires iOS 13 or later. The app is based on the upstream release and is provided as a non-jailbroken IPA. It is licensed under GPL-3.0 and distributed directly from the upstream GitHub release without repackaging.",
   "features": [
-   "No Ads",
-   "Privacy",
-   "Unlocked",
-   "Support",
-   "No Prior Experience"
+   "Desktop-class rendering",
+   "Extension support",
+   "Open source (GPL-3.0)",
+   "Direct from upstream release"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "b7158c1a5cd2456af7e578856f513d7e1396c317b4d4a11008106bad63766135",
-  "subtitle": "Gecko Browser for iOS",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "370c31157a43d69abae89f59c2ce2375867deaf7e4e72dba3e476770afc1cb83",
+  "subtitle": "Gecko-based iOS browser with desktop-class rendering",
   "tags": [
    "browser",
    "gecko",
-   "privacy",
-   "ad-blocking",
    "ios",
-   "firefox"
+   "extensions",
+   "open-source"
   ]
  },
  "com.miniclip.8ballpoolmult": {
@@ -51832,24 +52093,25 @@
  },
  "com.rebelancap.soh": {
   "category": "games",
-  "date": "2026-11-05",
-  "description": "Ship of Harkinian ports The Legend of Zelda: Ocarina of Time to iPhone and Apple Vision Pro. The app runs the full quest using a custom engine built from the game's decompiled source code. It supports original assets, controller input, and high-resolution rendering. Requires a legally obtained Ocarina of Time ROM to play.",
+  "date": "2026-12-08",
+  "description": "Ship of Harkinian lets you play The Legend of Zelda: Ocarina of Time on iPhone and Apple Vision Pro. It includes the full quest with save functionality, an enhancements menu, support for HD and 4K texture packs, game controllers, and a tunable touch layout. On Apple Vision Pro, it features a stereoscopic 3D mode with a world-locked floating panel and a full immersive VR mode where you stand in Hyrule and swing the sword with your own hand.",
   "features": [
-   "Full Quest",
-   "Vision Pro Support",
-   "Controller Support",
-   "High-Resolution Rendering"
+   "Saves",
+   "Enhancements Menu",
+   "HD/4K Texture Packs",
+   "Game Controller Support",
+   "Tunable Touch Layout"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "5ca409a3b6f12fdc5ae43d986dc795649631db226dd11005a977b376f4efe43d",
-  "subtitle": "Play Ocarina of Time on iPhone & Vision Pro",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "60ed7b9d13b5869fda6aa4f112ddf1660312166e7097f30dedc838c869aa7dc8",
+  "subtitle": "Play Ocarina of Time on iPhone and Vision Pro",
   "tags": [
    "zelda",
-   "ocarina of time",
-   "n64",
-   "emulator",
-   "vision pro",
-   "port"
+   "ocarina-of-time",
+   "vr",
+   "vision-pro",
+   "iphone",
+   "3d"
   ]
  },
  "com.rebelancap.spaghettikart": {
@@ -51994,22 +52256,21 @@
  },
  "com.reddit.Reddit": {
   "category": "social",
-  "date": "2026-11-13",
-  "description": "RedditDeluxe 2026.30.0 update. Access Reddit with built-in tools including RedditFilter and redditColorComments. Hold three fingers down on the screen to open the menu.",
+  "date": "2026-12-08",
+  "description": "RedditFilter filters out unwanted content from your Reddit feed. It is configurable from in-app settings. Requires iOS 14.0 or later. Developed by u/level3tjg.",
   "features": [
-   "RedditFilter",
-   "Color Comments",
-   "Menu Access"
+   "Configurable filters",
+   "In-app settings"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "2e9cfb5a9c9319af6e40c3bb42db7893cb07ccb970119c4cd8ad5495ed4c60bd",
-  "subtitle": "Reddit client with enhanced features",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c6cd6e3e710038155584c4f428fc5a00a498f9bf2f978e3acbc74d135bb18593",
+  "subtitle": "Filter unwanted Reddit content from your feed",
   "tags": [
    "reddit",
-   "social",
-   "forum",
-   "community",
-   "news"
+   "filter",
+   "content",
+   "feed",
+   "ios"
   ]
  },
  "com.redfalcon.basketballgoat.ios": {
@@ -54692,6 +54953,27 @@
    "repo"
   ]
  },
+ "com.shermanko.FullGram": {
+  "category": "social",
+  "date": "2026-12-08",
+  "description": "FullGram is an unofficial Telegram client, not affiliated with Telegram. It includes a plugin engine that can run downloaded Lua/Python/Rust code with access to profile fields, clipboard, chat actions, and the network. It also enables arbitrary network loads and sends your numeric Telegram ID and cosmetic settings to a third-party Cloudflare service. Builds are unsigned, and recent releases were not tested on a real iPhone. A static package review found only expected Telegram frameworks and no hidden executables, but this is not a security audit. Use a secondary account as unofficial clients may violate Telegram's terms and put your account at risk, including limitation or banning.",
+  "features": [
+   "Plugin Engine",
+   "Network Loads",
+   "Cloudflare Service"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "91762d460ae74bc688535bc9538e1c47d1ec17aee96bd9bb0c602008626e4fd0",
+  "subtitle": "Unofficial Telegram client with plugin support",
+  "tags": [
+   "telegram",
+   "client",
+   "plugin",
+   "unofficial",
+   "chat",
+   "network"
+  ]
+ },
  "com.shervinkoushan.anytracker": {
   "category": "other",
   "date": "2026-11-03",
@@ -54857,6 +55139,52 @@
    "mod",
    "game",
    "rising racer"
+  ]
+ },
+ "com.sieradni.pickup": {
+  "category": "lifestyle",
+  "date": "2026-12-08",
+  "description": "Pickup tracks a night from the moment the phone is put down to the moment it is picked up. Motion history records nights even when the app is not opened. Any night can be corrected with two taps. Naps are placed next to the night they follow. The app provides short-term and long-term views, regularity tracking, and sleep debt calculation. All data remains on the device. A separate Health build, available on the release page, can read and write Apple Health.",
+  "features": [
+   "Motion history",
+   "Night correction",
+   "Nap tracking",
+   "Sleep debt",
+   "Apple Health support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "28b9cf21d4d20570add9d924cd357352db2bb7157030d364185697a7338375f5",
+  "subtitle": "Track nights and naps from phone pickup data",
+  "tags": [
+   "sleep",
+   "tracking",
+   "naps",
+   "phone",
+   "health",
+   "motion"
+  ]
+ },
+ "com.signforge.mobile": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "SignForge Mobile is a standalone app powered by a Pure-Rust signing engine. It signs and renews standalone IPAs on-device over LocalDevVPN. It injects .deb and .dylib tweaks on-device. It enables wireless RSD JIT for emulators. It browses AltStore and SideStore repos. It pairs with SignForge Desktop on Windows, macOS, and Linux.",
+  "features": [
+   "Standalone",
+   "On-device signing",
+   "Tweak injection",
+   "Wireless RSD JIT",
+   "Repo browsing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0caf3bf3dc481cdc3984c99e7753fec4a7ac3a3074c3cde7da9216c2819aed60",
+  "subtitle": "On-device IPA signing, tweak injection, and JIT.",
+  "tags": [
+   "ipa",
+   "signing",
+   "tweaks",
+   "jit",
+   "altstore",
+   "sidestore"
   ]
  },
  "com.signos.app": {
@@ -55940,6 +56268,28 @@
    "unknown",
    "developer",
    "dpixel"
+  ]
+ },
+ "com.spanpane.app": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Turn your iPhone or iPad into a multi-window workspace by connecting via USB-C, HDMI, or AirPlay to any external monitor or TV, without black bars or weekly subscriptions. Features include virtual desktops and floating windows that can be moved, resized, minimized, and organized with horizontal or vertical rotation and anti-clipping adjustment. A multi-tab desktop browser offers a full desktop User-Agent, bookmark bar, HTML/CSV import to local Keychain, download manager, and built-in ad and tracker blocker (WKContentRuleList) globally and per domain. One-tap mobile fallback lets you pass a live tab to the iPhone if a form or external iframe blocks remote clicks, then return it to the monito\u2026",
+  "features": [
+   "No Black Bars",
+   "Ad Blocker",
+   "Offline Suite",
+   "Multi-Tab Browser",
+   "Virtual Desktops"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f75a41af772e99bb914d96b83ed14da75301d028bdb904e0ba2cce5d74416266",
+  "subtitle": "Multi-window workspace for iPhone/iPad on external displays",
+  "tags": [
+   "multi-window",
+   "external display",
+   "browser",
+   "pdf",
+   "productivity"
   ]
  },
  "com.sparklechan.swiftyrh": {
@@ -57658,6 +58008,52 @@
    "game"
   ]
  },
+ "com.starryskyehk.flashgauge": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "FlashGauge is a storage speed test and media diagnostics app for iOS 16 and later, built on a native Darwin POSIX F_NOCACHE direct I/O engine. It measures sequential read/write and random 4K performance, reporting IOPS, MB/s, and P50/P95/P99 latency. You can run 3 or 6 repeated tests, with median, range, and coefficient of variation for stability rating. The app supports speed testing and connection quality diagnostics for USB-C or Lightning external USB drives, SD cards, and external SSDs. It offers sustained write stress tests from 2 to 100 GB, and can precisely mark the SLC cache exhaustion inflection point. It provides TLC vs QLC flash type inference and evaluation for Apple ProRes 4K30\u2026",
+  "features": [
+   "Stability rating",
+   "External drive support",
+   "Stress test up to 100 GB",
+   "ProRes recording evaluation",
+   "Report export"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2bc157a820d1e6d568b57ab3e7265c9666ff136901248e3f5526032ce55c65ff",
+  "subtitle": "iOS 16+ storage speed test and media diagnostics",
+  "tags": [
+   "storage",
+   "speed test",
+   "benchmark",
+   "ssd",
+   "usb",
+   "diagnostics"
+  ]
+ },
+ "com.starryskyehk.ramforge": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "RAMForge is a native iOS/iPadOS memory pressure and system benchmark suite built with SwiftUI, C/Mach kernel telemetry, and Metal GPU compute kernels. It includes 9 stress modes: Fixed (256MB/1GB/Custom), Step Ramp, Pulse/Spike, 1h Endurance, Linear-Regression Leak Detection, Checkerboard Fragmentation, Low-Memory Probe, Jetsam OOM Boundary (Safe Mode + Crash Recovery), and Custom DSL/JSON Curve Script. Uses xorshift64* non-compressible page touching to defeat Apple VM Compressor zero-page optimization. Provides real-time telemetry: phys_footprint, RSS, VSZ, os_proc_available_memory(), vm.swapusage, CPU%, 120Hz CADisplayLink FPS/Janks, Thermal & Battery. Supports one-tap PDF (with vector ch\u2026",
+  "features": [
+   "9 Stress Modes",
+   "Real-Time Telemetry",
+   "Export & Compare",
+   "Deep-Link Reproduction",
+   "Custom Scripts"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "95b70e00d1d7218c8ee595fe520780dc5150d21d87a31f6b7c4363ec7efa3ce1",
+  "subtitle": "Memory pressure & system benchmark suite",
+  "tags": [
+   "memory",
+   "benchmark",
+   "stress",
+   "telemetry",
+   "ios",
+   "utility"
+  ]
+ },
  "com.stbokarev.podcastyai": {
   "category": "other",
   "date": "2026-11-01",
@@ -58328,6 +58724,29 @@
    "ios",
    "tweak",
    "utility"
+  ]
+ },
+ "com.strata.app": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Strata (\u53e0\u5883) is a remote desktop application that uses a single UDP port for multiplexing, provides Ed25519 authentication to prevent man-in-the-middle attacks, supports native keyboard input, offers UU touch control with 10-finger free button mapping, and delivers true 10-bit HDR10 and 4:4:4 color with FEC/NACK for weak network resilience.",
+  "features": [
+   "Single UDP port multiplexing",
+   "Ed25519 anti-MITM authenticati",
+   "Native input method direct inp",
+   "10-finger free button mapping",
+   "True 10-bit HDR10 and 4:4:4"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7add9ada7e1fe480f58671cdc1d62bb2964adeb4c2026043add1b1d2ec8d5e8e",
+  "subtitle": "High-performance remote desktop with secure UDP",
+  "tags": [
+   "remote",
+   "desktop",
+   "udp",
+   "hdr",
+   "security",
+   "input"
   ]
  },
  "com.stratospheregames.dawnofages": {
@@ -61562,25 +61981,19 @@
  },
  "com.twindesk.ios": {
   "category": "utilities",
-  "date": "2026-12-04",
-  "description": "TwinDesk lets you use your iPhone or iPad as a mirror or second display for your Mac, Windows PC, or Linux computer. It also allows you to access files, share the clipboard, receive notifications, use sound and camera, and control the computer remotely. Connection is possible over Wi-Fi, USB, or Bluetooth. The TwinDesk desktop app must be installed on the computer.",
-  "features": [
-   "Second display",
-   "File access",
-   "Clipboard sharing",
-   "Remote control",
-   "Wi-Fi, USB, or Bluetooth"
-  ],
+  "date": "2026-12-08",
+  "description": "TwinDesk connects your computers and phone/iPhone to work as one unified desk. It was automatically discovered via GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9d958725ae050f2038fd7c8752e4e674f3ef31cd0613e9a61990499878500075",
-  "subtitle": "Turn your phone and computer into one desk",
+  "src_hash": "4efbf0deab0aaa282fc9e20f285404b1e8d7db1b75ceff51405e092ec2787c71",
+  "subtitle": "All your computers and phone as one desk",
   "tags": [
-   "remote",
-   "display",
-   "second screen",
-   "clipboard",
-   "file",
-   "control"
+   "desk",
+   "computers",
+   "phone",
+   "iphone",
+   "unified",
+   "productivity"
   ]
  },
  "com.twitchyfinger.itunes.minilegend": {
@@ -75519,6 +75932,29 @@
    "game"
   ]
  },
+ "digital.wisk.ghostune": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Ghostune retrieves sounds from your public TikTok collections and stores them on your iPhone, so you can listen to them like a music library. It works offline, without an account, and without a server\u2014everything happens on your device. Add a collection with a single gesture: in TikTok, tap Share and choose Ghostune. Features include background playback and lock screen controls, AirPlay, shuffle, repeat, queue, sleep timer, crossfade, volume leveling, and a 10-band equalizer. The player includes a video background. Your collections update automatically.",
+  "features": [
+   "Offline",
+   "No Account",
+   "Background Playback",
+   "AirPlay",
+   "Sleep Timer"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e93dc57ece6a4efde53a020c1b95f300e10fd70178ca66a4a20d2e4a7041a552",
+  "subtitle": "Save TikTok sounds to your iPhone and listen offline",
+  "tags": [
+   "tiktok",
+   "music",
+   "audio",
+   "offline",
+   "player",
+   "sounds"
+  ]
+ },
  "diniska.MeshGradient": {
   "category": "other",
   "date": "2026-10-30",
@@ -77559,6 +77995,26 @@
    "open-source"
   ]
  },
+ "io.github.ayush5harma.EideriOS": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "Eider for iOS lets you add sources, browse and download apps, sign them with your own certificate, and install them on this device. The app is open source under the MIT license.",
+  "features": [
+   "Open source",
+   "MIT license"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e2ffbf60e365783093673c1e7918170a6e2d24d4d79e125de1b461b4aaea35a3",
+  "subtitle": "Add sources, sign and install apps on iOS",
+  "tags": [
+   "sources",
+   "download",
+   "sign",
+   "install",
+   "apps",
+   "ios"
+  ]
+ },
  "io.github.bthuner.gase": {
   "category": "games",
   "date": "2026-10-25",
@@ -77636,6 +78092,29 @@
    "retro",
    "rpg",
    "reimplementation"
+  ]
+ },
+ "io.github.emupc.EmuPC": {
+  "category": "games",
+  "date": "2026-12-08",
+  "description": "EmuPC runs real Windows games on iPhone and iPad. Sign in to Steam, GOG, Epic, EA or itch.io, download a game you own, and play it with a controller, touch, or keyboard and mouse. Features include: all your stores in one library with a will-it-run estimate for every game, Steam achievements, DLC, Workshop, Cloud saves, friends and invites, auto-fit for games closed by iOS for memory, one-tap touch controls built from each game's own key bindings, instant replay, a second phone as trackpad, and play on a TV. EmuPC needs JIT (StikDebug or the built-in helper). It is free and open source (GPL-3.0), built on Madeira by Will Faust, FEX-Emu, Wine and DXMT.",
+  "features": [
+   "Steam achievements",
+   "Cloud saves",
+   "Touch controls",
+   "Free and open source",
+   "TV play"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bc5f1a8552fd10f38cdc59c4223610ec76aae03d3523c793b9c72186b6ae43d0",
+  "subtitle": "Play real Windows games on iPhone and iPad",
+  "tags": [
+   "windows",
+   "steam",
+   "gog",
+   "epic",
+   "emulator",
+   "game"
   ]
  },
  "io.github.friesi23.mhabit": {
@@ -77833,6 +78312,29 @@
    "vt"
   ]
  },
+ "io.github.maniac75.tbox": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "T-Box is an unofficial client for TorBox. Add magnets, .torrent files and web links (YouTube, Mega, Mediafire) from the app, the Share sheet, or the Safari extension. Manage a unified library for torrents and web downloads with filters, favorites, multi-select, and AirLock. Perform fast background downloads to Files or Photos with pause/resume and live progress in the Dynamic Island. Play MP4 files or open them in Infuse, VLC, or VidHub. Get notifications when downloads are ready. Works with every TorBox plan, including Free. Available in English and Spanish. No servers, no analytics. Not affiliated with TorBox.",
+  "features": [
+   "No Servers",
+   "No Analytics",
+   "Share Sheet Extension",
+   "Safari Extension",
+   "Background Downloads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b4247cd3557f4ba9d1ba4d4b8929c204f3ac503d6dcbfde4b9ef7a275456dc47",
+  "subtitle": "Unofficial TorBox client for iPhone",
+  "tags": [
+   "torbox",
+   "torrent",
+   "download",
+   "magnet",
+   "web",
+   "client"
+  ]
+ },
  "io.github.matthewro2007blip.streetsofroanoke": {
   "category": "games",
   "date": "2026-11-06",
@@ -77936,19 +78438,24 @@
  },
  "io.github.possiblypengu.pageturner": {
   "category": "entertainment",
-  "date": "2026-11-02",
-  "description": "Pageturner is a native iOS e\u2011reader and audiobook player that connects to BookMaster. All content \u2014 books, covers, reading positions, and the library \u2014 is stored locally on the device. The app is built with SwiftUI for iOS 17 and later, using the Readium toolkit.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e2918b7ad36f334b4cc75a16362e1421b66f85f8d99c9ada3c38cfc61c83aa2b",
-  "subtitle": "E\u2011reader & audiobook player linked to BookMaster",
+  "date": "2026-12-08",
+  "description": "Pageturner is an e-reader and audiobook player for iOS, linked to BookMaster. Everything runs on the device: books, covers, positions, and the library are stored locally in the app. It is a native SwiftUI app requiring iOS 17 or later, built on the Readium toolkit. The Xcode project is available at the top of the repository.",
+  "features": [
+   "Offline Library",
+   "Audiobook Player",
+   "SwiftUI",
+   "Readium Toolkit"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4d2d5f2e2263f409581279cf5580a9560f38d66efb14cb870f2fdb0ac9b27133",
+  "subtitle": "E-reader and audiobook player for iOS",
   "tags": [
    "e-reader",
    "audiobook",
-   "bookmaster",
+   "ios",
    "swiftui",
    "readium",
-   "ios"
+   "bookmaster"
   ]
  },
  "io.github.reefbarman.iplay5": {
@@ -77964,6 +78471,52 @@
    "stream",
    "ps5",
    "iphone"
+  ]
+ },
+ "io.github.reefbarman.iplaynow": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Play with on-screen virtual controls or a supported controller such as an Xbox controller, DualSense or Backbone. By default, virtual controls stay out of the way while a controller is connected. Sign in to GeForce NOW and stream the games you own with native NVST streaming, hardware HEVC/H.264 decoding and Metal. Up to 4K, 120 fps and HDR where your membership allows, per-game video settings, gyro aiming and rumble. Tuned for the iPhone Duo's inner screen, and works on any iPhone or iPad running iOS 17 or later.",
+  "features": [
+   "Virtual controls",
+   "Controller support",
+   "Native NVST streaming",
+   "Hardware decoding",
+   "Gyro aiming"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0e535bba8a61b1e65ce06eae246598001eaae763618f93f5892c348d49942640",
+  "subtitle": "Stream games with GeForce NOW on iPhone and iPad",
+  "tags": [
+   "geforce-now",
+   "streaming",
+   "games",
+   "controller",
+   "iphone",
+   "ipad"
+  ]
+ },
+ "io.github.reefbarman.iplaypc": {
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Stream games from a PC running Steam to your iPhone or iPad over Wi-Fi using Steam Remote Play. Features automatic PC discovery, PIN pairing, hardware HEVC/H.264 decoding with Metal, HDR support, rumble, gyro aiming, phone keyboard for typing, voice chat, and Wake-on-LAN. Supports on-screen virtual controls or a controller like Xbox, DualSense, or Backbone. Virtual controls stay out of the way when a controller is connected. Optimized for the iPhone Duo's inner screen and works on any iPhone or iPad running iOS 17 or later.",
+  "features": [
+   "Steam Remote Play",
+   "Controller Support",
+   "HDR",
+   "Rumble",
+   "Wake-on-LAN"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "08fd15036a89a8b3e837690de3ea4f939da48b0d6c18660b2f94a11cc271dab7",
+  "subtitle": "Play PC games on iPhone & iPad",
+  "tags": [
+   "stream",
+   "steam",
+   "remote play",
+   "games",
+   "pc",
+   "controller"
   ]
  },
  "io.github.rkoh46.tangoaw2": {
@@ -78199,6 +78752,27 @@
    "remote"
   ]
  },
+ "io.github.veigapunk.bluffharbour": {
+  "category": "games",
+  "date": "2026-12-08",
+  "description": "Play liar's dice alone against computer players, or open a lobby and share the room code with friends on the website, Android, or iOS. The same game as the website and the Android app 1.1.2.",
+  "features": [
+   "Cross-platform",
+   "Single-player mode",
+   "Multiplayer lobby"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "488b6c82d77c2f6b8e351b3b3a41f696b9eaf509b073e62bc58112f74465f790",
+  "subtitle": "Play liar's dice solo or with friends",
+  "tags": [
+   "liar's dice",
+   "dice",
+   "multiplayer",
+   "cross-platform",
+   "board game",
+   "party"
+  ]
+ },
  "io.github.vrcmteam.vrcm": {
   "category": "developer",
   "date": "2026-11-27",
@@ -78208,6 +78782,23 @@
   "src_hash": "a3e1a6a98f32075ed47004d4c13e79a12dd6bc8896692516fcc2226178ed89d2",
   "subtitle": "VRChat Companion",
   "tags": []
+ },
+ "io.github.warpscout-x.app": {
+  "category": "utilities",
+  "date": "2026-12-08",
+  "description": "WarpScout-X checks IPv4 Cloudflare WARP endpoints using the AmneziaWG protocol. It measures connection quality and exports profiles for use with compatible VPN clients.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ed861fc693662307a4c21cf5b7e710494746de52a4b51b2bcf47b306870073d9",
+  "subtitle": "IPv4 WARP endpoint checker and profile exporter",
+  "tags": [
+   "warp",
+   "vpn",
+   "endpoint",
+   "checker",
+   "amneziawg",
+   "ipv4"
+  ]
  },
  "io.github.wszqkzqk.pvz-portable": {
   "category": "games",
@@ -84127,25 +84718,18 @@
  },
  "org.spotube.spotube.Spotube": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "Spotube is a cross-platform, extensible open-source music streaming platform. It lets you bring your own music metadata, playlists, and audio sources through community plugins. The app includes time-synced lyricstons, downloadable tracks, and does not collect telemetry or user data.",
-  "features": [
-   "Open-source",
-   "Extensible via plugins",
-   "Time-synced lyrics",
-   "Downloadable tracks",
-   "No telemetry or user data coll"
-  ],
+  "date": "2026-12-08",
+  "description": "Spotube 6 is a Compose Multiplatform rewrite of the open-source music client. It uses a new bundle ID, so it can coexist with legacy Spotube 5. Requires iOS 18.2 or later. The app embeds version 1.0 from the upstream IPA, but this listing shows the upstream release version. Use only with authorized music sources. Licensed under AGPL-3.0.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b87ed5b0329ee93cccb02bd356248cde1b5bee0c5cc98a504a761ee50a787c68",
-  "subtitle": "Open-source music streaming with plugins and lyrics",
+  "src_hash": "8c48fcf1e5f7ff669baaae26cccf68d1e57f877387860ee77794be9365649847",
+  "subtitle": "Open-source music client for iOS",
   "tags": [
    "music",
-   "streaming",
+   "client",
    "open-source",
-   "plugins",
-   "lyrics",
-   "download"
+   "ios",
+   "spotube"
   ]
  },
  "org.tethercam.app": {
@@ -84329,20 +84913,25 @@
   ]
  },
  "oss.krtirtho.spotube.stable": {
-  "category": "utilities",
-  "date": "2026-11-27",
-  "description": "Spotube-iOS is an open source music client for iOS. It provides a way to listen to music. The app is developed by Spotube-iOS x CyPwn.",
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Spotube 5 (Legacy) is a Flutter-based open-source music client that streams from YouTube Music and Piped. It does not require a Spotify premium account. This version is kept for older devices, as the current Spotube 6 requires iOS 18.2 and uses a new bundle ID. Use only with music sources you are authorized to access. Licensed under GPL-3.0.",
   "features": [
-   "Open Source"
+   "Open-source",
+   "No Spotify premium required",
+   "Streams from YouTube Music",
+   "Streams from Piped"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e2371d5d0a9ad42045a895bb15a6e9a425a36979ec02261f9ebd7b2cad296c9a",
-  "subtitle": "Open source music client for iOS",
+  "src_hash": "3a94e4f10bb0f33c7d28f6f9b1a1fdee1f2444b33146356803e22a5892c255c1",
+  "subtitle": "Open-source music client for older iOS devices",
   "tags": [
    "music",
-   "client",
-   "ios",
-   "open-source"
+   "open-source",
+   "youtube",
+   "piped",
+   "legacy",
+   "flutter"
   ]
  },
  "overlook.fing": {
@@ -85841,25 +86430,20 @@
   ]
  },
  "stream.yattee.app": {
-  "category": "photo-video",
-  "date": "2026-11-10",
-  "description": "Yattee is an alternative YouTube frontend for iOS, tvOS, and macOS built with Invidious and Piped. It features a native user interface built with SwiftUI and supports multiple instances.",
-  "features": [
-   "Native SwiftUI Interface",
-   "Multiple Instances",
-   "Invidious Support",
-   "Piped Support"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "933e1d597729a958d18e9cb55ae79dbfa77e61394c3584d64db73b907343678d",
-  "subtitle": "Alternative YouTube frontend for iOS, tvOS, macOS",
+  "category": "entertainment",
+  "date": "2026-12-08",
+  "description": "Yattee is a privacy-focused YouTube player for iOS. It supports Invidious and Piped. This is a 2.0.0 beta, not a stable release. It requires iOS 18 or later and may contain bugs.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6dda22fa5d177cdb470a6dbdaa8e59e96be3c20ab641db39467af8cc6e341c49",
+  "subtitle": "Privacy-focused YouTube player for iOS",
   "tags": [
    "youtube",
-   "frontend",
+   "player",
+   "privacy",
    "invidious",
    "piped",
-   "ios",
-   "tvos"
+   "ios"
   ]
  },
  "studio.gameberry.idlehunter": {
@@ -86138,18 +86722,25 @@
  },
  "thebaselab.VS-Code": {
   "category": "developer",
-  "date": "2026-10-18",
-  "description": "CodeApp is an application available for iOS devices. Download and install this app to use its code features.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "bb97524b26f22f4d2066f58c391732ad196e350c08c870ffd3723147ac6818f1",
-  "subtitle": "Code application for iOS",
+  "date": "2026-12-08",
+  "description": "Code App is a full code editor for iOS and iPadOS. It provides syntax highlighting, local files, Git integration, a terminal, and language runtimes in a VS Code-like interface. Requires iOS 16 or later. The app is about 369 MB in size. It is released under the MIT license and is a direct upstream GitHub release with no repackaging.",
+  "features": [
+   "Syntax highlighting",
+   "Local files",
+   "Git integration",
+   "Terminal",
+   "Language runtimes"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "31b2755dd73e14ac8628f8f7ce0a65a2f8a94591a170bd225e6f54ebff226e99",
+  "subtitle": "Code editor for iOS and iPadOS with Git and terminal",
   "tags": [
-   "codeapp",
-   "development",
-   "coding",
-   "programming",
-   "utility"
+   "code",
+   "editor",
+   "git",
+   "terminal",
+   "ios",
+   "ipados"
   ]
  },
  "thewonderofyou.Feather": {
