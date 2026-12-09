@@ -19904,25 +19904,25 @@
  },
  "com.elymsyr.dungeonMasterTool": {
   "category": "other",
-  "date": "2026-12-04",
-  "description": "Dungeon Master Tool is a worldbuilding app for tabletop role-playing games. Core features work without an account. An account is required only for online play, publishing to the marketplace, or downloading other users' content.\n\nWorldbuilding includes an era timeline that splits world history into eras on a timeline bar. Each era keeps its own map, pins, nested location maps, and day-by-day timeline pins linked to cards and sessions. This allows the same city to exist before and after a war.\n\nEvery world is built on a template, with the D&D 5e template built in. Worlds pull content from packages, which are bundles of cards installed into any world, linked to other packages, or shared on the\u2026",
+  "date": "2026-12-09",
+  "description": "Dungeon Master Tool lets you run tabletop RPG campaigns. Core features work without an account; an account is required only for online play, publishing to the marketplace, or downloading other users' content. The app includes a template system (beta) for building custom game systems, with categories, fields, tables, and level tables. It provides a character sheet with step-by-step creation guide, rest buttons, and encounter columns. A ready-made SRD 5.2.1 template and package are included, which you can copy or start from an empty template.",
   "features": [
-   "No account for core features",
-   "Era timeline",
-   "Nested location maps",
-   "Template system",
-   "Package sharing"
+   "Custom Templates",
+   "SRD 5.2.1 Included",
+   "Character Sheet",
+   "Step-by-Step Creation",
+   "Rest Buttons"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d074fee45590e21541d3ae5162783b24e864fa7aa2bec83ede0ba7e0f2d3cb3d",
-  "subtitle": "Worldbuilding and campaign management tool for D&D 5e",
+  "src_hash": "96e1653722cb9b84aec3e065b774db173f892ecc50b1e9d00cca215d2e00f65d",
+  "subtitle": "Tabletop RPG campaign manager with custom templates",
   "tags": [
-   "dnd",
-   "worldbuilding",
-   "campaign",
    "rpg",
-   "timeline",
-   "templates"
+   "dungeon master",
+   "campaign",
+   "character sheet",
+   "templates",
+   "srd"
   ]
  },
  "com.emirgn.anker": {
@@ -20778,20 +20778,25 @@
   ]
  },
  "com.example.cyport": {
-  "category": "games",
-  "date": "2026-11-27",
-  "description": "CyPort does not include any game files. You must own a legal copy of Cyberpunk 2077 for Mac from GOG (version 2.3.1). The application builds the port on your Mac from that copy. CyPort is an independent fan project and is not affiliated with or endorsed by CD PROJEKT RED. Cyberpunk 2077 is a trademark of CD PROJEKT S.A.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "fd57d3e32626759aade7309a34c90764b31c7ada10f1c2a60cbd97bc6b1e5813",
-  "subtitle": "Fan port builder for Cyberpunk 2077 on Mac",
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "CyPort is a fan-made utility that lets you build and run a copy of Cyberpunk 2077 for Mac that you already own legally. It does not include any game files. You must provide your own GOG version (2.3.1, 2.5, or 2.51) of the game. The app is built on your Mac from that copy. CyPort is an independent project and is not affiliated with or endorsed by CD PROJEKT RED. Cyberpunk 2077 is a trademark of CD PROJEKT S.A.",
+  "features": [
+   "No game files included",
+   "Requires own legally bought co",
+   "Supports GOG versions 2.3.1, 2",
+   "Builds app on your Mac"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "615892b3566bbb051545eb34ab96826bbfbd6648848b62b6914a2674859d6bf1",
+  "subtitle": "Run your own Cyberpunk 2077 Mac copy via this tool",
   "tags": [
-   "cyberpunk",
-   "port",
+   "cyberpunk2077",
    "mac",
-   "fan",
-   "project",
-   "gog"
+   "gog",
+   "fan-made",
+   "utility",
+   "gaming"
   ]
  },
  "com.example.kazumi": {
@@ -21062,21 +21067,25 @@
  },
  "com.facebook.Facebook": {
   "category": "social",
-  "date": "2026-12-04",
-  "description": "Facebook is a social networking application that allows users to connect with friends, family, and communities. The app enables sharing updates, photos, and messages, and provides access to groups, events, and marketplace features. It is described as injected with premium, indicating that premium features are unlocked.",
+  "date": "2026-12-09",
+  "description": "Facebook Wolf adds new features to Facebook, including disabling read receipts and typing status in messages, removing feed ads, disabling story read receipts and auto-advance, saving story images and videos, and saving feed videos by long-pressing. Note: story ad removal is currently not working.",
   "features": [
-   "Premium Unlocked"
+   "No Feed Ads",
+   "Disable Read Receipts",
+   "Disable Typing Status",
+   "Save Story Images and Videos",
+   "Save Feed Videos"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "66176db0eb7d273aaaed2f3b2dee0782b7180bb247149ec67aeb6a70e61cfee2",
-  "subtitle": "Social networking app",
+  "src_hash": "e206b14414cb8b0eea4162873bf3a9c88b1dba82490d6eff7eecce23839deec7",
+  "subtitle": "Enhanced Facebook experience with extra privacy and control",
   "tags": [
-   "social",
-   "networking",
-   "friends",
-   "messaging",
-   "sharing",
-   "premium"
+   "facebook",
+   "privacy",
+   "ads",
+   "stories",
+   "messages",
+   "video"
   ]
  },
  "com.facebook.Facebook2": {
@@ -22045,6 +22054,23 @@
    "shooter",
    "online",
    "game"
+  ]
+ },
+ "com.flectar.mail": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "Flectar Mail is an email client built for speed. It offers native performance, instant startup, and uses about 20 MB of private memory at idle. The app was discovered via GitHub popularity signals, with 3581 repository stars at the time of addition; this is not a user rating. Please note that the package is not security-audited or endorsed. Review the upstream project before installing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7d08aad55c06056ddeffe638ee05829e3ef528d3f0c9acd71adcfafc27c6735c",
+  "subtitle": "Fast, native email client with low memory use",
+  "tags": [
+   "email",
+   "client",
+   "fast",
+   "native",
+   "low-memory",
+   "mail"
   ]
  },
  "com.fleurbudget": {
@@ -28552,6 +28578,27 @@
    "bypass",
    "ttjb",
    "modified"
+  ]
+ },
+ "com.hanlinzhou.SameDeviceCarPlayPoC": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "CarWithin runs and operates CarPlay locally on an iPhone. It can also cast the screen to car head units, tablets, computers, or other phones within the local network. The browser receiver supports touch input feedback.",
+  "features": [
+   "Local CarPlay operation",
+   "LAN screen casting",
+   "Touch input support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "58e6cb327175708364f85a3b3464977a2c1dba288d895e10994f8539a6561051",
+  "subtitle": "Run CarPlay on iPhone and cast to LAN devices",
+  "tags": [
+   "carplay",
+   "casting",
+   "lan",
+   "car",
+   "mirroring",
+   "remote"
   ]
  },
  "com.haoict.ResolutionSetterSwift": {
@@ -47304,6 +47351,29 @@
    "bag"
   ]
  },
+ "com.opentune.ios": {
+  "category": "entertainment",
+  "date": "2026-12-09",
+  "description": "NepTune is a web player that checks for updates daily and notifies you when a new version is ready. It is extensible: you can connect addons to add audio sources, including lossless. The official addon, AerTune, provides lossless audio for free without an account. No ads, no account, no tracking of what you play. Anonymous usage counting sends a random installation ID, app version, and daily play totals, and can be turned off in Settings \u203a About. NepTune is built by an independent community of contributors and is not affiliated with Google or YouTube.",
+  "features": [
+   "No Ads",
+   "No Account",
+   "No Tracking",
+   "Addon Support",
+   "Daily Update Checks"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "eb2d5af8a4fff16d4a719bfd32a049a31f268b7c6741ad2b63714d7db09fb64a",
+  "subtitle": "Web player with lossless audio via addons",
+  "tags": [
+   "audio",
+   "player",
+   "lossless",
+   "addon",
+   "music",
+   "web"
+  ]
+ },
  "com.oppanagames.car.simulator": {
   "category": "games",
   "date": "2026-10-15",
@@ -50954,6 +51024,23 @@
    "mod"
   ]
  },
+ "com.pxx917144686.App": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "A tool for iOS that allows browsing and downloading apps from the App Store and TestFlight, managing IPA files, and signing and installing apps with certificates.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b0364690730c118e5330eaadc24ec20c1db5f9c81ccf6bab6814ce319d87cc63",
+  "subtitle": "iOS App Download & Signing Manager",
+  "tags": [
+   "app store",
+   "testflight",
+   "ipa",
+   "signing",
+   "download",
+   "install"
+  ]
+ },
  "com.pyanime.anime.search": {
   "category": "entertainment",
   "date": "2026-10-27",
@@ -52293,21 +52380,19 @@
  },
  "com.reddit.Reddit": {
   "category": "social",
-  "date": "2026-12-08",
-  "description": "RedditFilter filters out unwanted content from your Reddit feed. It is configurable from in-app settings. Requires iOS 14.0 or later. Developed by u/level3tjg.",
-  "features": [
-   "Configurable filters",
-   "In-app settings"
-  ],
+  "date": "2026-12-09",
+  "description": "Reddit++ is an enhanced client for browsing Reddit. The developer is Moe. The app is currently in development with features coming soon.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c6cd6e3e710038155584c4f428fc5a00a498f9bf2f978e3acbc74d135bb18593",
-  "subtitle": "Filter unwanted Reddit content from your feed",
+  "src_hash": "4bebccb5ea0d59108f0478f8eb4182eb7e30db400e2977826ec5f74d936f33da",
+  "subtitle": "Enhanced Reddit client",
   "tags": [
    "reddit",
-   "filter",
-   "content",
-   "feed",
-   "ios"
+   "client",
+   "browsing",
+   "social",
+   "news",
+   "app"
   ]
  },
  "com.redfalcon.basketballgoat.ios": {
@@ -58947,19 +59032,21 @@
  },
  "com.stremio.pal": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "Stremio is a streaming media organizer that lets you browse and organize movies, TV shows, and other video content. This app version is 2.1.3 (2.1.3b28) and is sourced from the official Stremio CDN.",
-  "features": [],
+  "date": "2026-12-09",
+  "description": "This app downloads the official Stremio IPA file directly from the Stremio CDN. It ensures you always get the latest synchronized version, which is currently 2.1.4 (2.1.4b29). The source is the official Stremio CDN.",
+  "features": [
+   "Direct CDN download",
+   "Latest version sync"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "37ea77568d84ae41aae783073bf6a1b8a0aff2378e18dbe2500114fcdd3c5b68",
-  "subtitle": "Streaming media organizer for iOS",
+  "src_hash": "4c47c35e5e749ec5a7ac849522e01515d77dedebb0d73dc8ecadb51043941dae",
+  "subtitle": "Stream movies and TV shows with Stremio",
   "tags": [
-   "stremio",
    "streaming",
    "movies",
    "tv",
    "video",
-   "organizer"
+   "stremio"
   ]
  },
  "com.stremiox.app.native": {
@@ -61268,6 +61355,29 @@
    "ipa",
    "ios",
    "manager"
+  ]
+ },
+ "com.toji.anibee": {
+  "category": "entertainment",
+  "date": "2026-12-09",
+  "description": "AniBee is an anime client based on AniList. It supports searching, tracking anime progress, switching subtitles and dubbing, streaming via torrents, and offline downloads. The app is built from the open-source project at GitHub, and the IPA is directly linked to the official GitHub Release assets. You need to sign and install it yourself.",
+  "features": [
+   "Search",
+   "Track Progress",
+   "Subtitle & Dub Switch",
+   "Torrent Streaming",
+   "Offline Downloads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "326a8b684df4bf56726511ccd42d859ac158488ca0f1108392acbeaae182cf9b",
+  "subtitle": "AniList Anime Client with Streaming & Offline",
+  "tags": [
+   "anime",
+   "anilist",
+   "tracking",
+   "streaming",
+   "download",
+   "offline"
   ]
  },
  "com.tokoinc.tokotutor": {
@@ -71503,25 +71613,25 @@
  },
  "com.zanzibarr.zanzibarr": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds \u2014 no download queue, no waiting for the full file, no disk space sacrificed. Scrub to the final scene of a 4K remux before the first act would have finished downloading.\n\nNew in v2.2: fixed a first-segment playback regression where a cache-hit could hold the NNTP cache mutex while scheduling prefetch. The v2.1 startup deadlock that could leave playback stuck on \u201cFetching first segment / Learning layout\u201d is covered by a timeout regression test.",
+  "date": "2026-12-09",
+  "description": "Zanzibarr turns Usenet into a personal streaming library. Point it at any .nzb file and the video starts playing in seconds, with no download queue, no waiting for the full file, and no disk space used. You can seek to the final scene of a 4K remux before the first act would have finished downloading. Version 2.3 adds a TMDB catalog and local tracking library, letting you browse localized movie and series shelves, inspect cast and season details, track titles, and mark movies or individual episodes as watched. Indexer searches always use the original English title (Title Year or Title SxxExx), while the catalog stays localized.",
   "features": [
-   "Plays .nzb videos instantly",
-   "No download queue",
-   "No disk space needed",
-   "Fast scrubbing",
-   "Bug fixes"
+   "No Download Queue",
+   "No Waiting for Full File",
+   "No Disk Space Needed",
+   "TMDB Catalog",
+   "Local Tracking Library"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f7b4616b61498b9b631edfeb2d104554bd377247e82b247d43662948a69434c4",
-  "subtitle": "Stream Usenet videos instantly",
+  "src_hash": "371f6f8953d403b2b435ce0f9adb7ded5194ee1d9292ceccefe2eff45935ec8b",
+  "subtitle": "Stream Usenet videos instantly from .nzb files",
   "tags": [
    "usenet",
    "streaming",
    "nzb",
    "video",
-   "player",
-   "instant"
+   "movies",
+   "series"
   ]
  },
  "com.zarz.mornye": {
@@ -75144,6 +75254,29 @@
    "utility"
   ]
  },
+ "dev.bilisail.bilisail": {
+  "category": "entertainment",
+  "date": "2026-12-09",
+  "description": "BiliSail supports video, movies/TV, live streams, and courses. It offers multi-tab browsing, danmaku comments, cloud-synced watch history, local resume playback, download queue, and offline playback.",
+  "features": [
+   "Multi-tab browsing",
+   "Danmaku comments",
+   "Cloud watch history",
+   "Local resume playback",
+   "Download queue and offline pla"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "db603f0250d61d5cf29b8d83c91845b7b350f923999f61aacb482b91abebb7b1",
+  "subtitle": "Video, live, course player with multi-tab and offline",
+  "tags": [
+   "video",
+   "live",
+   "courses",
+   "danmaku",
+   "offline",
+   "history"
+  ]
+ },
  "dev.blazingonline.gameapp": {
   "category": "other",
   "date": "2026-11-17",
@@ -75287,20 +75420,20 @@
   ]
  },
  "dev.ibuilder.app": {
-  "category": "utilities",
-  "date": "2026-11-25",
-  "description": "iBuilder converts a Switch game dump you own into a native iOS build on the iPhone. It extracts, rewrites, and translates shaders, then signs and runs the game. Results are experimental and vary per game. No game, firmware, or keys are included or downloaded. Use only with your own games and prod.keys. Not affiliated with Nintendo or Apple. Capabilities depend on the certificate used for installation; see the README.",
+  "category": "games",
+  "date": "2026-12-09",
+  "description": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game. No game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "f3ec0f68957142fb77c00bbbdd2798c918c59d243c642503b138e1414a7f0e1a",
-  "subtitle": "Convert Switch dumps to iOS builds",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e3953f89d6a78e482eb318c46cfb396862b767df0929b2508c4a490a8aa0610e",
+  "subtitle": "Convert your Switch game dumps to native iOS builds",
   "tags": [
    "switch",
    "game",
-   "dump",
+   "converter",
    "ios",
-   "build",
-   "shader"
+   "shader",
+   "experimental"
   ]
  },
  "dev.infinityf4p.tiebapure": {
@@ -79331,6 +79464,23 @@
    "photo",
    "video",
    "utilities"
+  ]
+ },
+ "io.s2arm.games": {
+  "category": "games",
+  "date": "2026-12-09",
+  "description": "S2Arm lets you run your own Switch games natively on iPhone, iPad, Mac, and Android (Beta). Game code is rewritten to ARM64, with graphics rendered directly to Metal on Apple devices and Vulkan on Android. One app for your whole library. Note: The package is not security-audited or endorsed; review the upstream project before installing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d9bf1c2fbf0c563af1032efd46184fabda22f1ae9d6ee7b71ddc16c9f8c5b4f2",
+  "subtitle": "Run Switch games natively on Apple devices and Android",
+  "tags": [
+   "switch",
+   "emulator",
+   "arm64",
+   "metal",
+   "vulkan",
+   "android"
   ]
  },
  "io.seeable.logogen": {
@@ -86792,20 +86942,18 @@
  },
  "thewonderofyou.Feather": {
   "category": "developer",
-  "date": "2026-10-24",
-  "description": "Feather is a developer utility app injected with premium features. It provides essential tools and functions for developers.",
-  "features": [
-   "Injected with Premium"
-  ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "97187b1ff834a669450be143a316104c6164d24b9bacb172b5a92c81e9a5f766",
-  "subtitle": "Developer tool with premium injection",
+  "date": "2026-12-09",
+  "description": "Feather is a free on-device iOS application manager/installer built with UIKit for quality. It allows you to manage and install applications directly on your device.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f23d63fe0946704cd8c619cfec5f7edf06c379e4925a3aaebeb2d6815447c81d",
+  "subtitle": "On-device iOS app manager and installer",
   "tags": [
-   "feather",
-   "developer",
-   "premium",
-   "utility",
-   "tools"
+   "app manager",
+   "installer",
+   "ios",
+   "on-device",
+   "free"
   ]
  },
  "thijs.personal.MeloNX200421": {
