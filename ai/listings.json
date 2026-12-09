@@ -1898,16 +1898,24 @@
  },
  "app.naviamp.ios": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Naviamp is an independent third-party client for music streaming. It is not affiliated with or endorsed by Navidrome. Download for macOS from the Mac App Store, for Windows from the Microsoft Store, or via TestFlight for macOS and iOS. For Linux, install the official x86_64 Flatpak from the signed GitHub Pages repository. Existing Flatpak installations can update through the same signed remote.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "45eea4e4199b1908160f10bb74861ba0b77f339c3a0838f2bd95ff5287f05869",
-  "subtitle": "Music Client App",
+  "date": "2026-12-09",
+  "description": "Naviamp is an independent third-party client for Navidrome, letting you play music from the server you choose. Available for macOS via the Mac App Store, for Windows via the Microsoft Store, and as beta builds through TestFlight for macOS and iOS. Linux x86_64 Flatpak is available from the official signed GitHub Pages repository, including v2.13.0 with Java, and runs on X11 or XWayland. Existing Flatpak installations can update through the same signed remote. Not affiliated with or endorsed by the Navidrome project.",
+  "features": [
+   "Third-party client",
+   "Server-based playback",
+   "Signed builds",
+   "Cross-platform"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8b6aef97ffd30e2912c10c99301f59cb4246a6f0e5fa2e0dc16e5538a9e34642",
+  "subtitle": "Music player for your Navidrome server",
   "tags": [
    "music",
-   "streaming",
-   "client"
+   "player",
+   "navidrome",
+   "macos",
+   "windows",
+   "linux"
   ]
  },
  "app.netfish.ios": {
@@ -5380,25 +5388,26 @@
   ]
  },
  "com.EduAlexxis.MusicManager": {
-  "category": "utilities",
-  "date": "2026-12-08",
-  "description": "ByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV) directly into your device's media library, without needing a computer for every sync. It communicates directly with the iOS media database, giving you control over your music. Features include direct music injection to add songs to your Apple Music library without a PC, playlist support to create and manage playlists, and metadata editing auto-fetched from iTunes or Deezer. A ringtone manager (iOS 16-18) for injecting custom ringtones (.m4r and .mp3 auto-conversion) is disabled for now. No computer is needed after initial setup. Prerequisites: Xcode version 15 or later and an iOS device running iOS 16.0 or later.",
+  "category": "entertainment",
+  "date": "2026-12-09",
+  "description": "ByeTunes is a native iOS app that lets you inject music (MP3, M4A, FLAC, WAV) and ringtones directly into your device's media library without needing a computer connection for every sync. It communicates directly with the iOS media database, giving you the power to manage your music on your terms.\n\nFeatures include direct music injection: add songs to your Apple Music library without a PC. Ringtone Manager is disabled for now but will inject custom ringtones (.m4r and .mp3 auto-conversion). Playlist support lets you create and manage playlists on the fly. No computer needed after setup. Metadata editing is auto-fetched from iTunes or Deezer.\n\nTo build ByeTunes yourself, you need a Mac with\u2026",
   "features": [
    "Direct Music Injection",
    "Playlist Support",
-   "No Computer Needed (after setu",
-   "Metadata Editing"
+   "Metadata Editing",
+   "No Computer Needed After Setup",
+   "Ringtone Manager (Disabled for"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "400f56a14f0129218441358afe77bb88a0ed3c834332d4fd423b238b9041d70d",
-  "subtitle": "Inject music and ringtones into your iOS media library with\u2026",
+  "src_hash": "55c0100d88466af5e95c4fef2070591ae0a2ddf04344125af512902c6c238e8b",
+  "subtitle": "Inject music and ringtones directly into your iOS media lib\u2026",
   "tags": [
    "music",
-   "inject",
    "ringtones",
-   "playlist",
-   "metadata",
-   "ios"
+   "inject",
+   "ios",
+   "media",
+   "playlist"
   ]
  },
  "com.EnsarEray.bbtf": {
@@ -8024,6 +8033,27 @@
    "ipa",
    "ttjb",
    "utilities"
+  ]
+ },
+ "com.adilhanney.saber": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "Saber supports handwritten notes, PDF annotation, and cross-platform use. Write and mark up documents across devices.",
+  "features": [
+   "Handwritten Notes",
+   "PDF Annotation",
+   "Cross-Platform"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f6f9abc8d152e1e61acb5cf8529cc0e51fee132f4157233e6b7ffce126e4032b",
+  "subtitle": "Handwritten notes & PDF annotation",
+  "tags": [
+   "notes",
+   "pdf",
+   "annotation",
+   "handwriting",
+   "cross-platform",
+   "productivity"
   ]
  },
  "com.adobe.Adobe-Reader": {
@@ -18783,24 +18813,25 @@
  },
  "com.duke486.pixez.ipad": {
   "category": "entertainment",
-  "date": "2026-12-07",
-  "description": "PixAP is a native Pixiv client designed for Apple devices. It supports browsing illustrations, manga, animated images, and novels. The app offers offline viewing, AI translation, privacy filtering, and local statistics.",
+  "date": "2026-12-09",
+  "description": "PixAP is a native Pixiv client written entirely in Swift. It supports reading illustrations, manga, animated images, light novels in both languages, and Pixivision columns. The app is open source under GPL-3.0, with the upstream project available on GitHub. The IPA is directly linked to official assets from the project's GitHub Release and requires manual signing for installation.",
   "features": [
-   "Offline Viewing",
-   "AI Translation",
-   "Privacy Filter",
-   "Local Statistics"
+   "Bilingual Reading",
+   "Supports Illustrations",
+   "Supports Manga",
+   "Supports Animated Images",
+   "Supports Light Novels"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2d357561f7bfd32ab48265ca0a6be9fec1e189f9d9e7f8ff326e0d58fca2bc71",
-  "subtitle": "Native Pixiv client for Apple devices",
+  "src_hash": "2b417f2c6713c2ccdc057d586a8ca40749af904cfadc13867b1279815cd59c4a",
+  "subtitle": "Native Pixiv client in pure Swift with bilingual reading",
   "tags": [
    "pixiv",
+   "swift",
+   "client",
    "illustration",
    "manga",
-   "anime",
-   "novel",
-   "apple"
+   "light novel"
   ]
  },
  "com.dungeonrandomdefense.google": {
@@ -19422,25 +19453,19 @@
  },
  "com.edde746.plezy": {
   "category": "entertainment",
-  "date": "2026-11-03",
-  "description": "Plezy is a modern client for Plex, Jellyfin, and Emby. It provides high-quality playback, effortless discovery, and offline access. You can connect multiple servers at once and enjoy your media in one clean, native app without a subscription.",
-  "features": [
-   "High-quality playback",
-   "Offline access",
-   "Multiple servers",
-   "No subscription",
-   "Native app"
-  ],
+  "date": "2026-12-09",
+  "description": "A single client to access your own Plex, Jellyfin, and Emby servers. The app does not provide media content.",
+  "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "890e1419b5aab4013dbd250ae6e60fa2fbad024844424068676a6b98b6c988ec",
-  "subtitle": "Plex, Jellyfin & Emby client",
+  "src_hash": "55b84132dbbea1085c9a2ae0a4df5cfd35286c314b3ce29fe402d27dd2f93ac4",
+  "subtitle": "Unified client for Plex, Jellyfin, Emby",
   "tags": [
    "plex",
    "jellyfin",
    "emby",
    "media",
-   "player",
-   "offline"
+   "server",
+   "client"
   ]
  },
  "com.edenap.a3": {
@@ -20770,25 +20795,22 @@
   ]
  },
  "com.example.kazumi": {
-  "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "\u57fa\u4e8e\u81ea\u5b9a\u4e49\u89c4\u5219\u7684\u756a\u5267\u91c7\u96c6 App\uff0c\u652f\u6301\u6d41\u5a92\u4f53\u5728\u7ebf\u89c2\u770b\u3001\u5f39\u5e55\u4e0e\u5b9e\u65f6\u8d85\u5206\u8fa8\u7387\u3002\u652f\u6301\u591a\u5e73\u53f0\uff0c\u6b64\u5904\u4e3a\u672a\u7b7e\u540d iOS \u6784\u5efa\uff0c\u9700\u81ea\u884c\u7b7e\u540d\u5b89\u88c5\u3002\u5f00\u6e90\u534f\u8bae\uff1aGPL-3.0",
+  "category": "other",
+  "date": "2026-12-09",
+  "description": "Kazumi is an open-source tool for browsing and tracking anime, based on custom rules. The app does not include any built-in program resources.",
   "features": [
-   "\u81ea\u5b9a\u89c4\u5219",
-   "\u6d41\u5a92\u4f53\u64ad\u653e",
-   "\u5f39\u5e55\u652f\u6301",
-   "\u5b9e\u65f6\u8d85\u5206"
+   "Open-source",
+   "Custom rules"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "0271478cea0488253e2dcac9f7e73dfe2f8db654b288d154427c9e56ece240ca",
-  "subtitle": "Kazumi - \u81ea\u5b9a\u4e49\u756a\u5267\u91c7\u96c6",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c5f6ce5fce94efc893e0aace802a1ae47175a6d52c3c549b4ad078458cfc483f",
+  "subtitle": "Open-source anime browser and tracker",
   "tags": [
-   "\u756a\u5267",
-   "\u91c7\u96c6",
-   "\u64ad\u653e",
-   "\u5f39\u5e55",
-   "\u8d85\u5206",
-   "\u591a\u5e73\u53f0"
+   "anime",
+   "browser",
+   "tracker",
+   "open-source",
+   "custom-rules"
   ]
  },
  "com.example.laststatsMobile": {
@@ -20896,18 +20918,22 @@
  },
  "com.example.piliplus": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "PiliPlus is a third-party client for the Bilibili video platform, developed using Flutter. It provides access to Bilibili content through an alternative interface.",
-  "features": [],
+  "date": "2026-12-09",
+  "description": "PiliPlus is an open-source third-party client for Bilibili. It is not the official Bilibili app.",
+  "features": [
+   "Open Source",
+   "Third-Party Client"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6e27ba21ebb992d29a6068440d89bb99a6b6212708b5cbe0a3d1d85c08f40474",
-  "subtitle": "Third-party Bilibili client built with Flutter",
+  "src_hash": "f94ea8d14838e7a50258f2850d24ae7f1262754c110cff43ac326e6c6f19c242",
+  "subtitle": "Open-source third-party client for Bilibili",
   "tags": [
    "bilibili",
-   "flutter",
-   "video",
    "client",
-   "third-party"
+   "third-party",
+   "open-source",
+   "video",
+   "streaming"
   ]
  },
  "com.example.sqzd": {
@@ -27479,25 +27505,21 @@
  },
  "com.gopeed.gopeed": {
   "category": "utilities",
-  "date": "2026-11-26",
-  "description": "Gopeed is a modern, high-speed download manager for desktop, mobile, and the web. It is free and open source, with support for HTTP, FTP, HLS, BitTorrent files, magnet links, and ed2k. It offers flexible task management including pause, resume, retry, batch operations, search, filter by status, organize with categories, and recover tasks after a restart. The main interface is rendered natively with Flutter, providing a lightweight experience with no Electron or WebView shell. The appearance can follow your system theme or you can choose light or dark mode with eight accent colors. The interface adapts to phones, tablets, and resizable desktop windows.",
+  "date": "2026-12-09",
+  "description": "Gopeed supports downloading over HTTP and BitTorrent protocols. This original package includes two extensions: share and live activity. Note that signing involves an additional App ID.",
   "features": [
-   "Free and open source",
-   "Supports HTTP, FTP, HLS, BitTo",
-   "Pause, resume, retry, batch op",
-   "Customizable light/dark mode w",
-   "Native Flutter interface, no E"
+   "Share extension",
+   "Live activity extension"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8b9867d06c04469c687c29a5c3de63072fafb08c3fd3c35fdd99fac82c2a0298",
-  "subtitle": "Fast, free, open-source download manager",
+  "src_hash": "c3b04fbe66a73c35e58f0515b1e6c47589defb725f1f9c64f478e5398b4e77bc",
+  "subtitle": "HTTP and BitTorrent downloader with share and live activity",
   "tags": [
-   "download",
-   "manager",
-   "bittorrent",
    "http",
-   "ftp",
-   "hls"
+   "bittorrent",
+   "download",
+   "share",
+   "live activity"
   ]
  },
  "com.goplaytoday.guildofheroes": {
@@ -39567,21 +39589,20 @@
  },
  "com.lightricks.Enlight-Video": {
   "category": "photo-video",
-  "date": "2026-11-09",
-  "description": "Videoleap is an AI video editor for iOS. This version is patched with subscription features unlocked. Requires iOS 17.0 or later.",
+  "date": "2026-12-09",
+  "description": "This version of Videoleap has the subscription unlocked.",
   "features": [
-   "Patched",
-   "Subscription Unlocked",
-   "AI Video Editor"
+   "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "37b14e308152db7ed83de28e5a39949981e2719c343df02c69c0c886b7b353b7",
-  "subtitle": "AI Video Editor",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6da62e83553c2f59f678b1b205a72b7d69cfd6e5117f495148dc6a01de856299",
+  "subtitle": "Subscription unlocked video editor",
   "tags": [
    "videoleap",
    "video editor",
-   "ai",
-   "patched",
+   "subscription unlocked",
+   "photo video",
+   "editing",
    "unlocked"
   ]
  },
@@ -47249,6 +47270,22 @@
    "ios"
   ]
  },
+ "com.openminis.ictrl.uitests.xctrunner": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "iCTRL Runner lets you execute authorized XCUITest automation on your own iPhone or iPad. Requires Developer Mode and mounting a Developer Disk Image (DDI). The iCTRL management side is optional; you can also mount the DDI using StikDebug or Xcode. For best results, use a recent version of SideStore that supports signed embedded test packages.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d02550836be440a1d102caea4f7a9beba150ea3e8a5969b2e3bf46fd287fde9c",
+  "subtitle": "Run authorized XCUITest automation on your device",
+  "tags": [
+   "xcuitest",
+   "automation",
+   "testing",
+   "developer",
+   "sidestore"
+  ]
+ },
  "com.opentechiz.heavybagpro": {
   "category": "other",
   "date": "2026-10-27",
@@ -52434,6 +52471,28 @@
    "powerful",
    "utilities",
    "remoter"
+  ]
+ },
+ "com.research.metricmeasurement-poc": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "A CocoaTop-inspired process monitor for iPhone, showing live device-wide CPU and RAM usage alongside process snapshots from performance traces. Inspect memory, CPU time, thread states, and I/O counters, and share the latest trace. Requires iOS 26.0 or later.",
+  "features": [
+   "Live CPU and RAM usage",
+   "Process snapshots from traces",
+   "Inspect memory, CPU time, thre",
+   "Share latest trace"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8a46e57c49781f6b7454faac408e2921493dffa084f6a86a0aacc0206bc1f0b9",
+  "subtitle": "Live CPU and RAM monitor for iPhone",
+  "tags": [
+   "cpu",
+   "ram",
+   "monitor",
+   "process",
+   "performance",
+   "ios"
   ]
  },
  "com.resonantcavity.Voloco": {
@@ -58727,26 +58786,22 @@
   ]
  },
  "com.strata.app": {
-  "category": "utilities",
-  "date": "2026-12-08",
-  "description": "Strata (\u53e0\u5883) is a remote desktop application that uses a single UDP port for multiplexing, provides Ed25519 authentication to prevent man-in-the-middle attacks, supports native keyboard input, offers UU touch control with 10-finger free button mapping, and delivers true 10-bit HDR10 and 4:4:4 color with FEC/NACK for weak network resilience.",
+  "category": "other",
+  "date": "2026-12-09",
+  "description": "Strata Remote\u662f\u7eafRust v5\u5185\u6838\u5e94\u7528\uff0c\u5177\u67091.5-RTT\u6781\u901f\u63e1\u624b\u30016\u8def\u5e76\u53d1P2P\uff085G\u62bd\u5c49+\u751f\u65e5\u6096\u8bba\u6253\u6d1e\uff09\u3001\u539f\u751f\u8f93\u5165\u6cd5\u76f4\u8f93\u3001\u865a\u62df\u6e38\u620f\u6309\u952e\u300110-bit HDR10/4:4:4\u4e0e\u52a8\u6001RS-FEC\u652f\u6301\u3002",
   "features": [
-   "Single UDP port multiplexing",
-   "Ed25519 anti-MITM authenticati",
-   "Native input method direct inp",
-   "10-finger free button mapping",
-   "True 10-bit HDR10 and 4:4:4"
+   "No Ads",
+   "Unlocked"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7add9ada7e1fe480f58671cdc1d62bb2964adeb4c2026043add1b1d2ec8d5e8e",
-  "subtitle": "High-performance remote desktop with secure UDP",
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "f557b4e5038293bdaee09d7c1fe5d69059dae70f92f49d923f3a1779e7269f02",
+  "subtitle": "Strata \u8fdc\u7a0b",
   "tags": [
-   "remote",
-   "desktop",
-   "udp",
+   "rust",
+   "p2p",
    "hdr",
-   "security",
-   "input"
+   "fec",
+   "remote"
   ]
  },
  "com.stratospheregames.dawnofages": {
@@ -68396,21 +68451,14 @@
   ]
  },
  "com.utmapp.UTM-SE": {
-  "category": "other",
-  "date": "2026-11-08",
-  "description": "UTM is a full featured virtual machine host for iOS. It allows you to run Windows, Android, and more on your iPhone and iPad.",
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "UTM SE runs a virtual machine on iPhone and iPad. The SE version does not use JIT and has lower performance than the regular version. No system image is included.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "bf9d2bedc2856a8536f35094b34fbdff9ba3a9af374ca01b937e4ec9c466431e",
-  "subtitle": "Run Windows, Android on iOS",
-  "tags": [
-   "virtual-machine",
-   "ios",
-   "windows",
-   "android",
-   "iphone",
-   "ipad"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "9e5974cb744d3afd09bec484a864ee1515192f681ca005c882438e2379df2503",
+  "subtitle": "UTM SE for iPhone and iPad",
+  "tags": []
  },
  "com.utmapp.UTM-SE454": {
   "category": "utilities",
@@ -83511,24 +83559,23 @@
  },
  "org.animeko.animeko": {
   "category": "entertainment",
-  "date": "2026-10-14",
-  "description": "Animeko is an anime tracking and viewing platform that combines searching, following, and watching. It supports Bangumi cloud collection synchronization, offline caching, BitTorrent playback, and bullet comment cloud filtering. Built entirely with Kotlin and Compose Multiplatform.",
+  "date": "2026-12-09",
+  "description": "Animeko helps you track your anime watching progress and synchronize with Bangumi. It supports danmaku comments and offline caching. The app is not a content licensor.",
   "features": [
-   "Bangumi Sync",
-   "Offline Caching",
-   "BitTorrent",
-   "Cloud Filtering"
+   "Bangumi sync",
+   "Danmaku support",
+   "Offline cache"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c1ccd91c6fb013c0fc3aae803b1bf780d1f2856fc3ccf22b382d1f708477be9f",
-  "subtitle": "An open source anime tracking and viewing platform",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c5df10b53c4e9337491ee7748fc446b7df74fcdc987f1b32dd68cacc9f02464a",
+  "subtitle": "Track anime progress, sync Bangumi, support danmaku and off\u2026",
   "tags": [
    "anime",
+   "bangumi",
    "tracker",
-   "streaming",
-   "torrent",
-   "kotlin",
-   "open source"
+   "danmaku",
+   "offline",
+   "progress"
   ]
  },
  "org.borrowedcache.ultimate531": {
@@ -84433,19 +84480,19 @@
  },
  "org.provenance-emu.provenance.alpha": {
   "category": "games",
-  "date": "2026-11-26",
-  "description": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install. Supports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
+  "date": "2026-12-09",
+  "description": "The official no-extensible Alpha version with bundle ID Alpha (42bbe8f). It does not contain commercial game ROMs or BIOS. This is a standalone release.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "f7c67dc13f52376409c83a8a8099239ded5288f4aafe874a0d3155052573ab63",
-  "subtitle": "Alpha builds for retro game emulation",
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "c2ef90eb63d184cd6f4fdb1c8110a942e8554a0e4f6be9e8c29f5b2fa66fc107",
+  "subtitle": "Alpha ROM No Extensible Edition",
   "tags": [
-   "retro",
-   "emulator",
-   "multi-system",
    "alpha",
-   "testing",
-   "ios"
+   "rom",
+   "bundle",
+   "no-extensible",
+   "unstable",
+   "provenance"
   ]
  },
  "org.quiche.Browser": {
@@ -84685,19 +84732,19 @@
  },
  "org.scummvm.scummvm": {
   "category": "games",
-  "date": "2026-11-05",
-  "description": "ScummVM lets you play classic graphical point-and-click adventure games and role-playing games on your device. You must provide your own legally obtained game data files. The program interprets game scripts and provides a unified interface for many vintage titles.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "c836eeea60ae6280eafc5f3147e95b2a0b4a36b3652bf0b08d945ad3806426dd",
-  "subtitle": "Run classic adventure and RPG games",
+  "date": "2026-12-09",
+  "description": "ScummVM is used to run classic point-and-click adventure games. The original package is a signed release from upstream and can also work on new systems with App Store version. Business games require you to provide own licensing data.",
+  "features": [
+   "Signed Release",
+   "App Store Version"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "efea751023b8aafcfaeb9a2acd41f8801603edddbbbd2f19a0ad54184db4ca5c",
+  "subtitle": "ScummVM: Classic Adventure Games",
   "tags": [
-   "scummvm",
    "adventure",
-   "point-and-click",
-   "rpg",
-   "retro",
-   "interpreter"
+   "games",
+   "point-and-click"
   ]
  },
  "org.skydomain.foodcamera": {
@@ -86833,6 +86880,23 @@
    "post-apocalyptic"
   ]
  },
+ "top.sushuheng.seekdeck": {
+  "category": "utilities",
+  "date": "2026-12-09",
+  "description": "Based on the open-source DeepSeek Chat Demo, this standalone iPhone and iPad client supports the official DeepSeek API key, Magpie, and custom providers compatible with Anthropic Messages, OpenAI Chat Completions, or Responses.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5787fe2338c3b4afe48ebf27777600be0e9a078b5fb6c780dc1798c04e1ca952",
+  "subtitle": "DeepSeek chat client for iPhone and iPad",
+  "tags": [
+   "deepseek",
+   "chat",
+   "client",
+   "api",
+   "openai",
+   "anthropic"
+  ]
+ },
  "tower.defense.survival.arena": {
   "category": "games",
   "date": "2026-11-27",
@@ -86957,22 +87021,25 @@
  },
  "tv.twitch": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Twitch for iOS with customizable chat, extra emotes, ad blocking and more. Full changelog available on GitHub.",
+  "date": "2026-12-09",
+  "description": "Twitch++ (Twitch Fox) provides ad\u2011free viewing of live streams, the ability to download clips, and additional settings tweaks. It includes live video of games, real\u2011time chat, and the option to go live from the app. Content covers esports, art, music, cooking, and more from various streamers and partners.",
   "features": [
-   "Ad blocking",
-   "Extra emotes",
-   "Customizable chat"
+   "Ad\u2011Free",
+   "Download Clips",
+   "Tweak Settings",
+   "Live Chat",
+   "Go Live"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "82608e87d7742ffd36ab84564ad9e32be0b49581f4e2bf2026ecef3a25abf788",
-  "subtitle": "Customizable chat, extra emotes, ad blocking",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "29bd4b027d66816ce8e32a161013d15d70ccdf3abe01668e15163a347f0ee3b3",
+  "subtitle": "Ad\u2011free Twitch with clip downloads",
   "tags": [
    "twitch",
+   "streaming",
+   "gaming",
+   "live",
    "chat",
-   "emotes",
-   "ads",
-   "streaming"
+   "clips"
   ]
  },
  "tv.twitch.32.0.twitchcontrol.0.0.7.zerodeadbeef": {
