@@ -449,19 +449,21 @@
  },
  "Mailroom.Canary-iOS": {
   "category": "utilities",
-  "date": "2026-11-22",
-  "description": "Canary Mail IPA v5.13.0 is a modified iOS application that provides a secure and private email experience. This version is distributed via ipaomtk.com as a modified IPA package. The original Canary Mail app offers end-to-end encryption, PGP support, and privacy-focused email management. This modified release may include alterations not present in the official App Store version.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "1c8d085e1ea664210537e717966a2c2e41b260f8a131189751b48bed014737f7",
-  "subtitle": "Secure private email client (modified IPA)",
+  "date": "2026-12-10",
+  "description": "Canary Mail is an email client with pro features unlocked. Some features may only work with TrollStore or jailbreak. Requires iOS 13.0 or later. Tweak by Ravand.",
+  "features": [
+   "Pro features unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7f5376e6e5e18351845f12dad76d0e9dd1678bf0dcd3494658db94b087042ea1",
+  "subtitle": "Email app with pro features unlocked",
   "tags": [
    "email",
    "mail",
-   "secure",
-   "private",
-   "modified",
-   "ipa"
+   "pro",
+   "unlocked",
+   "trollstore",
+   "jailbreak"
   ]
  },
  "MehmetCanAlaca.Pin-Travel": {
@@ -2634,6 +2636,24 @@
    "reading",
    "watching",
    "entertainment",
+   "yorin"
+  ]
+ },
+ "app.yorin.ios.nightly": {
+  "category": "other",
+  "date": "2026-12-10",
+  "description": "Yorin Nightly provides beta builds of the Yorin app for testers. It installs separately from the regular app, allowing you to test new versions without affecting your stable installation.",
+  "features": [
+   "Beta builds",
+   "Separate installation"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "87bdba08d8af3adab8513a5fcc14fa7ae7f184ae4619cacc295ef4e7fdcbb003",
+  "subtitle": "Beta builds for testers, installs alongside the regular app.",
+  "tags": [
+   "beta",
+   "testing",
+   "nightly",
    "yorin"
   ]
  },
@@ -21067,25 +21087,17 @@
  },
  "com.facebook.Facebook": {
   "category": "social",
-  "date": "2026-12-09",
-  "description": "Facebook Wolf adds new features to Facebook, including disabling read receipts and typing status in messages, removing feed ads, disabling story read receipts and auto-advance, saving story images and videos, and saving feed videos by long-pressing. Note: story ad removal is currently not working.",
-  "features": [
-   "No Feed Ads",
-   "Disable Read Receipts",
-   "Disable Typing Status",
-   "Save Story Images and Videos",
-   "Save Feed Videos"
-  ],
+  "date": "2026-12-10",
+  "description": "Facebook is a social networking application. The provided source description is minimal and includes no further details about features or functionality.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e206b14414cb8b0eea4162873bf3a9c88b1dba82490d6eff7eecce23839deec7",
-  "subtitle": "Enhanced Facebook experience with extra privacy and control",
+  "src_hash": "66176db0eb7d273aaaed2f3b2dee0782b7180bb247149ec67aeb6a70e61cfee2",
+  "subtitle": "Social networking app",
   "tags": [
    "facebook",
-   "privacy",
-   "ads",
-   "stories",
-   "messages",
-   "video"
+   "social",
+   "networking",
+   "app"
   ]
  },
  "com.facebook.Facebook2": {
@@ -52380,19 +52392,21 @@
  },
  "com.reddit.Reddit": {
   "category": "social",
-  "date": "2026-12-09",
-  "description": "Reddit++ is an enhanced client for browsing Reddit. The developer is Moe. The app is currently in development with features coming soon.",
-  "features": [],
+  "date": "2026-12-10",
+  "description": "RedditFilter lets you filter out unwanted content from your Reddit feed. It is configurable from in-app settings. Requires iOS 14.0 or later. The source code is available on GitHub.",
+  "features": [
+   "Configurable in-app settings"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "4bebccb5ea0d59108f0478f8eb4182eb7e30db400e2977826ec5f74d936f33da",
-  "subtitle": "Enhanced Reddit client",
+  "src_hash": "c6cd6e3e710038155584c4f428fc5a00a498f9bf2f978e3acbc74d135bb18593",
+  "subtitle": "Filter unwanted content from your Reddit feed",
   "tags": [
    "reddit",
-   "client",
-   "browsing",
-   "social",
-   "news",
-   "app"
+   "filter",
+   "feed",
+   "content",
+   "ios",
+   "utilities"
   ]
  },
  "com.redfalcon.basketballgoat.ios": {
@@ -58474,20 +58488,23 @@
   ]
  },
  "com.stik.stikdebug": {
-  "category": "developer",
-  "date": "2026-11-08",
-  "description": "StikDebug addresses the JIT (Just-In-Time) compilation restriction that limits running emulators and advanced sideloaded apps on iPhone. The tool enables debugging capabilities for apps that require JIT compilation support.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "2194c12e110328f46e60341046db02164be4140c162ed3d67b4be866a50f4411",
-  "subtitle": "JIT debugging for sideloaded apps and emulators",
+  "category": "utilities",
+  "date": "2026-12-10",
+  "description": "StikDebug provides a list of officially supported apps and their bundled scripts. The project is open source and available on GitHub. The IPA is linked directly to the official GitHub Release assets and requires manual signing for installation.",
+  "features": [
+   "Open Source",
+   "Official Assets"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "be66f4dd443fe60d466c74995dd95a8fe3e868a9c1995a71ae5374011058f600",
+  "subtitle": "Official support and scripts for StikDebug apps",
   "tags": [
-   "jit",
-   "debugging",
-   "sideloading",
-   "emulators",
-   "compilation",
-   "developer-tools"
+   "stikdebug",
+   "debug",
+   "scripts",
+   "ipa",
+   "github",
+   "utilities"
   ]
  },
  "com.stippl.stippl": {
@@ -75420,20 +75437,20 @@
   ]
  },
  "dev.ibuilder.app": {
-  "category": "games",
-  "date": "2026-12-09",
-  "description": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game. No game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
+  "category": "utilities",
+  "date": "2026-12-10",
+  "description": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game. No game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple. What the app can do depends on the certificate you install it with: see the README.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e3953f89d6a78e482eb318c46cfb396862b767df0929b2508c4a490a8aa0610e",
-  "subtitle": "Convert your Switch game dumps to native iOS builds",
+  "src_hash": "f3ec0f68957142fb77c00bbbdd2798c918c59d243c642503b138e1414a7f0e1a",
+  "subtitle": "Convert Switch dumps to native iOS builds",
   "tags": [
    "switch",
    "game",
    "converter",
    "ios",
-   "shader",
-   "experimental"
+   "experimental",
+   "utility"
   ]
  },
  "dev.infinityf4p.tiebapure": {
@@ -84561,20 +84578,24 @@
  },
  "org.ppsspp.ppsspp": {
   "category": "games",
-  "date": "2026-11-03",
-  "description": "The best retro game emulator with gold unlocked. Play your favorite retro games on your device with high compatibility and performance.",
+  "date": "2026-12-10",
+  "description": "PPSSPP is a PSP emulator that lets you play your PSP ISOs on iOS. It supports Vulkan and Metal graphics, save states, networking, and cheats. The app is licensed under GPL-2.0+ and requires iOS 11 or later. The bundle ID org.ppsspp.ppsspp is verified from the IPA.",
   "features": [
-   "Gold Unlocked"
+   "Vulkan/Metal support",
+   "Save states",
+   "Networking",
+   "Cheats"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "16396fa8d858f33ed5a90c5bfbf52ed18c26007df021f730201b704e4efc23e4",
-  "subtitle": "Retro game emulator with gold unlocked",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6d18bcc64e1e499d41e24999e97fe7a1c1ade8902dca6bfdf43b1edcfcb0c7ca",
+  "subtitle": "PSP emulator with Vulkan/Metal, save states, networking",
   "tags": [
+   "psp",
    "emulator",
-   "retro",
    "games",
-   "gold",
-   "ppsspp"
+   "vulkan",
+   "metal",
+   "save states"
   ]
  },
  "org.ppsspp.ppsspp-free": {
@@ -86942,18 +86963,18 @@
  },
  "thewonderofyou.Feather": {
   "category": "developer",
-  "date": "2026-12-09",
-  "description": "Feather is a free on-device iOS application manager/installer built with UIKit for quality. It allows you to manage and install applications directly on your device.",
-  "features": [],
+  "date": "2026-12-10",
+  "description": "Feather is an application with premium features already injected, providing access to the full experience without additional purchases.",
+  "features": [
+   "Premium"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f23d63fe0946704cd8c619cfec5f7edf06c379e4925a3aaebeb2d6815447c81d",
-  "subtitle": "On-device iOS app manager and installer",
+  "src_hash": "97187b1ff834a669450be143a316104c6164d24b9bacb172b5a92c81e9a5f766",
+  "subtitle": "Premium Features Unlocked",
   "tags": [
-   "app manager",
-   "installer",
-   "ios",
-   "on-device",
-   "free"
+   "premium",
+   "injected",
+   "app"
   ]
  },
  "thijs.personal.MeloNX200421": {
