@@ -11789,23 +11789,23 @@
  },
  "com.barnabas.absorb": {
   "category": "entertainment",
-  "date": "2026-10-19",
-  "description": "Absorb is a modern audiobookshelf client featuring a card-based player experience. Connect to your self-hosted audiobookshelf server to listen to your audiobooks and podcasts. Enjoy chaptered podcasts with rich HTML descriptions. The app replaces traditional player screens with full-screen absorbing cards.",
+  "date": "2026-12-11",
+  "description": "Absorb is an audiobook and ebook app that works with Audiobookshelf and BookOrbit servers. You can listen, read, or do both at once with read along. It runs on Android, iPhone, iPad, Windows, Wear OS, Android TV, in the car, and in a browser. The app is developed by a human with AI assistance for writing, refactoring, and reviewing code. Every change is reviewed, tested, and shipped intentionally.",
   "features": [
-   "Card-based player",
-   "Audiobookshelf integration",
-   "Podcast support",
-   "Rich HTML descriptions"
+   "Read along",
+   "Multi-platform",
+   "Human-developed with AI assist"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6df6b8c04c70847087e1c926404ff5fc98eedf17a2faaac39479e9eeb50237e0",
-  "subtitle": "Modern audiobookshelf client",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f91dda98ab9a17b1a933750e066ddc797ed6e922289a0fe83e2b9c4c6a4eb265",
+  "subtitle": "Audiobooks and ebooks for Audiobookshelf and BookOrbit",
   "tags": [
-   "audiobook",
+   "audiobooks",
+   "ebooks",
    "audiobookshelf",
-   "podcast",
-   "player",
-   "streaming"
+   "bookorbit",
+   "read along",
+   "cross-platform"
   ]
  },
  "com.barnstormgames.chasewtus": {
@@ -13541,17 +13541,19 @@
  "com.burbn.instagram": {
   "category": "social",
   "date": "2026-12-11",
-  "description": "Regram is a tweak for Instagram. It has the original Instagram bundle ID. You need to delete the original Instagram before installing. Currently available only to Patreon subscribers. Activate license by connecting your Patreon account from inside Regram Settings. Access Regram settings by long-pressing on the Home tab bar button or from Instagram settings.",
-  "features": [],
+  "description": "Instagram is a social networking app that allows users to share photos and videos, follow other users, and interact with content through likes and comments. This version is described as injected with premium features.",
+  "features": [
+   "Premium features"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ca154c2a87c3afb717060e97b180a3f0649f8c1290fdb63509a194a89703cc38",
-  "subtitle": "All-in-one Instagram tweak",
+  "src_hash": "722388a574258c446b4db94fbe2dfb96050f9ac7fdd3a7ed8b25aa6ebdff34c1",
+  "subtitle": "Social media app with premium features",
   "tags": [
    "instagram",
-   "tweak",
-   "patreon",
-   "settings",
-   "social"
+   "social",
+   "photos",
+   "videos",
+   "sharing"
   ]
  },
  "com.busuu.english.app": {
@@ -14704,25 +14706,25 @@
  },
  "com.chrissotraidis.daggerpad": {
   "category": "games",
-  "date": "2026-12-04",
-  "description": "DaggerPad brings The Elder Scrolls II: Daggerfall to iPad through Daggerfall Unity, with Metal rendering and touch-first controls. It provides a landscape touch interface for movement, looking, combat, conversations, inventory, and the original game's dense UI. Supports keyboard, trackpad, mouse, and controller input, and setup via Files. You supply your own classic Daggerfall files. The app is a native iPadOS port based on Vwing's Daggerfall Unity Android fork, with iPadOS integration, native pointer input, Files import, and lifecycle handling. It contains no Daggerfall files, Bethesda game data, or prepared playable archive.",
+  "date": "2026-12-11",
+  "description": "DaggerPad brings The Elder Scrolls II: Daggerfall to iPad using the open-source Daggerfall Unity engine. It features Metal rendering, touch-first controls, setup via the Files app, and support for keyboard, pointer, and controllers. iPad only. You must supply your own Daggerfall game files; no game data is included. Setup and support are available at the provided GitHub link.",
   "features": [
-   "Touch controls",
+   "Metal rendering",
+   "Touch-first controls",
    "Keyboard support",
-   "Trackpad support",
-   "Mouse support",
+   "Pointer support",
    "Controller support"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f997fcdb52e5c10ad4bb0df536d6161ebd33b3f1f18439105293f635d3d37742",
-  "subtitle": "Daggerfall on iPad via Daggerfall Unity",
+  "src_hash": "ba8cde9c88706ae1a2954c429d76898343599e5149af69561c6defaf848ab6f2",
+  "subtitle": "Play Daggerfall on iPad via Unity engine",
   "tags": [
    "daggerfall",
-   "ipad",
    "unity",
+   "ipad",
    "rpg",
-   "elder-scrolls",
-   "touch"
+   "open-source",
+   "metal"
   ]
  },
  "com.chrissotraidis.deviltouch": {
@@ -19989,20 +19991,19 @@
   ]
  },
  "com.emp0ry.mirushin": {
-  "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "MiruShin is a modern Flutter media app that supports discovery, AniList tracking, addons, and smooth playback on desktop and mobile. It is built for media enthusiasts who want a unified experience for finding and enjoying content.",
+  "category": "developer",
+  "date": "2026-12-11",
+  "description": "MiruShin is a developer guide for the Universal Addon Engine. It provides documentation and instructions for developers working with the addon engine.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3977a237a7ac372ff7a7327497436b3b50a6b86e76544a17e4c70cff809900e7",
-  "subtitle": "Modern Flutter media discovery and tracking app",
+  "src_hash": "4899a512c5fc52623162a35446a617c6120271e7aab3d0e262a9b65a64a351f4",
+  "subtitle": "Universal Addon Engine developer guide",
   "tags": [
-   "media",
-   "anilist",
-   "addons",
-   "playback",
-   "flutter",
-   "discovery"
+   "addon",
+   "engine",
+   "developer",
+   "guide",
+   "documentation"
   ]
  },
  "com.emrecanacer.AILanguage": {
@@ -24175,26 +24176,18 @@
   ]
  },
  "com.giovlnv.tarotreader": {
-  "category": "entertainment",
-  "date": "2026-12-03",
-  "description": "Familiar is a study companion for tarot, Lenormand, astrology, numerology, and any other subject. It turns books into audiobooks read on the phone, with text following along. Notes, readings, and flashcards are kept next to the books. A small familiar guides the path. Features include listening and reading with synchronized text, notes tied to exact passages, highlights, bookmarks, and questions to Claude. You can log readings in the Journal for tarot, Lenormand, or custom decks, and maintain notes and flashcards for study subjects.",
-  "features": [
-   "Listen and read",
-   "Notes tied to passages",
-   "Highlights and bookmarks",
-   "Journal for readings",
-   "Flashcards"
-  ],
+  "category": "utilities",
+  "date": "2026-12-11",
+  "description": "Familiar is a utility app that helps users manage everyday activities. It provides tools for organizing tasks and tracking routines. The app focuses on simplicity and ease of use.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9949ad3f61f28633255a36766950c544ad6b74d4a6c905f85db6d6cb5a242e0e",
-  "subtitle": "Study companion for tarot, Lenormand, astrology, numerology",
+  "src_hash": "c5015bb12223923e74593bda9e5d806ffacf39b99214150003ebadb5c3b93566",
+  "subtitle": "Personal utility app for daily tasks",
   "tags": [
-   "tarot",
-   "lenormand",
-   "astrology",
-   "numerology",
-   "study",
-   "flashcards"
+   "tasks",
+   "routine",
+   "organizer",
+   "simple"
   ]
  },
  "com.gismart.equalizer2": {
@@ -24235,19 +24228,25 @@
  },
  "com.github.cyrilpeng.veneranext": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "VeneraNext is a cross-platform manga reader built with Flutter. It supports reading local comics, WebDAV comic sources, and third-party online comic sources. Available on Android, iOS, Windows, Linux, and macOS.",
-  "features": [],
+  "date": "2026-12-11",
+  "description": "VeneraNext is a fork of Venera, a Flutter-based cross-platform manga reader supporting iOS, Android, Windows, Linux, and macOS. It reads local manga and network sources. The app minimizes interruptions: long works can be read continuously across chapters in a waterfall layout. It supports favorites, follow updates, offline downloads, and syncs data across devices via WebDAV. The source repository includes four Venera-family readers (VeneraX, Venera Prime, VeneraNext, Venera-SSR), each a separate app with distinct bundle IDs, installable side by side. Their features overlap heavily; choose based on need. Licensed under GPL-3.0.",
+  "features": [
+   "Waterfall Reading",
+   "Offline Downloads",
+   "WebDAV Sync",
+   "Favorites",
+   "Track Updates"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e602fe2e6c9dcc9d1e36d80b613c09e14d6966108312e72f515587a0aeaf53c0",
-  "subtitle": "Cross-platform manga reader with local, WebDAV & online sou\u2026",
+  "src_hash": "e82749c2b12ce17b743a2175670b542d358b951f59a53ce6f0f48a209b0f56fa",
+  "subtitle": "Cross-platform manga reader with local and web sources",
   "tags": [
    "manga",
-   "comic",
    "reader",
+   "comic",
+   "flutter",
    "webdav",
-   "cross-platform",
-   "flutter"
+   "offline"
   ]
  },
  "com.github.kiastr.venera-ssr": {
@@ -59090,24 +59089,24 @@
  },
  "com.stremiox.app.native": {
   "category": "entertainment",
-  "date": "2026-11-09",
-  "description": "VortX is a native media application available for Apple TV, iPhone, iPad, and Mac, as well as Android devices. Browse your add-ons and personal media, pick a source, and keep your profiles and progress synced with a VortX account. Built using SwiftUI with native playback engines, it is not a web wrapper. This release removes the old comparison engine and Node runtime while retaining Stremio-compatible add-ons, optional Stremio account and library import, and Cinemeta support. Android remains a technical preview.",
+  "date": "2026-12-11",
+  "description": "VortX is a media app for Apple TV, iPhone, iPad, Mac, Android phones, tablets and TVs, with a web app in your browser. Bring your add-ons, debrid and Usenet services and personal media servers, pick a source and keep your profiles, Library and progress together with a VortX account. VortX is Apple first. Android is available as a technical preview, so expect missing features and rough edges compared with the Apple apps. Current release includes tools in the profile picker to back up, repair, restore and verify your account, or export diagnostics, without opening a profile. AetherEngine is available on iPhone, iPad and Mac, alongside Apple TV, as a player you can choose. Saved playlists and\u2026",
   "features": [
-   "Native playback engines",
-   "Add-on browsing",
-   "Personal media support",
-   "Profile and progress sync",
-   "Stremio-compatible add-ons"
+   "Account backup, repair, restor",
+   "AetherEngine player",
+   "Saved playlists and queues",
+   "Play next"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e3ee9e146919740420b8cd6fd66519940f55aeab88b31345016b457e70571968",
-  "subtitle": "Native media app for your add-ons and personal media",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c2fd04a5ce111ff6641ab0541d0df15cfe53055abb38b7cdb43bd64d4b855869",
+  "subtitle": "Media app for Apple TV, iPhone, iPad, Mac, Android, and web",
   "tags": [
    "media",
    "streaming",
-   "player",
-   "video",
-   "entertainment"
+   "apple tv",
+   "android",
+   "web",
+   "playlist"
   ]
  },
  "com.stromming.Plants": {
@@ -74873,20 +74872,22 @@
   ]
  },
  "dazz.camera.vintagecamera": {
-  "category": "games",
-  "date": "2026-11-10",
-  "description": "Dazz offers full access to all features with premium unlocked. Experience the game with enhanced options and complete functionality.",
+  "category": "photo-video",
+  "date": "2026-12-11",
+  "description": "Dazz is a photo and video application that includes Pro features. The app is described as having Pro capabilities, which are available to users.",
   "features": [
-   "Premium Unlocked"
+   "Pro"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "34d86b81aaf6494ca82affdcbc2e1adddca7b1c2a835403014e74b47d84a4337",
-  "subtitle": "Premium Unlocked",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1f70ac61e562effd9571331ad6b0cad778333b73bc7fead18a6bb1ff16d6cf7c",
+  "subtitle": "Photo and video app with Pro features",
   "tags": [
-   "dazz",
-   "games",
-   "premium",
-   "unlocked"
+   "photo",
+   "video",
+   "pro",
+   "camera",
+   "editing",
+   "media"
   ]
  },
  "de.BodyFast.BodyFast2": {
