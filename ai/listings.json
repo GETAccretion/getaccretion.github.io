@@ -1900,21 +1900,20 @@
  },
  "app.naviamp.ios": {
   "category": "entertainment",
-  "date": "2026-12-09",
-  "description": "Naviamp is an independent third-party client for Navidrome, letting you play music from the server you choose. Available for macOS via the Mac App Store, for Windows via the Microsoft Store, and as beta builds through TestFlight for macOS and iOS. Linux x86_64 Flatpak is available from the official signed GitHub Pages repository, including v2.13.0 with Java, and runs on X11 or XWayland. Existing Flatpak installations can update through the same signed remote. Not affiliated with or endorsed by the Navidrome project.",
+  "date": "2026-12-11",
+  "description": "Naviamp is an independent third-party client for the Navidrome music server. Your music stays with the server you choose. Available for macOS via the Mac App Store, for Windows via the Microsoft Store, and for Linux via an official x86_64 Flatpak from the developer's signed GitHub Pages repository. The signed Flatpak package contains v2.13.1, includes Java, and runs on X11 or XWayland. Beta builds are available through TestFlight for macOS and iOS. Linux DEB, RPM, and portable ZIP downloads are also available.",
   "features": [
-   "Third-party client",
-   "Server-based playback",
-   "Signed builds",
+   "Signed Flatpak",
+   "Beta builds via TestFlight",
    "Cross-platform"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8b6aef97ffd30e2912c10c99301f59cb4246a6f0e5fa2e0dc16e5538a9e34642",
-  "subtitle": "Music player for your Navidrome server",
+  "src_hash": "b0831048c46e27a581cb473398f607ebb4e7ce42903eddcfd03c6b9d9ea33023",
+  "subtitle": "Music player for your own server",
   "tags": [
    "music",
-   "player",
    "navidrome",
+   "client",
    "macos",
    "windows",
    "linux"
@@ -13541,14 +13540,18 @@
  },
  "com.burbn.instagram": {
   "category": "social",
-  "date": "2026-11-25",
-  "description": "Instagram is injected with Premium. No further details available in source text.",
+  "date": "2026-12-11",
+  "description": "Regram is a tweak for Instagram. It has the original Instagram bundle ID. You need to delete the original Instagram before installing. Currently available only to Patreon subscribers. Activate license by connecting your Patreon account from inside Regram Settings. Access Regram settings by long-pressing on the Home tab bar button or from Instagram settings.",
   "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "722388a574258c446b4db94fbe2dfb96050f9ac7fdd3a7ed8b25aa6ebdff34c1",
-  "subtitle": "Instagram Starter",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ca154c2a87c3afb717060e97b180a3f0649f8c1290fdb63509a194a89703cc38",
+  "subtitle": "All-in-one Instagram tweak",
   "tags": [
-   "instagram"
+   "instagram",
+   "tweak",
+   "patreon",
+   "settings",
+   "social"
   ]
  },
  "com.busuu.english.app": {
@@ -41688,6 +41691,29 @@
    "ios"
   ]
  },
+ "com.mcxen.ZFeed": {
+  "category": "entertainment",
+  "date": "2026-12-11",
+  "description": "ZFeed is a multi-source RSS reader that supports local feeds, Feedly, and Inoreader. It offers native rich text layout, offline formulas, image-less mode, e-ink reading, and wide-screen two-column view. It supports OPML import and export, and can export articles as PDF or Markdown.",
+  "features": [
+   "OPML import/export",
+   "PDF export",
+   "Markdown export",
+   "Offline formulas",
+   "Image-less mode"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7600834c4d0383586575f4ea8fbd7d63d08d669f76ed0aa2022935e76c7b824e",
+  "subtitle": "Multi-source RSS reader for local, Feedly, Inoreader",
+  "tags": [
+   "rss",
+   "reader",
+   "feedly",
+   "inoreader",
+   "opml",
+   "pdf"
+  ]
+ },
  "com.md3music.md3music": {
   "category": "entertainment",
   "date": "2026-11-26",
@@ -58488,23 +58514,19 @@
   ]
  },
  "com.stik.stikdebug": {
-  "category": "utilities",
-  "date": "2026-12-10",
-  "description": "StikDebug provides a list of officially supported apps and their bundled scripts. The project is open source and available on GitHub. The IPA is linked directly to the official GitHub Release assets and requires manual signing for installation.",
-  "features": [
-   "Open Source",
-   "Official Assets"
-  ],
+  "category": "developer",
+  "date": "2026-12-11",
+  "description": "StikDebug is an on-device debugger and developer toolbox for iOS 17.4 and later. It is powered by idevice. Note: Requires LocalDevVPN. Cannot be natively used inside LiveContainer to enable JIT for the same LiveContainer.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "be66f4dd443fe60d466c74995dd95a8fe3e868a9c1995a71ae5374011058f600",
-  "subtitle": "Official support and scripts for StikDebug apps",
+  "src_hash": "7b0f2c270c0541534dad38be70d9436c93d75c9b6f6531f621280ae85439066c",
+  "subtitle": "On-device debugger for iOS 17.4+",
   "tags": [
-   "stikdebug",
-   "debug",
-   "scripts",
-   "ipa",
-   "github",
-   "utilities"
+   "debugger",
+   "ios",
+   "developer",
+   "toolbox",
+   "idevice"
   ]
  },
  "com.stippl.stippl": {
@@ -87150,19 +87172,20 @@
   ]
  },
  "tv.onside.app": {
-  "category": "entertainment",
-  "date": "2026-11-26",
-  "description": "Onside TV is a clean IPTV app for iPhone with a sports score center built in. It used to be called Nebulo, same app with a new name. Check the scores, tap a game, and it finds the channel that's showing it on your own IPTV service. Onside TV doesn't come with any channels. You need your own subscription from an IPTV provider.",
-  "features": [
-   "No Ads"
-  ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "a46f9bb84bc0a8272e6baffae78fbeb3c661081ff946204639e129b24d7cceab",
-  "subtitle": "Onside TV - IPTV Scores",
+  "category": "games",
+  "date": "2026-12-11",
+  "description": "Onside TV is a live sports scores and TV player app for iPhone. Formerly known as Nebulo, it lets you check scores and find which channel is showing a game on your own TV service. The app does not include any channels; you must sign in with M3U or Xtream credentials from your TV provider.\n\nSports coverage includes live scores, schedules, and standings for NFL, college football, NBA, WNBA, college basketball, MLB, NHL, soccer, F1, golf, tennis, MMA, and more. You can favorite teams, leagues, drivers, and golfers to see their next game or live score on the home screen. Team, league, and driver pages include schedules, results, standings, rosters, and stats.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "017b6ba3f816318d64f4ab17313c2592719bc308a70c5b9cb51781fc2b6e3478",
+  "subtitle": "Live sports scores and TV player in one app",
   "tags": [
    "sports",
-   "iptv",
-   "scores"
+   "scores",
+   "tv",
+   "live",
+   "nfl",
+   "nba"
   ]
  },
  "tv.solea.player": {
