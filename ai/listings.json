@@ -1900,23 +1900,23 @@
  },
  "app.naviamp.ios": {
   "category": "entertainment",
-  "date": "2026-12-11",
-  "description": "Naviamp is an independent third-party client for the Navidrome music server. Your music stays with the server you choose. Available for macOS via the Mac App Store, for Windows via the Microsoft Store, and for Linux via an official x86_64 Flatpak from the developer's signed GitHub Pages repository. The signed Flatpak package contains v2.13.1, includes Java, and runs on X11 or XWayland. Beta builds are available through TestFlight for macOS and iOS. Linux DEB, RPM, and portable ZIP downloads are also available.",
+  "date": "2026-12-12",
+  "description": "Naviamp is an independent third-party client for Navidrome, letting you play music from your own server. It is not affiliated with or endorsed by the Navidrome project. Available for macOS via the Mac App Store, Windows via the Microsoft Store, and Linux via an official x86_64 Flatpak. Beta builds are available through TestFlight for macOS and iOS.",
   "features": [
-   "Signed Flatpak",
    "Beta builds via TestFlight",
-   "Cross-platform"
+   "Linux Flatpak available",
+   "Signed package"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b0831048c46e27a581cb473398f607ebb4e7ce42903eddcfd03c6b9d9ea33023",
-  "subtitle": "Music player for your own server",
+  "src_hash": "42405641c093dce620b62c79218a83ac2540c3867869f00496191053ff9ca1a2",
+  "subtitle": "Your music, your server. An independent Navidrome client.",
   "tags": [
    "music",
    "navidrome",
    "client",
+   "player",
    "macos",
-   "windows",
-   "linux"
+   "windows"
   ]
  },
  "app.netfish.ios": {
@@ -12311,24 +12311,24 @@
  },
  "com.bettermifitness.sync": {
   "category": "lifestyle",
-  "date": "2026-10-20",
-  "description": "Sync your Mi Fitness data directly to Apple Health. The app signs in to your Mi Fitness account and transfers steps, heart rate, sleep, SpO, weight, workouts including GPS routes when available, and other health metrics. Features optional auto-sync on a schedule. Your login details and health data remain strictly on your device.",
+  "date": "2026-12-12",
+  "description": "Better Mi Fitness Sync syncs your Mi Fitness data to Health Connect (Android) or Apple Health (iOS). Metrics include steps, distance, calories, heart rate (including resting heart rate and HRV), sleep with stages, SpO\u2082, weight, and workouts with GPS routes when available. Auto-sync is optional and scheduled in the background; the sync range is configurable for manual sync. The app supports 23 languages and follows your phone's language.",
   "features": [
-   "Optional auto-sync",
-   "Local data storage",
-   "GPS routes support",
-   "Background sync"
+   "Auto-sync",
+   "23 languages",
+   "Health Connect",
+   "Apple Health"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8fc5515005bcf3af661b323f3dfa94c74aebc6136b2c038a1ab9d588f098a970",
-  "subtitle": "Sync Mi Fitness data to Apple Health",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7d48c2b0d7bf85478f74a40d28a3052b1068e7d9d95629e3e73acb21f37d1094",
+  "subtitle": "Sync Mi Fitness data to Health Connect or Apple Health",
   "tags": [
    "mi fitness",
-   "apple health",
+   "health",
    "sync",
-   "health data",
-   "fitness tracker",
-   "steps"
+   "fitness",
+   "health connect",
+   "apple health"
   ]
  },
  "com.bgames.ageofrun": {
@@ -24228,25 +24228,17 @@
  },
  "com.github.cyrilpeng.veneranext": {
   "category": "entertainment",
-  "date": "2026-12-11",
-  "description": "VeneraNext is a fork of Venera, a Flutter-based cross-platform manga reader supporting iOS, Android, Windows, Linux, and macOS. It reads local manga and network sources. The app minimizes interruptions: long works can be read continuously across chapters in a waterfall layout. It supports favorites, follow updates, offline downloads, and syncs data across devices via WebDAV. The source repository includes four Venera-family readers (VeneraX, Venera Prime, VeneraNext, Venera-SSR), each a separate app with distinct bundle IDs, installable side by side. Their features overlap heavily; choose based on need. Licensed under GPL-3.0.",
-  "features": [
-   "Waterfall Reading",
-   "Offline Downloads",
-   "WebDAV Sync",
-   "Favorites",
-   "Track Updates"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e82749c2b12ce17b743a2175670b542d358b951f59a53ce6f0f48a209b0f56fa",
-  "subtitle": "Cross-platform manga reader with local and web sources",
+  "date": "2026-12-12",
+  "description": "A cross-platform comic reader built with Flutter. Supports local comics, WebDAV comic sources, and third-party online comic sources. Available on Android, iOS, Windows, Linux, and macOS.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "e602fe2e6c9dcc9d1e36d80b613c09e14d6966108312e72f515587a0aeaf53c0",
+  "subtitle": "Flutter Cross Platform Comic Reader",
   "tags": [
-   "manga",
-   "reader",
    "comic",
+   "reader",
    "flutter",
-   "webdav",
-   "offline"
+   "web"
   ]
  },
  "com.github.kiastr.venera-ssr": {
@@ -43586,21 +43578,18 @@
  },
  "com.moonlab.unfoldstories": {
   "category": "other",
-  "date": "2026-11-08",
-  "description": "Create reels and stories with Unfold. This application requires iOS 16.6 or later and is developed by blatants.",
+  "date": "2026-12-12",
+  "description": "Unfold is an app with its subscription unlocked. The app's subscription features are available without additional payment.",
   "features": [
-   "Patched",
-   "Subscription modifier"
+   "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a1da3bf971e0c74cf8a7be50e5a752bd333fd90ed4c1dd3dbc7be9943f67dbcb",
-  "subtitle": "Reels and story maker",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9da5189358c72c4393c1fec1537e385c23750ac2f1a997330b10fbc352358a22",
+  "subtitle": "Subscription Unlocked",
   "tags": [
    "unfold",
-   "reels",
-   "stories",
-   "maker",
-   "video"
+   "subscription",
+   "unlocked"
   ]
  },
  "com.moonlight.dragoncity": {
@@ -45933,22 +45922,19 @@
  },
  "com.nightcode.luci": {
   "category": "utilities",
-  "date": "2026-12-03",
-  "description": "YALA (Yet Another LuCI App) is a GPLv3 open-source mobile app for managing OpenWrt routers on Android and iOS without opening a desktop browser. It talks straight to your router over LuCI JSON-RPC, ubus, and SSH, with no cloud accounts, relay servers, or tracking SDKs.\n\nUse YALA on your home LAN or over VPN to watch live wired and wireless client traffic, cap per-device bandwidth, manage Wi-Fi radios and guest networks, control AdGuard Home DNS filtering, monitor WireGuard, OpenVPN, and Tailscale tunnels, tune SQM/Cake QoS, inspect logread/dmesg logs, run router-side WAN speed tests and diagnostics, switch dual-boot firmware slots, and install opkg or apk packages from your phone or tablet.\u2026",
-  "features": [
-   "No cloud accounts",
-   "No tracking SDKs",
-   "Open source (GPLv3)"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "df7c05bdbf094c725b5843cea7577b9f2a1c57358b12243e981eef86d5284342",
-  "subtitle": "Manage OpenWrt routers from your phone",
+  "date": "2026-12-12",
+  "description": "YALA is a GPLv3 open-source mobile app for managing OpenWrt routers on Android and iOS without opening a desktop browser. It talks straight to your router over LuCI JSON-RPC, ubus, and SSH, with no cloud accounts, relay servers, or tracking SDKs. Use YALA on your home LAN or over VPN to watch live wired and wireless client traffic, cap per-device bandwidth, manage Wi-Fi radios and guest networks, control AdGuard Home DNS filtering, monitor WireGuard, OpenVPN, and Tailscale tunnels, tune SQM/Cake QoS, inspect logread/dmesg logs, run router-side WAN speed tests and diagnostics, switch dual-boot firmware slots, and install opkg or apk packages from your phone or tablet.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "3dd214730e83749f531b50e4d10a599c3f4b0a7dcefbf945a128d5b5ab24c988",
+  "subtitle": "Manage OpenWrt Routers",
   "tags": [
    "openwrt",
    "router",
-   "luci",
-   "ssh",
-   "vpn"
+   "android",
+   "ios",
+   "networking",
+   "utils"
   ]
  },
  "com.niko.PocketWidgetsApp": {
@@ -75931,24 +75917,25 @@
  },
  "dev.seedseeker.ios": {
   "category": "other",
-  "date": "2026-11-14",
-  "description": "An extremely fast seed finder for Shattered Pixel Dungeon written in Rust. It runs significantly faster than Java seed finders on benchmark queries. Perform rich queries with multiple requirements across melee and thrown weapons, armor, wands, and rings. Share your search using short links. Scout today's UTC daily run or choose a past or future date. Explore interactive fullscreen floors and the Imp Vault, reveal secrets, and find the Rat King.",
+  "date": "2026-12-12",
+  "description": "Seed Seeker is an extremely fast seed finder for Shattered Pixel Dungeon, written in Rust. It offers native apps for Android, iOS, Linux, macOS, and Windows, and a web app for in-browser searches. The tool is 4.7 to 25.4 times faster than Java seed finders on benchmark queries. It supports rich queries for melee and thrown weapons, armor, wands, and rings. Users can share searches via short links, scout daily runs for any date, and explore interactive maps with fullscreen floors, the Imp Vault, secrets, and the Rat King. The app uses Material 3, GTK 4 and libadwaita, SwiftUI, and WinUI 3 for native interfaces.",
   "features": [
-   "Rich queries",
-   "Share links",
-   "Daily scouting",
-   "Interactive maps"
+   "4.7\u201325.4\u00d7 faster than Java see",
+   "Rich queries for weapons, armo",
+   "Share search via short links",
+   "Daily scouting for any date",
+   "Interactive maps with secrets "
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c00d241cbcaae2bb51ec8fbbef5863dfb089d3dff3954fa9c15bfa18ec63689e",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e34346fc80139d5705c815f3d4a15950653bcd7574328fe6f5e3059d64cf724d",
   "subtitle": "Fast seed finder for Shattered Pixel Dungeon",
   "tags": [
-   "seed",
-   "finder",
-   "dungeon",
+   "shattered-pixel-dungeon",
+   "seed-finder",
    "rust",
-   "game",
-   "utility"
+   "daily-run",
+   "maps",
+   "search"
   ]
  },
  "dev.sparkison.tv": {
@@ -78317,25 +78304,24 @@
  },
  "io.github.emupc.EmuPC": {
   "category": "games",
-  "date": "2026-12-08",
-  "description": "EmuPC runs real Windows games on iPhone and iPad. Sign in to Steam, GOG, Epic, EA or itch.io, download a game you own, and play it with a controller, touch, or keyboard and mouse. Features include: all your stores in one library with a will-it-run estimate for every game, Steam achievements, DLC, Workshop, Cloud saves, friends and invites, auto-fit for games closed by iOS for memory, one-tap touch controls built from each game's own key bindings, instant replay, a second phone as trackpad, and play on a TV. EmuPC needs JIT (StikDebug or the built-in helper). It is free and open source (GPL-3.0), built on Madeira by Will Faust, FEX-Emu, Wine and DXMT.",
+  "date": "2026-12-12",
+  "description": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse. JIT is required.",
   "features": [
-   "Steam achievements",
-   "Cloud saves",
+   "Controller support",
    "Touch controls",
-   "Free and open source",
-   "TV play"
+   "Keyboard and mouse support",
+   "Multiple game store support"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "bc5f1a8552fd10f38cdc59c4223610ec76aae03d3523c793b9c72186b6ae43d0",
-  "subtitle": "Play real Windows games on iPhone and iPad",
+  "src_hash": "7f0edd1d23045a9bc58386b699b0cf0d8af30f681e051147a2f62a16be01114d",
+  "subtitle": "Play Windows PC games on iPhone and iPad",
   "tags": [
    "windows",
-   "steam",
-   "gog",
-   "epic",
    "emulator",
-   "game"
+   "pc-games",
+   "wine",
+   "metal",
+   "fex-emu"
   ]
  },
  "io.github.friesi23.mhabit": {
