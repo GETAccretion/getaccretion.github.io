@@ -12311,24 +12311,19 @@
  },
  "com.bettermifitness.sync": {
   "category": "lifestyle",
-  "date": "2026-12-12",
-  "description": "Better Mi Fitness Sync syncs your Mi Fitness data to Health Connect (Android) or Apple Health (iOS). Metrics include steps, distance, calories, heart rate (including resting heart rate and HRV), sleep with stages, SpO\u2082, weight, and workouts with GPS routes when available. Auto-sync is optional and scheduled in the background; the sync range is configurable for manual sync. The app supports 23 languages and follows your phone's language.",
-  "features": [
-   "Auto-sync",
-   "23 languages",
-   "Health Connect",
-   "Apple Health"
-  ],
+  "date": "2026-12-13",
+  "description": "Sync your Mi Fitness data to Health Connect (Android) or Apple Health (iOS): steps, heart rate, sleep, workouts, and more. On Android, install the app, grant Health Connect access, sign in with your Mi account, then sync. Requires Health Connect (or the built-in version on newer phones). On iOS, re-sign and install on your iPhone. You need a certificate with HealthKit enabled, since Apple Health sync is the core feature of the app. A free Apple ID cannot use HealthKit. With a paid Apple Developer account, enable HealthKit for the app ID in the Apple Developer portal, then sign and install the IPA with your own certificate using AltStore, SideStore, or Xcode. Signing lasts one year.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7d48c2b0d7bf85478f74a40d28a3052b1068e7d9d95629e3e73acb21f37d1094",
+  "src_hash": "6ef9c41147d158e0ab10c61e41150aecc532b86c36ecbbd60ea29d177719b4bf",
   "subtitle": "Sync Mi Fitness data to Health Connect or Apple Health",
   "tags": [
    "mi fitness",
-   "health",
-   "sync",
-   "fitness",
    "health connect",
-   "apple health"
+   "apple health",
+   "sync",
+   "health",
+   "fitness"
   ]
  },
  "com.bgames.ageofrun": {
@@ -27423,24 +27418,22 @@
   ]
  },
  "com.google.ios.youtubemusic": {
-  "category": "photo-video",
-  "date": "2026-11-10",
-  "description": "Modified YouTube Music (YTM v9.31.4) packaged as YTMusicUltimate+ v2.4.1. Includes injected tweaks: Return YouTube Music Dislikes, YTMABConfig, and VolumeBoost. YouMusicPiP removed.",
+  "category": "entertainment",
+  "date": "2026-12-13",
+  "description": "Modified YouTube Music app with premium features injected. Unofficial version from unknown developer.",
   "features": [
-   "Return YouTube Music Dislikes",
-   "YTMABConfig",
-   "VolumeBoost"
+   "Premium Injected"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "696560309f416fa39f42d8a85d79048b90f9dc162a17be411dbf81849845f59b",
-  "subtitle": "YouTube Music with tweaks",
+  "src_hash": "55e8dd3ad789b0b5bc9317bb1d22f7979a2aa0b66fa672dc3765e6bc8484354a",
+  "subtitle": "Premium features unlocked",
   "tags": [
    "youtube",
    "music",
-   "player",
-   "tweak",
-   "ipa",
-   "mod"
+   "streaming",
+   "premium",
+   "modified",
+   "unofficial"
   ]
  },
  "com.google.ios.ytliteplus": {
@@ -30952,6 +30945,29 @@
    "opengl",
    "retro",
    "fighting"
+  ]
+ },
+ "com.iky.dsmgr": {
+  "category": "utilities",
+  "date": "2026-12-13",
+  "description": "DSMgr is a Synology NAS management client built with Kotlin Multiplatform and Compose Multiplatform, supporting Android, iOS, macOS, Windows, and Linux. It is adapted for DSM 7.3 and 7.4. The app centralizes management of files, Synology Photos, Docker containers, download tasks, storage, packages, and virtual machines. It includes an AI operations assistant.",
+  "features": [
+   "AI Operations Assistant",
+   "File Management",
+   "Docker Container Management",
+   "Download Task Management",
+   "Cross-Platform Support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5f9721d1c073db837899cd8b4499ddfb086d941296c65325c3b11832a8b9942a",
+  "subtitle": "Synology NAS client for file, Docker, download, and more",
+  "tags": [
+   "synology",
+   "nas",
+   "file",
+   "docker",
+   "download",
+   "dsm"
   ]
  },
  "com.ilbsoft.irelax": {
@@ -36957,25 +36973,21 @@
  },
  "com.juananzzz.resonus": {
   "category": "entertainment",
-  "date": "2026-12-07",
-  "description": "Resonus is a music player that works with Navidrome, OpenSubsonic, Jellyfin, or Ampache servers, or with music files stored on your device. It supports multi-profile login, multiple libraries, and several server addresses with automatic switching. Local mode lets you play music directly from your device or a folder without a server. Queue sync works across devices. The iOS build is experimental, unsigned, and must be sideloaded with AltStore or similar tools. It is not available on the App Store or TestFlight. On iOS, CarPlay, casting, equalizer, and gapless playback are not available. Android requires version 7.0 or newer.",
+  "date": "2026-12-13",
+  "description": "Resonus allows playback from servers or local files. Android requires version 7.0. iOS is experimental and not on App Store. No CarPlay, casting, equalizer, or gapless playback yet.",
   "features": [
    "Multi-profile login",
-   "Multi-library support",
-   "Automatic server switching",
    "Local mode",
-   "Queue sync across devices"
+   "Queue sync",
+   "No Ads"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8af2ec374ff9bb277d5f939b86e2e237cdb57959fbba8e748b2dc89f6400bf7d",
-  "subtitle": "Music player for self-hosted servers and local files",
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "7fb06bd25582f97477dd755524eafdcb67a32d4443f383d0d31f5c6c9cb7c42c",
+  "subtitle": "Resonus: Music Server",
   "tags": [
    "music",
-   "navidrome",
-   "jellyfin",
-   "subsonic",
-   "ampache",
-   "local"
+   "playback",
+   "server"
   ]
  },
  "com.julioverne.netflixchecker": {
@@ -39927,6 +39939,25 @@
    "\u5f39\u5e55",
    "ia",
    "signature"
+  ]
+ },
+ "com.linkpass888.airbeep": {
+  "category": "utilities",
+  "date": "2026-12-13",
+  "description": "AirBeep is an iOS utility that silences the built-in call-recording disclosure tones. Original tones are backed up automatically and can be restored at any time. Requires iOS 18.1 or later.",
+  "features": [
+   "Automatic backup of original t",
+   "Restore tones at any time"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2c2a0d3ddca1a305d2b59c31ce38d05a3dabe4256552ccab081da11a9cd13c2b",
+  "subtitle": "Silence call-recording disclosure tones on iOS 18.1+",
+  "tags": [
+   "call-recording",
+   "tones",
+   "silence",
+   "ios",
+   "utility"
   ]
  },
  "com.liquidcat.space": {
@@ -43297,25 +43328,25 @@
  },
  "com.modu.reader": {
   "category": "utilities",
-  "date": "2026-11-27",
-  "description": "Modu is a reading app available for Android, iOS, macOS, Windows, Linux and native HarmonyOS. Local reading needs no AI account; online tools are optional. A flexible library, comfortable typography, scan-to-text reading, AI, translation, listening and sync keep everyday reading tools close to the page. For PDFs and scanned books, keep the original layout while removing empty margins; panel reading, rotation, zoom and image enhancement help you see details on smaller screens. On-device OCR turns scanned pages into text you can reflow, select, translate and annotaterevise. Lightweight OCR models run locally and work offline after download. Linux downloads and guides: x64 and ARM64 DEBs for D\u2026",
+  "date": "2026-12-13",
+  "description": "Modu supports Open EPUB, PDF, MOBI, AZW3, FB2, TXT, Markdown and text-based UMD books. With a WeRead API key you can link a local book to its cover, description, ratings, reader reviews and popular highlights. Per-book PDF colors, AI dialogue detection and theme-based icons require version 1.3.15 or later. Modu is released under GPL-3.0-or-later and is based on Anx Reader.",
   "features": [
-   "Cross-platform",
-   "Local OCR offline",
-   "PDF margin removal",
-   "Optional online tools",
-   "No AI account needed"
+   "Open EPUB",
+   "PDF",
+   "MOBI",
+   "AZW3",
+   "FB2"
   ],
-  "model": "tokenlab:DeepSeek-V4.1-Flash",
-  "src_hash": "e7c0235c4199f159d8d37dc5e22bbd86661f79f0cb4626814ded48df45d9e23b",
-  "subtitle": "Cross-platform reading app with local OCR and PDF tools",
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "2927c11b65826e9a81effe71249a8e2d4dc0aa40275eea6a32afc41da4acdb43",
+  "subtitle": "Read Any Format",
   "tags": [
+   "book",
+   "format",
    "reader",
-   "ocr",
-   "pdf",
-   "translation",
-   "offline",
-   "linux"
+   "ratings",
+   "reviews",
+   "highlight"
   ]
  },
  "com.mody.ramchecker": {
@@ -44218,19 +44249,19 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "utilities",
-  "date": "2026-12-07",
-  "description": "TwitchUnblock is a sideloading utility that allows users to install apps on iOS devices. The tool is provided by FastSign, which is operated by CertFish. No additional information about the app's features or functionality is provided.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
-  "subtitle": "Sideload tool for iOS",
+  "category": "entertainment",
+  "date": "2026-12-13",
+  "description": "Watch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "e4dc7e95337f325c4be863572c0826c5e85b63518a019490485fa31368662f09",
+  "subtitle": "Twitch Unblock",
   "tags": [
-   "sideload",
-   "ios",
-   "install",
-   "apps",
-   "tools"
+   "twitch",
+   "unblock",
+   "watch"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -55105,22 +55136,13 @@
  },
  "com.shapr3d.shapr": {
   "category": "other",
-  "date": "2026-11-14",
-  "description": "This version includes the Pro features unlocked.",
-  "features": [
-   "Pro Unlocked"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "0111e4c38d805b0139cc61294ee4c1a1aa22d0fc9b71e955fa5cbeaba997d5af",
-  "subtitle": "Pro features unlocked",
-  "tags": [
-   "shapr3d",
-   "cad",
-   "pro",
-   "unlocked",
-   "ipa",
-   "repo"
-  ]
+  "date": "2026-12-13",
+  "description": "The app is injected with Premium.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "83288021188d72866eef227abb681270777cf32180c1931acc0501d7206c7f7c",
+  "subtitle": "Injected with Premium",
+  "tags": []
  },
  "com.shermanko.FullGram": {
   "category": "social",
@@ -84302,6 +84324,28 @@
    "premium",
    "app",
    "utilities"
+  ]
+ },
+ "org.ipawatch.app": {
+  "category": "utilities",
+  "date": "2026-12-13",
+  "description": "IPA Watch tracks GitHub releases for sideloaded iOS apps and hands IPAs to SideStore, AltStore, Feather or LCSign. The IPA is unsigned; sideload or sign it with SideStore, AltStore, Feather or a compatible installer. MIT licensed and open source. Requires iOS 16.0 or later. An optional GitHub token is stored in the Keychain, and no signing credentials are requested. The optional Local Network permission is used only for the optional device-pairing and installed-apps scan. The optional beta update-source search contacts the developer's search service, a closed backend.",
+  "features": [
+   "Open Source",
+   "iOS 16.0 or later",
+   "Optional GitHub token",
+   "Optional Local Network scan"
+  ],
+  "model": "tokenlab:DeepSeek-V4.1-Flash",
+  "src_hash": "bfa07a75ae1c1eee6fd12135087c5820c0fe0703e9a85c696015a0590b89d73a",
+  "subtitle": "Track GitHub IPA releases and send to sideload tools",
+  "tags": [
+   "ipa",
+   "github",
+   "sideload",
+   "altstore",
+   "sidestore",
+   "releases"
   ]
  },
  "org.jellyfin.swiftfin": {
