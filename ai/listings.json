@@ -10270,18 +10270,20 @@
   ]
  },
  "com.apalonapps.wlf": {
-  "category": "lifestyle",
-  "date": "2026-11-10",
-  "description": "Weather application. Injected with Pro features.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "ee781998b9d7b35236f4c6695d47f192de818cbaea5ed54e4f1d2d71e9783790",
-  "subtitle": "Weather forecast with Pro features",
+  "category": "other",
+  "date": "2026-12-14",
+  "description": "WeatherLive provides weather information with the subscription features unlocked. The app's premium content is accessible without additional payment. The source does not specify which features are included beyond the unlocked subscription.",
+  "features": [
+   "Subscription Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ac1a406aa6dec3b41f51fb8bb46a41c8bd29f3b083f74e8d7ada87111f09b928",
+  "subtitle": "Weather app with subscription unlocked",
   "tags": [
    "weather",
    "forecast",
-   "lifestyle",
-   "pro"
+   "subscription",
+   "unlocked"
   ]
  },
  "com.app-livity": {
@@ -13148,21 +13150,21 @@
   ]
  },
  "com.bpmhealth.boostfitness": {
-  "category": "other",
-  "date": "2026-11-13",
-  "description": "Boostcamp is a modified application distributed through the AppTesters IPA repository. The package is described as injected with Pro features. No additional functionality details are provided in the source information.",
+  "category": "utilities",
+  "date": "2026-12-14",
+  "description": "Boostcamp is a workout and fitness training app. It includes a subscription option that can be unlocked.",
   "features": [
-   "Injected with Pro"
+   "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d099bbc3ac86bb6b2e2fc4cd57847f5cd364ddea4ac6bc0205cead9a29da073d",
-  "subtitle": "Modified app from AppTesters IPA Repo",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c09cb34c5f13f85dcf7917ebc9492cc1b0aa55bf095079bcc714b46299decd66",
+  "subtitle": "Workout and fitness training app",
   "tags": [
-   "boostcamp",
-   "modified",
-   "ipa",
-   "apptesters",
-   "pro"
+   "workout",
+   "fitness",
+   "training",
+   "exercise",
+   "subscription"
   ]
  },
  "com.br.12min.mobile": {
@@ -20819,22 +20821,25 @@
   ]
  },
  "com.example.kazumi": {
-  "category": "other",
-  "date": "2026-12-09",
-  "description": "Kazumi is an open-source tool for browsing and tracking anime, based on custom rules. The app does not include any built-in program resources.",
+  "category": "entertainment",
+  "date": "2026-12-14",
+  "description": "Kazumi is an anime collection app based on custom rules. It supports streaming media online viewing, danmaku (bullet comments), and real-time super-resolution. It supports multiple platforms. This is an unsigned iOS build that requires self-signing for installation. Open source under GPL-3.0.",
   "features": [
-   "Open-source",
-   "Custom rules"
+   "Open Source",
+   "Danmaku Support",
+   "Real-time Super-Resolution",
+   "Custom Rules"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c5f6ce5fce94efc893e0aace802a1ae47175a6d52c3c549b4ad078458cfc483f",
-  "subtitle": "Open-source anime browser and tracker",
+  "src_hash": "0271478cea0488253e2dcac9f7e73dfe2f8db654b288d154427c9e56ece240ca",
+  "subtitle": "Custom-rule anime collector with streaming and danmaku",
   "tags": [
    "anime",
-   "browser",
-   "tracker",
+   "streaming",
+   "danmaku",
+   "super-resolution",
    "open-source",
-   "custom-rules"
+   "ios"
   ]
  },
  "com.example.laststatsMobile": {
@@ -20919,25 +20924,23 @@
  },
  "com.example.openstrapEdge": {
   "category": "lifestyle",
-  "date": "2026-11-18",
-  "description": "Edge is a health app for wearables with no subscription, no fees, and private by default. Supports WHOOP 4.0, 5.0, and MG subject to firmware restrictions. Support for Oura Ring, Garmin, Pebble, Colmi, Ultrahuman, Mi Band and more is being built. WHOOP users should not reconnect to the official WHOOP app as it can install firmware updates automatically; uninstall or disable the WHOOP app to prevent updates.",
+  "date": "2026-12-14",
+  "description": "Edge is a private-by-default wearable companion with no subscription or fees. It supports WHOOP 4.0, 5.0, and MG devices (subject to firmware restrictions) and the Polar Loop. Support for Oura Ring, Garmin, Pebble, Colmi, Ultrahuman, Mi Band, and more is in development. WHOOP firmware compatibility is based on community observations as of November 9, 2026. The 50.43.1.0 report indicates device-bound tokens signed by WHOOP using ES256; the band verifies WHOOP's signature and may withhold sensor data after Bluetooth connects if the token is not valid. Token lifetime and expiry behavior are unverified. OpenStrap cannot mint or renew these tokens.",
   "features": [
-   "No subscription",
-   "No fees",
-   "Private by default",
-   "WHOOP support",
-   "Multiple devices"
+   "No Subscription",
+   "No Fees",
+   "Private by Default"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "7aa8b1d037b006335ea3ada1ed4c11ad7c4d47b027ce5dcf75349478906af29c",
-  "subtitle": "Health app for wearables, no subscription",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e3f0c55daf85fa21e8abac900037ab98174305ce7dac3b2bb3a46e4865d6aa54",
+  "subtitle": "Private, no-fee wearable companion app",
   "tags": [
-   "health",
-   "wearables",
+   "wearable",
    "whoop",
-   "oura",
-   "garmin",
-   "fitness"
+   "fitness",
+   "privacy",
+   "bluetooth",
+   "health"
   ]
  },
  "com.example.piliplus": {
@@ -24784,25 +24787,23 @@
  },
  "com.google.ios.youtube": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "YouProEXTRA is a modified version of YouTube for iOS. It removes ads, supports background playback, allows video downloads, includes iSponsorBlock to skip sponsor segments, offers picture-in-picture mode, and provides various customizable tweaks.",
+  "date": "2026-12-14",
+  "description": "YouProEXTRA is a YouTube IPA builder with customizable tweaks, also known as Youtubemaxxing. The app uses the upstream project at GitHub (mrdrvt99/YouProEXTRA) and downloads IPA files directly from the official GitHub Release assets. You need to sign and install the IPA yourself.",
   "features": [
-   "No Ads",
-   "Background Playback",
-   "Downloads",
-   "iSponsorBlock",
-   "Picture-in-Picture"
+   "Customizable tweaks",
+   "IPA builder",
+   "GitHub Release assets"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f7f68b1a1ae2c38913da23aa8ba64f6d2b4ed418032a042dc1f3345d6ce58d0a",
-  "subtitle": "Ad-free YouTube mod with background playback and downloads",
+  "src_hash": "6c65e8620a328b33823ffe11ae55a95d6468591349a7c07d4a371e9ea9079f07",
+  "subtitle": "Custom YouTube IPA builder with tweaks",
   "tags": [
    "youtube",
-   "mod",
-   "adblock",
-   "background",
-   "download",
-   "pip"
+   "ipa",
+   "tweaks",
+   "builder",
+   "github",
+   "install"
   ]
  },
  "com.google.ios.youtube.asjtube.1.4.0": {
@@ -37081,23 +37082,22 @@
  },
  "com.kaichuan.bilifast": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "A third-party client for Bilibili with an interface matching the official app. Includes a built-in BTR download engine that pulls videos from multiple CDN nodes for faster playback. This is an unofficial personal project, not affiliated with Bilibili.",
+  "date": "2026-12-14",
+  "description": "BiliFast is a third-party client for bilibili, written from scratch. Its interface matches the official app. It includes the BTR download engine, which fetches video data from multiple CDN nodes simultaneously for faster playback. This is an unofficial personal project and is not affiliated with bilibili.",
   "features": [
-   "Built-in BTR download engine",
-   "Multi-CDN video fetching",
-   "Interface matches official app"
+   "Interface same as official app",
+   "BTR download engine",
+   "Multi-CDN video fetching"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "91354615ea87c96379bb7c11b3464834af96ee2e03cbabf1e3382b7ea51084e1",
-  "subtitle": "Fast video downloads and playback for Bilibili",
+  "src_hash": "a20a590539b903a7d2aad288bd92e5b4db65f61707847167ce871c8a4e69d011",
+  "subtitle": "Fast third-party bilibili client with multi-CDN downloads",
   "tags": [
    "bilibili",
    "video",
+   "client",
    "download",
-   "player",
-   "third-party",
-   "client"
+   "third-party"
   ]
  },
  "com.kairos.duet": {
@@ -44836,6 +44836,29 @@
    "utilities"
   ]
  },
+ "com.nanomolydev.vzor": {
+  "category": "other",
+  "date": "2026-12-14",
+  "description": "Vzor is an unofficial client for the website kinogo-films.vip. It provides a catalog, search, and an mpv player with options for audio track and quality. Includes a 'My' section and history with synchronization, downloads, and video transfer between your devices. The app does not store or distribute video; all content is loaded from the site and its players.",
+  "features": [
+   "Search",
+   "Catalog",
+   "Player with audio and quality ",
+   "History sync",
+   "Downloads and transfer"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "219ff68f6fc63dff5b1adf2ed6d22464882ded5eb5a61394219792ae0aae8ff1",
+  "subtitle": "Unofficial client for kinogo-films.vip",
+  "tags": [
+   "video",
+   "player",
+   "kinogo",
+   "films",
+   "catalog",
+   "sync"
+  ]
+ },
  "com.nanotribe.games.cashier3d": {
   "category": "games",
   "date": "2026-11-22",
@@ -45250,23 +45273,24 @@
  },
  "com.neogamelab.neostation": {
   "category": "games",
-  "date": "2026-11-14",
-  "description": "RewindBox is an independently maintained iOS and iPadOS fork of NeoStation. It brings your game library and embedded emulators into one sideloaded app, supporting Libretro, Dolphin, ARMSX2, RPCS3 and more. Compatible games run inside RewindBox with its built-in menus and controls, so a separate emulator installation is not required. Version 0.0.11 includes PlayStation 3 updates with audio and exit corrections for Assassin\u2019s Creed, synchronization improvements for Black Ops II, and texture work. Pocket skins feature GameCube, Wii, and PS2 designs with Original variants, corrected touch areas, and restored input after in-game menus.",
+  "date": "2026-12-14",
+  "description": "RewindBox is a personal game library for iPhone and iPad. Browse your collection by console, open manuals, and pick up saved games, all in one app. It is an independent fork of NeoStation, maintained. Organize games by console and browse covers, screenshots, and PDF manuals. Choose touch layouts for portrait and landscape, or connect a controller. Keep settings for individual games and use RetroAchievements where supported. Read your own books and comics in EPUB, PDF, CBZ, or TXT format. The systems list describes the development version. Emulators enhanced by RewindBox are marked with a plus; these names are local to RewindBox, while original projects retain their own names, credits, and l\u2026",
   "features": [
-   "Embedded emulators",
-   "Game library management",
-   "Pocket skins"
+   "Organize by console",
+   "Touch layouts or controller",
+   "RetroAchievements support",
+   "Read EPUB, PDF, CBZ, TXT"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4a8a3fc1c948dbbcfa94496e90a3d383d9fbef9e3351e8ec64c136d56408fc7a",
-  "subtitle": "Game library and embedded emulators for iPhone and iPad",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a9ef778c166bf5d21ba01dad980229a27a912e2b0e84c3cf662e50993ca4a382",
+  "subtitle": "Personal game library for iPhone and iPad",
   "tags": [
-   "emulators",
-   "gaming",
-   "retro",
+   "games",
+   "emulator",
    "library",
-   "sideloaded",
-   "consoles"
+   "retro",
+   "ios",
+   "ipados"
   ]
  },
  "com.neonplay.casualgolfclubtycoon": {
@@ -48451,22 +48475,18 @@
  },
  "com.penguinbit.fastdownload": {
   "category": "other",
-  "date": "2026-11-03",
-  "description": "Pro version with added functions. IPA files have been thoroughly checked and compiled by the TTJB Team.",
+  "date": "2026-12-14",
+  "description": "fGet is an app that comes with the Pro version injected. The app description does not provide further details about its features or functionality.",
   "features": [
-   "Pro Version",
-   "Verified IPA",
-   "Compiled by TTJB"
+   "Pro Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "42f1d8be894daaefc90dc770dd28b31011e6e2bdc061995caf0e5101eead7b2b",
-  "subtitle": "IPA files verified and compiled by TTJB Team",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "042db89b60067b8cc6160c3df45eeccc6455ac3866c1d7252e3b340f5578439d",
+  "subtitle": "Injected with Pro",
   "tags": [
-   "ipa",
-   "ttjb",
+   "fget",
    "pro",
-   "utilities",
-   "apps"
+   "injected"
   ]
  },
  "com.peoplefun.wordcross": {
@@ -54253,6 +54273,29 @@
    "ios"
   ]
  },
+ "com.sanobld.laststats": {
+  "category": "other",
+  "date": "2026-12-14",
+  "description": "LastStats is a free app that reads your Last.fm history and turns it into stats, rankings, recaps, and animated artist pages. It is built with Kotlin and Compose Multiplatform, using a single code base for Android, Windows, macOS, Linux, and iPhone.\n\nFeatures include a dashboard showing now playing, recent tracks, friends activity, and a calendar of recent weeks. Artist, album, and track pages provide your stats, global stats, tags, popular tracks, translated biographies, lyrics, animated posters, and a 3D flip cover. The Look back section offers charts, a multi-year heatmap, rankings, day-by-day history, and daily, weekly, monthly, and yearly recaps that you can share as images. Favorites\u2026",
+  "features": [
+   "Free",
+   "Cross-platform",
+   "Dashboard",
+   "Artist pages",
+   "Shareable recaps"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c453f4e6935df1cc7a06bbb4bcf48460aa3ca97fe76c06524025956e0b1cdca9",
+  "subtitle": "Your Last.fm listening stats, recaps, and artist pages",
+  "tags": [
+   "last.fm",
+   "music",
+   "stats",
+   "recaps",
+   "listening",
+   "history"
+  ]
+ },
  "com.saturdaytechnologies.Pause-Camera": {
   "category": "photo-video",
   "date": "2026-11-03",
@@ -55136,13 +55179,22 @@
  },
  "com.shapr3d.shapr": {
   "category": "other",
-  "date": "2026-12-13",
-  "description": "The app is injected with Premium.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "83288021188d72866eef227abb681270777cf32180c1931acc0501d7206c7f7c",
-  "subtitle": "Injected with Premium",
-  "tags": []
+  "date": "2026-12-14",
+  "description": "Shapr3D is a professional 3D modeling CAD application. It supports direct modeling and solid modeling. The app provides tools for sketching, extruding, filleting, and boolean operations. It works with Apple Pencil for precise input. It includes a Pro subscription that unlocks advanced features.",
+  "features": [
+   "Pro features included"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0111e4c38d805b0139cc61294ee4c1a1aa22d0fc9b71e955fa5cbeaba997d5af",
+  "subtitle": "Professional 3D modeling CAD tool",
+  "tags": [
+   "3d",
+   "modeling",
+   "cad",
+   "design",
+   "sketch",
+   "pro"
+  ]
  },
  "com.shermanko.FullGram": {
   "category": "social",
@@ -62131,25 +62183,25 @@
  },
  "com.tumoflip.unleashedcompanion": {
   "category": "utilities",
-  "date": "2026-12-04",
-  "description": "TumoCompanion is a native iOS companion for Flipper Zero. It provides Bluetooth LE connectivity for live control, App Bridge, screen mirror, and RPC actions. You can browse the SD card over BLE or USB SD Mode, create folders, upload files and folders, multi-select and move items in bulk, and perform one-tap cleanup of macOS junk files like ._* and .DS_Store. The app also includes Sub-GHz/NFC functionality, a Sber smart-relay failsafe, Marauder log analysis, ESP32 firmware flashing, and live Claude Code status. Screens include onboarding, home dashboard, relay control, and settings with themes and app-icon styles. Live-data screens such as device info, files, screen mirror, WiFi/Marauder, AI\u2026",
+  "date": "2026-12-14",
+  "description": "TumoCompanion is a native iOS companion app for the Flipper Zero device running Tumoflip firmware. It provides file access to the SD card over BLE and USB, screen control, and firmware installation. The app supports API-gated FAP installation, Dolphin Gallery access, Sub-GHz and NFC workflows, and includes TumoSurvey for user feedback. It also offers Marauder analysis, ESP32 flashing, and App Bridge integrations. The app requires a Flipper Zero device with Tumoflip firmware to function.",
   "features": [
    "BLE and USB SD file access",
-   "Screen mirror",
-   "Sub-GHz/NFC support",
-   "Marauder log analysis",
-   "ESP32 firmware flashing"
+   "Screen control",
+   "Firmware installation",
+   "API-gated FAP installation",
+   "Sub-GHz and NFC workflows"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "593145907545d2b56de8ee966d59ea6dcd9a2d036e4306c3304058aba81cdee5",
-  "subtitle": "Native iOS companion for Flipper Zero with BLE/USB file acc\u2026",
+  "src_hash": "4e4fc117c6776947a3893ef6ba57aaffa0cfe56d8f662eedc6cbcf38de74e498",
+  "subtitle": "Companion for Flipper Zero with Tumoflip firmware",
   "tags": [
    "flipper zero",
+   "tumoflip",
    "ble",
-   "sd card",
+   "usb",
    "sub-ghz",
-   "nfc",
-   "marauder"
+   "nfc"
   ]
  },
  "com.turner.pocketmorties": {
@@ -75347,25 +75399,25 @@
  },
  "dev.bluewake.BlueWake": {
   "category": "games",
-  "date": "2026-12-04",
-  "description": "BlueWake runs a static recompilation of the GameCube original The Legend of Zelda: The Wind Waker on iPhone, iPad, Mac, Windows, Linux and Android. It includes touch controls with a layout editor, controller and keyboard support with remapping, render resolution up to 4x, mods such as widescreen, HD texture packs and Better Wind Waker, and the experimental Smooth Motion.",
+  "date": "2026-12-14",
+  "description": "BlueWake is a static recompilation of The Legend of Zelda: The Wind Waker GameCube original, playable on iPhone, iPad, Mac, Windows, Linux, and Android. It includes touch controls with a layout editor, controller and keyboard support with remapping, render resolution up to 8x, and mods such as widescreen, HD texture packs, and Better Wind Waker. Also features the experimental Smooth Motion.",
   "features": [
-   "Touch Controls",
-   "Controller Support",
-   "Keyboard Support",
-   "4x Render Resolution",
-   "Mod Support"
+   "Touch controls with layout edi",
+   "Controller and keyboard suppor",
+   "Render resolution up to 8x",
+   "Mods: widescreen, HD textures,",
+   "Experimental Smooth Motion"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "749e2dd6491992f5c70bd0fda69c4f1a2c74e7bbd5da7721ab2abf2386747ed2",
-  "subtitle": "Wind Waker on iOS and more",
+  "src_hash": "f74fb70211ff1e2c6166a745adce3a545f5335e3099c6bfb6a304c0b767fb71a",
+  "subtitle": "Wind Waker recompilation with touch controls and mods",
   "tags": [
    "zelda",
    "wind waker",
-   "gamecube",
-   "emulator",
-   "ios",
-   "ipad"
+   "recompilation",
+   "touch controls",
+   "mods",
+   "emulator"
   ]
  },
  "dev.bonnie.tapgame": {
@@ -75794,25 +75846,25 @@
  },
  "dev.nori.music": {
   "category": "entertainment",
-  "date": "2026-11-26",
-  "description": "Nori decodes music ahead so the CPU can sleep while the screen is off. On Android the audio chip can decode on its own. It provides gapless albums, AutoMix transitions on the beat, an equalizer with AutoEQ curves, and a sound profile for each output. It also finds lyrics from your server and eleven online services by matching words to singing. You can control one device from another or host a jam that guests join with a link or QR code.",
+  "date": "2026-12-14",
+  "description": "nori is a free music player with no analytics. Play an album gaplessly or let AutoMix match the beats between songs. Save equalizer settings for each output, or start with an AutoEQ preset for your headphones. Follow along with lyrics from your server or online sources, some with word-level timing. Control playback from another device or invite friends to a jam with a link or QR code. Each profile can scrobble to ListenBrainz, Libre.fm or Last.fm. The apps share a Rust core.",
   "features": [
-   "Battery Saving",
-   "Lyrics Finder",
-   "Multi-device Control",
-   "QR Code Support",
-   "Auto EQ"
+   "No Analytics",
+   "Gapless Playback",
+   "AutoMix",
+   "Equalizer Presets",
+   "Lyrics"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "f0b58d7a2d238e91e5f3a2d03c03332cec732244af65dd42fb1dfc2791248a59",
-  "subtitle": "Battery saving music player",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "374e3fa5a1dd99285444bdd79cedd917ef6a28cbc0147c73110393574ce88bdd",
+  "subtitle": "Free music player with gapless playback, AutoMix, and lyrics",
   "tags": [
    "music",
-   "battery",
+   "player",
+   "gapless",
+   "automix",
    "lyrics",
-   "songs",
-   "decoding",
-   "control"
+   "scrobble"
   ]
  },
  "dev.objcmsgsend.Climax": {
@@ -78772,22 +78824,23 @@
  },
  "io.github.rsyumi.risunest": {
   "category": "social",
-  "date": "2026-11-04",
-  "description": "RisuNest is an independent community project unaffiliated with the upstream RisuAI developer. iOS builds are distributed as unsigned IPAs that require sideloading tools such as AltStore or Sideloadly. You can also build the application from source. Share your library across multiple devices using RisuNest Sync. Back up and restore your data securely with cloud storage options including WebDAV, S3, or Google Drive. The application is available for Windows, macOS, Linux, Android, and iOS devices.",
+  "date": "2026-12-14",
+  "description": "RisuNest is an independent community project for RisuAI. It is not affiliated with or endorsed by the upstream RisuAI developer. The iOS app is distributed as unsigned IPAs and must be sideloaded using tools like AltStore or Sideloadly. It includes a Live Activity extension, which uses an additional App ID on a free Apple ID. If your sideloading tool runs out of App IDs or app slots, you can remove app extensions, and the app will still work without Live Activities. You can also build from source. Never install or run builds from untrusted sources. Key features include multi-device sync, which lets you share your library across devices through RisuNest Sync.",
   "features": [
    "Multi-Device Sync",
-   "Cloud Storage Backup",
-   "Cross-Platform Support"
+   "Live Activity Extension",
+   "Unsigned IPA for Sideloading"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "171982baa9c96a8351603990c2d2501ac8c6ac3faf2eb1fa54755acdd2bdbc04",
-  "subtitle": "An independent community companion app for RisuAI.",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "262a9082a1024122614e448455a7348b7b94c45fb8d8e76149700a58d5c99629",
+  "subtitle": "Community iOS client for RisuAI with sync and Live Activiti\u2026",
   "tags": [
    "risuai",
+   "sideload",
+   "ipa",
    "sync",
-   "backup",
-   "utility",
-   "client"
+   "live-activity",
+   "community"
   ]
  },
  "io.github.saschb2b.cyberworldendless": {
