@@ -54,6 +54,11 @@
   "real": true,
   "reason": "This is a legitimate AltStore source for The App Fair Project, hosting open-source and community apps in a valid JSON catalogue format."
  },
+ "https://appstore.sidelix.vip/repos/altstore.php": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": false,
+  "reason": "The domain 'sidelix.vip' is not a known official or reputable AltStore/SideStore source, and the '.vip' TLD combined with a PHP endpoint suggests a non-standard, likely repack or ad-driven repository "
+ },
  "https://as.nnsnodnb.moe/source.pal.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
@@ -169,6 +174,11 @@
   "real": false,
   "reason": "This is an example/documentation JSON file from a GitHub repository rather than a maintained, real-world AltStore source."
  },
+ "https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_source.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw JSON file in a GitHub repository, which is a common hosting method for AltStore/SideStore sources. The filename and repository path ('ipalibrary_source.json') and the name 'IPA"
+ },
  "https://raw.githubusercontent.com/8yy/BatSign/main/app-repo.json": {
   "model": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
   "real": true,
@@ -188,6 +198,11 @@
   "model": "tokenlab:DeepSeek-V4-Flash",
   "real": true,
   "reason": "The URL is a direct link to a JSON file on GitHub, commonly used for AltStore/SideStore sources, and it lists one app (Prisim), indicating a legitimate developer source."
+ },
+ "https://raw.githubusercontent.com/Aminark/legado-ios/main/docs/altstore.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "URL points to a GitHub raw JSON file named 'altstore.json' in a repository specifically for iOS AltStore sources, with a descriptive app name and a single app listing, indicating it's a legitimate app"
  },
  "https://raw.githubusercontent.com/Aprexer/LeafPulse/main/apps.json": {
   "model": "gemini:gemini-3.5-flash-lite",
@@ -218,6 +233,21 @@
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
   "reason": "This is a valid raw GitHub JSON file formatted as an AltStore/SideStore source for a specific app release (Oni)."
+ },
+ "https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/altstore-repo.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a JSON file in a GitHub repository specifically named for an AltStore repo, with a list of 12 apps, indicating a valid app source."
+ },
+ "https://raw.githubusercontent.com/E5N97/helix/main/source.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL is a raw GitHub-hosted source.json file for 'Helix', a structured app source with one listed app, typical of a real AltStore/SideStore source."
+ },
+ "https://raw.githubusercontent.com/Eabusham2/altsource/main/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw GitHub-hosted JSON file named 'apps.json', which is the standard format for an AltStore/SideStore source. The source name and the presence of 4 apps align with a legitimate app"
  },
  "https://raw.githubusercontent.com/Epyke/plezy-sidestore-source/master/apps.json": {
   "model": "gemini:gemini-3.5-flash-lite",
@@ -619,6 +649,11 @@
   "real": true,
   "reason": "Valid AltStore app source JSON hosted on GitHub repository."
  },
+ "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/APP/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": false,
+  "reason": "The URL points to a single app's JSON file (apps.json) within a repository, which is a stray file, not a full AltStore/SideStore source catalogue. AltStore sources are typically hosted at a stable roo"
+ },
  "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/ARMSX2/apps.json": {
   "model": "gemini:gemini-3.5-flash",
   "real": true,
@@ -628,6 +663,11 @@
   "model": "tokenlab:DeepSeek-V4-Flash",
   "real": false,
   "reason": "The URL points to a single app's JSON file within a gallery repo, not a source catalog with multiple apps, and the name 'Account Atlas' suggests a single app, not a source."
+ },
+ "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/AirBeep/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "This is a direct raw GitHub URL pointing to a JSON file under an AltGallery-style repository, which is a typical structure for an AltStore/SideStore app source. The single app listing and the path (ap"
  },
  "https://raw.githubusercontent.com/bebound/AltGallery/master/apps/AirCard/apps.json": {
   "model": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
@@ -689,6 +729,11 @@
   "real": true,
   "reason": "This is a direct raw GitHub link to a valid AltStore JSON source containing the EhPanda app."
  },
+ "https://raw.githubusercontent.com/carlosramosdomiciano/jarvis-apps/main/altstore.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw GitHub file named 'altstore.json' in a repository, which is the standard format for an AltStore source. It lists a small number of apps (3), indicating a developer or community"
+ },
  "https://raw.githubusercontent.com/cartouche-app/Cartouche/main/app/sidestore-source.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
@@ -739,6 +784,11 @@
   "real": true,
   "reason": "This is a valid raw GitHub JSON file formatted as an AltStore app source for Tagpin."
  },
+ "https://raw.githubusercontent.com/drphe/KhoIPA/refs/heads/main/upload/repo.buildstore.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": false,
+  "reason": "The URL points to a raw GitHub file but the filename 'repo.buildstore.json' and the extremely high app count (3987) strongly suggest a repack/mirror farm aggregating third-party apps, not a genuine de"
+ },
  "https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/fastsign.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": false,
@@ -754,6 +804,16 @@
   "real": true,
   "reason": "This is a genuine AltStore source hosted on GitHub, containing a curated list of apps in the required JSON format."
  },
+ "https://raw.githubusercontent.com/dupitydumb/Audion/master/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points directly to a raw JSON file on GitHub (apps.json), which is a common format for AltStore/SideStore app sources. It is hosted on a GitHub repository, not a spam or ad site, and is named "
+ },
+ "https://raw.githubusercontent.com/dynnx/Harbor-iOS/main/altstore.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a GitHub raw file with a valid altstore.json structure, indicating a genuine AltStore app source with one app named 'Harbor'."
+ },
  "https://raw.githubusercontent.com/faroukbmiled/RyukSign/main/app-repo.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
@@ -763,6 +823,16 @@
   "model": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
   "real": true,
   "reason": "The URL points to a JSON file hosted on GitHub that appears to be a legitimate AltStore/SideStore app source (catalog of iOS apps)."
+ },
+ "https://raw.githubusercontent.com/gabrieleforgheri/yG-Music/main/docs/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw GitHub-hosted JSON file that is explicitly named 'apps.json' within a repository path 'docs', which is a common structure for AltStore/SideStore app sources. The name 'yG Music"
+ },
+ "https://raw.githubusercontent.com/gzdx0615-cmd/YunX-Z-Downloader/main/ios/altstore.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points directly to a JSON file in a GitHub repository, which is a common hosting method for AltStore/SideStore app sources. The name and single app listing are plausible for a small, personal "
  },
  "https://raw.githubusercontent.com/hertn/ChopPad-app/main/source.json": {
   "model": "gemini:gemini-3.5-flash",
@@ -778,6 +848,11 @@
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
   "reason": "This is a legitimate AltStore source hosted on GitHub providing a specific developer tool/app repository JSON."
+ },
+ "https://raw.githubusercontent.com/ifeelok/zve10-studio-releases/main/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw GitHub-hosted JSON file in a repository named 'zve10-studio-releases', which is a conventional and legitimate way to host an AltStore/SideStore source. It contains a single app"
  },
  "https://raw.githubusercontent.com/ihateios/SignOs/main/app-repo.json": {
   "model": "gemini:gemini-3.5-flash-lite",
@@ -874,6 +949,11 @@
   "real": true,
   "reason": "The URL points to a GitHub raw JSON file named 'altstore-source.json', which matches the expected format for an AltStore/SideStore source. The name 'Homelabarr' suggests a personal project, and the si"
  },
+ "https://raw.githubusercontent.com/nanomolydev/Vzor/main/apps-flutter.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a JSON file in a GitHub repository, which is a common format for AltStore/SideStore app sources. The name 'Vzor' and the presence of a single app listing are consistent with a develo"
+ },
  "https://raw.githubusercontent.com/nanomolydev/Vzor/main/apps-test.json": {
   "model": "tokenlab:DeepSeek-V4-Flash",
   "real": true,
@@ -949,6 +1029,11 @@
   "real": true,
   "reason": "The URL points to a raw JSON file on GitHub that appears to be a legitimate AltStore source catalogue (named 4Walls Source) containing at least one app entry."
  },
+ "https://raw.githubusercontent.com/sevexs/ios-source/main/source.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw JSON file on GitHub, which is a common and legitimate way to host an AltStore/SideStore app source. The file name 'source.json' follows the expected convention, and the source "
+ },
  "https://raw.githubusercontent.com/sieradni/pickup/main/source.json": {
   "model": "tokenlab:MiniCPM5-2B",
   "real": true,
@@ -1003,6 +1088,11 @@
   "model": "tokenlab:MiniCPM5-2B",
   "real": true,
   "reason": "A GitHub-hosted raw URL containing a JSON catalogues file (apps.json) is a standard way to serve a JSON catalogue of iOS apps from a developer or community; the listed content is a known app source fo"
+ },
+ "https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/main/repo.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw GitHub JSON file in a repository specifically named for a SideStore repo, which is a common format for app sources, and it lists 4 apps, consistent with a genuine source."
  },
  "https://raw.githubusercontent.com/xsxs18-dev/FileManager/main/altstore-source.json": {
   "model": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
@@ -1063,6 +1153,16 @@
   "model": "openrouter:nvidia/nemotron-3-super-120b-a12b:free",
   "real": true,
   "reason": "The URL points to a raw repo.json file on GitHub that contains a proper AltStore/SideStore repository catalogue with app metadata, indicating it is a legitimate app source."
+ },
+ "https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-source.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points directly to a JSON file hosted on GitHub raw, which is a common and legitimate way to host an AltStore/SideStore source. The name and single app listing are consistent with a small comm"
+ },
+ "https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json": {
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "real": true,
+  "reason": "The URL points to a raw GitHub JSON file that is a classic AltStore/SideStore source manifest (apps.json), with a descriptive name 'Moe's App Hub \u2014 Shrubbery' and a substantial catalogue of 238 apps, "
  },
  "https://repo.apptesters.org": {
   "model": "gemini:gemini-3.5-flash-lite",
