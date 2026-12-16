@@ -11273,6 +11273,23 @@
    "player"
   ]
  },
+ "com.audionplayer.audion": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Audion is a local-first, privacy-respecting music player built with Tauri and Rust. It supports playing local lossless audio formats including FLAC, ALAC, WAV, OPUS, MP3, and AAC. You can stream from self-hosted servers or use extensible community plugins. Features include word/syllable-synced lyrics, custom CSS themes, an equalizer, and background audio playback.",
+  "features": [
+   "No Ads",
+   "Unlocked"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "6580128617ca35251050c36fd4011c789865798976ac46a96b316db40c86bbc0",
+  "subtitle": "Local-first music player",
+  "tags": [
+   "music",
+   "privacy",
+   "audio"
+  ]
+ },
  "com.auralyrics.app": {
   "category": "entertainment",
   "date": "2026-12-08",
@@ -13150,21 +13167,22 @@
   ]
  },
  "com.bpmhealth.boostfitness": {
-  "category": "utilities",
-  "date": "2026-12-14",
-  "description": "Boostcamp is a workout and fitness training app. It includes a subscription option that can be unlocked.",
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Boostcamp is an iOS application described as injected with Pro.",
   "features": [
-   "Subscription Unlocked"
+   "Pro Injected"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c09cb34c5f13f85dcf7917ebc9492cc1b0aa55bf095079bcc714b46299decd66",
-  "subtitle": "Workout and fitness training app",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d099bbc3ac86bb6b2e2fc4cd57847f5cd364ddea4ac6bc0205cead9a29da073d",
+  "subtitle": "Injected with Pro",
   "tags": [
-   "workout",
-   "fitness",
-   "training",
-   "exercise",
-   "subscription"
+   "boostcamp",
+   "injected",
+   "pro",
+   "ios",
+   "app",
+   "other"
   ]
  },
  "com.br.12min.mobile": {
@@ -37082,22 +37100,17 @@
  },
  "com.kaichuan.bilifast": {
   "category": "entertainment",
-  "date": "2026-12-14",
-  "description": "BiliFast is a third-party client for bilibili, written from scratch. Its interface matches the official app. It includes the BTR download engine, which fetches video data from multiple CDN nodes simultaneously for faster playback. This is an unofficial personal project and is not affiliated with bilibili.",
-  "features": [
-   "Interface same as official app",
-   "BTR download engine",
-   "Multi-CDN video fetching"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a20a590539b903a7d2aad288bd92e5b4db65f61707847167ce871c8a4e69d011",
-  "subtitle": "Fast third-party bilibili client with multi-CDN downloads",
+  "date": "2026-12-16",
+  "description": "BiliFast is a third-party Bilibili client built from scratch. It has the same interface as the official app and includes a BTR download engine. Videos are pulled from multiple CDN nodes simultaneously for faster playback. It is an unofficial personal project and unrelated to Bilibili.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "16f1aea39904426ef0ce52cdd8676f5fd78bdd085a8450f875603f10df01bedb",
+  "subtitle": "BiliFast: Free Bilibili Client",
   "tags": [
    "bilibili",
-   "video",
-   "client",
    "download",
-   "third-party"
+   "client",
+   "free"
   ]
  },
  "com.kairos.duet": {
@@ -51629,24 +51642,19 @@
  },
  "com.rayc.cilicili": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "cilicili is an experimental iOS client developed with SwiftUI, focusing on a lighter experience for browsing content, viewing updates, playing videos, and reading danmaku comments. It is a third-party project and not affiliated with the original platform.",
-  "features": [
-   "SwiftUI-based",
-   "Video playback",
-   "Danmaku support",
-   "Dynamic feed browsing"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f48eabe77ee00276cd5ff21b367e2eac988fb21ce1d7f9879731b360d84bb6bb",
-  "subtitle": "Lightweight third-party Bilibili client for iOS",
+  "date": "2026-12-16",
+  "description": "A third\u2011party iOS client for Bilibili built with SwiftUI. It is an experimental project aimed at providing a lighter experience for browsing, viewing dynamics, playing videos, and displaying danmaku.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8ac6531b201307fcd85079c0f5f08851695715d8e07d8a296775bf0941a06f09",
+  "subtitle": "SwiftUI Bilibili client experiment",
   "tags": [
-   "bilibili",
-   "video",
-   "danmaku",
    "swiftui",
+   "bilibili",
+   "ios",
    "client",
-   "ios"
+   "experiment",
+   "danmaku"
   ]
  },
  "com.rbc33.fretline": {
@@ -55363,6 +55371,130 @@
    "subscription",
    "unlocked",
    "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a6984": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Appgroupcheck is an app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e790a01c681e4327cfcc51d9963dc806cb29b40e3a0f7289217704ad6141b86e",
+  "subtitle": "Appgroupcheck by Moe's App Hub",
+  "tags": [
+   "appgroupcheck",
+   "moes",
+   "app",
+   "hub",
+   "check",
+   "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1758404111.a1361": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Aloha 7.12 Pro Moe is an app developed by Moe's App Hub. The app is identified as version 7.12 Pro Moe. No additional features or functionalities are described in the provided source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "083d441be1273716b0b259fa548e2d34c9d7cc6a3e3e3cbce85922fede96b8a7",
+  "subtitle": "Aloha 7.12 Pro Moe",
+  "tags": [
+   "aloha",
+   "7.12",
+   "pro",
+   "moe",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1758405429.a2536": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "Carrot 6.5 Pro Moe with Working Widgets requires a custom entitlement file from your certificate. Users must obtain their mobile provisioning profile and name it \"entitlements.text\" for the app to function. The app includes working widget functionality.",
+  "features": [
+   "Custom Entitlements",
+   "Working Widgets",
+   "Mobile Provision Support"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "217c3d19044754c9da300327b9799cf6cedc15b9416f68120b39803ceb56fc01",
+  "subtitle": "Custom entitlements and widget support for iOS development",
+  "tags": [
+   "entitlements",
+   "provisioning",
+   "widgets",
+   "ios development",
+   "certificates",
+   "mobile provision"
+  ]
+ },
+ "com.shrubhub.moes.a1758660579.a4060": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "CodeSnack IDE is a code editor from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d721ca597ce38a0c89c5144382ca5b4da70dcf91544ec381f2262f71ae9afa32",
+  "subtitle": "A lightweight code editor for iOS",
+  "tags": [
+   "code",
+   "snack",
+   "ide",
+   "editor",
+   "development",
+   "programming"
+  ]
+ },
+ "com.shrubhub.moes.a1758661569.a2008": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Clarity Pro is an app developed by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5cb4c3233fe1525c1e0dcb03e57aab7f67c8a7916091a8a37e743a34cd33b2e4",
+  "subtitle": "App by Moe's App Hub",
+  "tags": [
+   "clarity",
+   "pro",
+   "moe",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1759872894.a2772": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "ChatOn AI 1.67 Pro is an application that requires users to log in to activate a subscription. No additional features are described in the source.",
+  "features": [
+   "Login Required",
+   "Subscription Required"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1129c7e28501101bf4f37e8a824bf3d70ae016527b70ba0cacf5052bd0c2ff7c",
+  "subtitle": "ChatOn AI Pro requires subscription login",
+  "tags": [
+   "chaton",
+   "ai",
+   "pro",
+   "subscription",
+   "login",
+   "chat"
+  ]
+ },
+ "com.shrubhub.moes.a1779734967.a5927": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Cider Remote 3.1.1 from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9fd9c2adbbcbeadc3aebcb1b3775fe3d4d17a2f203b768f3c5d99152bf8aba69",
+  "subtitle": "Cider Remote 3.1.1 by Moe's App Hub",
+  "tags": [
+   "cider",
+   "remote",
+   "moe",
+   "app",
+   "hub",
+   "utility"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -62346,25 +62478,25 @@
  },
  "com.tx3stn.atolla": {
   "category": "entertainment",
-  "date": "2026-12-06",
-  "description": "atolla is a music player app with a home tab, artist view, search, and settings. It offers a seamless offline experience: everything that works online also works offline, including search, scrobbling, playlist creation and editing, and mixes. It supports gapless playback and integrates with Lidarr and Playback Reporting. The app generates dynamic colour palettes from album artwork and includes local waveform generation for progress bars. The interface is image-focused, featuring artist logos. Playlists can be created and edited. The player shows colour palettes from album art, a track waveform progress bar, and an artist logo. The home tab displays recently added, recently played, and vario\u2026",
+  "date": "2026-12-16",
+  "description": "Atolla is a music player offering a seamless offline experience where search, scrobbling, playlist creation and editing, and mixes work without a connection. It supports synchronized multi-room audio playback and gapless playback. Integrations include Lidarr, Playback Reporting, and atolla-stats. The UI generates dynamic color palettes from album artwork, creates local waveforms for progress bars, and emphasizes artwork and artist logos. Features include playlist creation and editing, a home tab showing recently added, recently played, and various mixes, and an artist view displaying most played tracks.",
   "features": [
    "Offline Mode",
+   "Multi-Room Sync",
    "Gapless Playback",
-   "Integrations",
-   "Dynamic Palettes",
-   "Waveform"
+   "Dynamic Colors",
+   "Waveform Progress"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d527260e2cac3b72b6ed961e7a7c47a9a58362ff3adff615951161a329cb013a",
-  "subtitle": "A music player app for offline listening and artist discove\u2026",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dcb7fed09c6491753e1f4e5c7c0bed5ed2e3eb107f80ec5299c9adb2a8a238e0",
+  "subtitle": "Music player with offline sync and multi-room",
   "tags": [
    "music",
    "player",
    "offline",
-   "playlist",
-   "artist",
-   "waveform"
+   "multiroom",
+   "gapless",
+   "artwork"
   ]
  },
  "com.tylerhillsman.Stickies": {
@@ -81574,6 +81706,2376 @@
    "app"
   ]
  },
+ "me.ipalibrary.1941frozenfrontpremium": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "1941 Frozen Front Premium is a turn-based strategy game set on the Eastern Front during World War II. The premium version includes the full game with all missions unlocked. Players command infantry, tanks, and artillery across snowy battlefields. The game features historical units and campaigns. It is developed by HandyGames and is available for mobile devices.",
+  "features": [
+   "Full game unlocked",
+   "All missions available",
+   "Historical units",
+   "Turn-based strategy"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bcdbfbbdf12bbe87844a0d53be3d6e20501d63aee81f23051f0ee9b88028c7b9",
+  "subtitle": "WWII strategy game for mobile",
+  "tags": [
+   "ww2",
+   "strategy",
+   "war",
+   "eastern front",
+   "tactics",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.1942pacificfrontpremium": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "1942 Pacific Front Premium is a turn-based strategy game set in the Pacific theater of World War II. Players command forces across historical battles, managing units and resources. The premium version includes all content without ads. The app is version 1.7.0 and is developed by HandyGames.",
+  "features": [
+   "No Ads",
+   "All Content Included",
+   "Turn-Based Strategy",
+   "Historical Campaigns"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d8598bf583f3a49340023cb5650b10702503ec9890b1121babf015ffa1d37f38",
+  "subtitle": "Premium World War II strategy game",
+  "tags": [
+   "strategy",
+   "ww2",
+   "pacific",
+   "turn-based",
+   "war",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.1967retrofiltersfull1967retrofilters": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "1967 Retro Filters Full offers a collection of retro-style photo filters. The app lets you apply vintage effects to your pictures. It includes a full set of filters, with no additional purchases required. The app is designed for quick photo editing with a retro aesthetic.",
+  "features": [
+   "Full filter set",
+   "No in-app purchases",
+   "Retro effects",
+   "Quick photo editing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8c65b58652a1cf36e6ae349dbd2c0c43bdd41221be500f0b59d4069fe8372185",
+  "subtitle": "Retro photo filters for vintage looks",
+  "tags": [
+   "retro",
+   "filters",
+   "photo",
+   "vintage",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.1998campro1998cam": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "1998 Cam Pro \u2013 1998 Cam++ is a camera application. Version 2.0.12.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a6c48af5328b6bb01db57f8f94225d41c284ba49f0282a9a4b2898cb689e0ebc",
+  "subtitle": "1998 Cam Pro \u2013 1998 Cam++",
+  "tags": [
+   "camera",
+   "1998",
+   "cam",
+   "photo",
+   "video"
+  ]
+ },
+ "me.ipalibrary.365scoresnoads365scores": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "365Scores No Ads is the ad-free version of the 365Scores app. It provides live scores, fixtures, results, and news for football, basketball, tennis, and other sports. The app includes real-time updates, league tables, and team and player statistics. It also offers customizable notifications for matches and teams. This version removes all advertisements from the app.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1317bf6de327e0f40bbd8aba69ea4650e56512ea6755de9dd2b314bf68bb1759",
+  "subtitle": "Ad-free sports scores and news app",
+  "tags": [
+   "sports",
+   "scores",
+   "news",
+   "football",
+   "basketball",
+   "tennis"
+  ]
+ },
+ "me.ipalibrary.3danatomy": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "3D Anatomy is an educational app that provides a detailed three-dimensional model of the human body. It includes the skeletal, muscular, and organ systems, allowing users to explore anatomical structures layer by layer. The app supports rotation, zoom, and selection of individual parts to view their names and descriptions. It is designed for students, educators, and medical professionals to study anatomy interactively.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d3002ffdf5b876f8c554b5c4edaf994e564c1121c7e7163309bd493afe2dc227",
+  "subtitle": "Interactive 3D human anatomy model",
+  "tags": [
+   "3d",
+   "anatomy",
+   "education",
+   "medical",
+   "human body"
+  ]
+ },
+ "me.ipalibrary.3dhajjfull3dhajj": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "3D Hajj Full is an interactive 3D guide for the rituals of Hajj. It provides a virtual walkthrough of the pilgrimage steps. The app is version 2.1.1 and is offered by Pakistan Data Management Services.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0567cb64f7522acc4f4076257867cf835d6149c6ce9dec9dd57b3a0137337b09",
+  "subtitle": "Interactive 3D guide for Hajj rituals",
+  "tags": [
+   "hajj",
+   "3d",
+   "guide",
+   "pilgrimage",
+   "islam",
+   "interactive"
+  ]
+ },
+ "me.ipalibrary.4khdrvideorecorder4krecorder": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "4K HDR Video Recorder \u2013 4K Recorder++ is a video recording app that supports 4K HDR capture. It is developed by Yong Chen and is currently at version 2.3.1.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dc44e977cf0cd68f047134f304cc7a242b3f424955c8a794959772fb8465657b",
+  "subtitle": "Record high-quality 4K HDR videos with ease",
+  "tags": [
+   "4k",
+   "hdr",
+   "video",
+   "recorder",
+   "capture",
+   "app"
+  ]
+ },
+ "me.ipalibrary.8mmvintagecamera": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "8mm Vintage Camera applies vintage 8mm film effects to your videos. It offers a selection of film styles and effects to give your footage a retro look. The app includes basic recording features and the ability to apply the effects in real time.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5de5362ee21dcbd2e97d5343c25251d312d7d330466b2d04ac804fa7e8da7618",
+  "subtitle": "Vintage 8mm film camera effects for your videos",
+  "tags": [
+   "vintage",
+   "8mm",
+   "camera",
+   "film",
+   "effects",
+   "video"
+  ]
+ },
+ "me.ipalibrary.acapellapremiumacapella": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Acapella Premium is a music app for creating acapella recordings. Users can layer multiple vocal tracks, mix them with audio effects, and share their performances. The app includes a studio-quality recorder, real-time pitch correction, and a library of beats and backing tracks. It supports video recording with lyrics display and offers various export options.",
+  "features": [
+   "Real-time pitch correction",
+   "Multi-track recording",
+   "Audio effects library",
+   "Video recording with lyrics",
+   "Export options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9926f120b884dd86fdcae594e6c142e7250090e75b7160918cad8928d5d01309",
+  "subtitle": "Acapella recording and mixing studio",
+  "tags": [
+   "acapella",
+   "music",
+   "recording",
+   "mixing",
+   "vocal",
+   "studio"
+  ]
+ },
+ "me.ipalibrary.acdseepro": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "ACDSee Pro is a professional photo management and editing application. It allows users to organize, view, and edit photos. The app includes features for sorting, comparing, and adjusting images.",
+  "features": [
+   "Photo Management",
+   "Photo Editing",
+   "Sorting and Comparing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bb1f385006853544090f81cf020af5dbebc48bbe3424cfefb948c0fbfeb34033",
+  "subtitle": "Professional photo management and editing tool",
+  "tags": [
+   "photo",
+   "management",
+   "editing",
+   "organize",
+   "view",
+   "adjust"
+  ]
+ },
+ "me.ipalibrary.aceacademyvisualnovel": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "ACE Academy Visual Novel is an interactive story set in a sci-fi academy. Players make choices that affect the narrative and character relationships. The app includes multiple story routes and endings.",
+  "features": [
+   "Multiple Routes",
+   "Choices Matter"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a369a1a9b9121dfe29f28a0725c22ea91cc623fbbd745d90f039c895f4525a8f",
+  "subtitle": "Interactive sci-fi visual novel",
+  "tags": [
+   "visual novel",
+   "interactive",
+   "sci-fi",
+   "story",
+   "choice",
+   "academy"
+  ]
+ },
+ "me.ipalibrary.aceattorneytrilogy": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "This app contains the first three Ace Attorney games: Phoenix Wright: Ace Attorney, Justice for All, and Trials and Tribulations. You can play through the full trilogy with all cases and episodes. The app includes both the original graphics and touch-screen controls designed for mobile devices. It supports Japanese, English, French, German, Korean, and Traditional Chinese.",
+  "features": [
+   "Full trilogy included",
+   "Touch controls",
+   "Multiple languages",
+   "Original graphics"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "28d0e06da7c10eeb3f3e6a2c26546e6aaf0362b071b3325972dde5befb3c1ae1",
+  "subtitle": "The complete Ace Attorney trilogy on mobile",
+  "tags": [
+   "ace attorney",
+   "trilogy",
+   "visual novel",
+   "adventure",
+   "puzzle",
+   "capcom"
+  ]
+ },
+ "me.ipalibrary.acesoftheluftwaffe": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Aces of the Luftwaffe is an arcade shoot 'em up game set in World War II. The player controls a fighter plane and engages in aerial battles against enemy forces. The game features multiple missions, various enemy types, and boss fights. It offers a campaign mode with a storyline. The game has been updated to version 1.3.10.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "05973bdf976eddeda6f16af0bfd3925703cab48f5a72afb1fe4fe2a688b051b6",
+  "subtitle": "Classic aerial combat arcade game",
+  "tags": [
+   "arcade",
+   "shootemup",
+   "worldwar2",
+   "aviation",
+   "action",
+   "airplane"
+  ]
+ },
+ "me.ipalibrary.acolorstoryplusacolorstory": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "A Color Story Plus is a photo editing app offering filters, tools, and effects to enhance photos. It includes a variety of presets, editing controls, and options for color adjustments.",
+  "features": [
+   "Filters",
+   "Editing Tools",
+   "Color Adjustments"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f05dd84be30470ca37b58071fcc1c5ba9911de9473ecae1aa0d3145a179b0753",
+  "subtitle": "Photo editing app with filters and tools",
+  "tags": [
+   "photo",
+   "editing",
+   "filters",
+   "color",
+   "presets"
+  ]
+ },
+ "me.ipalibrary.addtextextraaddtext": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Add Text Extra \u2013 Add Text++ lets you add text to your photos. The app provides tools for placing and editing text on images. It supports adjusting the text size, color, and position. You can also choose from different font styles. The app allows you to save the final image with the added text.",
+  "features": [
+   "Text Editing",
+   "Font Styles",
+   "Color Adjustment",
+   "Size Control"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "de41699cbc089aba747130a96a23122e6c23928c708269a7505fa1b1870ca117",
+  "subtitle": "Add text to photos with ease",
+  "tags": [
+   "text",
+   "photo",
+   "edit",
+   "fonts",
+   "overlay",
+   "image"
+  ]
+ },
+ "me.ipalibrary.adguardpro": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "AdGuard Pro provides system-wide ad blocking for Safari, apps, and browsers. It filters web content, blocks trackers, and protects your privacy. The app includes customizable filters, a firewall, and DNS protection. It offers a user-friendly interface with statistics on blocked ads and trackers. The app is designed to improve browsing speed and reduce data usage.",
+  "features": [
+   "Customizable Filters",
+   "Firewall",
+   "DNS Protection",
+   "Statistics",
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3ccd8bd90b125108d103439a27a01d12c1588564b9533dbc289cf40b0947dad9",
+  "subtitle": "System-wide ad blocking and privacy protection",
+  "tags": [
+   "adblock",
+   "privacy",
+   "tracker",
+   "firewall",
+   "dns",
+   "safari"
+  ]
+ },
+ "me.ipalibrary.adobeacrobatpremiumadobeacrobat": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Adobe Acrobat Premium lets you view, edit, and manage PDF files on your device. You can scan documents, fill and sign forms, and convert files to PDF. The app includes tools for organizing pages and sharing documents. It is designed for productivity and document management.",
+  "features": [
+   "Scan Documents",
+   "Fill and Sign Forms",
+   "Convert Files to PDF",
+   "Organize Pages",
+   "Share Documents"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "79da185cad75060384d18d271b549bfb760461348e6441fe0066a2292150e559",
+  "subtitle": "PDF editor and scanner",
+  "tags": [
+   "pdf",
+   "editor",
+   "scanner",
+   "documents",
+   "forms",
+   "productivity"
+  ]
+ },
+ "me.ipalibrary.adobelightroomforipadlightroom": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Adobe Lightroom for iPad offers professional photo editing tools on a mobile device. It provides a comprehensive set of features for adjusting exposure, color, and detail in photos. Users can organize and manage their photo library directly on the iPad. The app includes a variety of presets and editing controls to enhance images. It is designed for photographers who need a robust editing solution on the go.",
+  "features": [
+   "Presets",
+   "Organize library",
+   "Adjust exposure and color"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7e06ae2d00b8205dea89149ca4054a904f5a2ae57d692e7b5b17333af327dce1",
+  "subtitle": "Professional photo editing on iPad",
+  "tags": [
+   "photo",
+   "editing",
+   "presets",
+   "library",
+   "camera",
+   "professional"
+  ]
+ },
+ "me.ipalibrary.adobephotoshop": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Adobe Photoshop++ is a mobile app for editing photos. It is developed by Adobe Inc. The app is version 5.2. It is designed for creating and enhancing images on your device.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0f3095a6c43c4535be4d032bfb5d2e8b5dc4173c96379868a6fab2c7d2c90c90",
+  "subtitle": "Adobe Photoshop++ 5.2",
+  "tags": [
+   "photo",
+   "editing",
+   "adobe",
+   "images",
+   "enhance"
+  ]
+ },
+ "me.ipalibrary.affinitydesigner": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Affinity Designer is a professional vector graphic design app for creating illustrations, icons, logos, and UI designs. It supports both vector and raster workflows with a focus on smooth performance and precision. The app offers a comprehensive set of tools for drawing, shaping, and editing paths, as well as advanced features like grids, snapping, and live gradients. It is designed for users who need a powerful alternative to traditional desktop software, with a responsive interface optimized for touch.",
+  "features": [
+   "Vector and raster workflows",
+   "Advanced drawing tools",
+   "Grids and snapping",
+   "Live gradients"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d2af1a09a4693c956625f3e577c1bb4e3bc9b5a7a5dcc245db8fac016edd1d14",
+  "subtitle": "Professional vector graphic design app",
+  "tags": [
+   "vector",
+   "design",
+   "graphic",
+   "illustration",
+   "logo",
+   "ui"
+  ]
+ },
+ "me.ipalibrary.affinityphoto": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Affinity Photo is a professional photo editing tool for iOS devices. It provides a comprehensive set of features for editing and retouching images.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7f7d283b04b61b208a8acaf829e65558b084a9ed0d9a75aff3ed32102964a126",
+  "subtitle": "Professional photo editing software",
+  "tags": [
+   "photo",
+   "editing",
+   "retouch",
+   "professional"
+  ]
+ },
+ "me.ipalibrary.afterlightpremiumafterlight": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Afterlight Premium is a photo editing app that provides a range of tools for enhancing images. It includes filters, adjustments, and editing features. The app is available in version 4.9.17.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bd36c9198831290fb51829d6f101ddad2b45b45e15faee9fe5df5e09df375329",
+  "subtitle": "Afterlight Premium \u2013 Afterlight++",
+  "tags": [
+   "photo",
+   "editor",
+   "filters",
+   "adjustments",
+   "enhance"
+  ]
+ },
+ "me.ipalibrary.agentaapuzzleindisguise": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Agent A: A puzzle in disguise is a game developed by Yak & co. Version 5.3.9. The app is a puzzle game.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ef7f69d6c0127fa9a3173ddbc33e49894b93efa45566f2146ce0376ad55fb69c",
+  "subtitle": "A puzzle in disguise",
+  "tags": [
+   "puzzle",
+   "agent",
+   "disguise",
+   "game"
+  ]
+ },
+ "me.ipalibrary.aianimefilter": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "AI Anime Filter uses artificial intelligence to convert your photos into anime-style images. The app provides a simple interface for selecting photos and applying the anime effect. It processes images locally on your device. Version 2.0 includes performance improvements.",
+  "features": [
+   "AI-based conversion",
+   "Local processing",
+   "Simple interface",
+   "Version 2.0 improvements"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e4e0595021045e365b1cba4cab8ef39fc14172d59c09d2e4cbf925da4bc29bb8",
+  "subtitle": "Transform photos into anime-style art with AI",
+  "tags": [
+   "anime",
+   "ai",
+   "filter",
+   "photo",
+   "art",
+   "transform"
+  ]
+ },
+ "me.ipalibrary.aiartgenerator": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "AI Art Generator turns your text prompts into unique images. The app uses AI models to generate artwork based on your descriptions. Version 2.0.2. Developed by TAPUNIVERSE LLC.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0793bc2414cc86b56e0b186e4af61aa2c7da03b4f4604e0de2541869827e218e",
+  "subtitle": "Create art from text prompts with AI",
+  "tags": [
+   "ai",
+   "art",
+   "generator",
+   "text",
+   "images"
+  ]
+ },
+ "me.ipalibrary.aibackgroundremoverproaibackgroundremover": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Ai Background Remover Pro removes backgrounds from photos automatically. The app detects subjects and replaces backgrounds with transparent or solid colors. It supports sharing edited images.",
+  "features": [
+   "AI-powered background removal",
+   "Transparent background export",
+   "Solid color background options",
+   "Share edited images"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "089daa517767d4a6d75e43663dfd68d53d8381e32a1e3bdbb16ac2ba39d37db7",
+  "subtitle": "Remove image backgrounds with AI precision",
+  "tags": [
+   "background remover",
+   "ai",
+   "photo",
+   "transparent",
+   "cutout"
+  ]
+ },
+ "me.ipalibrary.aichatbotproaichatbot": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "AI ChatBot Pro \u2013 AI ChatBot++ is an app developed by VIDEOSHOW PTE. LTD. Version 1.0.5.0. The app provides a chatbot interface powered by AI technology. The exact features and capabilities are not specified in the available data. The app is currently in version 1.0.5.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3fe41e77dc0371fac0ad180214f17c7986860e481f255e3bd044694f7b4b27b0",
+  "subtitle": "AI ChatBot Pro \u2013 AI ChatBot++ by VIDEOSHOW PTE. LTD.",
+  "tags": [
+   "ai",
+   "chatbot",
+   "chat",
+   "bot",
+   "ai"
+  ]
+ },
+ "me.ipalibrary.airattack2": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "AirAttack 2 is a World War II-themed air combat shooter. Pilot a plane through enemy territory, engage in dogfights, and destroy ground targets. The game features a campaign mode with multiple missions, as well as various aircraft to unlock. It includes detailed graphics and realistic sound effects.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "014c7f3a475dda45cdafc794d1a5890f5917353f11e5e92569a4904a84ebc3cf",
+  "subtitle": "WWII air combat shooter",
+  "tags": [
+   "wwii",
+   "shooter",
+   "airplane",
+   "combat",
+   "mission",
+   "action"
+  ]
+ },
+ "me.ipalibrary.airbrushpremiumairbrush": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "AirBrush Premium is a photo retouching application by Pixocial Technology Singapore Pte Ltd. Version 7.23.0. The app provides tools for editing and enhancing photos.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1a308544970e988cc15d3a57b4a6ab9ebdf0302c2198c7271011a06f97a2c9a5",
+  "subtitle": "AirBrush Premium \u2013 Photo Retouching App",
+  "tags": [
+   "photo",
+   "retouch",
+   "edit",
+   "airbrush",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.airglowproairglow": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "AirGlow Pro is a photo and video editing app. It includes features for editing images and videos, such as filters, effects, and adjustments. The app is designed for users who want to enhance their media content.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "89d5d19fa2b25ae5bb03bfd31f9e5d9d4790e906e3735d171c9e795e2c8bd9e2",
+  "subtitle": "Photo and video editor with advanced tools",
+  "tags": [
+   "photo",
+   "video",
+   "editor",
+   "filters",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.alarmypremiumalarmy": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Alarmy Premium is an alarm clock app. The source data indicates it is version 25.14.0. No additional features are described.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1ca8589f7b5d000a30c4fb8e06817ccb72a47b52da57ba330220612421253cef",
+  "subtitle": "Alarmy Premium \u2013 Alarmy++ v25.14.0",
+  "tags": [
+   "alarm",
+   "clock",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.albumflowpro": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Album Flow Pro is a utility app for organizing and browsing photo albums. Version 6.4.0. It provides tools to manage and navigate your photo collection. The app is designed to streamline album organization and viewing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "766399f308ba6559ae179fe658b7b0e10912061b61b3d2b400a6877da092204f",
+  "subtitle": "Organize and browse your photo albums efficiently.",
+  "tags": [
+   "album",
+   "photo",
+   "organize",
+   "browse",
+   "manager"
+  ]
+ },
+ "me.ipalibrary.alienshootersurvive": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Alien Shooter \u2013 Survive is a game where you fight against waves of aliens. You control a character and use weapons to defeat enemies. The game includes various levels and challenges. It is developed by SIGMA TEAM COMPANY LIMITED.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8d5de0666ef78ba1a1c017287f5c0bc9c54ef5900cb5ecaf1dddd0db8bb3e8f2",
+  "subtitle": "Survive alien attacks in a top-down shooter game.",
+  "tags": [
+   "shooter",
+   "aliens",
+   "survival",
+   "action",
+   "game"
+  ]
+ },
+ "me.ipalibrary.alienshooterthebeginning": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Alien Shooter \u2013 The Beginning is a top-down shooter game where you fight against alien creatures. The game includes various missions, weapons, and enemies. It features a single-player campaign mode. The app is version 1.2.7.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "25c9afa08542059a5611663ee7da8dff744696342326601d39efae871a24e89a",
+  "subtitle": "Top-down alien shooter game",
+  "tags": [
+   "shooter",
+   "alien",
+   "top-down",
+   "action",
+   "campaign"
+  ]
+ },
+ "me.ipalibrary.alienskyspacecamera": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Alien Sky \u2013 Space Camera lets you add space-themed effects to your photos. The app provides tools to overlay stars, planets, and other cosmic elements onto images. It is developed by James Grote and is available for iOS.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "87ce368415ac31fcdc9f82b9befcf71788dd43cbbe96ed6fda3cc5f9547d6ac5",
+  "subtitle": "Add space effects to photos",
+  "tags": [
+   "space",
+   "camera",
+   "photo",
+   "effects",
+   "overlay"
+  ]
+ },
+ "me.ipalibrary.alightmotionpremiumalightmotion": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Alight Motion Premium is a motion graphics and video editing application that offers tools for creating visual effects, animations, and video compositions. It includes support for multiple layers, keyframe animation, and a variety of effects and transitions. The app is available for download on various platforms.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "582bc543ca8bf456d54f6235db47b8212a4187d9366489489843f79570397eec",
+  "subtitle": "Professional motion graphics and video editing app",
+  "tags": [
+   "video editing",
+   "motion graphics",
+   "animation",
+   "effects",
+   "layers",
+   "keyframe"
+  ]
+ },
+ "me.ipalibrary.alohabrowserpremiumalohabrowser": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Aloha Browser Premium is a private web browser for iOS. It includes a built-in VPN for secure browsing, an ad blocker, and a download manager. The app supports private tabs, a media player for downloaded files, and file sharing. It offers unlimited VPN data and no ads in the premium version. The browser is designed for fast performance and includes features for managing downloads, such as resume and background downloads. It also supports video downloads from websites, provided the content is allowed for downloading. The app does not track user activity and provides a secure browsing experience.",
+  "features": [
+   "Built-in VPN",
+   "Ad blocker",
+   "Download manager",
+   "No ads",
+   "Unlimited VPN data"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c3e12b0da89cde3077bafd4ac2d8ea45a8fbe393f0079cee55645c84671d9907",
+  "subtitle": "Fast private browser with VPN, ad blocker, and downloads",
+  "tags": [
+   "browser",
+   "vpn",
+   "privacy",
+   "adblock",
+   "downloads",
+   "secure"
+  ]
+ },
+ "me.ipalibrary.alohavpnpremiumalohavpn": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Aloha VPN Premium is a virtual private network app that provides secure and private internet browsing. It encrypts your connection and hides your IP address. The app includes a premium version with additional features. Version 2.2.1.",
+  "features": [
+   "Premium version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "147fbfe2f9b635971fa913688a1242d35e99d6d931dfe15ec2d66f7fc2d24c24",
+  "subtitle": "Aloha VPN Premium \u2013 Aloha VPN++",
+  "tags": [
+   "vpn",
+   "security",
+   "privacy",
+   "encryption",
+   "proxy"
+  ]
+ },
+ "me.ipalibrary.alookbrowser8xspeed": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Alook Browser is a fast and lightweight web browser. It supports 8x video playback speed, allowing you to watch videos at up to eight times the normal rate. The browser is designed to be efficient, with a clean interface and useful tools for browsing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4ae55cd202ffff4113dd69eccf79890ae294ceac5d914ccedec02626665d6efd",
+  "subtitle": "Fast, lightweight web browser with 8x video speed",
+  "tags": [
+   "browser",
+   "video",
+   "speed",
+   "fast",
+   "lightweight"
+  ]
+ },
+ "me.ipalibrary.altosadventure": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Alto\u2019s Adventure is an endless snowboarding game where you ride through the mountains, performing tricks and completing objectives. The game features a dynamic weather system and day-night cycle. You play as Alto and other characters, each with unique abilities. Unlock new characters and upgrade your gear as you progress. The game includes challenges and missions to complete.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "05084eddb47a0825d0ac0947caa1fa08661998ced69fe0c09f01ac48f19d91a5",
+  "subtitle": "Endless snowboarding odyssey",
+  "tags": [
+   "snowboarding",
+   "endless",
+   "runner",
+   "adventure",
+   "tricks",
+   "snow"
+  ]
+ },
+ "me.ipalibrary.altosodyssey": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Alto\u2019s Odyssey is an endless runner game where you slide down dynamic landscapes across deserts, canyons, and ruins. The game features simple one-touch controls, procedurally generated terrain, and day/night cycles. Version 1.3.0 includes new areas and challenges.",
+  "features": [
+   "Procedurally generated terrain",
+   "Day/night cycle",
+   "One-touch controls",
+   "New areas in v1.3.0"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cf9ced81a6ed0ecb2ac1c5bad53b5f17db6b78dc4f47b7269a84906d8dd9e6f9",
+  "subtitle": "Endless sandboarding adventure",
+  "tags": [
+   "endless",
+   "runner",
+   "sandboarding",
+   "snowman",
+   "adventure",
+   "desert"
+  ]
+ },
+ "me.ipalibrary.am3upro": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "AM3U Pro is an audio playlist and music file manager. It lets you organize your music files and create playlists. The app supports the M3U playlist format. It is designed for managing audio files on your device.",
+  "features": [
+   "Playlist creation",
+   "M3U support",
+   "Music file management"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3219fc190d2e587e5a3ce137dd718b624f8a6e178772045e5bca5353c6f9126d",
+  "subtitle": "Audio playlist and music file manager",
+  "tags": [
+   "audio",
+   "music",
+   "playlist",
+   "m3u",
+   "manager",
+   "files"
+  ]
+ },
+ "me.ipalibrary.amperebatterychargeinfo": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Ampere measures the charge and discharge current of your device's battery. It displays current, voltage, temperature, and battery health. The app supports wired and wireless charging. It can show charging information for both USB and AC power sources. The app provides an estimate of time to full charge. It includes a notification with current battery status. The app is designed for users who want to monitor battery performance in detail.",
+  "features": [
+   "Battery current measurement",
+   "Voltage and temperature displa",
+   "Charge time estimation",
+   "Charging source detection",
+   "Battery status notification"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9b46f0da25a39cbc5128a171e7655b73e9a33984e9ffe2fd9f19a0e5a8fbc4e0",
+  "subtitle": "Battery charge info and monitoring",
+  "tags": [
+   "battery",
+   "charger",
+   "current",
+   "voltage",
+   "health",
+   "monitor"
+  ]
+ },
+ "me.ipalibrary.analogacoustic": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Acoustic is an app developed by ordinaryfactory Inc. The current version is 1.0.96. The app falls under the 'other' category in its source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5af5f0035b2c96e8f92e75f3df66a0f5a539217af58d03d92ee94843cfa62ace",
+  "subtitle": "Analog Acoustic App",
+  "tags": [
+   "analog",
+   "acoustic",
+   "app",
+   "ordinaryfactory",
+   "1.0.96"
+  ]
+ },
+ "me.ipalibrary.analogbeijing": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Beijing provides a curated guide to Beijing, focusing on the city's analog culture, including local shops, cafes, and cultural spots. The app includes offline maps and recommendations for exploring the city without relying on digital services. Version 1.0.992.",
+  "features": [
+   "Offline maps",
+   "Local recommendations",
+   "Cultural spots guide"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d3c9d549b8ac64b43adcf1f34b033f234c02fed74f9403cb1e6e4de0c4b3a4bd",
+  "subtitle": "Analog Beijing city guide and culture app",
+  "tags": [
+   "beijing",
+   "guide",
+   "culture",
+   "offline",
+   "local",
+   "travel"
+  ]
+ },
+ "me.ipalibrary.analogbrooklyn": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Brooklyn is a mobile application developed by ordinaryfactory Inc. The app is currently at version 1.0.97. The source material does not provide further details about its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7d01efc06c9960595d8a68fbcba8f606ec1a0331ff8d902bea128ac6d3a0f75f",
+  "subtitle": "Analog Brooklyn app from ordinaryfactory Inc.",
+  "tags": [
+   "analog",
+   "brooklyn",
+   "app",
+   "mobile",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.analogbudapest": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Budapest is a mobile application that provides a curated guide to Budapest, Hungary. It offers information about the city's attractions, cultural spots, and local experiences in an analog-inspired presentation. The app is developed by ordinaryfactory Inc. and is currently at version 1.0.992. It serves as a travel companion for discovering Budapest's highlights.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "67791498f4400ee5ce7d90ff92f527f44f9d32cacd2e999c3be19e65083b1417",
+  "subtitle": "Explore Budapest with analog-style guides.",
+  "tags": [
+   "budapest",
+   "travel",
+   "guide",
+   "city",
+   "explore"
+  ]
+ },
+ "me.ipalibrary.analogjeju": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Analog Jeju is an app that lets you experience Jeju Island through a vintage camera filter. It captures photos with a nostalgic analog style. The app includes various camera modes and effects to enhance your photos. It is designed for users who want to add a retro feel to their travel memories.",
+  "features": [
+   "Vintage camera filters",
+   "Various camera modes",
+   "Analog photo effects"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "19b88f6d49b4fad5283c7fca54aefb0b0fbd130d58f55039bcfc4d66ce82b7f4",
+  "subtitle": "Explore Jeju with a vintage camera",
+  "tags": [
+   "jeju",
+   "camera",
+   "vintage",
+   "analog",
+   "photo",
+   "filter"
+  ]
+ },
+ "me.ipalibrary.analoglondon": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog London is an app developed by ordinaryfactory Inc. This version is 1.0.992.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bd48b9811cc96e03c75123fe2b2b3db785104966ff77bdc769c8b8dff7ca2333",
+  "subtitle": "Analog London by ordinaryfactory Inc.",
+  "tags": [
+   "analog",
+   "london",
+   "ordinaryfactory",
+   "app"
+  ]
+ },
+ "me.ipalibrary.analogparis": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Paris is an iOS application developed by ordinaryfactory Inc. Current version 1.0.992.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4679f262efe502d79061f56e562351e280498c49de043404d4a124f1cdbc27d7",
+  "subtitle": "App by ordinaryfactory Inc.",
+  "tags": [
+   "analog",
+   "paris",
+   "ordinaryfactory",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.analogportland": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Portland version 1.0.992 developed by ordinaryfactory Inc. Sourced from IPALibrary. Category listed as other.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0e2f39238116b66d21e6c5a26c55607222aa43dc6ac1729db629d7d47192305e",
+  "subtitle": "Analog Portland by ordinaryfactory Inc.",
+  "tags": [
+   "analog",
+   "portland",
+   "ordinaryfactory",
+   "ipa",
+   "library",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.analogseoul": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Seoul is an app developed by ordinaryfactory Inc. Version 1.0.992 sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fd8bc9ee470e5942e458adba49e8dcc7222526bfa8fb77f0408d3d3c38497a90",
+  "subtitle": "Analog Seoul by ordinaryfactory Inc.",
+  "tags": [
+   "analog",
+   "seoul",
+   "ordinaryfactory",
+   "ipalibrary",
+   "version",
+   "1.0.992"
+  ]
+ },
+ "me.ipalibrary.analogtokyo": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Tokyo version 1.0.992 from ordinaryfactory Inc. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "73b6be0e3e62685cc4d8c019cf17a2c0853d08e380099d4e1251381c4b89b135",
+  "subtitle": "App by ordinaryfactory Inc.",
+  "tags": [
+   "analog",
+   "tokyo",
+   "ordinaryfactory",
+   "ipalibrary",
+   "version 1.0.992"
+  ]
+ },
+ "me.ipalibrary.analogwedding": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Analog Wedding is an app developed by ordinaryfactory Inc. Current version is 1.0.992. The package was sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "386936bd88e53033288e7dc25e3b8d29348d0f228ab2997d8d1ff26159ca4c66",
+  "subtitle": "Wedding photography app by ordinaryfactory",
+  "tags": [
+   "wedding",
+   "photography",
+   "analog",
+   "ordinaryfactory",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.anatomyphysiology": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Anatomy & Physiology is an app developed by Visible Body. Version 6.2. Available from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "190ba0be1f9f76fc446cffb9852809961058a74d19aa71d4322fd71358fdefe3",
+  "subtitle": "Anatomy & Physiology by Visible Body v6.2",
+  "tags": [
+   "anatomy",
+   "physiology",
+   "visible body",
+   "education",
+   "medical",
+   "reference"
+  ]
+ },
+ "me.ipalibrary.angrybirdsreloaded": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Angry Birds Reloaded is a physics-based puzzle game where players launch birds to defeat pigs. This version is 2.3.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bea2d0975c6accf011b3b63eaf70e26903711c0b923d922cf7c48e78cf010ec3",
+  "subtitle": "Classic slingshot physics puzzle game",
+  "tags": [
+   "angry birds",
+   "physics",
+   "puzzle",
+   "game",
+   "rovio",
+   "reloaded"
+  ]
+ },
+ "me.ipalibrary.animathplusanimath": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Animath Plus \u2013 Animath++ version 6.3 developed by Ahmad Almazeedi. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "76459870ba37acb91515311a93d39f7c5d22718e128625c6d6b4a71dc7833961",
+  "subtitle": "Math animation app by Ahmad Almazeedi",
+  "tags": [
+   "animath",
+   "math",
+   "animation",
+   "ahmad almazeedi",
+   "ios",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.animatixphotoanimation": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Animatix \u2013 Photo Animation is a photo-video app by Code Organa. Version 1.4.6 allows users to animate still images. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3a91de7a4f5e8fa7f2a9e84753a5a5de5aafb024267fed47ecabc1c96b3aa8c6",
+  "subtitle": "Animate your photos with ease",
+  "tags": [
+   "photo",
+   "animation",
+   "animate",
+   "image",
+   "video",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.animenow": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Anime Now! is an entertainment app for viewing anime content. Version 1.0.0-beta3. Developed by AnimeNow Team.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7a9c6762db98814c24373fb8b4d1f423d875b6651b631776982a08b499982339",
+  "subtitle": "Watch anime series and movies",
+  "tags": [
+   "anime",
+   "streaming",
+   "video",
+   "entertainment",
+   "japanese",
+   "animation"
+  ]
+ },
+ "me.ipalibrary.ankimobileflashcards": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "AnkiMobile Flashcards version 25.09 by Ankitects Pty Ltd. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1c0d949eb5938f0b323ee026758ac659e4eda58df83bd393f66f73191c51352c",
+  "subtitle": "AnkiMobile Flashcards version 25.09",
+  "tags": [
+   "ankimobile",
+   "flashcards",
+   "anki",
+   "study",
+   "learning",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.aplayeralookplayer": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "APlayer \u2013 Alook Player version 5.1 developed by Baoding Lehuo Network Technology Co., Ltd. A media playback application for iOS.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c3d6728f9040cc7b77cbd079cfd5eb40b0c650ee628911d37f6fd4ef0fa7f38a",
+  "subtitle": "Media player for video and audio",
+  "tags": [
+   "player",
+   "media",
+   "video",
+   "audio",
+   "playback",
+   "aplayer"
+  ]
+ },
+ "me.ipalibrary.apolloimmersiveillumination": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Apollo: Immersive illumination is a social application developed by INDICE S.A. Current version is 2.3.5. The app focuses on immersive illumination features for social media content creation and sharing.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d134290f87f462ebbd22fc39004ba5bda6a9bf39ed6a8c5b13211cc2f20c7fcf",
+  "subtitle": "Immersive lighting effects for social sharing",
+  "tags": [
+   "social",
+   "lighting",
+   "illumination",
+   "media",
+   "sharing",
+   "content"
+  ]
+ },
+ "me.ipalibrary.appravenproappraven": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "AppRaven Pro (AppRaven++) is an iOS application developed by Simon Zvara. The current version is 2.0 and the package is distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3e4e88e97a0cdca7d687c8e6aee50cac2584bfbbebd8982ae0697b84a61f6953",
+  "subtitle": "AppRaven Pro \u2013 version 2.0 from IPALibrary",
+  "tags": [
+   "appraven",
+   "pro",
+   "ipa",
+   "library",
+   "simon",
+   "zvara"
+  ]
+ },
+ "me.ipalibrary.arcanevale": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Arcane Vale is an iOS application developed by Myles Panayiotis. Current version is 1.2. No additional details about functionality or features are provided in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "00edb402ad86a818e13486948d3e4f8ce529fb5501af7630e8859a44d771a17a",
+  "subtitle": "Version 1.2 by Myles Panayiotis",
+  "tags": [
+   "arcane",
+   "vale",
+   "myles panayiotis"
+  ]
+ },
+ "me.ipalibrary.archpremiumarch": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Arch Premium \u2013 Arch++ is an iOS application distributed via IPALibrary. The current version is 1.1.0. No additional details about functionality or features are provided in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a217427de94941dec2a681523e66961e56030bee91e9d2342c9b3f0629896882",
+  "subtitle": "Arch Premium \u2013 Arch++ v1.1.0 from IPALibrary",
+  "tags": [
+   "arch",
+   "premium",
+   "ipa",
+   "library",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.artleappremiumartleap": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Artleap Premium (Artleap++) version 1.1.9 developed by Lightricks Ltd. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "85e5e89052543394705d83c7f994ca0b7333c504abd0a5a9cb003f6388d8fa18",
+  "subtitle": "Artleap Premium \u2013 version 1.1.9",
+  "tags": [
+   "artleap",
+   "premium",
+   "lightricks",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.artsetfullartset": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Art Set Full \u2013 Art Set++ is an app version 1.6.9 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "81211c986130b5232667091fd4576056d1bca93b3859b78d49457dc6f554fcbb",
+  "subtitle": "Art Set Full \u2013 Art Set++",
+  "tags": [
+   "art",
+   "drawing",
+   "painting",
+   "sketch",
+   "creative",
+   "design"
+  ]
+ },
+ "me.ipalibrary.artstudiopro": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Artstudio Pro is a professional drawing and painting application for iOS. Version 4.1.8 developed by Lucky Clan.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5958214a4b4baa35c3efe931dc0430c945eee0d08c35fb4f50ec0106e799027b",
+  "subtitle": "Professional drawing and painting app",
+  "tags": [
+   "drawing",
+   "painting",
+   "art",
+   "professional",
+   "illustration",
+   "design"
+  ]
+ },
+ "me.ipalibrary.assemblyproassembly": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Assembly Pro \u2013 Assembly++ is an iOS application developed by Pixite Inc. The current version is 2.4.6. No additional feature details or functionality descriptions are provided in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5c4c65d95d87028dad30db05e288c6ea90e418c655773412bba1a72231ec7c6e",
+  "subtitle": "Design and illustration app by Pixite Inc.",
+  "tags": [
+   "assembly",
+   "pixite",
+   "design",
+   "illustration",
+   "ios",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.asspp": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Asspp is an iOS application developed by Lakr233. Current version is 4.1.1. The app is distributed via IPALibrary. No further details about functionality or features are provided in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "cb7d4d85a83eaf6a074e482b189335f476752f916a23e6adf0278c505201bc4a",
+  "subtitle": "Asspp by Lakr233, version 4.1.1",
+  "tags": [
+   "asspp",
+   "lakr233",
+   "ipa",
+   "ios",
+   "app",
+   "version-4.1.1"
+  ]
+ },
+ "me.ipalibrary.avatanpremiumavatan": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Avatan Premium \u2013 Avatan++ version 5.30 by developer Leonid Ilyaev. This is a premium variant of the Avatan application distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4d440c96533064d83a67e5a1918571ad59f19e420077fbb4e49ed52b2f5b19b7",
+  "subtitle": "Premium version of Avatan app",
+  "tags": [
+   "avatan",
+   "premium",
+   "ipa",
+   "ios",
+   "leonid",
+   "ilyaev"
+  ]
+ },
+ "me.ipalibrary.avrxprovoicerecorder": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "AVR X PRO \u2013 Voice Recorder is a voice recording application by Newkline Co., version 2.0.7.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b32dcccc322feeebb12458ca78ec6fb2afb4a6a0e2f15d65c1366557bc3c4459",
+  "subtitle": "Voice recorder by Newkline Co.",
+  "tags": [
+   "voice",
+   "recorder",
+   "avr",
+   "pro",
+   "newkline"
+  ]
+ },
+ "me.ipalibrary.b612vipb612": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "B612 VIP \u2013 B612++ is an app by SNOW Corporation. Version 12.4.10. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "54a36c62759e255ecf879d1a41ee584b0a5f73be199b0cc1c2ddd405a61bbe31",
+  "subtitle": "B612 VIP \u2013 B612++ camera app",
+  "tags": [
+   "b612",
+   "vip",
+   "camera",
+   "photo",
+   "selfie",
+   "edit"
+  ]
+ },
+ "me.ipalibrary.babbelfullbabbel": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Babbel Full \u2013 Babbel++ version 21.22.0 by Babbel GmbH. Language learning application for multiple languages.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0fd74d0fa01b836e80c08e3acc3babec7c623c616193ee366423676df46ed04a",
+  "subtitle": "Language learning app by Babbel GmbH",
+  "tags": [
+   "babbel",
+   "language",
+   "learning",
+   "education",
+   "german",
+   "app"
+  ]
+ },
+ "me.ipalibrary.babypiano": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Baby piano++ is a piano app for toddlers. Version 3.72.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "53d6fb69b04a004bd07e3b567abf64d0e36620e7552f28c708e518b9d17add88",
+  "subtitle": "Piano app for toddlers",
+  "tags": [
+   "baby",
+   "piano",
+   "toddler",
+   "music",
+   "learning",
+   "app"
+  ]
+ },
+ "me.ipalibrary.backgrounderaserprobackgrounderaser": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Background Eraser Pro \u2013 Background Eraser++ version 1.3.1 by SHANTANU PTE. LTD. Allows users to erase backgrounds from images.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3a0183d515b74d13e33365cc88c008becefb4d001adf717da13efad0f17de3e7",
+  "subtitle": "Remove backgrounds from photos easily",
+  "tags": [
+   "background",
+   "eraser",
+   "photo",
+   "editing",
+   "pro",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.badland": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "BADLAND version 3.4.4 from HypeHype Oy. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "990747e3bf940ab6b6e522ea767f1b36f4e52514997a19cbfa6eb8e180b7f316",
+  "subtitle": "Version 3.4.4 by HypeHype Oy",
+  "tags": [
+   "badland",
+   "hypehype",
+   "version",
+   "3.4.4",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.badland2": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "BADLAND 2 is a physics-based side-scrolling adventure game developed by HypeHype Oy. This version is 1.4.3. The game continues the atmospheric journey through mysterious worlds with new levels, mechanics, and visual style.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d3e38648cbc0c5f6319ac4ee9d330cf0158c3cf941b5655d5d372e1411689b8a",
+  "subtitle": "Physics-based side-scrolling adventure sequel",
+  "tags": [
+   "badland",
+   "game",
+   "sequel",
+   "physics",
+   "adventure",
+   "hypehype"
+  ]
+ },
+ "me.ipalibrary.battleship": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "BATTLESHIP is a game from Marmalade Game Studio. Version 1.3.8. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1c51d25a49644ffee35dcd32b213e0ca084ffa4eb5b8ff86d0f06f7e9ab55beb",
+  "subtitle": "BATTLESHIP by Marmalade Game Studio",
+  "tags": [
+   "battleship",
+   "marmalade",
+   "game",
+   "studio",
+   "version",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.bazaartpremiumbazaart": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Bazaart Premium is an app from Bazaart Ltd. It has version 10.7.5 and is sourced from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "3cc933d40b281308d2ab9886f5e5de5c89cddf142734b04fe5d87797b93856e3",
+  "subtitle": "Bazaart Premium",
+  "tags": []
+ },
+ "me.ipalibrary.bearprobear": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Bear Pro \u2013 Bear++ is an app developed by Shiny Frog Ltd. The current version is 2.5.3. The information originates from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "baa5233c22021f509a982ab03154f0ba15455fba570a25cd5329473f43cea3f0",
+  "subtitle": "Version 2.5.3 by Shiny Frog Ltd.",
+  "tags": [
+   "bear",
+   "pro",
+   "shiny frog",
+   "ios",
+   "notes",
+   "writing"
+  ]
+ },
+ "me.ipalibrary.beatleappremiumbeatleap": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Beatleap Premium version 1.5.7 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "255f47f997bcdfb507b853e1929b0ab90d675c70bc191004e9d94b04bf836bf9",
+  "subtitle": "Music video editor by Lightricks",
+  "tags": [
+   "beatleap",
+   "lightricks",
+   "video",
+   "editor",
+   "premium",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.beautyeditorpremiumbeautyeditor": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Beauty Editor Premium \u2013 Beauty Editor++ version 2.5 provides photo editing tools for selfies, makeup, and camera effects.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e7b5d4af7bea6dbac9163dc2c3d084d653cbc014357e646a5208dfd445f7b7eb",
+  "subtitle": "Premium beauty editor for selfies and makeup",
+  "tags": [
+   "beauty",
+   "editor",
+   "premium",
+   "selfie",
+   "makeup",
+   "camera"
+  ]
+ },
+ "me.ipalibrary.beautypluspremiumbeautyplus": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "BeautyPlus Premium \u2013 BeautyPlus++ version 7.16.1 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a2efe8eb798a4605418890eb7d9f4bcef1bf12bd439e05889f4ddf1d7ad44179",
+  "subtitle": "BeautyPlus Premium \u2013 BeautyPlus++",
+  "tags": [
+   "beautyplus",
+   "premium",
+   "photo",
+   "editor",
+   "ios",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.beautyplusvideoprobeautyplusvideo": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "BeautyPlus Video Pro is a video editing application focused on beauty enhancements. Developed by Pixocial Technology Singapore Pte Ltd. Version 3.0.403. Available for iOS.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5fdf1b0beb4bc98a499f8133f78e66d32166c0e5e15fa15816eed4f8aa7b98d7",
+  "subtitle": "Professional video beauty editing app",
+  "tags": [
+   "beauty",
+   "video",
+   "editing",
+   "pro",
+   "makeup",
+   "filter"
+  ]
+ },
+ "me.ipalibrary.beescanpdfscannerapp": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "BeeScan is a PDF scanner application developed by Beesoft Apps. Version 3.0. Categorized as a utility app.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4ba03571fea061b34559d4719e9f4cf9bb19d624329efec62ecd63ab4fef2477",
+  "subtitle": "PDF Scanner App by Beesoft Apps",
+  "tags": [
+   "pdf",
+   "scanner",
+   "document",
+   "utility",
+   "beesoft"
+  ]
+ },
+ "me.ipalibrary.befocusedprofocustimer": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Be Focused Pro \u2013 Focus Timer version 2.5. A tool for maintaining focus. Developer: Denys Ievenko. Source: IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "37cf26cf9901604b3f52fa10ac0865d558f0001cc9d51660c6dd750fe8ba9497",
+  "subtitle": "Focus Timer",
+  "tags": [
+   "focus",
+   "timer"
+  ]
+ },
+ "me.ipalibrary.bendyandtheinkmachine": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Bendy and the Ink Machine is an app by Joey Drew Studios Inc. Current version is 1.1.3. The package was sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f4d1104a7c52469c2006b2c3c9f11deaf7d39532c96d70539e79e4ae0408455d",
+  "subtitle": "Bendy and the Ink Machine \u2013 version 1.1.3",
+  "tags": [
+   "bendy",
+   "ink",
+   "machine",
+   "joey",
+   "drew",
+   "studios"
+  ]
+ },
+ "me.ipalibrary.bendylonewolf": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "App: Bendy: Lone Wolf. Version: 2.0.1. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "27cc61f8f7c8ce1f23c3ade63bfc77dbf71bca6611742b37602574f533ee085a",
+  "subtitle": "Bendy: Lone Wolf by Joey Drew Studios",
+  "tags": [
+   "bendy",
+   "joey drew studios",
+   "lone wolf",
+   "game",
+   "horror",
+   "ink machine"
+  ]
+ },
+ "me.ipalibrary.beyondscanocrpdfscanner": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Beyond Scan is an OCR and PDF scanner application for iOS. Version 2.6.0.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "912a85b7af60feb24ebff9dfc64a477a673b8b2b64177befa9b40bb751fe79d9",
+  "subtitle": "OCR and PDF scanning app",
+  "tags": [
+   "ocr",
+   "pdf",
+   "scanner",
+   "document",
+   "scan",
+   "text"
+  ]
+ },
+ "me.ipalibrary.bhinstagram": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "BHInstagram is a modified version of the Instagram app, version 380.0 (T1.2), distributed via IPALibrary. This is an unofficial build not provided by Meta Platforms. The package installs as a separate application alongside the official Instagram app. No official support or updates from Instagram are included.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b5d7525656c85c71fb9df0f0b655604306b5fe1315c2cabcd7d0760ec0f37996",
+  "subtitle": "Modified Instagram client version 380.0",
+  "tags": [
+   "instagram",
+   "modified",
+   "ipa",
+   "social-media",
+   "third-party",
+   "bhinstagram"
+  ]
+ },
+ "me.ipalibrary.bhtiktok": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "BHTikTok is a modified version of TikTok version 30.6.0 (T0.0.1) distributed via IPALibrary. This is an unofficial build of the TikTok social media application.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3764ac377593c2222741e845376fc4a5b78ae269b9c98a1de7323a7fa6bce11d",
+  "subtitle": "Modified TikTok client version 30.6.0",
+  "tags": [
+   "tiktok",
+   "modified",
+   "social",
+   "video",
+   "ipa",
+   "unofficial"
+  ]
+ },
+ "me.ipalibrary.bhtwitter": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "BHTwitter version 10.97.1 (T4.4) distributed via IPALibrary. This is a modified Twitter application package for iOS devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2a506ea764a4f25fc7eee22753bc88eab9a4550afd1e30f4896ce379a5ad9f6e",
+  "subtitle": "Modified Twitter client version 10.97.1",
+  "tags": [
+   "twitter",
+   "client",
+   "ipa",
+   "modified",
+   "social",
+   "library"
+  ]
+ },
+ "me.ipalibrary.bicamprobicam": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "BiCam Pro \u2013 BiCam++ is an iOS application developed by Brilic Media LLC. The current version is 1.1.1. The app is distributed through IPALibrary. No additional feature details are provided in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a16ed5125f0d729452facc3e72d2a4c76cba27da65680ac4a53608c1167357ba",
+  "subtitle": "Dual camera capture by Brilic Media LLC",
+  "tags": [
+   "camera",
+   "dual",
+   "photo",
+   "video",
+   "bicam",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.bloonstd6": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Bloons TD 6 version 54.2, developed by Ninja Kiwi, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "21cdf42611f4a974ab5e9d8ac6898c7f7a57c5a731dbe43414564744eb94a6c1",
+  "subtitle": "Bloons TD 6 v54.2 by Ninja Kiwi",
+  "tags": [
+   "bloons",
+   "td",
+   "6",
+   "ninja",
+   "kiwi",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.blurmosaicpremiumblurmosaic": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Blur & Mosaic Premium (version 2.64.3) by Yu Abe provides blur and mosaic effects for photos. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "928306c26ef2d42ed6fe4720a06ffa4117ae3bbde684728547022c784ecc700e",
+  "subtitle": "Premium blur and mosaic effects",
+  "tags": [
+   "blur",
+   "mosaic",
+   "photo",
+   "edit",
+   "premium",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.bodyfilterprobodyfilter": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "BodyFilter Pro \u2013 BodyFilter++ is an app developed by Ticket To The Moon. Current version 1.0.4. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "63378b52b4f00408d1ce49cc5c42d02ecbbf8e5d258dd0b23b7a342be797fad0",
+  "subtitle": "Professional body filter editor",
+  "tags": [
+   "bodyfilter",
+   "pro",
+   "ticket",
+   "moon",
+   "ipalibrary",
+   "version"
+  ]
+ },
+ "me.ipalibrary.boom": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Boom++ is a utility app for managing time and focus. It helps users keep track of important moments and reduces distractions. The app is straightforward and designed for efficiency.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "c562abb919e6b6f48b1b5909a10b04dd50f05ff18e954ae17eac04fbd2c9a400",
+  "subtitle": "Boom++",
+  "tags": [
+   "time",
+   "focus",
+   "management"
+  ]
+ },
+ "me.ipalibrary.boomland": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Boom Land\u2122 version 1.4.0 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0121f031e5058c9931fafca3624697ec44c4c1b81d762c7ff8bb8fbd967892a9",
+  "subtitle": "Boom Land\u2122 by Mirage-lab",
+  "tags": [
+   "boom land",
+   "mirage-lab",
+   "ipa",
+   "library",
+   "app"
+  ]
+ },
+ "me.ipalibrary.bridgeconstructor": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Bridge Constructor is a game that lets you design and build bridges. Version 11.4 is available. Source is IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "67891890fc7ae45a74b48db71a9095b46921f5a8295bf968178e02f28e7096c6",
+  "subtitle": "Bridge Constructor",
+  "tags": [
+   "bridge",
+   "game",
+   "design"
+  ]
+ },
+ "me.ipalibrary.bridgeconstructormedieval": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Bridge Constructor Medieval is a physics-based puzzle game where players construct bridges across various medieval settings using limited resources and materials.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dca5fe531b4efdbc85ccedf5748ce02e57a3669ea41e4abde292a5ef85acb185",
+  "subtitle": "Build medieval bridges and solve physics puzzles",
+  "tags": [
+   "bridge",
+   "construction",
+   "medieval",
+   "physics",
+   "puzzle",
+   "game"
+  ]
+ },
+ "me.ipalibrary.bridgeconstructorplayground": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Bridge Constructor Playground is a physics-based puzzle game where players design and construct bridges across various scenarios. Build structures using different materials like wood, steel, and concrete cables. Test your creations by driving vehicles across them to see if they hold. The game includes multiple levels with increasing difficulty and different environmental challenges. Version 2.0 adds new levels and improved physics simulation.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3d30b546984c8947d8ed1e49e8eba7bd867c7fcf063a9fdf87b4f94ef46cea1b",
+  "subtitle": "Build bridges and test your engineering skills",
+  "tags": [
+   "bridge",
+   "construction",
+   "physics",
+   "puzzle",
+   "engineering",
+   "simulation"
+  ]
+ },
+ "me.ipalibrary.bridgeconstructorportal": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Bridge Constructor Portal version 5.2 by Headup GmbH. A puzzle game combining bridge engineering with Portal mechanics.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e4e40ce2b2e785e4b1bad42b177da2a7cf78ab5918049c7d78796926fc56d2e4",
+  "subtitle": "Physics-based bridge building puzzle game",
+  "tags": [
+   "bridge",
+   "constructor",
+   "portal",
+   "puzzle",
+   "physics",
+   "game"
+  ]
+ },
+ "me.ipalibrary.bridgeconstructorstunts": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Bridge Constructor Stunts is a physics-based puzzle game from Headup GmbH. Players construct bridges and ramps to complete stunt challenges across various levels. Version 2.7.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4aad5b884c0c536a24825a9f2203d218a53b288593f0f051f690ded6c5ab82d2",
+  "subtitle": "Build bridges and perform stunts",
+  "tags": [
+   "bridge",
+   "constructor",
+   "stunts",
+   "physics",
+   "puzzle",
+   "headup"
+  ]
+ },
+ "me.ipalibrary.brightmemorymobile": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Bright Memory Mobile is an iOS app by Xiancheng Zeng, version 1.26, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "78f26941a28c361d9f39cc17975bda355bc1c849bd39365675f5da0b43b9f13a",
+  "subtitle": "Bright Memory Mobile v1.26",
+  "tags": [
+   "bright",
+   "memory",
+   "mobile",
+   "xiancheng",
+   "zeng",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.brothersataleoftwosons": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Brothers: A Tale of Two Sons version 1.7.2 from 505 Games (US), Inc. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ed8f70bede5e3b34f7c1bbf393d13c3b05fda92ae8664585578ec513caf8c5d2",
+  "subtitle": "Adventure puzzle game by 505 Games",
+  "tags": [
+   "brothers",
+   "tale",
+   "two",
+   "sons",
+   "505 games",
+   "adventure"
+  ]
+ },
+ "me.ipalibrary.bullyanniversaryedition": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Bully: Anniversary Edition by Rockstar Games. Version 1.1 (1.03.6). Remastered version of the original Bully with updated graphics, lighting, textures, and controls for mobile devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b8ef084271453d5442fe1a0afe5a9129160f60a2f82e3ff6cb7237a56df28124",
+  "subtitle": "Rockstar Games classic action-adventure",
+  "tags": [
+   "bully",
+   "rockstar",
+   "action",
+   "adventure",
+   "anniversary",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.busuupremiumbusuu": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Busuu Premium \u2013 Busuu++ version 27.53.0 by Busuu Limited. This is a premium version of the Busuu language learning application.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "db7a2a4362757f4dc25d4eb9092510ad7fb1e5036be22506f966421029bd1f0a",
+  "subtitle": "Language learning with premium features",
+  "tags": [
+   "busuu",
+   "language",
+   "learning",
+   "premium",
+   "education"
+  ]
+ },
+ "me.ipalibrary.callofdutywarzonemobilebr": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "A free mobile game from Activision. Version 2.11.1 available via IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "17b81f84a2b23dea374428a76f88cc3848feacee252b6aef24e214215addeb17",
+  "subtitle": "Call of Duty Warzone Mobile BR",
+  "tags": [
+   "activision",
+   "warzone",
+   "mobile",
+   "ipalogile",
+   "game"
+  ]
+ },
+ "me.ipalibrary.calmpremiumcalm": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Calm Premium \u2013 Calm++ version 6.70 by Calm.com.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "56ecaa26c8c0cadf57d2c603192b45c3e59dc9361e0fd2338276782487443fb8",
+  "subtitle": "Calm Premium \u2013 Calm++",
+  "tags": [
+   "calm",
+   "premium",
+   "meditation",
+   "wellness",
+   "sleep",
+   "relaxation"
+  ]
+ },
+ "me.ipalibrary.calzy": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Calzy version 3.7.4 developed by Raja V.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ba725c25ea700bebd0d3abd9b1b0da8aa593d5f7d83f02c43e7d1f3a71951a8c",
+  "subtitle": "Calculator app by Raja V",
+  "tags": [
+   "calculator",
+   "utility",
+   "math",
+   "calculation",
+   "numbers",
+   "tools"
+  ]
+ },
+ "me.ipalibrary.camera360vipcamera360": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Camera360 VIP \u2013 Camera360++ is an iOS app version 9.80.00 provided by PinGuo Inc. The package is sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f219e32b3aa73a4c716a8c1fd575d0e4a170aac2d6a7a9afaefc7d0a85982967",
+  "subtitle": "Camera360 VIP \u2013 Camera360++ version 9.80.00",
+  "tags": [
+   "camera360",
+   "vip",
+   "camera",
+   "photo",
+   "ios",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.cameraforobsstudiopremiumobscamera": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Camera for OBS Studio Premium \u2013 OBS Camera++ version 3.5.0 by Loft Labs Interactive Inc. Provides camera input for OBS Studio streaming and recording. Categorized as photo-video utility.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ba276941242beaab5069fdf7f29b4c254d95b5ace39d14948d269d899b1beefe",
+  "subtitle": "Camera input for OBS Studio",
+  "tags": [
+   "camera",
+   "obs",
+   "studio",
+   "streaming",
+   "video",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.camtoplanpro": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "CamToPlan PRO is an application developed by Tasmanic Editions, currently at version 3.8.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d4401354a599e3b8527ce8023b6426c91fef18b39ec3bccb4fd7e8a9910c55e0",
+  "subtitle": "CamToPlan PRO by Tasmanic Editions",
+  "tags": [
+   "camtoplan",
+   "pro",
+   "tasmanic",
+   "editions",
+   "version",
+   "3.8"
+  ]
+ },
+ "me.ipalibrary.captionsmaxcaptions": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Captions Max \u2013 Captions++ version 12.42.0 by Captions. An app for adding and editing captions on media content.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "36bf2af96a0d02cf2017a572e24b046a164781403d55f93ed1f81d8d8f6a37e0",
+  "subtitle": "Add captions to videos and photos",
+  "tags": [
+   "captions",
+   "video",
+   "text",
+   "subtitles",
+   "editing",
+   "media"
+  ]
+ },
+ "me.ipalibrary.carbonfullaccesscarbon": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Carbon Full Access \u2013 Carbon++ version 14.2 developed by Livintis W.L.L. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b1ff89aad84156b7af941fb754b2cb8f2e7cb53f18fbff3e74999254bfea62bf",
+  "subtitle": "Version 14.2 by Livintis W.L.L.",
+  "tags": [
+   "carbon",
+   "full-access",
+   "carbon++",
+   "livintis",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.carsgamesforkids": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Cars games for kids++ is a game app for toddlers developed by Bimi Boo Kids Learning Games for Toddlers FZ LLC. Version 2.18. Designed for young children to play car-themed games.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "55774943f77fa92c0da6cc042e6d02dc08e5513833545a56582f99159a5721ca",
+  "subtitle": "Car racing fun for toddlers",
+  "tags": [
+   "cars",
+   "kids",
+   "games",
+   "toddlers",
+   "learning",
+   "fun"
+  ]
+ },
+ "me.ipalibrary.cartube": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "CarTube is an iOS application developed by Avangelista. Current version is 1.3. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c5a1bbb62d0b14bac48bcb71eae04474b18c3bad527e94e74f1f849a6408912e",
+  "subtitle": "CarTube by Avangelista v1.3",
+  "tags": [
+   "cartube",
+   "avangelista",
+   "ipa",
+   "ios",
+   "app",
+   "other"
+  ]
+ },
+ "me.ipalibrary.castlevaniagrimoireofsouls": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Castlevania: Grimoire of Souls is an action game from KONAMI. Version 1.4.1. Enter a dark fantasy world and take on enemies in side-scrolling action.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4.1-Flash",
+  "src_hash": "cae145051360480a3e6c95d820124b31e54c68d7736f3a20003955e8dc44faba",
+  "subtitle": "Dark fantasy action game by KONAMI",
+  "tags": [
+   "castlevania",
+   "action",
+   "konami",
+   "grimoire",
+   "fantasy",
+   "souls"
+  ]
+ },
+ "me.ipalibrary.catquest": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Cat Quest is a puzzle game set in a world of fluffy challenges. It offers simple gameplay that encourages imagination. The game is available across multiple platforms.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "897ce4cc3382ae2f7b7f214dac40cd85f1f6a8ead3952d2a8a4bc4cdb61aed58",
+  "subtitle": "Cat Quest",
+  "tags": [
+   "cat",
+   "puzzle",
+   "game"
+  ]
+ },
+ "me.ipalibrary.catquestii": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Version 1.7.7. Source: IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "27493aa24fbcc68e22aa35c741d458e1494768b1062bc1cfdf01f4a5ea19876a",
+  "subtitle": "Cat Quest II",
+  "tags": []
+ },
+ "me.ipalibrary.cercube": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Cercube is a game app developed by Google LLC. Version 17.49.6 (T5.3.12). Source: IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "4c885d0427e1093678301f6027690c52bb6425793dfc356ca67affd1132e800d",
+  "subtitle": "Cercube - Games",
+  "tags": [
+   "games"
+  ]
+ },
+ "me.ipalibrary.chataiprochatai": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Chat AI Pro \u2013 Chat AI++ is an app by ElevenThirteen LLC, version 1.9, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3bf5eba92797a02ff4670bd666f95bf9a48bf4ff83298c8477412ca4935797a0",
+  "subtitle": "Chat AI Pro \u2013 version 1.9",
+  "tags": [
+   "chat",
+   "ai",
+   "pro",
+   "eleventhirteen",
+   "version",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.chatgeniusunlimitedchatgenius": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "ChatGenius Unlimited \u2013 ChatGenius++ version 2.255 developed by Ludmila Shcherbachuk. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7322aa82f48957b670156564387a0e6d287c3c014d0561feafaeffa47021a6fe",
+  "subtitle": "ChatGenius Unlimited \u2013 ChatGenius++ v2.255",
+  "tags": [
+   "chatgenius",
+   "unlimited",
+   "chatgenius++",
+   "ludmila",
+   "shcherbachuk",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.chessplaylearn": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Chess \u2013 Play & Learn+ is a chess application developed by Chess.com. The current version is 1.0.3.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c771a1bfa3b9eac35ea997490ce015dcb1a499670126b858b446696e0af3e71a",
+  "subtitle": "Play chess, learn tactics, improve skills",
+  "tags": [
+   "chess",
+   "play",
+   "learn",
+   "game",
+   "strategy",
+   "board"
+  ]
+ },
+ "me.ipalibrary.chessuniverse": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Chess Universe+ is a chess game developed by Tilting Point LLC. It offers classic chess gameplay with various modes and online multiplayer. Version 1.20.1.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a3de728166aeb2e7b1654aca6fe542ca5caa424f354788cacfe4a02e3c0cfff4",
+  "subtitle": "Play chess online with friends",
+  "tags": [
+   "chess",
+   "game",
+   "strategy",
+   "board",
+   "multiplayer",
+   "online"
+  ]
+ },
+ "me.ipalibrary.chickenpolice": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Chicken Police version 1.0.1 from IPALibrary. Published by HandyGames.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e98cb76c1d1db2cf4cdd2e2bf36c6acda73697035676c7e9f07e30bf1f02b8e8",
+  "subtitle": "Chicken Police by HandyGames",
+  "tags": [
+   "chicken",
+   "police",
+   "handygames",
+   "ipa",
+   "game"
+  ]
+ },
+ "me.ipalibrary.chicvipchic": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Chic VIP \u2013 Chic++ version 1.4.80 by Xiamen Meitu Technology Co. Listed on IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a64d526f628892e35ce4a1f51d62d4a69270df1fa1c858bdd761353fca73e044",
+  "subtitle": "Chic VIP \u2013 Chic++ v1.4.80",
+  "tags": [
+   "chic",
+   "vip",
+   "meitu",
+   "ipalibrary",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.claritywallpaperproclaritywallpaper": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Clarity Wallpaper Pro is a wallpaper application developed by YuanJing Co.,Ltd. The current version is 7.5.4. It provides wallpaper content for iOS devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9711560bc5fde2678ba35a44b8ee4223ee7567f43fcf2f349eb99241ad43dea9",
+  "subtitle": "High-quality wallpaper collection for your device",
+  "tags": [
+   "wallpaper",
+   "backgrounds",
+   "hd",
+   "pro",
+   "photo",
+   "video"
+  ]
+ },
+ "me.ipalibrary.classicdrumpremiumclassicdrum": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Classic Drum Premium is a drum simulation app developed by KOLB SISTEMAS - EIRELI. Version 7.17.2.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5ca1579d17fb37b7004fb9f34630587e44fc9e7a7b065a566cc73936607857d7",
+  "subtitle": "Play realistic drum kits on your device",
+  "tags": [
+   "drum",
+   "percussion",
+   "music",
+   "instrument",
+   "simulator",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.cloneaiprocloneai": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "CloneAI Pro \u2013 CloneAI++ version 6.10.7 from Pixery Bilgi Teknolojileri. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dbb12ac18303918cbc2f9f056fece9b43f5667482b41535a84aec284e3757750",
+  "subtitle": "CloneAI Pro \u2013 CloneAI++ by Pixery",
+  "tags": [
+   "cloneai",
+   "ai",
+   "clone",
+   "pro",
+   "pixery"
+  ]
+ },
+ "me.ipalibrary.clueclassicedition": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Clue: Classic Edition version 2.16.0 developed by Marmalade Game Studio.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6dc68cee0512f2203a19323fddd13f3c5852aa569d40d63dae0bb8bbc141e441",
+  "subtitle": "Clue: Classic Edition v2.16.0",
+  "tags": [
+   "clue",
+   "classic",
+   "edition",
+   "marmalade",
+   "game",
+   "studio"
+  ]
+ },
+ "me.ipalibrary.codeapp": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Code App version 1.10.4 by thebaselab Ltd. A code editing application for iOS devices. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7cc41746912fb2ec81bf990b6ab11cd28900c92ae055e30ddc8e1e5b5e4bf1c5",
+  "subtitle": "Code editor for iOS development",
+  "tags": [
+   "code",
+   "editor",
+   "programming",
+   "development",
+   "ios",
+   "coding"
+  ]
+ },
+ "me.ipalibrary.codepoint": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Codepoint is an app developed by IXEAU. Current version is 1.9. The app is categorized as other in the source.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f63186b508a9d2a4f4e105cb11e52e7fb7ad95d7363d22dc883885b2d9527a05",
+  "subtitle": "Codepoint app version 1.9 by IXEAU",
+  "tags": [
+   "codepoint",
+   "ixeau",
+   "version-1-9",
+   "utility",
+   "developer-tool",
+   "unicode"
+  ]
+ },
+ "me.ipalibrary.filmphotography": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "This app supports film photography workflows on iOS. Version 1.4.2 includes tools for tracking and organizing film-based projects. The interface is designed for photographers who shoot with analog cameras and need a digital reference for exposure, film stocks, or shooting notes. It provides a simple way to catalog film rolls and related details without requiring an account or internet connection.",
+  "features": [
+   "Offline Use",
+   "Film Roll Catalog",
+   "Exposure Reference",
+   "Shooting Notes",
+   "Version 1.4.2"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f4429097570d5ca74919d15d2248c014b1dfa86a5a7d6cf476a2ce962178fbfe",
+  "subtitle": "Film photography companion app for iOS",
+  "tags": [
+   "film",
+   "photography",
+   "analog",
+   "camera",
+   "reference",
+   "organizer"
+  ]
+ },
+ "me.ipalibrary.picn2kcamera": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "@picn2k camera is a camera application developed by JIN WOOK KOO. It includes camera features and photo editing capabilities. The app provides various filters and tools for enhancing photos. Version 3.5.3 is the current release. The app is designed for taking photos and applying edits directly within the application.",
+  "features": [
+   "Camera",
+   "Photo editing",
+   "Filters"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "81d14feff8fba950d66db7212477db190aad3bf4290ed1230193e81840c68bdf",
+  "subtitle": "Camera app with filters and editing tools",
+  "tags": [
+   "camera",
+   "photo",
+   "filters",
+   "editing",
+   "tools",
+   "app"
+  ]
+ },
  "me.keet.HDRezka": {
   "category": "other",
   "date": "2026-10-27",
@@ -87234,25 +89736,25 @@
  },
  "tv.danmaku.bilianime": {
   "category": "utilities",
-  "date": "2026-12-04",
-  "description": "This plugin works with the official Bilibili iOS app by injecting a dylib to provide SponsorBlock segment detection, prompts, and automatic skipping. You can set handling methods for categories like sponsor, self-promotion, interaction reminder, intro/outro, and off-topic segments. Segments are marked on the player progress bar with category colors. Segment data is obtained through the BilibiliSponsorBlock project.",
+  "date": "2026-12-16",
+  "description": "A tweak for the official BiliBili iOS app that adds SponsorBlock segment detection and auto-skip via dylib injection. Identifies sponsorship, self-promotion, interaction reminders, intros, outros, and off-topic segments. Each category can be set to skip, warn, or ignore. Segments appear as colored markers on the playback progress bar. Data sourced from the BiliBiliSponsorBlock project.",
   "features": [
-   "Segment classification",
-   "Auto skip",
-   "Custom handling per category",
+   "SponsorBlock integration",
+   "Auto-skip segments",
+   "Category-based controls",
    "Progress bar markers",
-   "Uses BilibiliSponsorBlock data"
+   "Community-sourced data"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c134d5d84f9dadc6459331ddd480ead30f9b3a61f2b01e99b1f160d31b2ba30d",
-  "subtitle": "Bilibili SponsorBlock plugin for iOS",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6c4b61bb0d6d2f2786e383271794d866dc0755803820e3d7b683f0543e8912e0",
+  "subtitle": "SponsorBlock plugin for BiliBili iOS",
   "tags": [
    "bilibili",
    "sponsorblock",
-   "skip",
+   "video-skip",
    "plugin",
-   "video",
-   "ios"
+   "tweak",
+   "utility"
   ]
  },
  "tv.onside.app": {
