@@ -1371,6 +1371,29 @@
    "ipa"
   ]
  },
+ "app.cogwheel.conduit": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Conduit is a native iOS client for Open WebUI, LibreChat, Ollama, OpenAI-compatible endpoints, and Hermes agents. It provides real-time responses and full conversation history from your server. Features include voice dictation and voice call mode, image and file attachments, notes, folders, model selection, and formatted responses. Requires your own server or compatible API; the app does not include AI by itself. This is an unofficial build of the open-source project by cogwheel0, licensed under GPL-3.0.",
+  "features": [
+   "Real-time responses",
+   "Voice dictation and calls",
+   "Image and file attachments",
+   "Notes and folders",
+   "Model selection"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6b314576e71c92b0d6f7f3ab6f6a73a6007fb9e121f9e9a29b962d42f099bdff",
+  "subtitle": "Chat with AI from your own server",
+  "tags": [
+   "ai",
+   "chat",
+   "openwebui",
+   "ollama",
+   "client",
+   "opensource"
+  ]
+ },
  "app.concat.editor": {
   "category": "photo-video",
   "date": "2026-11-27",
@@ -8711,21 +8734,19 @@
  },
  "com.aichatbot.assistant": {
   "category": "utilities",
-  "date": "2026-10-15",
-  "description": "AIChatbot is a chat assistant application. This version includes Pro features and has been tested and compiled by the developer team.",
+  "date": "2026-12-16",
+  "description": "AIChatbot is an AI-powered chat application. This version includes Pro features that have been unlocked.",
   "features": [
-   "Pro Version",
-   "Tested and Compiled"
+   "Pro Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "749c8948c689cd6026ee2ba2c87a550423b0f802bcec42489c4a92a7b3f1dd39",
-  "subtitle": "Pro AI chat assistant",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "36ccfd44c757791bbff3bd8ed8ea5247f061f37b6b037f19b876871524edc639",
+  "subtitle": "AI chatbot with Pro features",
   "tags": [
-   "aichatbot",
-   "assistant",
+   "ai",
+   "chatbot",
    "chat",
-   "pro",
-   "utilities"
+   "pro"
   ]
  },
  "com.aichatbot.chatturbo.ios": {
@@ -16692,6 +16713,23 @@
    "draw",
    "art",
    "sketch"
+  ]
+ },
+ "com.cupo.x": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "A cross-platform video player that supports importing custom TV shows subscriptions and M3U, TXT live streams. It offers multiple audio tracks, subtitles, and\u65ad\u70b9\u7eed\u64ad. The public version does not include built-in TV or live stream sources. IPA can be installed directly from the official GitHub release assets, which require manual signing.",
+  "features": [
+   "No Ads",
+   "Multi-format Support"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "b4a1210117af29ff6efe9416374077578b108575181369d9eeb21694d6995c3c",
+  "subtitle": "CupO-X: Multi-Platform Video Player",
+  "tags": [
+   "video",
+   "streaming",
+   "movies"
   ]
  },
  "com.curiousminds.chunkapp": {
@@ -29801,6 +29839,23 @@
    "utility",
    "ios",
    "modification"
+  ]
+ },
+ "com.huami.facet": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call\u2011recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d37668c32b86a93c6744067ee8653754d85acc72a0df7bef9efbf62e29afb51f",
+  "subtitle": "Customize Wallet cards, icons, status bar, and more",
+  "tags": [
+   "customization",
+   "wallet",
+   "icons",
+   "statusbar",
+   "shortcuts",
+   "controlcenter"
   ]
  },
  "com.huami.gestultx": {
@@ -55373,6 +55428,62 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a3074": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Facetune 26.9 Pro is a photo and video editing app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6c5a7505fdf9686424c984c8fb0b6e8a7c1a1096a4998f6d7851f182f7b99f1b",
+  "subtitle": "Professional photo and video editing",
+  "tags": [
+   "facetune",
+   "pro",
+   "photo",
+   "video",
+   "editing",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a5459": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Appcake 7.2.2 Cielogic edition removes the \"Certificate Error\" popup and fixes crashes. It allows downloading paid apps, games, and Apple Arcade content. Note: requires jailbreak.",
+  "features": [
+   "Remove Certificate Error",
+   "Fix Crashes",
+   "Download Paid Apps",
+   "Apple Arcade Support",
+   "Jailbreak Required"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "714a1e897c9cfd6561d094d17bb890e8cd99507b640a48a11c8325838ab25252",
+  "subtitle": "Cielogic Edition - Fix Certificate Errors & Download Apps",
+  "tags": [
+   "appcake",
+   "jailbreak",
+   "certificate",
+   "paid apps",
+   "apple arcade",
+   "download"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a5910": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "FreeYourMusic is an app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "704bbaa1b1820aa1892af8f2729e186bb0c738baa749617d24a4665f7bb12e30",
+  "subtitle": "FreeYourMusic by Moe's App Hub",
+  "tags": [
+   "freeyourmusic",
+   "music",
+   "moe",
+   "app",
+   "hub"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a6984": {
   "category": "other",
   "date": "2026-12-16",
@@ -55388,6 +55499,105 @@
    "hub",
    "check",
    "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a7255": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Epik version 6.3.10 is provided by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dc00f3abcb427efc99aa0fc14dd078194495bdd910e6a1e1afbab5fac615141c",
+  "subtitle": "Epik 6.3.10 by Moe's App Hub",
+  "tags": [
+   "epik",
+   "moes",
+   "app",
+   "hub",
+   "version"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a7945": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "Feather is an app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0b1032cc39a1875fea3e85969fd2e31bbcb36c944eb5cdb25c7daf156cd53be1",
+  "subtitle": "Feather by Moe's App Hub",
+  "tags": [
+   "feather",
+   "moe",
+   "app",
+   "hub",
+   "developer"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8694": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fusion version 0.1.0 build 123, latest TestFlight release.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "063760a833f27491be52d424f5ff591d0c6fa1653138705901096d7e6c442666",
+  "subtitle": "Fusion 0.1.0 Build 123",
+  "tags": [
+   "fusion",
+   "testflight",
+   "build",
+   "0.1.0",
+   "app",
+   "beta"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8973": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Discord 353.0 Raincord 10.0 Moe from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b11dee7c3bacb808703a6f88b99b934f8561f7a2eeaa6f9a7ceebd01957fc40c",
+  "subtitle": "Discord 353.0 with Raincord 10.0",
+  "tags": [
+   "discord",
+   "raincord",
+   "moe",
+   "social",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a9548": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "eSign is an app developed by Moe's App Hub. No additional details are provided in the source material.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0e7d1f13ccdddae02a3a09477343501fcd9082cc34dca274176999fe82663a0d",
+  "subtitle": "eSign by Moe's App Hub",
+  "tags": [
+   "esign",
+   "moe's app hub",
+   "developer tools"
+  ]
+ },
+ "com.shrubhub.moes.a1757022116.a7071": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Captions 13.7.0 Pro Moe Patched is a version of the Captions app with the Pro features unlocked. The source text does not describe the app's functionality or features. It only identifies the version and that it is a patched Pro edition from Moe's App Hub.",
+  "features": [
+   "Pro unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0f3dbe96a81e8fca18b415af4c6ab12a47f53626477fc240bae9d98556165630",
+  "subtitle": "Captions 13.7.0 Pro Patched",
+  "tags": [
+   "captions",
+   "pro",
+   "patched",
+   "moes",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1758404111.a1361": {
@@ -55444,6 +55654,16 @@
    "programming"
   ]
  },
+ "com.shrubhub.moes.a1758660825.a2784": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fitbod from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "6ae0717104d12284cdde7e4704574689d660beb2ca40ccc46cc164b01f853eb4",
+  "subtitle": "Fitbod",
+  "tags": []
+ },
  "com.shrubhub.moes.a1758661569.a2008": {
   "category": "other",
   "date": "2026-12-16",
@@ -55458,6 +55678,139 @@
    "moe",
    "app",
    "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1758661650.a3925": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Bend Pro is a utility app developed by Moe's App Hub. The app's functionality is not detailed in the source material. It is listed under the category 'other' and provides a basic tool for users.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "87b34e52707a3261ba8e1b88a47987245067ede38e2eb920980c7dd4e4383e80",
+  "subtitle": "Bend Pro by Moe's App Hub",
+  "tags": [
+   "bend",
+   "pro",
+   "utility",
+   "tool"
+  ]
+ },
+ "com.shrubhub.moes.a1758661813.a1975": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Elevate Pro is an app developed by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f2bae305f196751a925fd96237e60d4ddff1108f4fb14f2d76143f6feeddcc23",
+  "subtitle": "App by Moe's App Hub",
+  "tags": [
+   "elevate pro",
+   "moe's app hub",
+   "app",
+   "mobile",
+   "utility",
+   "software"
+  ]
+ },
+ "com.shrubhub.moes.a1758662127.a8996": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Flightradargold 10.16 Pro from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6bccf5aacde98f965fca27fd9c3a49c5953837963cb60365b8cb7d3469edc622",
+  "subtitle": "Flightradargold Pro app",
+  "tags": [
+   "flightradargold",
+   "pro",
+   "flight",
+   "radar",
+   "gold",
+   "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1758662896.a3521": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "flipclock is an app from Moe's App Hub. The app presents a flip-style clock interface.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "96b48e1a1a8a8b82464b5f2824b9f1659297c29089a09325f8f158486a449238",
+  "subtitle": "Flip-style clock display",
+  "tags": [
+   "clock",
+   "flip",
+   "time",
+   "display"
+  ]
+ },
+ "com.shrubhub.moes.a1758662968.a2643": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Calory Pro Moe is a calorie tracking app developed by Moe's App Hub. The app helps users monitor their daily calorie intake.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "35f0e1f5bc78d5ade9f1545fed6796d76baa2128020630aea0e88508a61e10e1",
+  "subtitle": "Calorie tracking app from Moe's App Hub",
+  "tags": [
+   "calories",
+   "tracking",
+   "diet",
+   "health"
+  ]
+ },
+ "com.shrubhub.moes.a1758759820.a7418": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Facebook Messenger 526 pro is a messaging application provided by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5608ff800f86a924f81b6dfb7c13cdd42122627cab5d821af8fd675757f433d9",
+  "subtitle": "Messenger app from Moe's App Hub",
+  "tags": [
+   "messenger",
+   "facebook",
+   "moe",
+   "app",
+   "hub",
+   "messaging"
+  ]
+ },
+ "com.shrubhub.moes.a1758833170.a2176": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "AudioEditor 5.69 Pro is a professional audio editing application developed by Moe's App Hub. It provides tools for editing audio files, including features for cutting, trimming, and merging audio clips. The app supports various audio formats and offers a user-friendly interface for precise editing. It includes options for adjusting volume, applying effects, and exporting edited audio in different qualities. The Pro version unlocks advanced features and removes limitations found in the free version.",
+  "features": [
+   "Pro version",
+   "Advanced editing tools",
+   "Multiple format support",
+   "Effect adjustments",
+   "Export options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "557952dd71c697241d6969183d59ee038ce792fbfe7b6c25650db82fa9e637ed",
+  "subtitle": "AudioEditor 5.69 Pro by Moe's App Hub",
+  "tags": [
+   "audio",
+   "editor",
+   "pro",
+   "sound",
+   "music",
+   "tools"
+  ]
+ },
+ "com.shrubhub.moes.a1758833504.a2273": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Coconote 2.15 Pro Moe is a note-taking application developed by Moe's App Hub. The app allows users to create and manage notes.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "59aa5e028384b3481c6350d484b5d4da9e15012ba7d4c0b49497b7676e3475d0",
+  "subtitle": "Note-taking app from Moe's App Hub",
+  "tags": [
+   "notes",
+   "note-taking",
+   "productivity"
   ]
  },
  "com.shrubhub.moes.a1759872894.a2772": {
@@ -55480,6 +55833,107 @@
    "chat"
   ]
  },
+ "com.shrubhub.moes.a1760726513.a5908": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Focus is an app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8ddd5dd1cc0869c317458af644b4b49e8227e45ee03a5952e72dc3469d281930",
+  "subtitle": "Focus app by Moe's App Hub",
+  "tags": [
+   "focus",
+   "moe",
+   "app",
+   "hub",
+   "productivity",
+   "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1762922824.a3919": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "iOS release entry for Facebook version 545 Glow 1.3.1 with version information, file size, icon, and installation details.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3f7424703e43f29190df0f3859396977abd50523803ad6cac8c98dc0a6f85ac3",
+  "subtitle": "Facebook iOS release version 545 Glow 1.3.1",
+  "tags": [
+   "facebook",
+   "ios",
+   "social",
+   "release",
+   "version",
+   "install"
+  ]
+ },
+ "com.shrubhub.moes.a1767045804.a9915": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Apollo 1.15.11 Custom API 1.3.0 from Moe's App Hub. This version includes a custom API integration, allowing for alternative server connections. No additional features or modifications are listed in the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7640c9bf9ad47764d9d3ee1d6a79e36ece584cfd840f3ac53dcd67a8b90ae9e0",
+  "subtitle": "Apollo 1.15.11 Custom API 1.3.0",
+  "tags": [
+   "apollo",
+   "custom",
+   "api",
+   "social",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1767045833.a8634": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Apollo 1.15.11 Custom API 1.3.0 Glass is a modified version of the Apollo app, tailored for use with a custom API. It is distributed by Moe's App Hub. This version is based on Apollo 1.15.11 and includes a custom API integration (version 1.3.0).",
+  "features": [
+   "Custom API integration",
+   "Based on Apollo 1.15.11"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5bfbafd47cf750f76b8e31b0302c4cba0abbe9cea5712d9264a566b9b89b8667",
+  "subtitle": "Custom API client for Apollo",
+  "tags": [
+   "apollo",
+   "client",
+   "custom",
+   "api",
+   "social"
+  ]
+ },
+ "com.shrubhub.moes.a1772057135.a2174": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Bitchat is a chat application developed by Moe's App Hub. The source provides no additional details about its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8a20c31010cdb68f5336159940c565841046e629b5c68b49041a380bbded1427",
+  "subtitle": "Chat app by Moe's App Hub",
+  "tags": [
+   "chat",
+   "messaging",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1772057507.a4682": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fusion 1.0 appstore edition is an app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5f278f50600870d92b566820ff89013fd23d06634189230fe5f77e14ecddd4c0",
+  "subtitle": "Fusion 1.0 appstore edition by Moe's App Hub",
+  "tags": [
+   "fusion",
+   "appstore",
+   "edition",
+   "moes",
+   "app",
+   "hub"
+  ]
+ },
  "com.shrubhub.moes.a1779734967.a5927": {
   "category": "utilities",
   "date": "2026-12-16",
@@ -55495,6 +55949,56 @@
    "app",
    "hub",
    "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1784255506.a1598": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "12.3 Neofreebird X themed BHTwitter 6.0.3 theacrat build with working replies and posting natively from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "359a6e1c557ddaccd73b2b0259409fc83b04072148fe139784bcad416bdca705",
+  "subtitle": "Themed Twitter client with native replies",
+  "tags": [
+   "twitter",
+   "client",
+   "themed",
+   "replies",
+   "posting"
+  ]
+ },
+ "com.shrubhub.moes.a1790798429.a4247": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "This is a modified version of Facebook 587.0.0, including Moe iQ 1.2 and Nexus modifications, provided by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "48222bc76903ca13a63eb5695732ef19c41122cf6146d32ea53c97422be497ad",
+  "subtitle": "Custom Facebook build with Moe iQ 1.2 and Nexus",
+  "tags": [
+   "facebook",
+   "mod",
+   "moe",
+   "iq",
+   "nexus",
+   "social"
+  ]
+ },
+ "com.shrubhub.moes.a1794431730.a9261": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "Filza developer works with worse query iOS 27-27.3 beta 1 from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f9e409612190385cf34c1dbfec71c3cc05060d5d81b507139284ed38a2852196",
+  "subtitle": "Filza developer tool for iOS 27-27.3 beta 1",
+  "tags": [
+   "filza",
+   "developer",
+   "ios",
+   "beta",
+   "file-manager",
+   "tool"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -58833,19 +59337,21 @@
  },
  "com.stos.Entitlement": {
   "category": "developer",
-  "date": "2026-11-25",
-  "description": "Get More Ram is a simple StosSign wrapper that lets you enable the Increased Memory Limit setting for sideloaded apps without using Xcode. It uses FastSign, operated by CertFish, to handle the signing process.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8384ba6e5d88825803b19d9f7d2fb872cfeec3da3a4058fe1d9f3f8994d7eab0",
-  "subtitle": "Enable increased memory limit for sideloaded apps",
+  "date": "2026-12-16",
+  "description": "A simple SideSign wrapper app that allows enabling Increased Memory Limit for sideloaded apps without using Xcode. Sideload the app, sign in, go to App IDs, refresh, select the app, tap Add Increased Memory Limit, reinstall from SideStore or AltStore, and verify the setting.",
+  "features": [
+   "No Ads",
+   "Unlocked",
+   "Cheat Menu"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "144eec3b28ad387132bf56ddf8be2f169f231c8eefac05fe03d9476590bbaa1f",
+  "subtitle": "Get More Ram",
   "tags": [
-   "memory",
-   "limit",
+   "ram",
    "sideload",
-   "wrapper",
-   "stossign",
-   "certfish"
+   "app",
+   "sideigns"
   ]
  },
  "com.stossy11.MeloCafe": {
@@ -79230,6 +79736,25 @@
    "game"
   ]
  },
+ "io.github.zhdsmy.coop": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Non-official NodeSeek client for iPhone, adapted for both standard and foldable iPhone Duo. Free and without telemetry. Standard iPhone was fully checked in simulator, not tested on real devices. Not affiliated with NodeSeek.",
+  "features": [
+   "Free",
+   "No telemetry"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c225b6f03a74bc279f47809d428ce3f030178c44207a24b22a9c479ef4061a6d",
+  "subtitle": "Unofficial NodeSeek client for iPhone",
+  "tags": [
+   "nodeseek",
+   "client",
+   "iphone",
+   "forum",
+   "social"
+  ]
+ },
  "io.gonative.ios.xqdyad": {
   "category": "utilities",
   "date": "2026-10-26",
@@ -84032,6 +84557,1273 @@
    "unicode"
   ]
  },
+ "me.ipalibrary.coinsnappremiumcoinsnap": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "CoinSnap Premium is a coin identifier and collector app. It identifies coins from photos, provides coin details and values, and includes a collection manager. Premium version removes ads and unlocks all features.",
+  "features": [
+   "No Ads",
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "82f347c192bdd365ecd8f98cd2e558a50260c1e7fed54dac569aaff175ebfb45",
+  "subtitle": "Premium coin identification and collector tool",
+  "tags": [
+   "coin",
+   "identification",
+   "collector",
+   "premium",
+   "app",
+   "values"
+  ]
+ },
+ "me.ipalibrary.colorpoppremiumcolorpop": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Color Pop Premium \u2013 Color Pop++ is an app that lets you add color pop effects to your photos. It allows you to isolate a subject in color while keeping the background black and white. The app includes a selection tool for precise editing and offers a simple interface for quick results.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "571d824475afd1277902593b13faece6f9fac7e80faab386b618f79ba7246510",
+  "subtitle": "Color Pop Premium \u2013 Color Pop++ v8.3",
+  "tags": [
+   "color",
+   "pop",
+   "photo",
+   "effects",
+   "edit"
+  ]
+ },
+ "me.ipalibrary.colorsplash": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Color Splash is a coloring app with a variety of pages to paint. Choose from different images and use a palette of colors to fill them in. The app provides a relaxing activity for users who enjoy coloring. It includes multiple designs and a simple interface for selecting colors and applying them to the canvas. The app is available in version 3.13 and is developed by Pocket Pixels Inc.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ad2c8abf6049ab72908179bbc745ca53dd43f8bad0f7f842fbd683deb6637f15",
+  "subtitle": "Color Splash \u2013 paint and relax with coloring pages",
+  "tags": [
+   "coloring",
+   "paint",
+   "relax",
+   "art",
+   "pages",
+   "palette"
+  ]
+ },
+ "me.ipalibrary.colouringanddrawingforkids": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Colouring and drawing for kids++ is a simple app that offers coloring and drawing activities for children. It provides a digital canvas for kids to express their creativity.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2eec96ab2a0dfd399b42e743638993077bb79d0278d430f315cbbf7d78f8ad24",
+  "subtitle": "Fun coloring and drawing activity for children",
+  "tags": [
+   "coloring",
+   "drawing",
+   "kids",
+   "children",
+   "creative",
+   "activity"
+  ]
+ },
+ "me.ipalibrary.cowabunga": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Cowabunga version 10.3.2 is a tool that allows users to customize their iOS device. The app is developed by LeminLimez. It is available for download. The description does not specify further details about its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "120d435e44bd98c5d9e417cd964d269a99a8aad2acd0a5094d46df0288b566d7",
+  "subtitle": "Cowabunga",
+  "tags": [
+   "ios",
+   "customization",
+   "tool"
+  ]
+ },
+ "me.ipalibrary.cpuxprocpux": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "CPU-x Pro provides detailed CPU information for iOS devices. Version 1.7.3 by developer \u6c38\u521a \u9648.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "78e29b7b51dc289e98f10dc9f97c0deba93093a89620286a3fbd390b87e3224b",
+  "subtitle": "CPU information and monitoring tool",
+  "tags": [
+   "cpu",
+   "system",
+   "info",
+   "monitor",
+   "pro",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.crystallinevisualnovel": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Crystalline Visual Novel is a visual novel application developed by PixelFade. This is version 41.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f94ed4917e6df5306cdf01ccefe712c407b83d4dedb6f24ab09cfdf0ea02fd03",
+  "subtitle": "Visual novel from PixelFade",
+  "tags": [
+   "visual novel",
+   "pixelfade",
+   "story",
+   "interactive",
+   "fiction",
+   "reading"
+  ]
+ },
+ "me.ipalibrary.currenzy": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Currenzy version 4.2.7 by developer Raja V. Source indicates distribution via IPALibrary. No additional feature details provided in source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "895a72b6167c87c856bc83d05979aae366193c442f61925369c99f5f5167eeae",
+  "subtitle": "Currency conversion tool by Raja V",
+  "tags": [
+   "currency",
+   "converter",
+   "finance",
+   "tools",
+   "ios",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.cutecutpro": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Cute CUT Pro version 2.6.2 developed by YU BO. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "165a787dbd2c9ced983a8402ce50d6fa728d59598760e744de93caaf9ad4bedc",
+  "subtitle": "Version 2.6.2 by YU BO",
+  "tags": [
+   "cute cut pro",
+   "yu bo",
+   "ipalibrary",
+   "version 2.6.2"
+  ]
+ },
+ "me.ipalibrary.darkroomprodarkroom": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Darkroom Pro \u2013 Darkroom++ version 6.8.9 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5230e33c87746d973855b45d30e715f443a4d412034d268e766497e181e8f5fb",
+  "subtitle": "Darkroom Pro \u2013 Darkroom++ v6.8.9",
+  "tags": [
+   "darkroom",
+   "pro",
+   "photo",
+   "editing",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.davinciresolveforipad": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "DaVinci Resolve for iPad version 18.1.2.2 by Blackmagic Design Inc. The full DaVinci Resolve experience adapted for iPad with touch-optimized interface.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1009b3b108d47685ccab5db2dae9d98d4c4c0a3fa0f8482fb6d92ec885cf4cf3",
+  "subtitle": "Professional video editing on iPad",
+  "tags": [
+   "davinci",
+   "resolve",
+   "video",
+   "editing",
+   "blackmagic",
+   "ipad"
+  ]
+ },
+ "me.ipalibrary.dazzcamprodazzcam": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Dazz Cam Pro \u2013 Dazz Cam++ is a camera application developed by haiyan wang. Version 2.6.2. The app name suggests professional camera capabilities with additional features beyond standard camera functionality.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6852d637d95cfb89a7a0bb1d51894d1eb535fdc18632fdae224b08ce0e945d24",
+  "subtitle": "Pro camera app with enhanced features",
+  "tags": [
+   "camera",
+   "photo",
+   "pro",
+   "dazz",
+   "cam",
+   "photography"
+  ]
+ },
+ "me.ipalibrary.deadcells": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dead Cells is an app developed by Playdigious, version 3.5.9, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7aa18ea96925435a4affe934961737f7687c47a00b87c875b7dcf585e7972266",
+  "subtitle": "Dead Cells by Playdigious v3.5.9",
+  "tags": [
+   "dead cells",
+   "playdigious",
+   "version 3.5.9",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.decibelxpremiumdecibelx": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Decibel X Premium \u2013 Decibel X++ by SkyPaw Co. Ltd. Version 9.9.0. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "843091e2a1621ea6ec2c6826118ddd2a4bd50a61b867d6b585a3d769e6759b15",
+  "subtitle": "Decibel X Premium \u2013 Decibel X++",
+  "tags": [
+   "decibel",
+   "premium",
+   "sound",
+   "meter",
+   "audio",
+   "noise"
+  ]
+ },
+ "me.ipalibrary.deemo": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "DEEMO version 5.0.8 from Rayark International Limited. Category: other. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "999eed8767cfdd5b686b0e37620583a0377c954bb4b8cd1b062247c5fbf744fd",
+  "subtitle": "Rhythm game by Rayark International Limited",
+  "tags": [
+   "deemo",
+   "rayark",
+   "rhythm",
+   "music",
+   "game",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.dehancerunlimiteddehancer": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dehancer Unlimited \u2013 Dehancer++ version 5.2 by Dehancer LLC. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "05f98f501f33ba2200e4a754a0c8b1a12c41e444c212e0a766745bdefcb1777c",
+  "subtitle": "Dehancer Unlimited \u2013 Dehancer++ v5.2",
+  "tags": [
+   "dehancer",
+   "unlimited",
+   "dehancer++",
+   "version 5.2",
+   "dehancer llc",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.delta": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Delta is an emulator app developed by Riley Testut, version 1.5, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b1f2eade18657c3a82ad47d469d7194a4e02d60a3cd690ece8bbd1c3f5f543dd",
+  "subtitle": "Delta emulator by Riley Testut",
+  "tags": [
+   "delta",
+   "emulator",
+   "riley",
+   "testut",
+   "ipa",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.deusexgo": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Survive in a post-apocalyptic world. Explore various locations and make critical decisions to determine your fate.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "9dd7d2e2fd79a5104bdfe2f17a3069ccf2681013b6cc1686cd86102f381d0601",
+  "subtitle": "Deus Ex GO",
+  "tags": [
+   "deus",
+   "ex",
+   "survival",
+   "apocalyptic"
+  ]
+ },
+ "me.ipalibrary.devicemonitorprodevicemonitor": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Device Monitor Pro \u2013 Device Monitor++ version 26.1.0 by Fast-Devs Project. An iOS utility for viewing device specifications, system performance metrics, and hardware information.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "cc95cf63e968906256d452d493763f692eeba9b0b993102a2e6ca54585836ade",
+  "subtitle": "Monitor device performance and system info",
+  "tags": [
+   "device",
+   "monitor",
+   "system",
+   "info",
+   "performance",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.devilsdemonsarenawarspremium": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Devils & Demons \u2013 Arena Wars Premium is an iOS app developed by HandyGames. Version 1.2.3 sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "76ef3d110bdf112d84997f2a4d483f32b23daa21c2cd5643bb1fa2f01ba17c32",
+  "subtitle": "Devils & Demons \u2013 Arena Wars Premium by HandyGames",
+  "tags": [
+   "devils",
+   "demons",
+   "arena",
+   "wars",
+   "premium",
+   "handygames"
+  ]
+ },
+ "me.ipalibrary.dictplusprodictplus": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dict Plus Pro \u2013 Dict Plus++ version 5.6 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "54d85297fd6f9a84a402437d460e77eff7b081c2fe921098121296da77853766",
+  "subtitle": "Dict Plus Pro \u2013 Dict Plus++ v5.6",
+  "tags": [
+   "dict",
+   "plus",
+   "pro",
+   "ipalibrary",
+   "v5.6"
+  ]
+ },
+ "me.ipalibrary.digitalnotes": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Digital Notes is a note\u2011taking utility for iOS, version 1.4.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1312c14c4bf2019575bc88c45c5b73f95841a410e087a4363bae70db91a9635f",
+  "subtitle": "Simple note\u2011taking utility for iOS",
+  "tags": [
+   "notes",
+   "utility",
+   "ios",
+   "digital",
+   "note-taking",
+   "productivity"
+  ]
+ },
+ "me.ipalibrary.dinorush": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dino Rush version 2.3 from IPALibrary by Ponytech Games.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c6fd26205f6960e6ff1e4caee8d93080bb7dca2d0351cbb19962d78990df9396",
+  "subtitle": "Version 2.3 by Ponytech Games",
+  "tags": [
+   "dino",
+   "rush",
+   "ponytech",
+   "games",
+   "version2.3",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.dirtyzero": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "dirtyZero version 1.1 distributed via IPALibrary. Published by the jailbreak.party team. Category listed as other. No additional feature details provided in the source metadata.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1bc8d51e85539b08b8ea5e99f8a1f5d0c0d583f74b1bc8e61f2ddf2a8ed402f9",
+  "subtitle": "IPA package from jailbreak.party team",
+  "tags": [
+   "dirtyzero",
+   "jailbreak",
+   "ipa",
+   "version-1-1",
+   "ipalibrary",
+   "utilities"
+  ]
+ },
+ "me.ipalibrary.disneydreamlightvalley": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Disney Dreamlight Valley is a game developed by Gameloft. Current version is 1.8.5. The build was sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "39ea6db84fc4517e232b76596e45e97c54bb6c8a2a38703a6ef5582ea06a5323",
+  "subtitle": "Disney Dreamlight Valley \u2013 Gameloft life\u2011sim",
+  "tags": [
+   "disney",
+   "dreamlight",
+   "valley",
+   "gameloft",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.distraint2": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "DISTRAINT 2 version 1.6 developed by Winterveil Studios Oy. Distributed via IPALibrary. No additional details provided in source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dbc3d66370eb924b383932f92707f6157578aac547f29e2094cb1e4a3e53e317",
+  "subtitle": "Sequel by Winterveil Studios Oy",
+  "tags": [
+   "distraint 2",
+   "winterveil",
+   "sequel",
+   "game"
+  ]
+ },
+ "me.ipalibrary.distraintdeluxeedition": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "DISTRAINT: Deluxe Edition by Winterveil Studios Oy. Version 1.0. Category: other. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8386bd4e27245a7e67bab4e2e9381c7a239c7fd4c1c616d46e082516cac1b4f1",
+  "subtitle": "Psychological horror adventure game",
+  "tags": [
+   "horror",
+   "adventure",
+   "psychological",
+   "deluxe",
+   "winterveil",
+   "game"
+  ]
+ },
+ "me.ipalibrary.distressedfx": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Distressed FX++ is an app for applying distressed effects to photos and videos. Version 2.2.1 by We Are Here.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "43d824220d60bb9bad38955d07a8c9fbdfa615ad609a6949f128a8d9d3248ccd",
+  "subtitle": "Distressed photo and video effects",
+  "tags": [
+   "distressed",
+   "effects",
+   "photo",
+   "video",
+   "editor",
+   "filter"
+  ]
+ },
+ "me.ipalibrary.djayprodjay": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "djay Pro \u2013 djay++ version 5.6.1 by algoriddim GmbH. A DJ application for mixing and performing with music libraries.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c9637dabe4311a2f0ba31c779422bd579d2869424a74dba8506754c934c64be2",
+  "subtitle": "Professional DJ mixing and performance app",
+  "tags": [
+   "dj",
+   "music",
+   "mixing",
+   "performance",
+   "audio",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.dlipa": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "DLiPA is a utility application with version 1.2 sourced from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "d8576a066e4f2535178ea36e5dc2fc956178e5108e0817d57a30b3bdf69565e5",
+  "subtitle": "DLiPA",
+  "tags": []
+ },
+ "me.ipalibrary.dltiktok": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "DLTiktok is an app with version 28.4.1 (T1.9.7). Source is IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "56b48a8f4664f73d736a5b679ef6274bb9f13dbd390945f1c84bde01835c46d0",
+  "subtitle": "DLTiktok App",
+  "tags": []
+ },
+ "me.ipalibrary.dmanagerbrowserdocuments": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "DManager Browser & Documents is a utility app for managing files, browsing the web, and viewing documents. Version 1.8 developed by Oleg Morozov.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "012eee46d965b71fe34b035b481300cb110e9ea39f2d8bc720484f5a8502cc47",
+  "subtitle": "File manager with browser and document viewer",
+  "tags": [
+   "file manager",
+   "browser",
+   "documents",
+   "download",
+   "manager",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.dogpalpremiumdogpal": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dog Pal Premium \u2013 Dog Pal++ version 3.8.9 from Next Vision Limited. Distributed via IPALibrary. No additional feature details provided in source.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "72a26dc279c054600860deb627344afbeeb8b824c214585756a37c2c110ebb55",
+  "subtitle": "Premium dog companion app by Next Vision",
+  "tags": [
+   "dog",
+   "pal",
+   "premium",
+   "pet",
+   "companion",
+   "utilities"
+  ]
+ },
+ "me.ipalibrary.dontstarveshipwrecked": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Survive in the harsh unforgiving island environment of Shipwrecked. Version 1.84 is available for play. The game offers a unique survival experience without new gameplay mechanics.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "dafdf009f9475cce45fbeb4e604ab268a4b70ce82ee01a25dd3c2b4dc1f720dc",
+  "subtitle": "Survive the Abyss",
+  "tags": []
+ },
+ "me.ipalibrary.dopamine": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "Dopamine is an app by opa334dev. Version 2.0.8. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a167acd4489f16d5b0cf569ced05903c4a7a596e0b91fb71ebae6c137101ba97",
+  "subtitle": "Dopamine version 2.0.8",
+  "tags": [
+   "dopamine",
+   "opa334dev",
+   "ios",
+   "developer",
+   "ipalibrary",
+   "2.0.8"
+  ]
+ },
+ "me.ipalibrary.doppi": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Doppi is an iOS application developed by Radu Dutzan. Current version is 4.3.12. The app is distributed through IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b4b4036463204076ff93868fbbb1a8f6353b4febd651070d8d779c8f2871b651",
+  "subtitle": "App by Radu Dutzan",
+  "tags": [
+   "doppi",
+   "radu dutzan",
+   "ios",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.draftcodeforphpide": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "DraftCode for PHP IDE is a PHP integrated development environment for iOS. Version 1.14.1 by Solesignal Limited.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b7b357670141839f3181aaadae11b90afd3b5d648bca528c6b645eb61ce6e5f3",
+  "subtitle": "PHP IDE for iOS development",
+  "tags": [
+   "php",
+   "ide",
+   "code",
+   "development",
+   "programming",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.dreamerlandprodreamerland": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dreamerland Pro \u2013 Dreamerland++ is an iOS application developed by Treasure Pig. Current version is 1.40.0. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ce122ccac4ea41988dd3f67b643700d8089988a8eb12a460ae7bd142fef373f9",
+  "subtitle": "Dreamerland Pro by Treasure Pig v1.40.0",
+  "tags": [
+   "dreamerland",
+   "treasure pig",
+   "ipa",
+   "ios app"
+  ]
+ },
+ "me.ipalibrary.dslrcamera": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "DSLR Camera version 10.9 developed by Fulvio Scichilone. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7ad8109a9085ce4bc12aa42ceac977429a3c197660ae110dd743589176c70897",
+  "subtitle": "DSLR Camera v10.9 by Fulvio Scichilone",
+  "tags": [
+   "dslr",
+   "camera",
+   "photography",
+   "fulvio scichilone",
+   "ipalibrary",
+   "v10.9"
+  ]
+ },
+ "me.ipalibrary.duetdisplay": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Duet Display version 2.4.17 from IPALibrary. No additional details provided in source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d64f16608f27b0de24c86a185c281774a230d3b4e566950809c60fe1a98c3170",
+  "subtitle": "Duet Display version 2.4.17",
+  "tags": [
+   "duet",
+   "display",
+   "version",
+   "2.4.17",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.duetdisplayproduetdisplay": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Duet Display Pro is a version of the Duet Display app available on IPALibrary. It appears to be related to display functionality.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "5596ef360bc23b730ad7b4e942d77bca35ecac0b184c2014a51a09d1087cd61a",
+  "subtitle": "Duet Display++",
+  "tags": []
+ },
+ "me.ipalibrary.durecorderpremiumdurecorder": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "DU Recorder Premium (DU Recorder++) version 1.7.5 by Beijing Xiaoxiong Bowang Technology Co. A screen recording app for iOS offering video capture and editing tools.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1cdb56e6d766820a50a73e2a5caf4f1cbf27aec29d4a9eb2f0742092fbe673a2",
+  "subtitle": "Screen recorder with premium features",
+  "tags": [
+   "screen",
+   "recorder",
+   "video",
+   "capture",
+   "premium",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.dwarfjourney": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Dwarf Journey is an app developed by Orube Game Studio. Current version is 1.12.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "04109a603e8657d0c7f902bf604f897b339820a1b72bc2390e81810af51e8454",
+  "subtitle": "Version 1.12 by Orube Game Studio",
+  "tags": [
+   "dwarf",
+   "journey",
+   "orube",
+   "game",
+   "studio",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.dynamitefishingworldgames": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Dynamite Fishing World Games is a game developed by HandyGames, version 1.2.0, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1921825ac8ff225160487dfd9efb6ab4e9da6f83fc1073a67ab425ba27c2a0e4",
+  "subtitle": "Fishing game by HandyGames",
+  "tags": [
+   "dynamite",
+   "fishing",
+   "game",
+   "handygames",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.easycolourbynumberpremiumeasycolor": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Easy Colour by Number Premium \u2013 Easy Color++ is a coloring application where users paint by matching numbers to colors. Version 1.03.00.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d82752ca3d43124cc0d644d7ffba01feab9058eaf0c35bebeee758e81dbb04e9",
+  "subtitle": "Premium color by number coloring book",
+  "tags": [
+   "coloring",
+   "color-by-number",
+   "premium",
+   "art",
+   "relaxation",
+   "drawing"
+  ]
+ },
+ "me.ipalibrary.edjingmixpremiumedjingmix": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "edjing Mix Premium \u2013 edjing Mix++ is a DJ mixing application developed by MWM. Current version: 7.13.01.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c5b4b7086aaf4bbb496ef80303c5c9b15c90ecce0cde0f5063dd83febc46fba6",
+  "subtitle": "Professional DJ mixing application",
+  "tags": [
+   "dj",
+   "mixing",
+   "music",
+   "premium",
+   "edjing",
+   "mwm"
+  ]
+ },
+ "me.ipalibrary.edjingpropremiumedjingpro": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "edjing Pro Premium is a utility app for editing and managing audio files. It supports version 1.11.00 from the IPALibrary source.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "7d60ef7e2751ec408ce252f88e4cd8243344e8f49fdb9b5afecc174475180b42",
+  "subtitle": "edjing Pro++ Premium",
+  "tags": []
+ },
+ "me.ipalibrary.eeveespotifyspotify": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "EeveeSpotify is a modified version of Spotify (Spotify++) version 9.1.0 (T6.2.2) compatible with iOS 16.1 or later. It is distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f5266f985a01bf41360cad0297899d01f0ec02f930eb00389a6c47818460c226",
+  "subtitle": "Modified Spotify client for iOS",
+  "tags": [
+   "spotify",
+   "mod",
+   "tweak",
+   "ios",
+   "music",
+   "streaming"
+  ]
+ },
+ "me.ipalibrary.elevatepremiumelevate": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Elevate Premium \u2013 Elevate++ version 5.208.0 from IPALibrary. Published by Elevate.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7f7ecfe30072e5319026cdabd4b2d870f9d6a9a4e0723108b1646867a13899a5",
+  "subtitle": "Premium brain training app by Elevate",
+  "tags": [
+   "elevate",
+   "brain",
+   "training",
+   "premium",
+   "education"
+  ]
+ },
+ "me.ipalibrary.englishvocabproalllevels": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "English Vocab Pro (All Levels) version 2.0.1 by Jeong-hoon Kang. An app for learning English vocabulary across all proficiency levels.",
+  "features": [
+   "All Levels"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "71690794e659834df5adb207162f488349016d87a9281041d2dc3a1cf6fb4d85",
+  "subtitle": "English vocabulary app for all levels",
+  "tags": [
+   "english",
+   "vocabulary",
+   "learning",
+   "education",
+   "all-levels"
+  ]
+ },
+ "me.ipalibrary.enhancefoxproenhancefox": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "EnhanceFox Pro version 7.4. Source: IPALibrary. Developer: \u60a6\u73ab \u90ed. This is an other category listing.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "d140867ddeca31a4e00e506e49c1dd20b75a52834e24d470f11c303830f987be",
+  "subtitle": "EnhanceFox++",
+  "tags": [
+   "enhance",
+   "fox",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.epikproepik": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "EPIK Pro offers a suite of tools for project management. The app is developed by SNOW Corporation. Version 5.2.11 is available.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "9aa1fe759e74e5856ef5b5cd44cbace9c4333c5f57cd77ae69a665e78a6649e2",
+  "subtitle": "EPIK Pro \u2013 EPIK++",
+  "tags": []
+ },
+ "me.ipalibrary.epubreaderproepubreader": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Epub Reader Pro is an ebook reader for EPUB files. Version 1.11.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f7e9437639efcbf9d468fdd3e955e2f6e40c764c919f9514ce982c8c54262f8e",
+  "subtitle": "Epub Reader Pro \u2013 Epub Reader++",
+  "tags": [
+   "epub",
+   "reader",
+   "ebook",
+   "ios",
+   "app",
+   "v1.11"
+  ]
+ },
+ "me.ipalibrary.equalizerpremiumequalizer": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Equalizer Premium \u2013 Equalizer++ is an audio equalizer app developed by MWM. Version 2.09.04 provides adjustable frequency bands and preset options for customizing sound output.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fb973ca096dc52ac81be4b65db3ac4f20a194d0a90107f735c77df09da316041",
+  "subtitle": "Professional audio equalizer with presets",
+  "tags": [
+   "equalizer",
+   "audio",
+   "premium",
+   "mwm",
+   "music",
+   "sound"
+  ]
+ },
+ "me.ipalibrary.ericcarlesbrownbearanimalparade": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Eric Carle\u2019s Brown Bear Animal Parade version 1.5.0 by StoryToys Entertainment Limited.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3495c89fd3b1d84e79a0164a8606c5a332ccc89aeccd4cd05c88fe39efb38eff",
+  "subtitle": "Eric Carle\u2019s Brown Bear Animal Parade v1.5.0",
+  "tags": [
+   "eric carle",
+   "brown bear",
+   "animal parade",
+   "storytoys",
+   "kids",
+   "app"
+  ]
+ },
+ "me.ipalibrary.etherealenigmavisualnovel": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Ethereal Enigma Visual Novel is a narrative-driven interactive story application developed by PixelFade. The app presents a visual novel format with branching storylines and character interactions. Version 11 includes the complete story content with multiple endings based on player choices throughout the narrative.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "84fd7db696d2316326d909cdf6bfa4df9e5175672faaf5ba720c8bf7a763c653",
+  "subtitle": "Interactive visual novel story experience",
+  "tags": [
+   "visual novel",
+   "interactive story",
+   "narrative",
+   "choices",
+   "anime",
+   "pixelfade"
+  ]
+ },
+ "me.ipalibrary.everpixpremiumeverpix": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Everpix Premium \u2013 Everpix++ is an iOS app version 4.3.9 developed by Robert Snopov. It is listed under the Other category on IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b9ee59ca877d4351a5525c55e7da6162a776caf57e229db0071a65c201f84a92",
+  "subtitle": "Everpix Premium \u2013 Everpix++",
+  "tags": [
+   "everpix",
+   "premium",
+   "ipa",
+   "library",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.everydayspiritlockscreens": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Every Day Spirit\u00ae Lock Screens provides lock screen backgrounds with spiritual and inspirational themes. Developed by Mary Davis. Current version 1.9.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "65294e768985075fbedb1192f2e3a58b36dd4c5cdeb093afa5f516e7f77e2ec9",
+  "subtitle": "Daily spiritual lock screen backgrounds",
+  "tags": [
+   "lock screen",
+   "spiritual",
+   "inspirational",
+   "daily",
+   "wallpaper",
+   "faith"
+  ]
+ },
+ "me.ipalibrary.evoland": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Evoland version 1.6.3 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "26562735287d83684cb60ee4cd9eea2e7ba7bcedac317fbbd8189283fab93ba0",
+  "subtitle": "Evoland 1.6.3",
+  "tags": [
+   "evoland",
+   "playdigious",
+   "1.6.3",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.evoland2": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Evoland 2 is a role-playing game developed by Playdigious. Version 2.1.1. The game takes players through different eras of video game history with evolving graphics and gameplay mechanics.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "910dc2d38896e8f1151f790c33d9b294d7403fb9252267ecbd0685f5c47c05b2",
+  "subtitle": "Classic RPG adventure across gaming eras",
+  "tags": [
+   "rpg",
+   "adventure",
+   "retro",
+   "playdigious",
+   "evoland",
+   "gaming history"
+  ]
+ },
+ "me.ipalibrary.explodingkittens": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Exploding Kittens\u00ae is a card game app developed by Exploding Kittens, Inc. Current version is 5.3.10.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b2c3e064530fd5e3a51c42b653bfe10fa01664b0faaa03189a80b996dedd8ec7",
+  "subtitle": "Exploding Kittens\u00ae card game app",
+  "tags": [
+   "exploding kittens",
+   "card game",
+   "mobile game"
+  ]
+ },
+ "me.ipalibrary.facebooknoads": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Facebook No Ads is a version of Facebook with no ads. It is available on the App Store or Play Store. The version is 513.0 (T1.4.1).",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "264f00eba2050733b3111f5aea092ef1b567043129d6279e2771436e7a65a533",
+  "subtitle": "Facebook No Ads",
+  "tags": [
+   "facebook",
+   "no ads"
+  ]
+ },
+ "me.ipalibrary.facebookwolf": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Facebook Wolf is an iOS application from Meta Platforms, version 513.0 (T2.1). The app is categorized as social software. This listing is based on information from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "16373d4022e111ff6abf30a4cc10a2b14c9813194d9790b12afc28b4ef338ac8",
+  "subtitle": "Facebook Wolf - Version 513.0 by Meta Platforms",
+  "tags": [
+   "facebook",
+   "wolf",
+   "meta",
+   "social",
+   "ios",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.faceswappervipfaceswapper": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "FaceSwapper VIP \u2013 FaceSwapper++ is an iOS application developed by Prominent Fortune PTE. LTD. Current version is 2.2.2. The app was sourced from IPALibrary. No additional feature details or functionality descriptions are provided in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bc32ace27955ced0b84ada14d43fd0c10a544f9b0132d6f91d5af5bbf346b1ee",
+  "subtitle": "Face swapping app version 2.2.2",
+  "tags": [
+   "faceswap",
+   "vip",
+   "photo",
+   "video",
+   "ios",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.facetuneunlimitedaccessfacetune": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Facetune Unlimited Access \u2013 Facetune++ version 3.79 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a0413acb20b126d7e7123fe31170b6b1ab73f2f63e39d6fb345764e4f4bd16dc",
+  "subtitle": "Facetune Unlimited Access \u2013 Facetune++ v3.79",
+  "tags": [
+   "facetune",
+   "photo",
+   "editor",
+   "unlimited",
+   "access",
+   "v3.79"
+  ]
+ },
+ "me.ipalibrary.fakecallsplusfakecalls": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Fake Calls Plus lets you schedule and trigger simulated incoming calls. Choose caller name, number, and ringtone. Use it to exit awkward situations or prank friends. Version 1.1.1 by Vladislav Kovalyov.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "45ea5ae780f37718449f8a8743c5b5beeb4d2bfd9bcd340cb35bc12125f7b6e8",
+  "subtitle": "Simulate incoming calls on demand",
+  "tags": [
+   "fake call",
+   "prank",
+   "simulator",
+   "caller id",
+   "ringtone",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.fakemessagesplusfakemessages": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Fake Messages Plus is an iOS application developed by Vladislav Kovalyov that allows users to generate simulated message conversations. The app is currently at version 1.4 and is distributed through third-party sources.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "484be333bce1cc14003fb27e3507a036b3117d9343910efc34e01c0ffdc0cb77",
+  "subtitle": "Create simulated message conversations",
+  "tags": [
+   "fake messages",
+   "prank",
+   "simulator",
+   "chat",
+   "messages",
+   "entertainment"
+  ]
+ },
+ "me.ipalibrary.fakenotificationsplusfakenotifications": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Fake Notifications Plus allows users to generate custom notifications on iOS devices. The app provides tools to simulate various notification types for development testing or demonstration purposes. Version 2.3 includes updated compatibility.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "38fb5ec13f4594ca8d9c1bf92b483219a5718b89508c6f52154d3b653974de4d",
+  "subtitle": "Create simulated notifications for testing",
+  "tags": [
+   "notifications",
+   "testing",
+   "developer",
+   "simulation",
+   "custom",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.fakesocialpostsplusfakesocialposts": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fake Social Posts Plus \u2013 Fake Social Posts++ version 1.0 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e01698ccb1d18e2da0882e31e683897418f52ac2005fd20b7c44a6caaec398e2",
+  "subtitle": "Fake Social Posts Plus \u2013 Fake Social Posts++",
+  "tags": [
+   "fake",
+   "social",
+   "posts",
+   "plus",
+   "version",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.fashiondesignsketchesfullpackfashiondesignsketches": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Version 3.7.7 of Fashion Design Sketches Full Pack \u2013 Fashion Design Sketches++ by Pocket Art Studio, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "267e66a84d840c86b5780c94eb66caa2a7430454a4f46548d779608844d074b9",
+  "subtitle": "Full pack of fashion design sketches",
+  "tags": [
+   "fashion",
+   "design",
+   "sketches",
+   "full",
+   "pack",
+   "app"
+  ]
+ },
+ "me.ipalibrary.fashionillustrationpremiumfashionillustration": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fashion Illustration Premium \u2013 Fashion Illustration++ version 1.1.7 from SkyApps. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a6a7da504b99cc0f2fc169cbb7e34b0831d89de010b2fcc2924ae9f6c2a7bbd0",
+  "subtitle": "Fashion illustration app by SkyApps",
+  "tags": [
+   "fashion",
+   "illustration",
+   "drawing",
+   "design",
+   "premium",
+   "skyapps"
+  ]
+ },
+ "me.ipalibrary.feather": {
+  "category": "developer",
+  "date": "2026-12-16",
+  "description": "Feather is a developer utility application version 2.7.0 created by khcrysalis. The app falls under the developer category and is distributed as an IPA package.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "09b1b630b9597543f045e300c1080ec7d9ada073348fc7a2816eedf1ff9c480d",
+  "subtitle": "Developer utility app by khcrysalis",
+  "tags": [
+   "developer",
+   "utility",
+   "ipa",
+   "khcrysalis"
+  ]
+ },
+ "me.ipalibrary.fieldrunners": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fieldrunners version 1.8.180368 sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5b280e246b91607671957219488d0c5762b797328f98a52fdf02d44dcef7e85a",
+  "subtitle": "Fieldrunners 1.8.180368 from IPALibrary",
+  "tags": [
+   "fieldrunners",
+   "1.8.180368",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.fieldrunners2": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fieldrunners 2 is a version 1.9.180445 update from IPALibrary. Developer is Subatomic Studios LLC. Category: other.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "e4ec82ec38a855c0752ec0ee511656e40e470e5477c2e0bddc7bb5017d843ead",
+  "subtitle": "Fieldrunners 2",
+  "tags": [
+   "fieldrunners",
+   "2",
+   "subatomic",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.filcaprofilca": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "FILCA Pro \u2013 FILCA++ version 4.16 developed by Cheol Kim. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1224344ec896a5b7bb8456cde2e09aa18aa83ed6c1df00e85933dce9fcdfbb4d",
+  "subtitle": "Version 4.16 by Cheol Kim",
+  "tags": [
+   "filca",
+   "pro",
+   "camera",
+   "film",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.filebrowserdocumentmanager": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "FileBrowser \u2013 Document Manager by Stratospherix Ltd. Version 25.12. A utility app for managing files and documents on iOS devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e0ae4e86e6891759803c49c2bc7df40c49cce2377ebc0afeb917a441fb22b10c",
+  "subtitle": "File manager and document organizer",
+  "tags": [
+   "file manager",
+   "documents",
+   "file browser",
+   "utility",
+   "storage",
+   "organizer"
+  ]
+ },
+ "me.ipalibrary.filebrowserprofessional": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "FileBrowser Professional version 25.12 by Stratospherix Ltd.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "03b9c0fcf9d6d5bf76a6e6028468c9a7a91caf4383417e528b50d8eefabcfb2c",
+  "subtitle": "File management for iOS",
+  "tags": [
+   "file",
+   "browser",
+   "professional",
+   "ios",
+   "filemanagement",
+   "stratospherix"
+  ]
+ },
+ "me.ipalibrary.filmigoprofilmigo": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Filmigo Pro \u2013 Filmigo++ is an iOS application developed by VIDEOSHOW PTE. LTD. The current version is 3.0.0. It is distributed through IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "39576e8e6ccd7e3790753e5cae57546202c254e72d9a7c3496e8d8b67f673eff",
+  "subtitle": "Filmigo Pro \u2013 Filmigo++ v3.0.0",
+  "tags": [
+   "filmigo",
+   "videoshow",
+   "ios",
+   "ipalibrary",
+   "version",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.filmmakerpropremiumfilmmakerpro": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Filmmaker Pro Premium is a video editing application for iOS developed by Tinkerworks Apps. Version 11.3.6 sourced from IPALibrary. The app provides filmmaking tools for mobile video creation and editing.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "83f427ce96bdded8b9f9fbdbc0d87287c8423e0bfcd4cc7f5c70d03765ce60e4",
+  "subtitle": "Professional video editing and filmmaking app",
+  "tags": [
+   "filmmaking",
+   "video editing",
+   "premium",
+   "ios",
+   "mobile video",
+   "creative"
+  ]
+ },
  "me.ipalibrary.filmphotography": {
   "category": "utilities",
   "date": "2026-12-16",
@@ -84053,6 +85845,591 @@
    "camera",
    "reference",
    "organizer"
+  ]
+ },
+ "me.ipalibrary.filmrprofilmr": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Filmr Pro is a video editing application for iOS. Version 8.5.11. Developed by Stei App. Provides tools for creating and editing films on mobile devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4de1414ec22b1d92f21d7bce549c69fdd48cbe5fe269c1c10509bfa79a833654",
+  "subtitle": "Professional video editing and filmmaking tool",
+  "tags": [
+   "video",
+   "editing",
+   "film",
+   "mobile",
+   "creator",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.filteriousprofilterious": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Filterious Pro \u2013 Filterious++ version 1.27 by Alexander Deplov. Source: IPALibrary. Category: other.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1faa7e6e04f1ec11ca90d7094a12811cdbec2b355f3aad17050fcf95bbd2ab32",
+  "subtitle": "Filter app by Alexander Deplov v1.27",
+  "tags": [
+   "filterious",
+   "pro",
+   "filter",
+   "alexander deplov",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.filtoprofilto": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "App version 4.4.20 from IPALibrary. Developer is Pinso.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "002f04f97bcc9ccc0175b808ac94727b66bbbb83d61439e9f114edf455a0c269",
+  "subtitle": "Filto Pro \u2013 Filto++",
+  "tags": []
+ },
+ "me.ipalibrary.fingpremiumfing": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fing Premium \u2013 Fing++ version 12.10.3 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1dc3d6d6b3ef5251b4da3772c220bd063a6fe107f3ca2a43a34eddbb065d7755",
+  "subtitle": "Fing Premium \u2013 Fing++",
+  "tags": [
+   "fing",
+   "premium",
+   "fing++",
+   "version",
+   "12.10.3",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.fitnessonlinefullfitnessonline": {
+  "category": "lifestyle",
+  "date": "2026-12-16",
+  "description": "Fitness Online Full \u2013 Fitness Online++ is a lifestyle app developed by ITPlus LLC, version 1.9.4.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "69aa37fbaf0155a8fdba06ee1abb676041493f148a581efce941a47ebf352ba4",
+  "subtitle": "Lifestyle fitness app",
+  "tags": [
+   "fitness",
+   "workout",
+   "health",
+   "lifestyle",
+   "app",
+   "tracking"
+  ]
+ },
+ "me.ipalibrary.fitonprofiton": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "FitOn Pro \u2013 FitOn++ version 6.9.4 sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c99009299bc0fab555606a86a1674bf3b17cb8f45a9a0854b5f312c11e1cb932",
+  "subtitle": "FitOn Pro \u2013 FitOn++",
+  "tags": [
+   "fiton",
+   "pro",
+   "6.9.4",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.flacboxpremiumflacbox": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Flacbox Premium \u2013 Flacbox++ is a premium version of the Flacbox app, version 5.0, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4c68ac08fdd094bb6a2132efe6568c7303a909c2f2fb1a955cf74c6e8452b675",
+  "subtitle": "Flacbox Premium \u2013 Flacbox++ v5.0",
+  "tags": [
+   "flacbox",
+   "premium",
+   "flac"
+  ]
+ },
+ "me.ipalibrary.flappybird": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Flappy Bird is an iOS application developed by Crypticplank. The current version is 4.3 and is sourced from IPALibrary. The app falls under the category labeled as other in the source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c58f7fd82c9b74e94fd3ab1855470856aa778dc402dd11837cd6f78ddb0076dd",
+  "subtitle": "Flappy Bird version 4.3 by Crypticplank",
+  "tags": [
+   "flappy",
+   "bird",
+   "crypticplank",
+   "ipa",
+   "version",
+   "4.3"
+  ]
+ },
+ "me.ipalibrary.flightradar24goldflightradar24": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Flightradar24 Gold is the premium version of Flightradar24 by Flightradar24 AB. Version 9.14.1 from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a2210fcf8583c6df040bac4df468f0e7b617763c42e0e2adc0ad2bcb95b831c9",
+  "subtitle": "Flight tracking app version 9.14.1",
+  "tags": [
+   "flightradar24",
+   "flight",
+   "tracking",
+   "gold",
+   "premium",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.fliqlo": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Fliqlo displays the time with animated flipping digits on a clean background. Designed as a screensaver-style clock for iOS, it shows hours and minutes in a classic split-flap format. The app runs in the foreground and supports both portrait and landscape orientations.",
+  "features": [
+   "Flip Animation",
+   "Portrait & Landscape"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d47a484f30a42f87b496d45306c22b18dd13f4d135f3c00ccc20465cd40b6add",
+  "subtitle": "Minimalist flip clock screensaver",
+  "tags": [
+   "clock",
+   "screensaver",
+   "flip clock",
+   "time",
+   "minimalist"
+  ]
+ },
+ "me.ipalibrary.flowformessenger": {
+  "category": "social",
+  "date": "2026-12-16",
+  "description": "Flow for Messenger is an iOS app developed by dayanch96. The current version is 531.0 (T1.0) and it is sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1a4f9718256df9f27220c789fa99f41651458daf7a29b8792beaf0fda50efebe",
+  "subtitle": "Messenger client for iOS",
+  "tags": [
+   "messenger",
+   "flow",
+   "ios",
+   "client",
+   "social",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.flstudiomobile": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "FL Studio Mobile++ version 4.8.7 is a mobile digital audio workstation for creating and editing music projects. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7770341e428e97b1cadbb1d3234b9895af0dd675f2b17746223b781bf76cf958",
+  "subtitle": "Mobile music production studio",
+  "tags": [
+   "flstudio",
+   "mobile",
+   "daw",
+   "music",
+   "audio",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.focosliveprofocoslive": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Focos Live Pro is a location-based live streaming and sharing application. It offers features for live events, real-time location discovery, and interactive local content.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "ca283b7a5f8eb1fc11a84840dd1ce2ef0fc37ad6127ce2bc6baf0b9d0450a0ef",
+  "subtitle": "Focos Live Pro",
+  "tags": []
+ },
+ "me.ipalibrary.focosprofocos": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Focos Pro \u2013 Focos++ is a professional camera app developed by Bending Spoons Apps ApS. Version 2.5.22.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ac2a6a8540c790277327d6c2eb109d75eb86673c32a73c182b8f3ebe7c8f0617",
+  "subtitle": "Professional depth-of-field camera app",
+  "tags": [
+   "focos",
+   "pro",
+   "camera",
+   "photo",
+   "editing",
+   "bendingspoons"
+  ]
+ },
+ "me.ipalibrary.focusplanpro": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Focusplan Pro is an iOS application developed by Andrea Gelati. Current version is 2.1.12. The app is categorized as other.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c8fd5248ee4bb61591b177efaba8b4767758eade433dcf6376d38638a961345b",
+  "subtitle": "Focusplan Pro by Andrea Gelati v2.1.12",
+  "tags": [
+   "focusplan",
+   "pro",
+   "productivity",
+   "planning",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.foodieprofoodie": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Foodie Pro \u2013 Foodie++ is an app developed by SNOW Corporation. Version 6.2.31. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "de564bbe44a43c5ca994988cd225f20e1e45773cc4bad75776d5ec217cada8b4",
+  "subtitle": "Foodie Pro \u2013 Foodie++ by SNOW Corporation",
+  "tags": [
+   "foodie",
+   "pro",
+   "food",
+   "snow",
+   "corporation",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.foolcontrol": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "foolcontrol version 3.50 developed by Mikael Lubtchansky. Source: IPALibrary. No additional feature or functionality details provided in source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1f15e2af22a89a79b4396885b1debc17bdd190b718aacd3988178a2a9eaf4652",
+  "subtitle": "foolcontrol v3.50 by Mikael Lubtchansky",
+  "tags": [
+   "foolcontrol",
+   "mikael lubtchansky",
+   "ipa",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.footballmanager2023mobile": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Football Manager 2023 Mobile version 14.0.4 is a football management simulation game developed and published by SEGA. Players take control of a football club, handling tactics, transfers, training, and match-day decisions across multiple seasons.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2ec23b9f86b0491eeab680305735c88aef07ebc2ea1df2551d65a463f753444b",
+  "subtitle": "Football management simulation by SEGA",
+  "tags": [
+   "football",
+   "management",
+   "simulation",
+   "sega",
+   "sports",
+   "strategy"
+  ]
+ },
+ "me.ipalibrary.footballmanager2024touch": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Football Manager 2024 Touch version 24.4.1 by SEGA. Football management simulation game.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fa7d7526b55aebf69390b176ad6761a4a0ef9d08d2a724ed5373fc0d01a09f4d",
+  "subtitle": "Football management simulation game",
+  "tags": [
+   "football",
+   "manager",
+   "simulation",
+   "sports",
+   "sega",
+   "touch"
+  ]
+ },
+ "me.ipalibrary.footballtodaytopmatches": {
+  "category": "entertainment",
+  "date": "2026-12-16",
+  "description": "Football Today \u2013 Top matches provides schedules and results for top football matches. View upcoming fixtures, live scores, and match details for major leagues and tournaments.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5aabb9babc7e4eea965130fc161bf2b5ebfb5c7450e6bee29bc1fd44e7ea6b38",
+  "subtitle": "Live football matches and scores",
+  "tags": [
+   "football",
+   "matches",
+   "scores",
+   "schedule",
+   "sports",
+   "today"
+  ]
+ },
+ "me.ipalibrary.forestfocusforproductivity": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Forest: Focus for Productivity is an app developed by SEEKRTECH CO., LTD. Current version is 4.70.0. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4029480a8f06e3822fdee696ccf0c4c52791c2e96a43d137378b09d11b4d7e7a",
+  "subtitle": "Forest: Focus for Productivity v4.70.0",
+  "tags": [
+   "forest",
+   "focus",
+   "productivity",
+   "seekrtech"
+  ]
+ },
+ "me.ipalibrary.fotorprofotor": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fotor Pro \u2013 Fotor++ version 11.0.1 is a photo editing application developed by Chengdu Everimaging Science and Technology Co.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4fc36b7b68929bf62c247a30fde5f758b1e37b68f58fb8c8f6b46e2ab5d3e073",
+  "subtitle": "Professional photo editor by Everimaging",
+  "tags": [
+   "photo",
+   "editor",
+   "pro",
+   "everimaging",
+   "version11"
+  ]
+ },
+ "me.ipalibrary.foxfmfilemanager": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "FoxFM \u2013 File Manager is a file management application for iOS developed by Ismael Batur. Current version 3.9.5.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0d2dbbf9a19aa80f3632873a0007de2084a83fe70d5e210ac7a288fe983fc993",
+  "subtitle": "File manager for iOS",
+  "tags": [
+   "file manager",
+   "foxfm",
+   "file",
+   "manager",
+   "utility",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.franbowchapter1": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Fran Bow Chapter 1 is the first chapter of the psychological horror adventure game Fran Bow, developed by Killmonday Games. Version 1.1.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "175b9fc82086964aa4308f648cbea0e0b7fa466534fae2ba18459a3ad97759fa",
+  "subtitle": "Psychological horror adventure game",
+  "tags": [
+   "fran bow",
+   "horror",
+   "adventure",
+   "psychological",
+   "game",
+   "killmonday"
+  ]
+ },
+ "me.ipalibrary.franbowchapter2": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Fran Bow Chapter 2 is the second chapter in the Fran Bow series, a point-and-click psychological horror adventure game developed by Killmonday Games. This version is 1.1.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "10aa7b953e552bd31f52dda56c53ad08f807e241b3ff347efcfd16fbb506c11e",
+  "subtitle": "Psychological horror adventure chapter 2",
+  "tags": [
+   "fran bow",
+   "adventure",
+   "horror",
+   "point-and-click",
+   "chapter 2",
+   "killmonday"
+  ]
+ },
+ "me.ipalibrary.franbowchapter3": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fran Bow Chapter 3 is a mobile game developed by Killmonday Games. The app is available on the IPALibrary source with version 1.1.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "e7f037ebfa8e62b8afa47c04d7a008158712cd6df689ec2008522ffd43f65c89",
+  "subtitle": "Fran Bow Chapter 3",
+  "tags": [
+   "game"
+  ]
+ },
+ "me.ipalibrary.franbowchapter4": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Fran Bow Chapter 4 version 1.1 by Killmonday Games. This is the fourth chapter in the Fran Bow point-and-click adventure game series. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "476a8d11e60cb6312ae9887b2b250890e1ff2b33600435b7dcddf5b6439bb833",
+  "subtitle": "Chapter 4 of the Fran Bow adventure game",
+  "tags": [
+   "fran bow",
+   "adventure",
+   "point-and-click",
+   "chapter 4",
+   "killmonday games"
+  ]
+ },
+ "me.ipalibrary.franbowchapter5": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fran Bow Chapter 5 is an app available through IPALibrary. Version 1.1. It is categorized under other.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "c19ea1828e31ccaaae5b70f47814ad8e0728cb6da52547740dbaad33521ff701",
+  "subtitle": "Fran Bow Chapter 5",
+  "tags": []
+ },
+ "me.ipalibrary.friendlyplussocialbrowser": {
+  "category": "utilities",
+  "date": "2026-12-16",
+  "description": "Friendly Plus Social Browser version 8.9.33 by Friendly App Studio. A utility app for browsing social media platforms. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9e7689f6ca1563618a2d4ef319cca64e4e0f44ff0bb18ee7409e1219bf1603db",
+  "subtitle": "Social media browser for multiple platforms",
+  "tags": [
+   "social",
+   "browser",
+   "utility",
+   "facebook",
+   "twitter",
+   "instagram"
+  ]
+ },
+ "me.ipalibrary.fruitninjaclassic": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Fruit Ninja Classic+ is a game where you slice fruit with a ninja sword. Version 1.20 is available. Source: IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "c6beeaa4f9c30674bc18ce07a9091b91a3d405ce74104b7c3c9ff9209bd5a8b5",
+  "subtitle": "Fruit Ninja Classic+",
+  "tags": []
+ },
+ "me.ipalibrary.ftpmanagerpro": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "FTPManager Pro is an FTP client for iOS developed by Skyjos Co., Ltd. Version 8.6.3.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bb1c1fd0cbea9e081ecd5bf1a08e2d0bd10e2e3e04a5250e2990b40c2de70c5d",
+  "subtitle": "FTP file manager for iOS",
+  "tags": [
+   "ftp",
+   "file",
+   "manager",
+   "ios",
+   "skyjos",
+   "network"
+  ]
+ },
+ "me.ipalibrary.funimateprofunimate": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Funimate Pro is an app for downloading and managing video content. It allows users to save videos from various sources for later viewing.",
+  "features": [
+   "Downloadable Content"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "db0c402bc22f51d6042d75abf6efb7502ff775ce893a3c8468ac3758c652edf6",
+  "subtitle": "Funimate Pro Increment",
+  "tags": [
+   "video",
+   "download",
+   "save"
+  ]
+ },
+ "me.ipalibrary.galaxymapstarsandplanets": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Galaxy Map \u2013 Stars and Planets, version 5.3.3, developed by Andrei Nistorescu. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "cc845289248425b0e7b334f50eafb1ea66418e043ffae50421af710d330dc57b",
+  "subtitle": "Explore stars and planets in 3D",
+  "tags": [
+   "galaxy",
+   "map",
+   "stars",
+   "planets",
+   "astronomy",
+   "education"
+  ]
+ },
+ "me.ipalibrary.garoumarkofthewolves": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "GAROU: MARK OF THE WOLVES is a 2D fighting game developed by SNK Corporation. This version is 1.1.1.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2ec46e9323dfc52b034876c456e6670f8df21816bc17b9dc4058cab3f123663f",
+  "subtitle": "Classic 2D fighting game from SNK",
+  "tags": [
+   "fighting",
+   "2d",
+   "snk",
+   "garou",
+   "mark",
+   "wolves"
+  ]
+ },
+ "me.ipalibrary.geminiphotospremiumgeminiphotos": {
+  "category": "photo-video",
+  "date": "2026-12-16",
+  "description": "Gemini Photos Premium is a photo management application developed by MacPaw Way Ltd. This premium version helps organize and clean up photo libraries.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "533c664cd87c9ed7fd191380244c46741a35baa066f0981943730237f0b796cb",
+  "subtitle": "Premium photo cleanup and management",
+  "tags": [
+   "photo",
+   "cleanup",
+   "management",
+   "macpaw",
+   "premium",
+   "library"
+  ]
+ },
+ "me.ipalibrary.genieprogenie": {
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Genie Pro \u2013 Genie++ version 6.1.1 by APPNATION YAZILIM HIZMETLERI TICARET ANONIM SIRKETI. Sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "eff767b9f1959541f1bdae921abcebe97d73f6dea2d0243ed89eb8a33d1144e9",
+  "subtitle": "Genie Pro \u2013 Genie++ v6.1.1",
+  "tags": [
+   "genie",
+   "pro",
+   "geniepp",
+   "appnation",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.geometrydash": {
+  "category": "games",
+  "date": "2026-12-16",
+  "description": "Geometry Dash is a game developed by RobTop Games AB. Current version: 2.208.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9d6c9893d89a366f1259311726304c4a2d2336d7d3e206c1ce140b1f349c2c4f",
+  "subtitle": "Geometry Dash by RobTop Games AB",
+  "tags": [
+   "geometry dash",
+   "robtop games",
+   "rhythm platformer",
+   "game",
+   "ios",
+   "ipa"
   ]
  },
  "me.ipalibrary.picn2kcamera": {
@@ -86606,25 +88983,23 @@
   ]
  },
  "org.floeagent.ios": {
-  "category": "utilities",
-  "date": "2026-11-14",
-  "description": "Floe Agent provides on-device workspaces and a persistent Linux environment running on your hardware. Execute shell commands, Python, Node, packages, and local web services while retaining files and execution history with your tasks. The environment image is downloaded separately, and packages must support its architecture. Choose builds using release notes and channel status. Self-sign using Feather or AltStore, or copy the source URL manually.",
+  "category": "other",
+  "date": "2026-12-16",
+  "description": "Floe Agent allows iPad to build and preview websites. Use App Store, TestFlight, or GitHub releases. Self-sign using Feather or AltStore. Copy source URL if needed.",
   "features": [
-   "Persistent Linux environment",
-   "Run shell commands and Python",
-   "Local web services",
-   "Self-signing support"
+   "Self-signing",
+   "Feather",
+   "AltStore",
+   "Source URL"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "fa222bcfe4d76c67a21d87d57b80f7f53af08f5e0dce07b8950e6805b4ded003",
-  "subtitle": "On-device AI workspaces and Linux environment",
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "d726a0baa879e746d3134d49fd86e1938ca2cef4964abf8c326ff0c0d636233b",
+  "subtitle": "Floe Agent Tool",
   "tags": [
-   "linux",
-   "development",
-   "workspace",
-   "python",
-   "terminal",
-   "agent"
+   "floe",
+   "websites",
+   "ios",
+   "testing"
   ]
  },
  "org.floeagent.iosbridge": {
