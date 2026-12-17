@@ -1173,6 +1173,28 @@
    "comics"
   ]
  },
+ "app.altriayu.jellume": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "Jellume is a free iOS and Android client developed with Flutter. It uses media_kit and mpv to play media. Before using it, you need to have your own Jellyfin or Emby server and account.",
+  "features": [
+   "Free",
+   "iOS",
+   "Android",
+   "No Ads"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "264e1695b9fae8054bec2bb3ac0223987312e2ac9c3175221aa7fa5f8373211f",
+  "subtitle": "Jellume Streamer",
+  "tags": [
+   "media",
+   "streaming",
+   "player",
+   "server",
+   "apps",
+   "downloads"
+  ]
+ },
  "app.anich": {
   "category": "entertainment",
   "date": "2026-12-04",
@@ -1499,6 +1521,29 @@
    "open-source"
   ]
  },
+ "app.eyad.HorizonCamera": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "HorizonCamera is a native Swift/SwiftUI iPhone camera built on AVFoundation, Core Motion, Vision, Core Image, and Metal. It includes Horizon Lock to keep your shot level through full phone rolls up to 360\u00b0, and Zoom Lock to hold zoomed framing while moving. It supports action stabilization, dual capture, panorama, spatial, cinematic, slow-motion, and time-lapse where your iPhone supports them. ProRAW, Bayer RAW, ProRes, and Live Photos keep their native originals. No analytics, ads, or cloud processing.",
+  "features": [
+   "Horizon Lock up to 360\u00b0",
+   "Zoom Lock",
+   "Action stabilization",
+   "ProRAW and Bayer RAW",
+   "No ads or analytics"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "43c9aa4c261495539e6cfd0801f275c824be1117353d0f9ccf8f193d1a31773d",
+  "subtitle": "Native iPhone camera with horizon lock and pro modes",
+  "tags": [
+   "camera",
+   "horizon",
+   "video",
+   "photo",
+   "pro",
+   "ios"
+  ]
+ },
  "app.fathom.emulator": {
   "category": "games",
   "date": "2026-10-21",
@@ -1708,6 +1753,29 @@
    "virtual machine",
    "x86_64",
    "terminal"
+  ]
+ },
+ "app.jarvis.central": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Jarvis Home is a control center for home server on iPhone and iPad. It shows system status with many checks for services, containers, access, security, Home Assistant, and AI with correction suggestions. Performance includes CPU, memory, GPU, temperature, disk, and network with up to 24 hours of history. It displays what changed in the last 14 days including reinstalls, drops, and auto-corrections, and shows programs consuming most resources. Access shortcuts open Home Assistant, AI chat, OpenCode, cloud AI panel, Termius terminal, and Tailscale VPN directly. Actions include restarting AI, chat, or Home Assistant with a tap. Widgets are currently off consuming free Apple account App IDs. Se\u2026",
+  "features": [
+   "No Ads",
+   "Unlocked",
+   "Cheat Menu",
+   "Free Access",
+   "Safe"
+  ],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "2585d78c438bb77fe29746e83d998878a6dd07b305ed80c98ec8a20c7d31515b",
+  "subtitle": "Jarvis Home - Control Center",
+  "tags": [
+   "home",
+   "server",
+   "ai",
+   "control",
+   "security",
+   "sync"
   ]
  },
  "app.kmoney.soothe": {
@@ -5427,6 +5495,29 @@
    "mod",
    "ipa",
    "game"
+  ]
+ },
+ "com.E5N97.helix": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Helix runs other iOS apps inside itself and provides a library that feels like a games console, with big art, cartridges, Console and Cover Flow views, a controller and keyboard that reach every screen, and a card for every game with storage, play history, launch options, and backups. Features include Play Together (Beta) for playing with friends nearby or over Tailscale, with stream mode where friends don't need the game. Games appear as cartridges in landscape views. Helix windows allow running games in floating windows, several at once. Built-in JIT eliminates the need for StikDebug, works with WireGuard or LocalDevVPN, and can be re-enabled mid-game with L3 + R3 or \u2318J. Supports Controll\u2026",
+  "features": [
+   "No Ads",
+   "No Tracking",
+   "Play Together Beta",
+   "Built-in JIT",
+   "Controller Support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1293d28f421a54db58ab9464345001c54ae4d4cad58f5071dc934315803db9ad",
+  "subtitle": "A console-style home for your iOS games and apps.",
+  "tags": [
+   "ios",
+   "console",
+   "emulator",
+   "games",
+   "apps",
+   "sidestore"
   ]
  },
  "com.EduAlexxis.MusicManager": {
@@ -13771,19 +13862,20 @@
  },
  "com.calculated.laurene": {
   "category": "utilities",
-  "date": "2026-10-18",
-  "description": "CMProCalc is a calculator application injected with pro features.",
+  "date": "2026-12-17",
+  "description": "CMProCalc is a calculator application with the subscription unlocked. The app provides its full functionality without requiring an active subscription.",
   "features": [
-   "Pro"
+   "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4d2328f2541ba3c477e480de01105467afd8cc6f38135f442385699f0146b7d4",
-  "subtitle": "Pro calculation tools",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dd68b5c8db150148268aa98d21c50c314ef0a7572d366d51a2b892d5e88514fe",
+  "subtitle": "Calculator with subscription unlocked",
   "tags": [
    "calculator",
    "math",
-   "pro",
-   "tools"
+   "tools",
+   "subscription",
+   "unlocked"
   ]
  },
  "com.calebtrueman.spitify": {
@@ -14915,19 +15007,20 @@
  },
  "com.chromanoir.Zeit": {
   "category": "photo-video",
-  "date": "2026-11-25",
-  "description": "The Halide Mark II IPA v2.17.3 is a powerful, professional-grade camera application designed for iPhone users who seek advanced photogra",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "97f227ad976aeaaf89426d44cfab0c88dcb7fd6b7302698d0dfa3e34f946ec35",
-  "subtitle": "Professional camera app for iPhone",
+  "date": "2026-12-17",
+  "description": "Halide is a camera application designed for photography. The version provided has the subscription unlocked, giving access to all features without a recurring payment.",
+  "features": [
+   "Subscription Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "510df75c54432a3e341c5cef1aa71cb8c71600b6d4cb5522ae09c8be70293774",
+  "subtitle": "Professional Camera App with Subscription Unlocked",
   "tags": [
    "camera",
-   "professional",
-   "iphone",
-   "halide",
    "photography",
-   "ipa"
+   "subscription",
+   "unlocked",
+   "photo"
   ]
  },
  "com.chucklefish.inmost": {
@@ -35697,6 +35790,23 @@
    "app"
   ]
  },
+ "com.ireloc.ios": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iReloc is an on-device location simulation app for iPhone and iPad. It uses the system CoreAccessories framework to create a virtual peripheral that injects real-time coordinates as a standard GPS accessory. No physical hardware, computer, VPN, or Wi-Fi is required. It operates independently over cellular networks.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5eae03c6319ba7ccbb28e56c9b43ed6b65df05d9bdb2de6d7bc8a7d68173202c",
+  "subtitle": "On-device GPS simulation via virtual accessory",
+  "tags": [
+   "gps",
+   "location",
+   "simulation",
+   "iphone",
+   "ipad",
+   "coreaccessories"
+  ]
+ },
  "com.irisstudio.textro": {
   "category": "photo-video",
   "date": "2026-11-07",
@@ -55428,6 +55538,74 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a2103": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram version 455.0.0 with IGFormat 2.7 from Moe's App Hub. This is the social media app for sharing photos and videos, following accounts, and viewing feeds. The source text does not provide further details about features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "34bd8e2f55fce0cb821ebc0f1697f3154f9892a284864c5105e2f16775074f54",
+  "subtitle": "Instagram 455.0.0 IGFormat 2.7",
+  "tags": [
+   "instagram",
+   "social",
+   "photo",
+   "video",
+   "app",
+   "version"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a2543": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Goblin Tools is a productivity app that helps users break down tasks into manageable steps. It provides tools for organizing work and tracking progress. The app is designed for practical task management.",
+  "features": [
+   "Task Breakdown",
+   "Progress Tracking"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4f267d6a0ba1428d6d6d49f22975dbcada61c8a26283f059b2fc6553a046a017",
+  "subtitle": "Task breakdown and productivity assistant",
+  "tags": [
+   "task",
+   "productivity",
+   "organizer",
+   "tracker",
+   "work",
+   "tools"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a2712": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Keka is an app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "017728a952e0bbd57b5f8c425bfcb754533d25ee053c444db02affd5ce0b3195",
+  "subtitle": "Keka - App by Moe's App Hub",
+  "tags": [
+   "keka",
+   "moe",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a2941": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Infuse 8.4.2 Plus 2.5 is a media player application. The app is developed by Moe's App Hub. It allows you to play video and audio files.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "19a6ccacb671c9d9189a17c62622c075e207107aef543a89766586704f999c2f",
+  "subtitle": "Media player app from Moe's App Hub",
+  "tags": [
+   "media",
+   "player",
+   "video",
+   "audio",
+   "infuse"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a3074": {
   "category": "photo-video",
   "date": "2026-12-16",
@@ -55443,6 +55621,41 @@
    "video",
    "editing",
    "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a3707": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iSTB is an app by Moe's App Hub. This version supports signing with a custom entitlements file in esign if you encounter issues.",
+  "features": [
+   "Custom entitlements file suppo"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c394407785e34eb3a4e0670c4686e8640396aa5eba21b1c2244c357324e2498c",
+  "subtitle": "iSTB 1.29.3 Moe Pro - Custom Entitlements Signing",
+  "tags": [
+   "istb",
+   "signing",
+   "entitlements",
+   "esign",
+   "tool"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a5344": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Itorrent version 2.1.1-1 is a torrent client for iOS. The release has a file size of 80 MB. Download options and source references are available on the release page.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7606c1e2a472d6788bb25de549f52554b4ecba520ca10e90e1c472f9e3919d70",
+  "subtitle": "Torrent client v2.1.1-1, 80 MB",
+  "tags": [
+   "torrent",
+   "client",
+   "itorrent",
+   "v2.1.1",
+   "ios",
+   "utilities"
   ]
  },
  "com.shrubhub.moes.a1757008016.a5459": {
@@ -55468,6 +55681,21 @@
    "download"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a5831": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 BH 1.2 from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "85b79092a97e5452e1043ca1aa52b8dae8615f45eaba97b217c3c56721bab6cd",
+  "subtitle": "Instagram 455.0.0 BH 1.2",
+  "tags": [
+   "instagram",
+   "social",
+   "app",
+   "hub"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a5910": {
   "category": "other",
   "date": "2026-12-16",
@@ -55482,6 +55710,37 @@
    "moe",
    "app",
    "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a6127": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 Theta 5.0 is a version of the Instagram app provided by Moe's App Hub. The source text provides no further details about its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "38605c3417df41a4731d48a69da59d5cec08275af6581f1bbcf4964db9e95607",
+  "subtitle": "Instagram 455.0.0 Theta 5.0",
+  "tags": [
+   "instagram",
+   "social",
+   "app",
+   "theta",
+   "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a6635": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Intentchat TGEXTRA is a non-App-Store iOS release available on Moe's App Hub. The listing includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2d489517396a924f43108a0b057ef9f7f2b663bd9b605320d6a9ba7c72af3115",
+  "subtitle": "Non-App-Store iOS release with install details",
+  "tags": [
+   "ios",
+   "release",
+   "install",
+   "details"
   ]
  },
  "com.shrubhub.moes.a1757008016.a6984": {
@@ -55517,6 +55776,21 @@
    "version"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a7562": {
+  "category": "lifestyle",
+  "date": "2026-12-17",
+  "description": "Google News Adfree 5.115 is an iOS release entry for Google News, available on Moe's App Hub. The listing includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c62af45c0d7d2bac8486351d4ee952cc6734dfc7f88a3353a5d470f3b35ba3f3",
+  "subtitle": "Google News Adfree 5.115",
+  "tags": [
+   "google",
+   "news",
+   "adfree",
+   "ios"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a7945": {
   "category": "developer",
   "date": "2026-12-16",
@@ -55531,6 +55805,68 @@
    "app",
    "hub",
    "developer"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8023": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 AC 1.5 from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "14e4f6a7f8a6baa37801e64497b3a41ed822cf07bbd6f4ab5863d43b9aa10a73",
+  "subtitle": "Instagram 455.0.0 AC 1.5 from Moe's App Hub",
+  "tags": [
+   "instagram",
+   "social",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8038": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Keychain Clean is an app developed by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e535bb74fd429d6373c326dae794c1d4d7dc71d84b6fd3d6e74acfaa3a602494",
+  "subtitle": "Keychain Clean by Moe's App Hub",
+  "tags": [
+   "keychain",
+   "clean",
+   "utility",
+   "moe",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8129": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 NYX 1.7.2 Beta is a version of the Instagram app. It is provided by Moe's App Hub. This is a beta release.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a79b5679ae42be36f621d3e3c110a12b7a8c4a29037fbb1a549aba2885cc8817",
+  "subtitle": "Instagram 455.0.0 NYX 1.7.2 Beta",
+  "tags": [
+   "instagram",
+   "beta",
+   "social"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8648": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram version 455.0.0, modified as Moe Rocket Cracked 4.3.3, from Moe's App Hub. This is a cracked version of the official Instagram app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "65977c9aa9008f0ceedb813d24a112b3ed69fc057b8894a4dfaffd443ebc716c",
+  "subtitle": "Instagram 455.0.0 Moe Rocket Cracked 4.3.3",
+  "tags": [
+   "instagram",
+   "cracked",
+   "social",
+   "photo",
+   "video",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8694": {
@@ -55550,6 +55886,22 @@
    "beta"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a8735": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 INK Plus 5.4 from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "214a903ab65698b2e9cccdc4e7d88837a6515e6a55a37b63aa160a194ff4a58d",
+  "subtitle": "Instagram 455.0.0 INK Plus 5.4",
+  "tags": [
+   "instagram",
+   "social",
+   "photo",
+   "video",
+   "sharing"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a8973": {
   "category": "social",
   "date": "2026-12-16",
@@ -55567,6 +55919,27 @@
    "hub"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a9180": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "This version of Instagram includes Moe Multi, a feature that lets you open additional options. To use Moe Multi, hold the Reels button or perform a three-finger gesture. A fresh install is recommended for proper functionality. Do not sign with ESign. The app is provided as-is from the developer, Moe's App Hub.",
+  "features": [
+   "Moe Multi",
+   "Three-finger gesture",
+   "Hold Reels button"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "44f633d043d28ee250a902232d9e613832ea07c21a2ddc03a3f75e6be60b31e8",
+  "subtitle": "Instagram with Moe Multi features",
+  "tags": [
+   "instagram",
+   "social",
+   "multi",
+   "gesture",
+   "reels",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a9548": {
   "category": "developer",
   "date": "2026-12-16",
@@ -55579,6 +55952,23 @@
    "esign",
    "moe's app hub",
    "developer tools"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a9981": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "iME 12.2.2 TGEXtra 1.7 Moe is a version of the iME app, version 12.2.2, that includes TGEXtra 1.7. It is distributed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0ac76ab419d04a57c744631b49dc5b741030469157247d4e68327456b4f86c54",
+  "subtitle": "iME 12.2.2 with TGEXtra 1.7 enhancements",
+  "tags": [
+   "ime",
+   "12.2.2",
+   "tgextra",
+   "1.7",
+   "moe",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1757022116.a7071": {
@@ -55637,6 +56027,39 @@
    "mobile provision"
   ]
  },
+ "com.shrubhub.moes.a1758406318.a6864": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Hydra 4.5.0 Pro is a utility app developed by Moe's App Hub. The app provides functionality as described in its version 4.5.0 Pro release.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b276bfd110f36c42803bcd3a08232a814d81d372776ed842c1345b535097af0a",
+  "subtitle": "Hydra 4.5.0 Pro from Moe's App Hub",
+  "tags": [
+   "hydra",
+   "pro",
+   "utility",
+   "moe's",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1758659552.a5935": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 SC 1.1.1 Moe is a version of the Instagram app provided by Moe's App Hub. This is a modified version of the original Instagram app. The listing does not include any additional details about features or changes from the original version.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c0513f9fcdd59ef5aae434983729ab71ada1c6b40c1c65a4482bc58330c6ec6e",
+  "subtitle": "Instagram 455.0.0 SC 1.1.1 Moe",
+  "tags": [
+   "instagram",
+   "social",
+   "modified",
+   "app",
+   "version",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1758660579.a4060": {
   "category": "other",
   "date": "2026-12-16",
@@ -55654,6 +56077,16 @@
    "programming"
   ]
  },
+ "com.shrubhub.moes.a1758660611.a6004": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Hevy Pro is a utility app developed by Moe's App Hub. The app is listed in the 'other' category. The available description is limited to the app's name and developer, with no further details provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6d1db228ac7d9534a532e25b499abee477a79aed214272c6c094612977044e1e",
+  "subtitle": "Hevy Pro by Moe's App Hub",
+  "tags": []
+ },
  "com.shrubhub.moes.a1758660825.a2784": {
   "category": "other",
   "date": "2026-12-16",
@@ -55663,6 +56096,20 @@
   "src_hash": "6ae0717104d12284cdde7e4704574689d660beb2ca40ccc46cc164b01f853eb4",
   "subtitle": "Fitbod",
   "tags": []
+ },
+ "com.shrubhub.moes.a1758661523.a6940": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Goodnotes Pro is a note-taking application developed by Moe's App Hub. The app is available for download. No additional features or details are provided in the source material.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a92b19795c88a748f313d86bb29e21bb445de1f5725bd6a0cb59a9abbac3193e",
+  "subtitle": "Note-taking app from Moe's App Hub",
+  "tags": [
+   "notes",
+   "note-taking",
+   "app"
+  ]
  },
  "com.shrubhub.moes.a1758661569.a2008": {
   "category": "other",
@@ -55693,6 +56140,22 @@
    "pro",
    "utility",
    "tool"
+  ]
+ },
+ "com.shrubhub.moes.a1758661749.a2988": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Happy Scale Pro is a weight tracking application developed by Moe's App Hub. It helps users monitor their weight over time.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "afdd8568d9aea3e32bb7c6ff592d07b23d51e1e966e8a93e50503fffc3d4b454",
+  "subtitle": "Weight tracking app by Moe's App Hub",
+  "tags": [
+   "weight",
+   "tracking",
+   "health",
+   "scale",
+   "progress"
   ]
  },
  "com.shrubhub.moes.a1758661813.a1975": {
@@ -55759,6 +56222,16 @@
    "health"
   ]
  },
+ "com.shrubhub.moes.a1758662983.a1185": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "ImagineArt is an app developed by Moe's App Hub. The provided source text offers no additional details about the app's features, content, or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2fbcd6233ead206cfc297678324339f948274b7ef31a24f5f0fe7032741c5b05",
+  "subtitle": "ImagineArt from Moe's App Hub",
+  "tags": []
+ },
  "com.shrubhub.moes.a1758759820.a7418": {
   "category": "social",
   "date": "2026-12-16",
@@ -55799,6 +56272,16 @@
    "tools"
   ]
  },
+ "com.shrubhub.moes.a1758833320.a4139": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "GlowUp 3.3.1 Pro is an app developed by Moe's App Hub. The app is listed under the category 'other'. No further details are provided in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e4b461ee61f466e918d8c82ba7f1c78b2359ce6c151f3e6b76ebaef65619dc19",
+  "subtitle": "GlowUp 3.3.1 Pro by Moe's App Hub",
+  "tags": []
+ },
  "com.shrubhub.moes.a1758833504.a2273": {
   "category": "utilities",
   "date": "2026-12-16",
@@ -55811,6 +56294,22 @@
    "notes",
    "note-taking",
    "productivity"
+  ]
+ },
+ "com.shrubhub.moes.a1759872622.a9445": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Imgur 2025.09.02 Pro from Moe's App Hub. This app provides access to Imgur content.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2508a0cc8530c292df3c26bad13ff31cc82c45691aac25f9cc7a76a8060cb3de",
+  "subtitle": "Imgur 2025.09.02 Pro",
+  "tags": [
+   "imgur",
+   "app",
+   "pro",
+   "moe's",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1759872894.a2772": {
@@ -55850,6 +56349,20 @@
    "utility"
   ]
  },
+ "com.shrubhub.moes.a1760733061.a7306": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "IPSW Go 1.4.7 is a utility app from Moe's App Hub. The app is version 1.4.7. No additional features are described in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3d1e19232db2c5f6eb6b9600a374696cc61df1a5ce70c726cd3e5c600aa2abe6",
+  "subtitle": "IPSW Go 1.4.7",
+  "tags": [
+   "ipsw",
+   "go",
+   "utility"
+  ]
+ },
  "com.shrubhub.moes.a1762922824.a3919": {
   "category": "social",
   "date": "2026-12-16",
@@ -55865,6 +56378,37 @@
    "release",
    "version",
    "install"
+  ]
+ },
+ "com.shrubhub.moes.a1764736160.a2702": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "IPTV Experts 9.1.3 Pro Moe is an app for streaming IPTV content. It is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4660fd462a0b80463b3d0e2144f42783e6c4eeddee6c3d525350b07ac5400620",
+  "subtitle": "IPTV Experts 9.1.3 Pro Moe",
+  "tags": [
+   "iptv",
+   "streaming",
+   "tv",
+   "moe",
+   "pro"
+  ]
+ },
+ "com.shrubhub.moes.a1765065649.a7669": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "InjectionIPA is a non-App-Store iOS utility release on Moe's App Hub. It provides version, file size, icon, and install details for the app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c6fc92c7e7968f2ba0f252bd539ca27ee726e43337022c3e54b93cbabdabf41c",
+  "subtitle": "Non-App-Store iOS utility with version and install details",
+  "tags": [
+   "ios",
+   "utility",
+   "install",
+   "details"
   ]
  },
  "com.shrubhub.moes.a1767045804.a9915": {
@@ -55903,6 +56447,72 @@
    "social"
   ]
  },
+ "com.shrubhub.moes.a1767395338.a6014": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 LRD 2.19 Cracked is a version of the Instagram app. It is distributed by Moe's App Hub. The source text does not provide further details about features or changes.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dcebd428863847a8b2af62c323fc2619f95d0d167af769ab4a1f6ff855a71b4d",
+  "subtitle": "Instagram 455.0.0 LRD 2.19 Cracked",
+  "tags": [
+   "instagram",
+   "social",
+   "media",
+   "cracked",
+   "lrd",
+   "version"
+  ]
+ },
+ "com.shrubhub.moes.a1767395377.a5704": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 DL 2.5 Cracked from Moe's App Hub. This version is a cracked release of Instagram, version 455.0.0 with DL 2.5.",
+  "features": [
+   "Cracked version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a64d8f0c5073ab7d95a8d8e704f05533c8c6fb5ffe356be16ae72f9d132d75b3",
+  "subtitle": "Instagram 455.0.0 DL 2.5",
+  "tags": [
+   "instagram",
+   "cracked",
+   "social",
+   "photo",
+   "video"
+  ]
+ },
+ "com.shrubhub.moes.a1767805749.a5206": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 443.0.0 with NYX 1.6.4 B2. This version includes modifications from the NYX tweak. No further details are provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f8ff2edc28f34d0d337a50b8ffb25730931bfbf15cbc9a24447ef855606a3df3",
+  "subtitle": "Instagram 443.0.0 with NYX tweaks",
+  "tags": [
+   "instagram",
+   "nyx",
+   "tweaked",
+   "modified",
+   "social"
+  ]
+ },
+ "com.shrubhub.moes.a1770262907.a3468": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 443.0.0 Regram 6.0 OLED 1.5 Moe from Moe's App Hub. This version includes Regram 6.0 and OLED 1.5 features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a4d0c5f2b9c4b3145005b221ebb8fcd4e24f4e430f713d37bba7e1724ec6f1dd",
+  "subtitle": "Instagram 443.0.0 Regram 6.0 OLED 1.5 Moe",
+  "tags": [
+   "instagram",
+   "regram",
+   "oled",
+   "social"
+  ]
+ },
  "com.shrubhub.moes.a1772057135.a2174": {
   "category": "social",
   "date": "2026-12-16",
@@ -55932,6 +56542,39 @@
    "moes",
    "app",
    "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1776873562.a1009": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Infuse is a video player that supports a wide range of formats and codecs. It includes features for organizing and playing local and network video content. The app offers a clean interface for browsing and playing media.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f13c5325293079b446cf6ac3ab5de86d23bdbb7d597c8931934c65db0ab0fbfa",
+  "subtitle": "Video Player with Advanced Codec Support",
+  "tags": [
+   "video",
+   "player",
+   "codec",
+   "media",
+   "playback"
+  ]
+ },
+ "com.shrubhub.moes.a1776979936.a3686": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 Moe RyukGram 1.5.1 is a modified version of the Instagram app. It is developed by Moe's App Hub. The version number is 1.5.1. It includes changes to the original Instagram application.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "749f6f147284a24ca9743387f72c1b5824596b59b9e9cff25fee13a1ca6f6c3e",
+  "subtitle": "Instagram 455.0.0 Moe RyukGram 1.5.1",
+  "tags": [
+   "instagram",
+   "mod",
+   "social",
+   "photo",
+   "video",
+   "sharing"
   ]
  },
  "com.shrubhub.moes.a1779734967.a5927": {
@@ -55967,6 +56610,90 @@
    "posting"
   ]
  },
+ "com.shrubhub.moes.a1786463103.a6992": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Infuse 8.5.1 Moe Plus 2.6 is a media player application. It plays video files. The app is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bf97a929fc9bc194678bda28925e5594d33d159131ec08201169792b96ed56e7",
+  "subtitle": "Media player with video playback support",
+  "tags": [
+   "media",
+   "player",
+   "video"
+  ]
+ },
+ "com.shrubhub.moes.a1786468125.a1650": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 Moe Regram 7.0.1 is a modified version of the Instagram app. This version is provided by Moe's App Hub. The app offers additional features beyond the standard Instagram experience. It is designed for users who want enhanced functionality while using Instagram.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3cf8b217a67e05fa9cdf7c402b1c46a3634e416a2db6631657a8f8aa008df746",
+  "subtitle": "Modified Instagram client with extra features",
+  "tags": [
+   "instagram",
+   "social",
+   "modified",
+   "regram",
+   "moe",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1787252583.a6546": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "This is a modified version of the Instagram app, version 455.0.0, with the Moe NYX 1.7.0 tweak applied. It is distributed by Moe's App Hub. The app provides the standard Instagram social media features, including sharing photos and videos, browsing feeds, and interacting with posts. The specific modifications or additional features of the Moe NYX tweak are not described in the source material.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b98b00e42a3585f243d9879547c63bb58ea3df7e0c7d1e3228288224d05afb98",
+  "subtitle": "Instagram 455.0.0 with Moe NYX 1.7.0",
+  "tags": [
+   "instagram",
+   "social",
+   "media",
+   "photos",
+   "videos",
+   "modified"
+  ]
+ },
+ "com.shrubhub.moes.a1788294021.a7853": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram 455.0.0 Moe Sparkle 1.6.1 is a version of the Instagram app with additional modifications. It is developed by Moe's App Hub. The app allows users to share photos and videos, follow other users, and interact with posts through likes and comments. This version includes a feature called 'Moe Sparkle' which may alter the appearance or functionality. No further details are provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "19d7e64fc755aa386909155c00e8d6f7b0a8f76113b0a676ba8761662e57e934",
+  "subtitle": "Instagram 455.0.0 Moe Sparkle 1.6.1",
+  "tags": [
+   "instagram",
+   "social",
+   "photo",
+   "video",
+   "sharing",
+   "mod"
+  ]
+ },
+ "com.shrubhub.moes.a1789619839.a5248": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "GooglePhotos 7.92.0 GotoHP Unlimited storage mod is a modified version of the Google Photos app that provides unlimited storage. It is developed by Moe's App Hub. The app allows users to store photos and videos without storage limits.",
+  "features": [
+   "Unlimited storage"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1550d26ecf6da26946531187cb17dd9127ededbe18d8dc6ad6e074b0ec333844",
+  "subtitle": "Unlimited storage mod for Google Photos",
+  "tags": [
+   "google photos",
+   "storage",
+   "unlimited",
+   "mod",
+   "photos",
+   "videos"
+  ]
+ },
  "com.shrubhub.moes.a1790798429.a4247": {
   "category": "social",
   "date": "2026-12-16",
@@ -55982,6 +56709,22 @@
    "iq",
    "nexus",
    "social"
+  ]
+ },
+ "com.shrubhub.moes.a1793982741.a4491": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Henge 0.3.0 is an app that allows you to run macOS on your iPhone natively. This version is 0.3.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a51c6cca93991504f46cac475090a6e5b432c8e434c4f037b788750cef0681a8",
+  "subtitle": "Run macOS on iPhone Natively",
+  "tags": [
+   "macos",
+   "iphone",
+   "run",
+   "native",
+   "henge"
   ]
  },
  "com.shrubhub.moes.a1794431730.a9261": {
@@ -56000,6 +56743,52 @@
    "file-manager",
    "tool"
   ]
+ },
+ "com.shrubhub.moes.a1794431733.a4095": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "GTA 5 Port iOS v1.6.3 Moe patched is an app that ports GTA 5 to iOS devices. This version is patched by Moe. It is distributed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e35bd921b9d24028888857b5742530079b243c439d4877e367e34b4b4da66c2c",
+  "subtitle": "GTA 5 Port iOS v1.6.3 Moe patched",
+  "tags": [
+   "gta",
+   "ios",
+   "port",
+   "patched",
+   "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1794432771.a1509": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "KickUnblock version 1.0 is an ad-free app from Moe's App Hub that provides unblocking functionality.",
+  "features": [
+   "Ad-free",
+   "Version 1.0"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5668125482c27b02eca8b9b6b525685576c21ce75580b705b9327bca6764302c",
+  "subtitle": "KickUnblock ad-free unblocking tool",
+  "tags": [
+   "kickunblock",
+   "adfree",
+   "unblock",
+   "moe",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1794444645.a8966": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "HermesEnablerMoe Patched is an app from Moe's App Hub. The app is described as patched, but no specific features or functionality are detailed in the provided source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "171b968fa0d6e22bb14a1bf5029100de7f4e7731bd5896dca8630d235924e4f9",
+  "subtitle": "HermesEnablerMoe Patched by Moe's App Hub",
+  "tags": []
  },
  "com.sidewrks.risingracer": {
   "category": "games",
@@ -79014,6 +79803,26 @@
    "reimplementation"
   ]
  },
+ "io.github.dynnx.harbor": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "Harbor is a native app that plays movies, shows, anime, manga, sports and live TV from the Stremio addons you choose. It hosts no media and comes with no sources. It also works as a remote for Harbor on Apple TV. This is an unofficial port of the Harbor desktop app.",
+  "features": [
+   "Works as Apple TV remote",
+   "Native app"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "123f26832b427094d4ce226b8a9feb3c42601918637c1e97b58c3bf1da84037f",
+  "subtitle": "Stream media from your Stremio addons",
+  "tags": [
+   "stremio",
+   "movies",
+   "shows",
+   "anime",
+   "live tv",
+   "media player"
+  ]
+ },
  "io.github.emupc.EmuPC": {
   "category": "games",
   "date": "2026-12-12",
@@ -86432,6 +87241,1806 @@
    "ipa"
   ]
  },
+ "me.ipalibrary.gettingoverit": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Getting Over It+ is a climbing game where you control a character inside a pot using a hammer. The game challenges you to climb a mountain with the hammer, progressing through various obstacles. The controls are simple but the game is difficult.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bf410bbbfd0530e9b69603458b8c75fbe9303e9fac813d9238413f636681cc19",
+  "subtitle": "Climbing game with a hammer",
+  "tags": [
+   "climbing",
+   "hammer",
+   "difficult",
+   "mountain",
+   "challenge",
+   "physics"
+  ]
+ },
+ "me.ipalibrary.gifontnoadsgifont": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "GIFont No Ads \u2013 GIFont++ is an app that provides GIF font functionality. The app is developed by youthhr. It is version 1.1.4. The app is available without ads. The source describes it as being in the 'other' category. No other specific features or functionality are described in the source text.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "23513966b03290421bd28923b0e730bc466b5df8ec638cfbda4187d9b9dbb7be",
+  "subtitle": "GIFont No Ads \u2013 GIFont++ v1.1.4",
+  "tags": [
+   "gif",
+   "font",
+   "gifont",
+   "no ads",
+   "iphone",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.glitchartstudioproglitchartstudio": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Glitch Art Studio Pro is a photo editing app that applies glitch effects, filters, and other distortions to images. It includes tools for creating glitch art from photos or blank canvases. The app offers a variety of effects, filters, and editing options.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "01a1282a701c392748e7501e8266d8ce6fa3cdf4cfcb94191f08dd6aa06e5417",
+  "subtitle": "Glitch effects, filters, and editing tools",
+  "tags": [
+   "glitch",
+   "photo",
+   "effects",
+   "filters",
+   "editing"
+  ]
+ },
+ "me.ipalibrary.glitchfxproglitchfx": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Glitch FX Pro \u2013 Glitch FX++ is an application that provides glitch effects. Version 1.7.1. The app offers tools to apply glitch-style visual effects to images or videos. It includes a range of glitch presets and customization options. The app is available for use on compatible devices.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d81eb272017e272742b06318cc44a9ef49877880c97115f53317fecfcfdc094b",
+  "subtitle": "Glitch FX Pro \u2013 Glitch FX++",
+  "tags": [
+   "glitch",
+   "effects",
+   "photo",
+   "video",
+   "editor",
+   "filter"
+  ]
+ },
+ "me.ipalibrary.glitchproglitch": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Glitch\u00e9 Pro is a photo and video editor that applies glitch effects, distortions, and filters. It offers a variety of tools to create digital art from your media. The app includes a range of presets and customizable options for unique results.",
+  "features": [
+   "Glitch effects",
+   "Photo and video editing",
+   "Presets",
+   "Customizable options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "72882ccd0c5185e96cce5e52ffffb057a66d6a0a8f5059f21a91bf8ad3a0936b",
+  "subtitle": "Glitch and distort photos and videos",
+  "tags": [
+   "glitch",
+   "photo",
+   "video",
+   "editor",
+   "effects",
+   "distortion"
+  ]
+ },
+ "me.ipalibrary.glowforfacebook": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Glow for Facebook is an alternative client for Facebook with additional customization features. Version 537.0 (T1.3.1) offers a different interface and options not found in the official app. It provides a way to access Facebook with more control over appearance and functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b75e5b5903bd776a0064df7b1da6252c0e1feef366ae939720dd7cfec6cb3e7f",
+  "subtitle": "Enhanced Facebook client with customization options",
+  "tags": [
+   "facebook",
+   "client",
+   "customization",
+   "alternative",
+   "social"
+  ]
+ },
+ "me.ipalibrary.goatsimulator": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Goat Simulator lets you play as a goat in a sandbox world. The game includes various missions and objectives. You can cause destruction and explore the environment. The app is version 2.0.6, developed by Coffee Stain Publishing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3663a23c8c9a97aed84dac701c7708396717a3dce283c9a966421c20a20c9247",
+  "subtitle": "Become a goat and cause chaos in an open world.",
+  "tags": [
+   "goat",
+   "simulator",
+   "sandbox",
+   "chaos",
+   "open world"
+  ]
+ },
+ "me.ipalibrary.goatsimulatorgoatz": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Goat Simulator GoatZ is a game where you play as a goat in a zombie apocalypse. The app is version 2.0.6 and developed by Coffee Stain Publishing. The game includes a jetpack and features non-player characters (NPCs).",
+  "features": [
+   "Jetpack",
+   "NPCs"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "94f269a96eeb3e8d2e1f09c926a1e12bc28b4001985507f35c9029c139a9efaf",
+  "subtitle": "Zombie apocalypse goat survival with jetpack and NPCs",
+  "tags": [
+   "goat",
+   "simulator",
+   "zombie",
+   "apocalypse",
+   "jetpack"
+  ]
+ },
+ "me.ipalibrary.goatsimulatormmosimulator": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Goat Simulator MMO Simulator is a multiplayer version of the popular Goat Simulator game. This version allows you to play with friends and other players online. The game includes the classic goat simulation gameplay, where you can cause chaos as a goat in a large world. The app is version 2.0.6. It is developed by Coffee Stain Publishing. The game features multiplayer modes, allowing you to interact with other players in the same environment. You can perform various goat actions and explore the world. The app is available for download.",
+  "features": [
+   "Multiplayer",
+   "Online Play",
+   "Open World",
+   "Chaos Gameplay"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "77b0dd69942a9966d6725556fcbd4246597499d90048d56ef4f895233f714b83",
+  "subtitle": "Goat Simulator MMO Simulator - Multiplayer Goat Mayhem",
+  "tags": [
+   "goat",
+   "simulator",
+   "multiplayer",
+   "mmo",
+   "online",
+   "chaos"
+  ]
+ },
+ "me.ipalibrary.goatsimulatorpayday": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Goat Simulator PAYDAY is a chaotic sandbox game where you play as a goat in a PAYDAY-inspired heist world. The game features a new level, 'The Heist', where you can cause destruction, interact with objects, and complete objectives. It includes various goat skins and the ability to perform goat-related stunts. The game is from Coffee Stain Publishing, the creators of the original Goat Simulator. This version is 2.0.6.",
+  "features": [
+   "New Heist level",
+   "Multiple goat skins",
+   "Interactive sandbox environmen"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "580f08074925f0c04beb111863ef5d4655a851b5b131d95b4bfcedb982f42ac5",
+  "subtitle": "Chaotic goat heist simulation with PAYDAY theme",
+  "tags": [
+   "goat",
+   "simulator",
+   "payday",
+   "heist",
+   "sandbox",
+   "chaos"
+  ]
+ },
+ "me.ipalibrary.goatsimulatorwasteofspace": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Goat Simulator Waste of Space puts you in control of a goat in a space-themed environment. The app includes various missions and objectives, allowing you to cause chaos and explore a sci-fi setting. You can customize your goat with different skins and abilities. The game features open-world gameplay with physics-based interactions.",
+  "features": [
+   "Open-world exploration",
+   "Customization options",
+   "Multiple missions",
+   "Physics-based gameplay"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5176889c1050c01d5320628613022f909ab1854235d802967911396b6f9e80aa",
+  "subtitle": "Become a goat in space",
+  "tags": [
+   "goat",
+   "simulator",
+   "space",
+   "chaos",
+   "physics",
+   "open-world"
+  ]
+ },
+ "me.ipalibrary.gocoeditcodetexteditor": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "GoCoEdit is a code and text editor for iOS. It supports SFTP, WebDAV, and Dropbox for file transfer. The app allows editing of code files with syntax highlighting. Version 23.1.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2991c28fb965e46066ad14b6da9f6f9d532d117eaa2486cc4afe9e68617fd2c7",
+  "subtitle": "Code & text editor with SFTP, webdav, and Dropbox support",
+  "tags": [
+   "code",
+   "editor",
+   "text",
+   "sftp",
+   "webdav",
+   "dropbox"
+  ]
+ },
+ "me.ipalibrary.gocutprogocut": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "GoCut Pro is a video editing application that provides tools for trimming, cutting, merging, and adjusting video clips. It supports adding music, text, filters, and transitions. The app includes a range of export options and a user-friendly interface. It is designed for quick editing tasks on mobile devices.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b9c4f1d6dc8a33037393d01a497ac2ae9b12606ccb7ee5f49c08f460308a856d",
+  "subtitle": "Video editing app with premium features",
+  "tags": [
+   "video",
+   "editor",
+   "cut",
+   "trim",
+   "merge",
+   "music"
+  ]
+ },
+ "me.ipalibrary.goplayerpremiumgoplayer": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "GoPlayer Premium \u2013 GoPlayer++ is a media player application. Version 2.9.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f0a6ae69ec6576f2a04411a24c94865113883798be2b5856711952190391b048",
+  "subtitle": "GoPlayer Premium \u2013 GoPlayer++ v2.9",
+  "tags": [
+   "media",
+   "player",
+   "video",
+   "audio",
+   "app"
+  ]
+ },
+ "me.ipalibrary.gradientpremiumgradient": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Gradient Premium \u2013 Gradient++ is a tool for creating and customizing gradient wallpapers and backgrounds. The app allows you to generate a wide range of gradient effects, adjust colors, and apply them to your device. It provides a user-friendly interface for designing unique backgrounds.",
+  "features": [
+   "Customizable gradients",
+   "Wide color range",
+   "User-friendly interface"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0e571600affc63c05408224c0768da71b7845f8660d7435a464ffdb871a9ec68",
+  "subtitle": "Gradient wallpaper and background generator",
+  "tags": [
+   "gradient",
+   "wallpaper",
+   "background",
+   "generator",
+   "color",
+   "design"
+  ]
+ },
+ "me.ipalibrary.grandtheftautoiii": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Grand Theft Auto III is an open-world action game developed by Rockstar Games. This version is 1.5 (1.3.13). The game features a vast city to explore, missions to complete, and a narrative-driven storyline. Players can engage in various activities, drive vehicles, and interact with the game world.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2566a842948273fdc97ac7866ea399e71bd3fedc6dbd729ff4bf2aee2e689272",
+  "subtitle": "Open-world action game for mobile",
+  "tags": [
+   "grand theft auto",
+   "gta",
+   "open world",
+   "action",
+   "rockstar"
+  ]
+ },
+ "me.ipalibrary.grandtheftautosanandreas": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Grand Theft Auto: San Andreas is an open-world action game developed by Rockstar Games. The game features a large map with cities, countryside, and desert areas. Players control the character CJ as he completes missions and explores the world. The mobile version includes touch controls and cloud save support. The game requires a one-time download of additional data after installation.",
+  "features": [
+   "Cloud Saves",
+   "Touch Controls"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "323cbce08f710d826ca5fcb8025e5330dba0cee0faf11ab1534ada0b369b5767",
+  "subtitle": "Open-world action game for mobile",
+  "tags": [
+   "action",
+   "open-world",
+   "rockstar",
+   "gta",
+   "san-andreas",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.grandtheftautovicecity": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Grand Theft Auto: Vice City is an open-world action game developed by Rockstar Games. The game is set in the fictional Vice City, inspired by 1980s Miami. Players take on the role of Tommy Vercetti as he rises through the criminal underworld. The game includes a large map, vehicles, and a variety of missions. Version 1.8 (1.5.6).",
+  "features": [
+   "Open-world gameplay",
+   "Story-driven missions",
+   "Vehicles",
+   "Large map"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8ec35548ba652b83b5f20cb6d87c3c3de3b0263b6f82cc0737b39f69ceeb8989",
+  "subtitle": "Open-world action game set in 1980s Vice City",
+  "tags": [
+   "action",
+   "open-world",
+   "vice city",
+   "rockstar",
+   "crime",
+   "1980s"
+  ]
+ },
+ "me.ipalibrary.gravitywallpaperpremiumgravitywallpaper": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Gravity Wallpaper Premium \u2013 Gravity Wallpaper++ provides animated wallpapers that respond to the device's tilt. The app uses the device's accelerometer to simulate gravity, causing particles and effects to move and react accordingly. It offers a variety of customizable wallpaper options with different effects and colors. The premium version unlocks all features and content.",
+  "features": [
+   "All wallpapers unlocked",
+   "No ads",
+   "Customizable effects",
+   "Accelerometer-based motion"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8b7a0750a5c7ad48af0f628f999f7c1ba9dc56b1553a4332dd8a1e3e85e44da1",
+  "subtitle": "Animated gravity wallpapers for your home screen",
+  "tags": [
+   "wallpaper",
+   "animated",
+   "gravity",
+   "effects",
+   "home screen",
+   "customization"
+  ]
+ },
+ "me.ipalibrary.gridautosport": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "GRID\u2122 Autosport is a racing game developed by Feral Interactive Ltd for iOS. It offers a console-style racing experience with a focus on professional motorsport. The game includes various racing disciplines and a career mode. Version 1.10.4 is the current release.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "287961352436b53309c1e3a789c90e511077796ca5a8b6641f47bd730f099b27",
+  "subtitle": "Console-style racing game for iOS devices",
+  "tags": [
+   "racing",
+   "racing game",
+   "autosport",
+   "feral interactive",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.grimvalor": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Grimvalor is a dark fantasy action platformer with fast-paced combat. Explore a shattered kingdom, fight enemies, and upgrade your character. Features precise controls, challenging levels, and boss battles.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "108214d71b6f1e1036eb619cf81f29bb34bc34d1c9c6ddfc96fbb784d1ec1c22",
+  "subtitle": "Action platformer with fast combat",
+  "tags": [
+   "action",
+   "platformer",
+   "rpg",
+   "dark fantasy",
+   "combat"
+  ]
+ },
+ "me.ipalibrary.gris": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "GRIS+ is a serene platformer where a young girl named Gris navigates a sorrowful world through her dress, which grants her new abilities. The game features hand-drawn art, a minimal story told without text, and a calming soundtrack. It includes 12 levels and supports cloud saves.",
+  "features": [
+   "12 levels",
+   "Cloud saves",
+   "Hand-drawn art",
+   "No text dialogue"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "363f5eb870bf152fbe28289f164a7347a8aef2068b4d38eecf59fc4d16143e1f",
+  "subtitle": "A hopeful young girl lost in her own world",
+  "tags": [
+   "platformer",
+   "art",
+   "indie",
+   "puzzle",
+   "atmospheric",
+   "adventure"
+  ]
+ },
+ "me.ipalibrary.groovopremiumgroovo": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Groovo Premium is a music app that provides access to a library of songs. The app supports playback, playlists, and offline listening. This version includes premium features such as an ad-free experience and the ability to download music.",
+  "features": [
+   "Ad-free",
+   "Offline listening"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0c443f4403ba2aab90e78d1916ca1885d91f7c577d3ddf9bc904e5fa15354937",
+  "subtitle": "Groovo Premium \u2013 Groovo++",
+  "tags": [
+   "music",
+   "player",
+   "offline",
+   "adfree"
+  ]
+ },
+ "me.ipalibrary.growitpremiumgrowit": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "GrowIt Premium \u2013 GrowIt++ is a utility app. It provides tools for growing and managing plants. The app includes features to help with plant care. It is version 1.29.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b1b5ac5a55970bc71318211605528fa569e84b4adbed9e83e81c752fd2b38544",
+  "subtitle": "GrowIt Premium \u2013 GrowIt++",
+  "tags": [
+   "grow",
+   "plants",
+   "care",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.gsesmartiptv": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "GSE SMART IPTV is an IPTV player that lets you watch live TV channels and other media content. The app supports multiple playlist formats and provides a user interface for managing channels. It includes features for organizing favorites and accessing various IPTV sources.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cc94fe9525e207dff3d8347f4c4bfbd1611cc9f9ecc4839cbbd5bce30943abc2",
+  "subtitle": "IPTV player for live TV and media.",
+  "tags": [
+   "iptv",
+   "player",
+   "live tv",
+   "streaming",
+   "media"
+  ]
+ },
+ "me.ipalibrary.gsesmartiptvpro": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "GSE SMART IPTV PRO is an IPTV player that supports m3u and m3u8 playlist formats. The app provides a straightforward interface for watching IPTV streams. This version is 1.0 and is developed by droidvision.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "578c74133c46b86a77f07d21b1e422523dcd0e5a5325c960ab01ffb4a5a98020",
+  "subtitle": "IPTV player for m3u and m3u8 playlists",
+  "tags": [
+   "iptv",
+   "player",
+   "m3u",
+   "m3u8",
+   "streams",
+   "video"
+  ]
+ },
+ "me.ipalibrary.gtachinatownwars": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "GTA: Chinatown Wars is an open-world action-adventure game set in Liberty City. Play as Huang Lee, who arrives to deliver a sword to his uncle but gets caught in a criminal underworld. The game features a top-down perspective and includes missions involving drug dealing, car theft, and other illegal activities. It has a storyline with various characters and side activities.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0cec5fb6754109717b4decaa88137d6b8fb644f21581ee409865275d789a45f6",
+  "subtitle": "Rockstar's open-world action game",
+  "tags": [
+   "gta",
+   "action",
+   "open-world",
+   "crime",
+   "liberty-city"
+  ]
+ },
+ "me.ipalibrary.gtalibertycitystories": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "GTA: Liberty City Stories is an open-world action game set in Liberty City. The player takes on missions in a city environment with vehicles and weapons. Version 1.2 (1.14) is included.",
+  "features": [
+   "Open-world gameplay",
+   "Missions",
+   "Vehicles",
+   "Weapons"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cc6aa75b18c56adb2d60e4bb1769b4e937fd5f83d8be1b0d86cc5e7264734943",
+  "subtitle": "Open-world action game for mobile",
+  "tags": [
+   "gta",
+   "liberty city",
+   "action",
+   "open world",
+   "missions",
+   "vehicles"
+  ]
+ },
+ "me.ipalibrary.guitarpro": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Guitar Pro by Arobas Music is a tablature editor and player for guitar and bass. Version 1.11.2. It allows you to view, edit, and play tablatures. The app supports standard notation and tablature. It includes tools for composing and learning music. The app can play back scores with realistic sound. It also allows you to adjust tempo and loop sections. Guitar Pro supports MIDI import and export. It is compatible with Guitar Pro files (GP3, GP4, GP5, GP6, GP7, GPX). The app is designed for musicians and composers.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f84ed499c5df94dc4c128907b18fd0b113d5bdb80749a66d59b0708d493711aa",
+  "subtitle": "Tablature editor and player for guitar and bass",
+  "tags": [
+   "guitar",
+   "tablature",
+   "music",
+   "bass",
+   "editor",
+   "player"
+  ]
+ },
+ "me.ipalibrary.gunmoviefx": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "Gun Movie FX lets you add realistic gun effects to your videos. The app includes a variety of sound effects and visual effects that can be overlaid on footage. You can select from different weapons and adjust the timing to match the action. The app is designed for creating action-style video content.",
+  "features": [
+   "Variety of gun sound effects",
+   "Visual effects overlay",
+   "Adjustable timing",
+   "Easy video import"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "42eef3c468e9031494370e1ec85520286109c292c0fc768f73df15cab4b1c6dd",
+  "subtitle": "Add gun effects to videos",
+  "tags": [
+   "gun",
+   "effects",
+   "video",
+   "action",
+   "sound",
+   "overlay"
+  ]
+ },
+ "me.ipalibrary.gymgoalpro": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "GymGoal Pro is a workout tracking app that helps you log exercises, sets, reps, and weights. Plan your training sessions, monitor your progress over time, and stay organized with your gym routine. The app includes a comprehensive exercise library and allows you to create custom workouts.",
+  "features": [
+   "Exercise Library",
+   "Custom Workouts",
+   "Progress Tracking",
+   "Set and Rep Logging"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9c2cdc9bb84cba89dc8c19a7165a53d361e3f59d1b82bccf54f551ee8e48288f",
+  "subtitle": "Workout tracking and gym routine manager",
+  "tags": [
+   "workout",
+   "gym",
+   "fitness",
+   "tracking",
+   "exercise",
+   "routine"
+  ]
+ },
+ "me.ipalibrary.gymstreakaipremiumgymstreakai": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "GymStreak AI Premium is a fitness app that creates personalized workout plans. The app uses AI to generate exercise routines based on your goals, available equipment, and schedule. It tracks your progress over time and adjusts plans accordingly. Includes a library of exercises with instructions and video demonstrations. Premium features unlock advanced customization and analytics.",
+  "features": [
+   "AI-generated workout plans",
+   "Progress tracking",
+   "Exercise library with videos",
+   "Adjustable routines",
+   "Premium analytics"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0b941fdadd8a449bdb0f053185129e14f37c70cca78a4fe4b01585b6137e6ca6",
+  "subtitle": "AI-powered workout planning app",
+  "tags": [
+   "fitness",
+   "workout",
+   "ai",
+   "exercise",
+   "gym",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.gymversepremiumgymverse": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Gymverse Premium \u2013 Gymverse++ is a fitness application by FITNESS22 LTD. Version 7.4000. The app provides tools for gym workouts and fitness tracking. This version includes the premium features unlocked.",
+  "features": [
+   "Premium Unlocked",
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "14d0177aa7c0a2d90d183b83a5b040ceac97e7902e5a9f90bdbf8489f15fd2b5",
+  "subtitle": "Fitness app with premium features unlocked",
+  "tags": [
+   "fitness",
+   "gym",
+   "workout",
+   "premium",
+   "unlocked",
+   "tracking"
+  ]
+ },
+ "me.ipalibrary.gymworkoutpremiumgymworkout": {
+  "category": "lifestyle",
+  "date": "2026-12-17",
+  "description": "Gym Workout Premium offers a library of exercises and workout routines for the gym. The app provides instructions and guidance for various exercises. It includes features to track your workouts and progress. The premium version unlocks additional content and removes ads.",
+  "features": [
+   "Premium Unlocked",
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "745aa8e782a6757a623076612e6cf0f274aa3faa2063aecfc8a27e92daeddc6c",
+  "subtitle": "Gym Workout Premium \u2013 Gym Workout++",
+  "tags": [
+   "gym",
+   "workout",
+   "fitness",
+   "exercise",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.hdoplaynoadshdoplay": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "Hdo Play No Ads (Hdo Play++) is a media streaming application that provides access to movies and TV shows. This version, 1.0.2, is designed to offer an ad-free experience. The app focuses on delivering content without interruptions from advertisements. It is available for download from various sources. The developer is L\u00ea T\u00ed.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "091a9401c2873aa2693b130531896315ef981501a6a269ad7c96197c271de98a",
+  "subtitle": "Hdo Play No Ads \u2013 Ad-Free Streaming App",
+  "tags": [
+   "hdo",
+   "play",
+   "streaming",
+   "movies",
+   "tv",
+   "adfree"
+  ]
+ },
+ "me.ipalibrary.hdrmaxphotoeditor": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "HDR Max \u2013 Photo Editor is an app for creating high dynamic range images. It processes photos with HDR effects to enhance detail and color. The app supports various adjustment tools for fine-tuning results.",
+  "features": [
+   "HDR processing",
+   "Color adjustment tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "82870eeb919b513afd56a74bcff126e63e96c71c15903d4ea2568fbdadefb748",
+  "subtitle": "Advanced HDR photo editing tool",
+  "tags": [
+   "hdr",
+   "photo",
+   "editor",
+   "adjustment",
+   "colors",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.healingpalpremiumhealingpal": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Healing Pal Premium is a mobile application developed by Next Vision Limited. This version is 1.2.5. The app is presented as a premium version. No additional features or functions are described in the source data.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5d4455130eefe0deb8893cca5944fb95e1d5a7cc8033ca70afcbe879ab403a7f",
+  "subtitle": "Healing Pal Premium \u2013 Healing Pal++ v1.2.5",
+  "tags": []
+ },
+ "me.ipalibrary.helloweatherprohelloweather": {
+  "category": "lifestyle",
+  "date": "2026-12-17",
+  "description": "Hello Weather Pro provides current conditions, hourly and daily forecasts, radar and satellite maps, and severe weather alerts. It includes customizable home screen widgets and supports multiple locations. The app offers both imperial and metric units.",
+  "features": [
+   "Radar maps",
+   "Hourly forecasts",
+   "Daily forecasts",
+   "Weather alerts",
+   "Widgets"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "767d55f292f30c273884fc049950b58f384c4b84fd71be34f3fc0ad61a0fedea",
+  "subtitle": "Detailed weather forecasts with widgets and maps",
+  "tags": [
+   "weather",
+   "forecast",
+   "radar",
+   "alerts",
+   "widgets",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.hiresmusicplayerneplayer": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "NePLAYER is a high-resolution music player that supports playback of FLAC, DSD, and other high-resolution audio formats. It offers gapless playback, a 10-band equalizer, and supports UPnP/DLNA streaming from network devices. The app provides a simple interface for managing and playing your local music library.",
+  "features": [
+   "Hi-Res Audio Support",
+   "Gapless Playback",
+   "10-Band Equalizer",
+   "UPnP/DLNA Streaming"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9b980f611e592df8330a48203a502f2e379b5db073c8e6746f61e20ff1a7648b",
+  "subtitle": "Hi-Res audio playback with FLAC and DSD support",
+  "tags": [
+   "music",
+   "player",
+   "hi-res",
+   "flac",
+   "dsd",
+   "equalizer"
+  ]
+ },
+ "me.ipalibrary.hitmango": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Hitman GO is a turn-based puzzle game where you guide Agent 47 through diorama-like levels. Each level requires strategic movement and stealth to eliminate targets and avoid enemies. The game features a variety of missions with increasing difficulty.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "854ff8db405d6111cf68ceeb2ad5e36aeff146d65828ebb3e5bbb01f082c0acb",
+  "subtitle": "Turn-based puzzle game with stealth tactics",
+  "tags": [
+   "hitman",
+   "puzzle",
+   "stealth",
+   "strategy",
+   "turn-based"
+  ]
+ },
+ "me.ipalibrary.hitmansniper": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Hitman Sniper is a mobile shooting game where players take on the role of a sniper. The game features various missions that require precision shooting and stealth. Players must complete objectives using sniper rifles. The game offers multiple levels and targets.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fc3e751ad4f84c1b843c5cc9a647c75665fe7bad1e97d9f80f0d272c146fe654",
+  "subtitle": "Sniper shooting game with missions",
+  "tags": [
+   "sniper",
+   "shooting",
+   "missions",
+   "stealth",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.hocus": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Hocus is a puzzle game where you manipulate objects and solve challenges using magical abilities. The game features a series of levels that require logical thinking and creative problem-solving. Progress through increasingly complex puzzles, each with unique mechanics. Enjoy a minimalistic design and soothing sound effects. No internet connection is required to play.",
+  "features": [
+   "Offline Play",
+   "Multiple Levels",
+   "Unique Mechanics",
+   "Minimalistic Design"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "35c24e6f92d9a90a87c984461d236a378e1b4f88f515b0a3d988180bb0832185",
+  "subtitle": "Hocus: Puzzle Game with Magic and Mystery",
+  "tags": [
+   "puzzle",
+   "magic",
+   "offline",
+   "logic",
+   "challenge",
+   "relaxing"
+  ]
+ },
+ "me.ipalibrary.homeworkoutpremiumhomeworkout": {
+  "category": "lifestyle",
+  "date": "2026-12-17",
+  "description": "Home Workout Premium is a fitness app that provides a variety of home workout routines. It offers exercise instructions and tracking features. The app includes a premium version with additional content and features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bfb2c505ec90bafbdeb31dd747ef1f58aa6e813efec3a5fd0323ee7bff5d6f62",
+  "subtitle": "Home Workout Premium \u2013 Home Workout++",
+  "tags": [
+   "home",
+   "workout",
+   "fitness",
+   "exercise",
+   "premium",
+   "tracking"
+  ]
+ },
+ "me.ipalibrary.hotifyprohotify": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Hotify Pro \u2013 Hotify++ is a utility app that lets you customize notification settings for your apps. The app provides tools to manage how alerts appear and behave. It is designed for users who want more control over their notification experience. The current version is 0.5.8.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f0ad27e355b0d9c26d341caa02724717ba6ed4ffa751ed39c58720058edc4fc0",
+  "subtitle": "Customize and manage app notifications easily",
+  "tags": [
+   "notifications",
+   "customize",
+   "alerts",
+   "control",
+   "manage"
+  ]
+ },
+ "me.ipalibrary.humananatomyatlas": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Human Anatomy Atlas offers detailed 3D models of the human body, including male and female systems. It includes hundreds of structures across various body systems, with views for bones, muscles, organs, and vessels. The app provides definitions and descriptions for each structure, and allows rotation, zoom, and selection of parts. It is designed for students and professionals to study anatomy. The 2023 version includes updated content and features.",
+  "features": [
+   "3D models",
+   "Rotate and zoom",
+   "Structure selection",
+   "Definitions included",
+   "Updated 2023"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "30522837150004d17ad720be09131463c0c53131debf357dbba739823f5ddb89",
+  "subtitle": "Interactive 3D anatomy reference and study tool",
+  "tags": [
+   "anatomy",
+   "3d",
+   "medical",
+   "education",
+   "reference",
+   "body"
+  ]
+ },
+ "me.ipalibrary.humananatomyatlas2023": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Human Anatomy Atlas 2023 is a 3D visual reference of human anatomy. It includes detailed models of body systems, organs, and structures. The app is designed for studying and learning anatomy. It offers interactive 3D views and information on various anatomical parts. The app is intended for educational purposes.",
+  "features": [
+   "3D models",
+   "Interactive views"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f9a311f3a66b36666a7d9b1d69b1e69ded0ba45456959e69fdc39bc6b1b1e5cb",
+  "subtitle": "3D human anatomy reference and study tool",
+  "tags": [
+   "anatomy",
+   "3d",
+   "medical",
+   "education",
+   "human",
+   "atlas"
+  ]
+ },
+ "me.ipalibrary.humanfallflat": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Human: Fall Flat is a physics-based puzzle platformer where you control a wobbly human character. The game includes over 20 levels, each with multiple solutions. It features single-player and online co-op for up to 8 players. The latest version 2.4 is available.",
+  "features": [
+   "Online co-op for up to 8 playe",
+   "Over 20 levels",
+   "Multiple solutions per level"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "388074bd5d571274061e153d60dd5cee09b0fbed6af79df406fef1e83b8a6208",
+  "subtitle": "A physics-based puzzle platformer",
+  "tags": [
+   "physics",
+   "puzzle",
+   "platformer",
+   "co-op",
+   "3d"
+  ]
+ },
+ "me.ipalibrary.hydraprohydra": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Hydra Pro captures high dynamic range (HDR) photos by merging multiple exposures. It supports various shooting modes including normal, HDR, low light, and night. The app allows manual control over focus, exposure, and white balance. It can capture photos in RAW format for advanced editing. The interface provides a live histogram and focus peaking. Hydra Pro is designed for iPhone and iPad.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "117d91fe166acc7b9cef8e9f9079458dfe885b294e898273603051b146dca851",
+  "subtitle": "High Dynamic Range Camera App",
+  "tags": [
+   "hdr",
+   "camera",
+   "photo",
+   "raw",
+   "exposure",
+   "night"
+  ]
+ },
+ "me.ipalibrary.hyperphotopremiumhyperphoto": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "HyperPhoto Premium is a photo editing app that provides a set of advanced tools and filters. It allows users to enhance images with various effects and adjustments. The app includes a range of features for fine-tuning photos, such as color correction, cropping, and sharpening. It also offers a collection of premium filters that can be applied with one tap. The interface is designed to be straightforward for quick edits.",
+  "features": [
+   "Premium filters",
+   "Color correction",
+   "Cropping",
+   "Sharpening",
+   "Quick edits"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "361c6d20fd94af53e8ae860f4013943f72092be244c5cbef804077cfcf1dbef7",
+  "subtitle": "Advanced photo editing with premium filters",
+  "tags": [
+   "photo",
+   "editor",
+   "filters",
+   "effects",
+   "enhance",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.hypetextviphypetext": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Hype Text VIP offers a collection of text effects and formatting options to enhance your messages and social posts. The app provides tools to create stylized text with various fonts, styles, and decorations. It includes a user-friendly interface for applying effects. The VIP version includes all features unlocked. The app supports copying and sharing the styled text.",
+  "features": [
+   "All features unlocked",
+   "Copy and share",
+   "Variety of fonts",
+   "Text decorations"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1775de0b0cc80dc7891278934a5a70a3b5af9eec8abbfafc2e4271c6f8ec2e82",
+  "subtitle": "Enhanced text effects and formatting tools",
+  "tags": [
+   "text",
+   "fonts",
+   "effects",
+   "formatting",
+   "messages",
+   "social"
+  ]
+ },
+ "me.ipalibrary.ibispaintxprimeibispaintx": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "ibis Paint X Prime is the premium version of the popular drawing app ibis Paint X. It includes all features of the standard version with no ads and all filters, brushes, and other content unlocked. The app provides a wide range of tools for digital art creation, including various brushes, filters, and layers. It supports drawing with a finger or stylus and offers features like recording your drawing process.",
+  "features": [
+   "No Ads",
+   "All Brushes Unlocked",
+   "All Filters Unlocked",
+   "All Features Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "249c10dd85cb858dad1d418f506c8f5e64649d8f6ba3f85d799999b1d393bca3",
+  "subtitle": "Premium version of ibis Paint X with all features unlocked",
+  "tags": [
+   "drawing",
+   "art",
+   "painting",
+   "sketch",
+   "digital art",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.icomics": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "iComics is an app for reading and organizing comic files on iOS devices. It supports opening and reading digital comic files in common formats, allowing users to manage their comic collections. The app provides a way to import comic files and view them with a reader interface. It is developed by Tim Oliver.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f05605987b81014dddf91cb9421992188f6a86618ee4b3f155e5804dc71d988a",
+  "subtitle": "Read and organize comic files on iOS",
+  "tags": [
+   "comics",
+   "reader",
+   "ios",
+   "files",
+   "organizer"
+  ]
+ },
+ "me.ipalibrary.ideerkidspremiumideerkids": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "iDeerKids Premium is a learning app for young children. It offers lessons and activities to help kids learn to read. The app is from the developer LingoDeer Co. Version 1.1.7.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "49b3304b932ad3759c4d6fc0f4a989084ce32f36a0534ee8f8ba828b628f200d",
+  "subtitle": "Learn-to-read app for kids",
+  "tags": [
+   "kids",
+   "reading",
+   "learning",
+   "education",
+   "children"
+  ]
+ },
+ "me.ipalibrary.idphotofullidphoto": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "ID Photo Full is a utility app for creating and editing ID photos. It provides tools for cropping, resizing, and adjusting photos to meet ID specifications. The app includes a variety of templates for different document types and supports background color changes.",
+  "features": [
+   "ID photo templates",
+   "Background color editor",
+   "Cropping and resizing tools",
+   "Multiple document types"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7debf6efcd01351b2e2584c91848e91a64b08828956718f92cd3210b36252da0",
+  "subtitle": "Create and edit ID photos with ease",
+  "tags": [
+   "id photo",
+   "photo editor",
+   "passport",
+   "visa",
+   "background"
+  ]
+ },
+ "me.ipalibrary.ieditorprotextcodeeditor": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iEditor Pro is a text and code editor that provides syntax highlighting for various programming languages. It supports opening and editing text files. The app is designed for editing code and plain text on iOS devices. Version 7.0.",
+  "features": [
+   "Syntax highlighting",
+   "Text editing",
+   "Code editing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "27180050cfbeef19125e6c858b53c53da6ddaf46eb174cdaadc35aac9f48f736",
+  "subtitle": "Text and code editor with syntax highlighting",
+  "tags": [
+   "text editor",
+   "code editor",
+   "syntax highlighting",
+   "programming",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.igformat": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "IGFormat is a tool for formatting Instagram content. It supports version 405.1.0 (T1.89).",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2c7531699da9af4750b753fddd3fb1df49720593d4f819dbeb6dfede076a41b1",
+  "subtitle": "Format Instagram content",
+  "tags": [
+   "instagram",
+   "format",
+   "content",
+   "tool"
+  ]
+ },
+ "me.ipalibrary.iguzhengproiguzheng": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "iGuzheng\u2122 Pro is a digital guzheng instrument simulator. It provides a realistic playing experience of the traditional Chinese stringed instrument. The app includes a full guzheng interface and allows users to play music directly on their device. It is designed for both learning and performance practice.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cb1dfb074bea811e5cde85c522502c36ccf0e2959c2c28b3953df327eb8e00dd",
+  "subtitle": "Traditional guzheng instrument simulation app",
+  "tags": [
+   "guzheng",
+   "instrument",
+   "music",
+   "simulator",
+   "chinese",
+   "practice"
+  ]
+ },
+ "me.ipalibrary.illumicamerapro": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "IllumiCameraPro is a camera application that offers light adjustment features for capturing images. It provides tools to modify lighting conditions during photo capture. The app is designed for users who want to control illumination in their shots.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0a8b9a138a03ad16298d297d665a9a415f273dec539dd4f656a512991343c0e9",
+  "subtitle": "Camera app with light adjustment tools",
+  "tags": [
+   "camera",
+   "light",
+   "photo",
+   "adjustment",
+   "illumination"
+  ]
+ },
+ "me.ipalibrary.imageresizerphotocompress": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Image Resizer \u2013 Photo Compress is a tool for resizing and compressing images. It allows users to adjust image dimensions and file size. The app is designed for quick photo management.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "97031b2b1887acf5ec815f5ec7d52b2e297de2f97823323f5bcac40854e49c6b",
+  "subtitle": "Resize and compress photos easily",
+  "tags": [
+   "image",
+   "resize",
+   "compress",
+   "photo"
+  ]
+ },
+ "me.ipalibrary.imaginepremiumimagine": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Imagine Premium \u2013 Imagine++ is an AI art generation app by vyro.ai pvt ltd, version 1.8.9. It provides tools to create images from text prompts. The premium version includes additional features and capabilities beyond the free version. The app is designed for generating AI-based artwork.",
+  "features": [
+   "Premium features",
+   "AI art generation"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5252e8a340df024926a337f77e9e4f946586e92552313f65373eb93b91622e06",
+  "subtitle": "AI art generator with premium tools",
+  "tags": [
+   "ai",
+   "art",
+   "generator",
+   "premium",
+   "imagine"
+  ]
+ },
+ "me.ipalibrary.implosionneverlosehope": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Implosion \u2013 Never Lose Hope is a sci-fi action game developed by Rayark International Limited. The game is available in version 1.5.3. It is a paid game with no in-app purchases. The player controls a mech and fights against enemies in a futuristic setting. The game features console-quality graphics and a deep combat system.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e79bde1286d75615ebbc7d524ff48c7b7a7b9cfabf60cbaa0cf48c31f447b1d1",
+  "subtitle": "Sci-fi action game by Rayark",
+  "tags": [
+   "sci-fi",
+   "action",
+   "mech",
+   "rayark",
+   "paid",
+   "no-iap"
+  ]
+ },
+ "me.ipalibrary.incollageproincollage": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "InCollage Pro is a photo collage maker that lets you combine multiple photos into one image. It provides various layouts and templates for creating collages. The app includes basic photo editing tools such as cropping, rotating, and adjusting. It supports adding text, stickers, and backgrounds to your collages. The app is designed for creating social media posts and sharing images directly.",
+  "features": [
+   "Multiple layouts",
+   "Text and stickers",
+   "Background options",
+   "Photo editing tools",
+   "Direct sharing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0daf6b436140c74975ebfaa2489a12955c172a62f4264305eac9ebc398704f11",
+  "subtitle": "Photo collage maker with layouts and editing tools",
+  "tags": [
+   "collage",
+   "photo",
+   "editor",
+   "layout",
+   "text",
+   "stickers"
+  ]
+ },
+ "me.ipalibrary.inettoolspro": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iNetTools \u2013 Pro is a set of network diagnostic tools for iOS. It includes ping, trace route, port scan, and other utilities for testing and troubleshooting network connections. The app provides detailed results and supports both IPv4 and IPv6.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fe1c5ca7c54cd71badd36aec5974fc29baf45a759d5c15c362b756ce406ef210",
+  "subtitle": "Network diagnostics tools for iPhone and iPad",
+  "tags": [
+   "network",
+   "ping",
+   "traceroute",
+   "port scan",
+   "diagnostics",
+   "troubleshooting"
+  ]
+ },
+ "me.ipalibrary.infinitypaperproinfinitypaper": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Infinity Paper Pro is a drawing app that provides an infinite canvas for sketching and note-taking. It supports layers, various brushes, and pressure sensitivity. The app allows exporting artwork in multiple formats. It includes a dark mode and a zoom tool.",
+  "features": [
+   "Infinite Canvas",
+   "Layers",
+   "Multiple Brushes",
+   "Pressure Sensitivity",
+   "Export Options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9890c6e015f7cf49ab24ace8125215ab4fa134615fe5a3b7379ad1eb3d941fa4",
+  "subtitle": "Unlimited sketchbook with infinite canvas",
+  "tags": [
+   "drawing",
+   "sketch",
+   "canvas",
+   "art",
+   "note",
+   "layers"
+  ]
+ },
+ "me.ipalibrary.infuseproinfuseplusinfuse": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "Infuse Pro plays video in many formats, including MKV, MP4, M4V, and more. It supports streaming from popular sources and offline playback. The app includes a built-in player with subtitle support, audio tracks, and chapter navigation. It also offers media library organization and AirPlay to stream to other devices.",
+  "features": [
+   "Multiple Video Formats",
+   "Subtitle Support",
+   "Audio Track Selection",
+   "Chapter Navigation",
+   "AirPlay"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e00a8a78b031e06fefeaee825d3dde48a454d07377f749d56dbb660dee1bc1c9",
+  "subtitle": "Play any video format on iOS",
+  "tags": [
+   "video",
+   "player",
+   "mkv",
+   "stream",
+   "subtitle",
+   "airplay"
+  ]
+ },
+ "me.ipalibrary.inkwork": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Inkwork is a digital drawing and note-taking app. It lets you create sketches, diagrams, and handwritten notes. The app supports various brushes, colors, and layers. You can import images and export your work in multiple formats. It works with stylus and touch input.",
+  "features": [
+   "Multiple brushes",
+   "Layer support",
+   "Image import",
+   "Export options",
+   "Stylus support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d0f60013dd787f485dcce7a58ff1995239e01be676fb056db411a0f7a21c208f",
+  "subtitle": "Digital drawing and note-taking app",
+  "tags": [
+   "drawing",
+   "notes",
+   "sketch",
+   "diagram",
+   "art",
+   "stylus"
+  ]
+ },
+ "me.ipalibrary.inshotproinshot": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "InShot Pro is a video and photo editor with a range of editing tools. It includes features for cutting, trimming, merging clips, adding music, text, filters, and effects. The app supports video and photo collage creation, and offers a simple interface. No ads are mentioned. The app provides editing for social media content.",
+  "features": [
+   "No Ads",
+   "Video Trim and Merge",
+   "Music and Text Overlays",
+   "Filters and Effects",
+   "Photo Collage"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0b5f4626d09eb688b253b76a75c25ae82701bcfcf162880c8a2ceccaf50ea681",
+  "subtitle": "Video and photo editor with advanced tools",
+  "tags": [
+   "video editor",
+   "photo editor",
+   "collage",
+   "music",
+   "filters"
+  ]
+ },
+ "me.ipalibrary.inspire": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Inspire is an app developed by snowCanoe. The current version is 4.8.2. No additional features or details are provided in the source data.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "314e46643b4809619d5498ceb0b232a1a7f07f6bbf758d0b87e52a1928a899f6",
+  "subtitle": "Inspire app by snowCanoe, version 4.8.2",
+  "tags": [
+   "inspire",
+   "app",
+   "snowcanoe"
+  ]
+ },
+ "me.ipalibrary.instagramplus": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram Plus is the official Instagram app, version 250.0. It provides the standard Instagram experience for sharing photos, videos, and messages, along with additional features as described in the source. The app is developed by Instagram.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1bbdfbbe697602960cad5beadb19a3d7978807b8fa6f6cc9183eff43bb6602f3",
+  "subtitle": "Instagram's official app with extra features",
+  "tags": [
+   "instagram",
+   "social",
+   "photos",
+   "videos",
+   "messaging",
+   "sharing"
+  ]
+ },
+ "me.ipalibrary.instagramrocket": {
+  "category": "social",
+  "date": "2026-12-17",
+  "description": "Instagram Rocket is an alternative client for Instagram, offering additional features beyond the official app. It allows downloading photos and videos, viewing stories anonymously, and copying profile information. The app includes a built-in browser for links and supports multiple accounts. It provides a dark theme and an ad-free experience. All features are based on the source data provided.",
+  "features": [
+   "Media Download",
+   "Anonymous Stories",
+   "Copy Profile Info",
+   "Built-in Browser",
+   "Dark Theme"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "aebe0298156c8c70fe61a68e542408d485ba351ebc2df74a9e4402af5b1a292b",
+  "subtitle": "Enhanced Instagram client with media download",
+  "tags": [
+   "instagram",
+   "downloader",
+   "stories",
+   "dark-mode",
+   "multiple-accounts",
+   "ad-free"
+  ]
+ },
+ "me.ipalibrary.instoriesproinstories": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "Instories Pro \u2013 Instories++ is an app for creating and editing stories. It provides tools for adding text, stickers, and effects to photos and videos. The app supports importing media from your library and exporting finished stories in various formats. It includes a collection of templates and backgrounds. The pro version unlocks all features without ads.",
+  "features": [
+   "No Ads",
+   "Unlocked",
+   "All Templates",
+   "Pro Tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "af416fac6928cd233565e06305fb46ed7a31af95dcbfb82a0cc332ed1238a231",
+  "subtitle": "Create and edit stories with pro tools",
+  "tags": [
+   "stories",
+   "editor",
+   "templates",
+   "stickers",
+   "effects",
+   "video"
+  ]
+ },
+ "me.ipalibrary.intoliveprointolive": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "intoLive Pro \u2013 intoLive++ is an app that allows users to convert videos into live photos. It provides tools for editing and creating live photos from video files. The app is developed by ImgBase and is available in version 4.3.3. It does not include any additional features beyond the core functionality of video-to-live-photo conversion and editing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "da2c026fb856735e953c11b27cb2722f912101115929b7ebe8d01e3cb26a087d",
+  "subtitle": "intoLive Pro \u2013 intoLive++",
+  "tags": [
+   "live photos",
+   "video converter",
+   "photo",
+   "video",
+   "editor",
+   "create"
+  ]
+ },
+ "me.ipalibrary.iplaytomediacast": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iPlayTo \u2013 Media Cast streams videos, music, and photos from your device to TVs and speakers. It supports casting to various devices on your local network. The app includes a player for local content and can share media to compatible receivers.",
+  "features": [
+   "Stream media to TVs",
+   "Stream media to speakers",
+   "Local media player",
+   "Share media to compatible rece"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bbb0e2ff9d2dec6beccc71a1528fb6b20fd27734db3ae9bcbaf7a298d37707b7",
+  "subtitle": "Stream media to TVs and speakers",
+  "tags": [
+   "stream",
+   "cast",
+   "media",
+   "tv",
+   "speaker",
+   "player"
+  ]
+ },
+ "me.ipalibrary.iptvplayerpro": {
+  "category": "entertainment",
+  "date": "2026-12-17",
+  "description": "IPTV Player Pro is an entertainment app for streaming IPTV content. It supports live TV channels and video on demand (VOD). The app provides a player interface for IPTV streams.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0d511a5877c92b9fad4cd35a01304ceb09631bde19b08a28b6f932e8455b965c",
+  "subtitle": "IPTV streaming player for live TV and VOD",
+  "tags": [
+   "iptv",
+   "player",
+   "streaming",
+   "live tv",
+   "vod"
+  ]
+ },
+ "me.ipalibrary.iretouchproiretouch": {
+  "category": "photo-video",
+  "date": "2026-12-17",
+  "description": "iRetouch Pro is a photo retouching application. The current version is 2.13. It provides tools for editing and enhancing images.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "194d3204fa6e322ab17aaba2c39485f83fd68f697b65f19db0dfaff2a7ce9301",
+  "subtitle": "Photo retouching tool for quick edits",
+  "tags": [
+   "photo",
+   "retouch",
+   "edit",
+   "image"
+  ]
+ },
+ "me.ipalibrary.ironmarinesrtsofflinegame": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Iron Marines is a real-time strategy game that can be played offline. It features various missions and battles. The game includes multiple units and upgrades. The current version is 1.8.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "58c5dee0770521cc914149d077924000439ea792b88df20e6e01a5c9ecba5bda",
+  "subtitle": "Offline RTS strategy game",
+  "tags": [
+   "rts",
+   "strategy",
+   "offline",
+   "missions",
+   "battles"
+  ]
+ },
+ "me.ipalibrary.iscannerpdfscannerapp": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iScanner turns your device into a portable scanner. Capture documents, receipts, notes, and more, then save them as PDF files. The app includes OCR to extract text from scanned images, tools to enhance image quality, and options to share or export your scans. Version 4.53.",
+  "features": [
+   "OCR",
+   "PDF export",
+   "Image enhancement",
+   "Share options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5f9758f049561505fdc69905e11c3a590b54a7f30161c47878ebc76f6da0ebb4",
+  "subtitle": "Scan documents to PDF with your camera",
+  "tags": [
+   "scanner",
+   "pdf",
+   "ocr",
+   "document",
+   "scan",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.isharingpremiumisharing": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iSharing Premium is a location-sharing app that lets you see your family and friends on a private map. It provides real-time location updates, location history, and alerts for arrivals or departures. The app works across iOS devices and includes features for safety, such as emergency alerts. Premium access unlocks additional features and removes limitations.",
+  "features": [
+   "Real-time location sharing",
+   "Location history",
+   "Arrival and departure alerts",
+   "Emergency alerts",
+   "Premium unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d918b4e13402a763f8f841cab0a28d72d48726609ed5988d2122bcfae1452caf",
+  "subtitle": "Location sharing and family safety tracker",
+  "tags": [
+   "location",
+   "tracking",
+   "family",
+   "safety",
+   "gps",
+   "alerts"
+  ]
+ },
+ "me.ipalibrary.istb": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iSTB is a remote control app for streaming boxes. It allows users to control their streaming device with their phone. The app is version 1.29.3.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e4d167c32083d1a6bf9e336303c901ba53e28edd737bfac0ede729cafd194409",
+  "subtitle": "Streaming box remote control app",
+  "tags": [
+   "remote",
+   "streaming",
+   "box",
+   "control",
+   "tv"
+  ]
+ },
+ "me.ipalibrary.iswapfacespro": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "iSwap Faces Pro lets you swap faces between people in photos. The app provides tools to select faces and blend them into other images. Version 6.0 includes face detection and manual adjustment options. The interface is designed for straightforward photo editing.",
+  "features": [
+   "Face detection",
+   "Manual adjustment",
+   "Blend tool",
+   "Photo import"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "eb498e1f8171f24b817d6e710dceca8338c213d7726ec42ee3ddf2e533c406df",
+  "subtitle": "Swap faces in photos with easy editing tools",
+  "tags": [
+   "face swap",
+   "photo edit",
+   "faces",
+   "blend",
+   "editor",
+   "images"
+  ]
+ },
+ "me.ipalibrary.iterminalprosshtelnet": {
+  "category": "developer",
+  "date": "2026-12-17",
+  "description": "iTerminal Pro is a network client that provides SSH and Telnet connections. It supports multiple sessions, key-based authentication, and various terminal emulation modes. The app includes a built-in text editor and file manager for remote servers. It is designed for system administrators and network professionals.",
+  "features": [
+   "Multiple sessions",
+   "Key-based authentication",
+   "Text editor",
+   "File manager"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2ade10331f0ae89ae5b1015db0cd80e415a9025f0b8bae83d472c950f3f43456",
+  "subtitle": "SSH and Telnet client for iOS",
+  "tags": [
+   "ssh",
+   "telnet",
+   "terminal",
+   "network",
+   "client"
+  ]
+ },
+ "me.ipalibrary.itorrent": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "iTorrent is a BitTorrent client for iOS. Version 2.0.12-1. Source: IPALibrary. The app enables downloading and managing torrent files on iOS devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7dadf3916134b591073a81dce3f6027b5bef804a1446f2c7ad90e5c713460642",
+  "subtitle": "BitTorrent client for iOS",
+  "tags": [
+   "bittorrent",
+   "torrent",
+   "download",
+   "p2p",
+   "file-sharing",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.itransferpro": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "iTransfer Pro is an application developed by ComcSoft Corporation. Current version is 12.0.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "cd06cc688a1f0060bb91f89ee634054ff50f2787ef1ed3eec8c08d8ad7b2660d",
+  "subtitle": "iTransfer Pro v12.0 by ComcSoft",
+  "tags": [
+   "transfer",
+   "utility",
+   "comcsoft"
+  ]
+ },
+ "me.ipalibrary.ivcamwebcamivcam": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iVCam Webcam \u2013 iVCam++ version 7.2 from e2eSoft. This app enables using an iOS device as a webcam for computer applications. Distributed via IPALibrary for sideloading installation.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a8a9b2671d7f0f82aa61d0184076c48688a6b3e22020e1f430a3e7847d4b2f26",
+  "subtitle": "Turn iPhone into wireless HD webcam",
+  "tags": [
+   "webcam",
+   "camera",
+   "video",
+   "streaming",
+   "utility",
+   "iphone"
+  ]
+ },
+ "me.ipalibrary.izipprozipunzipunrartool": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "iZip Pro handles ZIP and RAR file compression and extraction. Version 26.01 provides tools to create archives, decompress files, and manage compressed content on iOS.",
+  "features": [
+   "ZIP support",
+   "RAR extraction",
+   "Archive creation",
+   "File decompression"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "45c9770b47382beac9d10d6e8df6bd64e085ec3f54defcd255086dbabd0acf3b",
+  "subtitle": "Compress and extract ZIP and RAR archives",
+  "tags": [
+   "zip",
+   "rar",
+   "extract",
+   "compress",
+   "archive",
+   "files"
+  ]
+ },
+ "me.ipalibrary.jackquest": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "JackQuest is a free slot machine game with no in-app purchases. It is available in a multiple language mode and supports adjustable slot bet sizes. The game offers no download required and no registration.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "c8db263af5bf83f6e3aca27e8fdf5d0934eda03092ae22e68b61995a62d93f4c",
+  "subtitle": "JackQuest",
+  "tags": [
+   "jackquest"
+  ]
+ },
+ "me.ipalibrary.jadeempirespecialedition": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Jade Empire\u2122: Special Edition is a role\u2011playing game developed by Aspyr Media, Inc. This version is 1.0.2. The app is distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bb9b839a4b77b03a955e7d1df99e87c0178f0af987d6295afd7ace619ce0ee9c",
+  "subtitle": "Jade Empire\u2122 Special Edition by Aspyr Media",
+  "tags": [
+   "jade",
+   "empire",
+   "special",
+   "edition",
+   "rpg",
+   "aspyr"
+  ]
+ },
+ "me.ipalibrary.japaneserurallifeadventure": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Japanese Rural Life Adventure is an app developed by GAME START LLC. Current version is 1.0.74. The app appears to be a simulation or adventure game set in a Japanese rural environment based on its title.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "47f23b7e79b7bb396e67fe810b2ff6ffb1fcdb6eedddab3321914672ec6856cf",
+  "subtitle": "Japanese rural life simulation adventure",
+  "tags": [
+   "japanese",
+   "rural",
+   "life",
+   "simulation",
+   "adventure",
+   "game"
+  ]
+ },
+ "me.ipalibrary.jetaudiopremiumjetaudio": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "jetAudio Premium \u2013 jetAudio++ version 12.3.1 by Jae Ook Jeong. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "08bbe7a12ef28796b6603df7b84adc4669e61affa51760f3ca34acdac2925493",
+  "subtitle": "jetAudio Premium media player v12.3.1",
+  "tags": [
+   "jetaudio",
+   "media",
+   "player",
+   "premium",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.juicyrealm": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Juicy Realm version 3.1.7 developed by X.D. Network Inc. An action roguelike game where players explore procedurally generated levels, collect weapons, and battle fruit-themed enemies.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8962b254cfc1667157a9a49fef6bd542fb4e82e70f06f2db332d22175559c83f",
+  "subtitle": "Action roguelike from X.D. Network",
+  "tags": [
+   "roguelike",
+   "action",
+   "procedural",
+   "indie",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.jumpdesktop": {
+  "category": "utilities",
+  "date": "2026-12-17",
+  "description": "Jump Desktop version 9.8.0 is a remote desktop application developed by Phase Five Systems. The app enables remote access to computers from iOS devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "552caf1812ba5978e48e430506db81a7d12ac7790b380f583c2584e36900ec47",
+  "subtitle": "Remote desktop client by Phase Five Systems",
+  "tags": [
+   "remote desktop",
+   "vnc",
+   "rdp",
+   "productivity",
+   "access",
+   "iphone"
+  ]
+ },
+ "me.ipalibrary.junkworldtd": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Junkworld TD is an app developed by Ironhide Irl. The current version is 1.0.2. It is distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5527b11cc762d165753d5cf5f7d2113b4ed9311c8ec177a61ca762e6f3a1070b",
+  "subtitle": "Junkworld TD v1.0.2 by Ironhide Irl",
+  "tags": [
+   "junkworld",
+   "td",
+   "ironhide",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.kaoriafterstoryvisualnovel": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "Kaori After Story Visual Novel is a visual novel developed by PixelFade. This version is 40.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d25da3bf2f505f2a028e6eba541aec693d7377566a00490b1e67cec0a35f9d48",
+  "subtitle": "Visual novel continuation of Kaori's story",
+  "tags": [
+   "visual-novel",
+   "kaori",
+   "pixelfade",
+   "story",
+   "after-story",
+   "version-40"
+  ]
+ },
+ "me.ipalibrary.kapiprokapi": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "KAPI Pro \u2013 KAPI++ is an iOS application developed by Shanghai Yuhuan Technology Co., LTD. The current version is 3.28.0. The package originates from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f1d5b7a0ca68be1b420d7711dd665d667b9984dd3bc5b5759afe5c138fe617ed",
+  "subtitle": "KAPI Pro version 3.28.0 by Shanghai Yuhuan Technology",
+  "tags": [
+   "kapi",
+   "pro",
+   "kapi++",
+   "shanghai yuhuan",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.kidspuzzlegames": {
+  "category": "games",
+  "date": "2026-12-17",
+  "description": "Kids puzzle games++ is a puzzle game app developed by Bimi Boo Kids Learning Games for Toddlers FZ LLC. Version 2.20. Designed for children with educational puzzle activities.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c1e7e9e45479572d95e5b58f1ef9c1e0f5017814faaf82c2a4395a851eb01cf9",
+  "subtitle": "Puzzle games for toddlers and kids",
+  "tags": [
+   "kids",
+   "puzzle",
+   "toddlers",
+   "educational",
+   "children",
+   "learning"
+  ]
+ },
+ "me.ipalibrary.killmyota": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "KillMyOTA version 1.1. Distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "66d4bf71195357615324dc2974bdfb6ff7fae7d43d2ddd2ed95343cbff991b91",
+  "subtitle": "Version 1.1 from IPALibrary",
+  "tags": [
+   "killmyota",
+   "ota",
+   "ipalibrary",
+   "version-1-1"
+  ]
+ },
+ "me.ipalibrary.kingtactics": {
+  "category": "other",
+  "date": "2026-12-17",
+  "description": "King Tactics version 1.0.2 developed by USM. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f7cf768b504b7533ee6268c034645c4644f0d6bde759ed2c61b74f1ed13401da",
+  "subtitle": "Strategy app by USM",
+  "tags": [
+   "king",
+   "tactics",
+   "usm",
+   "ipa",
+   "library",
+   "app"
+  ]
+ },
  "me.ipalibrary.picn2kcamera": {
   "category": "photo-video",
   "date": "2026-12-16",
@@ -88341,18 +90950,22 @@
  },
  "novadev.iram-plus": {
   "category": "utilities",
-  "date": "2026-10-28",
-  "description": "iRAM+ is an application that allows you to enable the Increased Memory Limit feature for your sideloaded apps directly on your device. FastSign is operated by CertFish.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4ac67d9bf709442369da2c60c00e92bb4483e893e14af247cb4768b72757a89c",
-  "subtitle": "Enable Increased Memory Limit for sideloaded apps",
+  "date": "2026-12-17",
+  "description": "Grant sideloaded apps the Increased Memory Limit and Extended Virtual Addressing entitlements directly on device. Sign in with the Apple Account that signed the apps, pick an app and add the entitlement, then reinstall it. Works only with apps signed by an Apple account, not with enterprise certificates.",
+  "features": [
+   "On-device entitlement modifica",
+   "Supports Increased Memory Limi",
+   "Supports Extended Virtual Addr"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "07468b3cf6004de86cffcb20e5f34cb97314165463ea38680143a9814501a1fe",
+  "subtitle": "Add memory entitlements to sideloaded apps",
   "tags": [
+   "sideloading",
+   "entitlements",
    "memory",
-   "sideload",
-   "limit",
-   "device",
-   "app"
+   "ios",
+   "utility"
   ]
  },
  "nt.nb.ios": {
@@ -93066,23 +95679,25 @@
  },
  "wiki.qaq.GhostRemote": {
   "category": "utilities",
-  "date": "2026-11-30",
-  "description": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap + in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
+  "date": "2026-12-17",
+  "description": "Ghost Remote is the remote access companion for iGhostVT, a real terminal on iPhone, iPad, and Mac using the same engine as Ghostty on the desktop. With Ghost Remote, you can open terminals on your devices running iGhostVT from an iPhone or iPad without custom firmware. It runs no terminal of its own. Add the source to AltStore or SideStore to install. On Mac, iGhostVT.app runs sessions in the background and may request approval in System Settings.",
   "features": [
-   "Pair with six-digit code",
-   "Local network access",
-   "Remote access via relay"
+   "GPU-drawn terminal",
+   "Ghostty theme catalog",
+   "Extra keyboard keys",
+   "Remote access",
+   "Background sessions"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8c3070e1dab862136606316dbda3551ec2c72e8385460c7efec4d8d92c235bb4",
-  "subtitle": "Remote terminal access for iGhostVT on iPhone, iPad, Mac",
+  "src_hash": "f3758731ccdac2973bb4ca7647cb64a16826cb4d8abf78f677561f85f70c4db5",
+  "subtitle": "Remote terminal for iOS and Mac",
   "tags": [
-   "remote",
    "terminal",
-   "ighostvt",
-   "network",
-   "relay",
-   "pairing"
+   "remote",
+   "ssh",
+   "ghostty",
+   "ios",
+   "mac"
   ]
  },
  "wiki.qaq.TrollFools": {
