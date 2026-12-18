@@ -10258,19 +10258,20 @@
  },
  "com.apalonapps.pdfeditor": {
   "category": "utilities",
-  "date": "2026-11-20",
-  "description": "PDF Hero IPA, a powerful iOS request designed to transform the way users interact with PDFs. Whether you\u2019re a student juggling le",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "6f91a906496de61095abae69dead7cefb3ec0d7400311acf42321a73ec47adb1",
-  "subtitle": "Powerful PDF editing on iOS",
+  "date": "2026-12-18",
+  "description": "PDF Hero is a PDF editor and reader for iOS. This version has its subscription features unlocked. The app requires iOS 14.0 or later. If subscriptions are not activated, restart the app.",
+  "features": [
+   "Subscription Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9810fa1565d62e2e6a531cd9d429a3dc980f910dcd68cd503300bfbc427db44d",
+  "subtitle": "PDF Editor & Reader with Unlocked Subscriptions",
   "tags": [
    "pdf",
-   "edit",
-   "ios",
-   "utility",
-   "hero",
-   "ipa"
+   "editor",
+   "reader",
+   "document",
+   "tools"
   ]
  },
  "com.apalonapps.pdffree": {
@@ -21189,6 +21190,29 @@
    "iphone"
   ]
  },
+ "com.eyad.pocketpilot": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PocketPilot is an iPhone assistant powered by Apple Foundation Models. It runs entirely on the device, with no cloud model or API key. It includes calendar, reminders, AlarmKit timers with a Live Activity, notifications, and location alerts. A private text workspace and a small JavaScript calculation sandbox are provided. You can run Shortcuts you register, allowing access to Notes and other apps. Requires iOS 26 and a device with Apple Intelligence for the assistant; the Tools tab works without it.",
+  "features": [
+   "On-device",
+   "No cloud model",
+   "Calendar and reminders",
+   "Live Activity timers",
+   "JavaScript sandbox"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "de7c0a8ab31eedec679f1b0ea1fed121e332a6502c44fbdb2ff87483f23c6ad9",
+  "subtitle": "On-device iPhone assistant with tools",
+  "tags": [
+   "assistant",
+   "on-device",
+   "ios",
+   "shortcuts",
+   "calendar",
+   "tools"
+  ]
+ },
  "com.eynpa.tivimaxlite": {
   "category": "other",
   "date": "2026-11-08",
@@ -31912,23 +31936,25 @@
  },
  "com.ios151.one": {
   "category": "entertainment",
-  "date": "2026-11-12",
-  "description": "ONE is a third-party native iOS client built with SwiftUI for iOS 16 and above. It supports articles, movies, reading, radio, photo shoots, and comics. Features include system native player and external player support, downloading content to the Files app, bookmarking, and search functionality. This app requires iOS 16 or later.",
+  "date": "2026-12-18",
+  "description": "One is a third-party native iOS client for the ONE app. It provides access to articles, images, videos, reading, radio, photo sets, and comics. It supports the system native player and external players, downloading to the Files app, favorites, and search. The unsigned installation package is from the developer's release site and requires self-signing.",
   "features": [
-   "Native Player",
-   "Downloads",
-   "Bookmarks",
+   "System native player",
+   "External player support",
+   "Download to Files app",
+   "Favorites",
    "Search"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ce6f9f38048e2893ed10feccc887f3e7befc2cd83fdf97a8442ebd5c2347a356",
-  "subtitle": "Third-party native client for ONE",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0be28425d96e22de0f8474b1cfa8d91ba44c965c13e82bb1f58ee4cacd810691",
+  "subtitle": "Third-party native client for ONE content",
   "tags": [
+   "one",
    "client",
-   "reading",
-   "media",
-   "comics",
-   "native"
+   "reader",
+   "video",
+   "radio",
+   "comics"
   ]
  },
  "com.ipaomtk.4k.wallpapers.widgets.plaw.152558": {
@@ -36612,19 +36638,19 @@
  },
  "com.jbdotparty.Erosion": {
   "category": "utilities",
-  "date": "2026-12-04",
-  "description": "Erosion \u662f MobileGestalt \u5de5\u5177\u7bb1\u7684\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316\u7248\u672c\uff0c\u9488\u5bf9 iOS / iPadOS 27.x \u7684\u7cfb\u7edf\u914d\u7f6e\u5f3a\u5316\u4e86\u5199\u5165\u4e0e\u5907\u4efd\u6d41\u7a0b\uff0c\u5e76\u90e8\u5206\u652f\u6301 iOS / iPadOS 26.x\u3002\u91cd\u7b7e\u540d\u65f6\u81f3\u5c11\u9700\u8981\u4e00\u4e2a App Group \u6743\u9650\u3002",
+  "date": "2026-12-18",
+  "description": "Kianuni \u7ef4\u62a4\u7684\u4e2d\u82f1\u53cc\u8bed\u7cfb\u7edf\u914d\u7f6e\u5de5\u5177\u3002\u5f53\u524d\u6784\u5efa\u6700\u4f4e\u53ef\u5b89\u88c5\u4e8e iOS / iPadOS 26.0\u3002\u6309\u4f5c\u8005\u8bf4\u660e\uff0c26.x \u4ec5\u90e8\u5206\u529f\u80fd\u53ef\u7528\uff0c27.0 \u81f3 27.2.1 \u53ca 27.3 beta 1 \u529f\u80fd\u5b8c\u6574\uff0c27.3 beta 2 \u8d77\u6838\u5fc3\u914d\u7f6e\u8bfb\u5199\u53d7\u9650\u3002\u4fee\u6539\u7cfb\u7edf\u914d\u7f6e\u53ef\u80fd\u5bfc\u81f4\u8bbe\u5907\u5f02\u5e38\u6216\u6570\u636e\u4e22\u5931\uff0c\u8bf7\u5148\u5907\u4efd\u3002\u8f6f\u4ef6\u65e0\u6cd5\u4e3a\u7f3a\u5c11 eSIM \u786c\u4ef6\u7684\u8bbe\u5907\u589e\u52a0 eSIM \u652f\u6301\u3002",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "4782b1077c72fc6254f98abcbf5d8a617e2995f771868975b0c197f0a8cc9c61",
-  "subtitle": "\u7b80\u4f53\u4e2d\u6587\u672c\u5730\u5316\u7684 MobileGestalt \u5de5\u5177\u7bb1",
+  "src_hash": "e935d6fd534c4c1bfa7883de0d40a3d34ca0e4e7dcecbfc309adcce63b13e0a1",
+  "subtitle": "\u4e2d\u82f1\u53cc\u8bed\u7cfb\u7edf\u914d\u7f6e\u5de5\u5177",
   "tags": [
-   "mobilegestalt",
+   "system",
+   "configuration",
+   "chinese",
+   "english",
    "ios",
-   "ipados",
-   "\u7b80\u4f53\u4e2d\u6587",
-   "\u5de5\u5177\u7bb1",
-   "\u914d\u7f6e"
+   "ipados"
   ]
  },
  "com.jbdotparty.PancakeStore": {
@@ -45242,23 +45268,23 @@
  },
  "com.nazcarbon.music.ios": {
   "category": "utilities",
-  "date": "2026-11-03",
-  "description": "Build from source. Open the APK and allow installation from your browser or file manager. Open Pipes and choose Start tutorial for seven short lessons with silent practice controls. You can choose Later, pause at any lesson, or resume from Settings and Learn Pipes. Search for a song or artist, paste a YouTube or Spotify link into Search, or use the top-bar folder button to play a local file. Tap a song to open the full player. Upgrading from 4.x requires downloading the first 5.0 APK directly from Releases.",
+  "date": "2026-12-18",
+  "description": "Pipes is a music player app. You can start with a tutorial that includes seven short lessons with silent practice controls, pause lessons, or resume from Settings. Search for a song or artist, paste a YouTube or Spotify link into the search bar, or use the folder button in the top bar to play a local file. Tap a song to open the full player. Requires Android 8.0 or newer. Install new releases over the existing app to keep your library and settings.",
   "features": [
-   "Source build",
-   "Tutorial lessons",
-   "Local file playback",
-   "Link search"
+   "Tutorial included",
+   "YouTube and Spotify link suppo",
+   "Local file playback"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5db62b4f666b158ef0dbf677cf464b0e5b92815c87b412e7d68a6f698d24c554",
-  "subtitle": "Build and play music from source",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dd151e2e9b62904bb83c8a51345fa8588a17d55e0bf5b2aad9998999a574b8e7",
+  "subtitle": "Music player with tutorials, search, and local file support",
   "tags": [
-   "pipes",
    "music",
    "player",
-   "audio",
-   "tutorial"
+   "tutorial",
+   "youtube",
+   "spotify",
+   "local"
   ]
  },
  "com.ncs.gbox": {
@@ -48209,25 +48235,25 @@
  },
  "com.owlens.app": {
   "category": "photo-video",
-  "date": "2026-12-04",
-  "description": "OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls. Version 2.3.0 adds a compact bookmark toggle below the record button that remembers the last camera configuration across launches, with device-aware fallback. Turn it off to start with defaults next time without changing the current shot. Choose AAC (default, lossy) or native Linear PCM (lossless) in the microphone drawer. PCM preserves the capture-delivered sample rate and precision rather than artificially expanding bit depth. Audio format is remembered only while memory is enabled. Separate stereo peak meters and clip\u2026",
+  "date": "2026-12-18",
+  "description": "OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls. Version 2.3.2 improvements include: improved RAW recording startup on iPhone 12 Pro, letting pending preview captures finish before changing camera settings, and separate warm-up timing for 1\u00d7 and 2\u00d7. Reduced idle work, improved microphone recovery after interruptions, and expanded monitoring controls\u2019 tap targets and VoiceOver labels. Retained focus lock during recording, existing 0.5\u00d7 behavior, and the 10-bit Log processing pipeline.",
   "features": [
-   "Manual camera controls",
-   "Bayer RAW still frames",
+   "Bayer RAW capture",
    "10-bit Log video",
-   "Lossless PCM audio",
-   "Bookmark camera config"
+   "Manual camera controls",
+   "GPU processing",
+   "Improved iPhone 12 Pro support"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f532eb4f4b3d74577225ec486253326d1cfb844472e835eaf2a1ea84d32931b0",
-  "subtitle": "Native iOS cinema camera with RAW stills and 10-bit Log vid\u2026",
+  "src_hash": "da767dbe80ddc27104c312bd344a5e05fd61e9a54ef884b94b878fcfb9e84066",
+  "subtitle": "Native iOS cinema camera with RAW capture and 10-bit Log vi\u2026",
   "tags": [
-   "cinema",
    "camera",
    "raw",
    "log",
    "video",
-   "audio"
+   "cinema",
+   "ios"
   ]
  },
  "com.oxiwyle.modernage3": {
@@ -55580,6 +55606,36 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a1449": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Omni 1.2 Pro is a utility app developed by Moe's App Hub. The app provides a set of tools for general use. It is designed to assist with everyday tasks.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3e1114346ec3b4df000fa9a10f2604589666ada398ec1924bb15b4abc9511487",
+  "subtitle": "Omni 1.2 Pro by Moe's App Hub",
+  "tags": [
+   "utility",
+   "tools",
+   "app",
+   "productivity",
+   "assistant"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a1682": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Polarr is a photo editing app developed by Moe's App Hub. The app provides tools for editing photos, but the source text does not specify details of its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b9860e19c58c7ebd5826457d0603e8911404c79e4ca76f546a3bd7f2101336d2",
+  "subtitle": "Photo editor from Moe's App Hub",
+  "tags": [
+   "photo",
+   "editor",
+   "polarr"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a2103": {
   "category": "social",
   "date": "2026-12-17",
@@ -55648,6 +55704,22 @@
    "hub"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a2775": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Proshotv9.5.6Promoepatched is a smart uploaded app from Moe's App Hub. This version is patched and promoted. It appears to be a video editing tool, but specific features are not detailed in the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4a67006dd793481e0de067527bc702dae614d6a2f928c59541030de02d75992d",
+  "subtitle": "Proshot video editor patched version",
+  "tags": [
+   "proshot",
+   "video",
+   "editor",
+   "patched",
+   "promo"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a2834": {
   "category": "other",
   "date": "2026-12-17",
@@ -55696,6 +55768,22 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a3276": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Picsart Pro 30.5.1 from Moe's App Hub is a photo and video editor. The app includes a range of editing tools for images and videos. It provides features for enhancing, retouching, and creating visual content.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "030fedbe6c8745e78e8a0016b890105bcc490fe3a82e15f9cdc782b0974bd252",
+  "subtitle": "Photo and video editor with premium tools",
+  "tags": [
+   "photo",
+   "video",
+   "editor",
+   "edit",
+   "tool"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a3707": {
   "category": "utilities",
   "date": "2026-12-17",
@@ -55713,6 +55801,16 @@
    "esign",
    "tool"
   ]
+ },
+ "com.shrubhub.moes.a1757008016.a3909": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Photoleap 2.120 Pro is an app from Moe's App Hub. The source provides no additional details about its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b677732d503fbc0df4e43417a52eda10e4440f69f1d811f02b6fc79de820f2d3",
+  "subtitle": "Photoleap 2.120 Pro by Moe's App Hub",
+  "tags": []
  },
  "com.shrubhub.moes.a1757008016.a4838": {
   "category": "other",
@@ -55832,6 +55930,18 @@
    "app",
    "theta",
    "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a6318": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Postbox is an app developed by Moe's App Hub. The app is available for use.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "df43f809be9dea16ce268db1a96be48c1ca6008b06924b52e4e3ba537fa747a2",
+  "subtitle": "Postbox from Moe's App Hub",
+  "tags": [
+   "postbox"
   ]
  },
  "com.shrubhub.moes.a1757008016.a6635": {
@@ -56053,6 +56163,16 @@
    "sharing"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a8847": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Phocus 3.0.7 Pro Moe is an application developed by Moe's App Hub. The description in the source does not provide any details about the app's functionality or features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "68bc05c5f2a1cea6f819c1820367d4795a60288f7c65fcbc0f1a54ee90f797f6",
+  "subtitle": "Phocus 3.0.7 Pro Moe",
+  "tags": []
+ },
  "com.shrubhub.moes.a1757008016.a8973": {
   "category": "social",
   "date": "2026-12-16",
@@ -56103,6 +56223,45 @@
    "esign",
    "moe's app hub",
    "developer tools"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a9788": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PDF Expert 7.26.4 Moe Pro from Moe's App Hub. This version is the Pro edition, offering advanced PDF tools. The app allows you to view, edit, annotate, and manage PDF documents. It includes features for text editing, form filling, signing, and file organization. The Pro version unlocks additional capabilities for professional use.",
+  "features": [
+   "Pro version",
+   "PDF editing",
+   "Annotation tools",
+   "Form filling",
+   "File management"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dd42e81a614b1c029020f00ce8c95384fefe06685783bb9ae19b0ff9a07b1e8d",
+  "subtitle": "PDF Expert 7.26.4 Moe Pro",
+  "tags": [
+   "pdf",
+   "editor",
+   "annotate",
+   "forms",
+   "pro",
+   "utilities"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a9876": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photoroom 2026.33.01 Pro is a photo editing app that focuses on background removal and related editing tools. It is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1032ba808e18c2341be88bcde38369a0d74ae5ad6bdfe24f97e2054395956666",
+  "subtitle": "Photo editor with AI background removal",
+  "tags": [
+   "photo",
+   "editor",
+   "background",
+   "removal",
+   "ai"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9981": {
@@ -56268,6 +56427,21 @@
   "src_hash": "6d1db228ac7d9534a532e25b499abee477a79aed214272c6c094612977044e1e",
   "subtitle": "Hevy Pro by Moe's App Hub",
   "tags": []
+ },
+ "com.shrubhub.moes.a1758660798.a7595": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Plane Finder is an app from Moe's App Hub that lets you track flights in real time. It provides flight tracking information, including the location and status of aircraft. The app is designed to help you find planes and monitor their journeys.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8a21cdfb88e265abe44b80bc266b734aa9a64d696e6cd310c48341d0e025d721",
+  "subtitle": "Track flights in real time",
+  "tags": [
+   "flight",
+   "tracking",
+   "aircraft",
+   "real-time"
+  ]
  },
  "com.shrubhub.moes.a1758660825.a2784": {
   "category": "other",
@@ -56462,6 +56636,25 @@
   "subtitle": "ImagineArt from Moe's App Hub",
   "tags": []
  },
+ "com.shrubhub.moes.a1758662997.a9228": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Pedometer from Moe's App Hub tracks your daily steps and distance. It uses your device's sensors to count steps and estimate distance traveled. The app displays your step count and distance for the day.",
+  "features": [
+   "Step tracking",
+   "Distance estimation"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b4cbca9973b4d5e35dad30c4f6118b2916242f626462f2f6b3985f223ba7e4fe",
+  "subtitle": "Step counter and distance tracker",
+  "tags": [
+   "pedometer",
+   "step counter",
+   "distance tracker",
+   "fitness",
+   "health"
+  ]
+ },
  "com.shrubhub.moes.a1758759820.a7418": {
   "category": "social",
   "date": "2026-12-16",
@@ -56512,6 +56705,22 @@
   "subtitle": "GlowUp 3.3.1 Pro by Moe's App Hub",
   "tags": []
  },
+ "com.shrubhub.moes.a1758833410.a3075": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Offline Music 3.6.9 Pro is an app for listening to music without an internet connection. It allows users to play audio files stored on their device. The app is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8dd2fe4ed893569982475f2f9238b82901f8568c9739c4dbb7c1bba81ef21d97",
+  "subtitle": "Offline Music 3.6.9 Pro from Moe's App Hub",
+  "tags": [
+   "music",
+   "offline",
+   "player",
+   "audio",
+   "local"
+  ]
+ },
  "com.shrubhub.moes.a1758833504.a2273": {
   "category": "utilities",
   "date": "2026-12-16",
@@ -56524,6 +56733,23 @@
    "notes",
    "note-taking",
    "productivity"
+  ]
+ },
+ "com.shrubhub.moes.a1759872538.a5622": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PocketMath is a math solver application. It helps with mathematical calculations and problem solving. The app is developed by Moe's App Hub. This version is identified as Pro Moe, indicating it includes pro features. The source text does not specify which features are included. The app is intended for users who need assistance with math tasks.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "303eebd10d6615eed1e353561a119fc12ed608987906ad0e5bb9c15e6c3f1fcf",
+  "subtitle": "Math Solver Tool",
+  "tags": [
+   "math",
+   "solver",
+   "calculator",
+   "education",
+   "tool",
+   "pro"
   ]
  },
  "com.shrubhub.moes.a1759872622.a9445": {
@@ -56579,6 +56805,24 @@
    "utility"
   ]
  },
+ "com.shrubhub.moes.a1760733041.a6423": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Pro Camera 26.0.2 IAP Unlocked is a camera application from Moe's App Hub. The app includes all in-app purchases unlocked, providing access to the full set of features without additional transactions. The source text does not specify further details about the camera functionality.",
+  "features": [
+   "IAP Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "98a8381f55f88ebea66c7f8f89603bfd009308d63a1ed6f80edc058699bcecdc",
+  "subtitle": "Pro Camera with In-App Purchases Unlocked",
+  "tags": [
+   "camera",
+   "iap",
+   "unlocked",
+   "photo",
+   "video"
+  ]
+ },
  "com.shrubhub.moes.a1760733061.a7306": {
   "category": "utilities",
   "date": "2026-12-17",
@@ -56607,6 +56851,22 @@
    "editing",
    "professional",
    "mobile"
+  ]
+ },
+ "com.shrubhub.moes.a1762195646.a5917": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "One4Wall 3.2.03 Pro Moe is a professional version of the One4Wall application developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1bf7747bff15ea073f6de72263bed4d34b806bb382b97f7ea41e16ad5a265ba2",
+  "subtitle": "Pro version of One4Wall app",
+  "tags": [
+   "one4wall",
+   "pro",
+   "moe",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1762922824.a3919": {
@@ -56655,6 +56915,21 @@
    "utility",
    "install",
    "details"
+  ]
+ },
+ "com.shrubhub.moes.a1765068916.a6877": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "OldOS is a non-App-Store iOS release entry on Moe's App Hub. It includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c165d94db5304503ae45569e7b4b5473c5cf25ece1afe0743178bf5908ee9a89",
+  "subtitle": "Non-App-Store iOS release with install details",
+  "tags": [
+   "oldos",
+   "ios",
+   "release",
+   "install"
   ]
  },
  "com.shrubhub.moes.a1765146640.a2144": {
@@ -56761,6 +57036,23 @@
    "tweaked",
    "modified",
    "social"
+  ]
+ },
+ "com.shrubhub.moes.a1768769212.a1511": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Premade OLD Font Twitter Example Json is a non-App-Store resource entry on Moe's App Hub with file size and setup details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "56ec2518387f3b0e991f0f4bd61e31ddac649eaee435887d8e0edc6d6cef817e",
+  "subtitle": "Old Font Twitter Example Json from Moe's App Hub",
+  "tags": [
+   "json",
+   "twitter",
+   "font",
+   "example",
+   "resource",
+   "setup"
   ]
  },
  "com.shrubhub.moes.a1769715272.a7026": {
@@ -57795,6 +58087,29 @@
    "zombie",
    "match",
    "game"
+  ]
+ },
+ "com.sngx.getipa": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Getipa is a lightweight iOS IPA store client that lets you browse and search IPA projects in GitHub Releases. It supports local downloads and update monitoring. Download links can be transferred to LCSign with one tap, where you can sign and install using your own certificate.",
+  "features": [
+   "Browse GitHub Releases",
+   "Search IPA projects",
+   "Local download",
+   "Update monitoring",
+   "One-tap to LCSign"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2b823b2209d9ee9057a84e098b4f5a3f6551a825cc523a92c40bde3ef0855a9a",
+  "subtitle": "Browse and download IPA apps from GitHub Releases",
+  "tags": [
+   "ipa",
+   "github",
+   "download",
+   "install",
+   "sign",
+   "utility"
   ]
  },
  "com.sniper3d.game": {
@@ -71867,25 +72182,25 @@
  },
  "com.weiranzhang.Hackers": {
   "category": "utilities",
-  "date": "2026-10-27",
-  "description": "Hackers is an open-source Hacker News client built with SwiftUI for iPhone and iPad. It lets you browse Top, New, Best, Ask, Show, Jobs, and Active stories, read nested comments with collapse and expand controls, open stories in an in-app browser with comments alongside, vote on posts and comments when signed in, save bookmarks and search Hacker News content, and use a share extension to open Hacker News links in the app. The app supports Dynamic Type, VoiceOver, dark mode, and high-contrast-friendly styling.",
+  "date": "2026-12-18",
+  "description": "An open-source Hacker News client for iPhone and iPad, built with SwiftUI. It offers fast feed browsing, readable comment threads, voting, bookmarks, and search.",
   "features": [
-   "Browse Stories",
-   "Nested Comments",
-   "In-App Browser",
-   "Vote & Bookmark",
-   "Accessibility Support"
+   "Fast Feed Browsing",
+   "Readable Comment Threads",
+   "Voting",
+   "Bookmarks",
+   "Search"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "589196c7b9b838169f06451f0f06ee7904d08520f27eca65b384273c3c1f0c21",
-  "subtitle": "Open-source Hacker News client for iPhone & iPad",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2ac8ebe77b15012c3e188e3aeec7dad9549cb9830e2fd0e04b4c1bf37caa69ac",
+  "subtitle": "Open-Source Hacker News Client for iPhone and iPad",
   "tags": [
-   "hackernews",
-   "client",
+   "hacker news",
+   "news",
+   "reader",
    "swiftui",
-   "opensource",
-   "ios",
-   "ipad"
+   "open-source",
+   "client"
   ]
  },
  "com.wellocution.iosapp": {
@@ -73094,26 +73409,26 @@
   ]
  },
  "com.yexca.kikoto": {
-  "category": "entertainment",
-  "date": "2026-11-25",
-  "description": "Kikoto keeps one entry per work, keyed by its DLsite product code, whether files sit in a local folder, on another disk, in the cache, or on a remote source. It runs on your own server and opens in any browser and in the Android and iOS apps. Kikoto is self-hosted software only and provides no service or content. It is designed solely for DLsite works you have purchased yourself. The library supports one data directory or a storage pool per disk, search by title, circle, voice actor, tag, or staff, and Manage files to gather a work's scattered copies into one folder. Playback uses one player with progress kept in step across devices, server-side conversion for formats the browser cannot pla\u2026",
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Kikoto keeps one entry per work, keyed by its DLsite product code, whether its files sit in a local folder, on another disk, in the cache, or on a remote source. It runs on your own server and opens in any browser and in the Android and iOS apps. Kikoto is self-hosted software only and provides no service or content. It is designed solely for DLsite works you have purchased yourself; see the Disclaimer. Features: Library with one data directory or a storage pool per disk, search by title, circle, voice actor, tag, or staff, and Manage files to gather a work's scattered copies into one folder. Lyrics: LRC, SRT, WebVTT, and ASS per track and language, speech transcription, and AI translation\u2026",
   "features": [
-   "Self-hosted",
-   "Browser and mobile apps",
-   "Multi-disk storage",
-   "Title and tag search",
-   "Cross-device progress"
+   "Search by title, circle, voice",
+   "Manage files to gather scatter",
+   "Support for LRC, SRT, WebVTT, ",
+   "Speech transcription",
+   "AI translation of lyrics, titl"
   ],
-  "model": "tokenlab:DeepSeek-V4.1-Flash",
-  "src_hash": "bab2487643087444bd77f768b48eccdfd4ec14b85b588d07f9bedc5f278e5dab",
-  "subtitle": "Self-hosted DLsite library and player",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "658b70449fce711a0c85491b774a36ee2925022f7a6e64fd069822c9f5a0fa5a",
+  "subtitle": "Self-hosted library for purchased DLsite works",
   "tags": [
-   "dlsite",
+   "dlite",
    "self-hosted",
    "library",
-   "player",
-   "audio",
-   "server"
+   "lyrics",
+   "transcription",
+   "translation"
   ]
  },
  "com.yfactorysoft.CatCrunch": {
@@ -77717,19 +78032,18 @@
  },
  "dev.offdesk.ios": {
   "category": "developer",
-  "date": "2026-11-01",
-  "description": "Offdesk Dev lets you write code on your phone and run it on a terminal you left at home. Connect to your remote machine and develop from anywhere.",
+  "date": "2026-12-18",
+  "description": "Offdesk lets you code from your phone on a terminal left at home. It provides remote access to your terminal, allowing you to continue working or experimenting with code from anywhere. The app is developed by zalify and is categorized as a developer tool.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "5aecefccc1d0422fec3ea4ed231135e18e3bd16cacc61fd6ac29eb6abe76529b",
-  "subtitle": "Code remotely from your phone to your home terminal",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5d259705b913e90d6d49802ce3bedcc14da726652afaade2122a242e71f156a0",
+  "subtitle": "Vibe code from your phone on your home terminal",
   "tags": [
    "remote",
-   "coding",
    "terminal",
-   "development",
-   "ssh",
-   "mobile"
+   "coding",
+   "mobile",
+   "ssh"
   ]
  },
  "dev.playport.app": {
@@ -80589,6 +80903,29 @@
    "swiftui",
    "readium",
    "bookmaster"
+  ]
+ },
+ "io.github.possiblypengu.readileaf": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "ReadiLeaf is an e-reader and audiobook player for iOS, linked to BookMaster. All books, covers, positions, and the library are stored on the device. The app is built with native SwiftUI (iOS 17+) using the Readium toolkit. The Xcode project is available at the top of the repository.",
+  "features": [
+   "Offline library",
+   "Audiobook player",
+   "Native SwiftUI",
+   "Readium toolkit",
+   "iOS 17+"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b3239675544c866ebffadf0a7470f87ba84faced5feb65d9627e5c3cdac08c7a",
+  "subtitle": "Offline e-reader and audiobook player for iOS",
+  "tags": [
+   "ereader",
+   "audiobook",
+   "reader",
+   "offline",
+   "bookmaster",
+   "ios"
   ]
  },
  "io.github.reefbarman.iplay5": {
@@ -91497,6 +91834,946 @@
    "cleanup"
   ]
  },
+ "me.ipalibrary.oceanhorn": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Oceanhorn is an action-adventure game for iOS. This version is 3.4. The game features exploration, combat, and puzzle solving. It offers a fantasy world to discover.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7f09c3926a16bb39db62a26d4782478abb5f20041ffbb449824abe70f43c2bda",
+  "subtitle": "Action-adventure game for iOS",
+  "tags": [
+   "oceanhorn",
+   "adventure",
+   "action",
+   "fantasy",
+   "exploration",
+   "puzzle"
+  ]
+ },
+ "me.ipalibrary.oceanhorn2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Oceanhorn 2 is an action-adventure RPG developed by Cornfox & Brothers Ltd. The game is available in version 4.1.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "493808bdb0e00838b55523a22d63ec4e2622eda8fc3f7084b6dc657f2a024dda",
+  "subtitle": "Action-adventure RPG",
+  "tags": [
+   "oceanhorn",
+   "rpg",
+   "adventure",
+   "action"
+  ]
+ },
+ "me.ipalibrary.officedesign3d": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Office Design 3D lets you create and visualize office layouts in three dimensions. The app provides tools to place walls, doors, and windows, and to furnish rooms with desks, chairs, and other office items. You can view your design from different angles and switch between 2D and 3D modes. Version 4.5.5.",
+  "features": [
+   "3D design tools",
+   "2D and 3D view modes",
+   "Office furniture catalog"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ff4e193c8887321b858179e075b6de0fb24e3b562e2f0c8c8c7691ccb2937a7e",
+  "subtitle": "Design and furnish office spaces in 3D",
+  "tags": [
+   "office",
+   "design",
+   "3d",
+   "furniture",
+   "layout",
+   "interior"
+  ]
+ },
+ "me.ipalibrary.offtopproofftop": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Offtop Pro is an application that provides access to off-top content. It is version 9.3.4 and is available on the App Store.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "27c5c62f6becd2b2a3dc0a9fb5a90407ff113988c893c83bdffe0e9883d33087",
+  "subtitle": "Offtop Pro - Offtop++",
+  "tags": [
+   "offtop",
+   "content",
+   "app",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.oldmansjourney": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Old Man's Journey is a narrative puzzle game about life's memories. The game tells the story of an old man who embarks on a journey to find something from his past. The player guides him through a hand-drawn world, solving puzzles by manipulating the landscape. The game features a silent narrative with no text or dialogue. It includes over 80 puzzles and 10 chapters. The game is developed by Broken Rules.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9601211ef85549c011a84a1442989a54019a428deccc7d71e0cc12f23f47789b",
+  "subtitle": "A story-driven puzzle adventure game",
+  "tags": [
+   "puzzle",
+   "adventure",
+   "narrative",
+   "story",
+   "journey"
+  ]
+ },
+ "me.ipalibrary.oldmonterrey": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Old Monterrey is an informational app about the city of Monterrey, Mexico. It provides content related to the city's history, culture, and notable places. The app is developed by Amado Mata and is currently at version 1.8.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0deb1832fc9667db53a3eb66816ab7a25ab829ce754349f7daa61fe2243684a5",
+  "subtitle": "City guide and information app for Monterrey, Mexico.",
+  "tags": [
+   "monterrey",
+   "mexico",
+   "city",
+   "guide",
+   "history",
+   "culture"
+  ]
+ },
+ "me.ipalibrary.oldrollvipoldroll": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "OldRoll VIP \u2013 OldRoll++ is a camera app that provides retro film filters and effects to give photos a vintage look. The app includes a variety of classic film simulation styles and camera interfaces. It is designed for users who want to add a nostalgic feel to their images. The VIP version offers additional features and content compared to the free version.",
+  "features": [
+   "VIP features",
+   "Retro film filters",
+   "Classic camera interfaces"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "362a23755fb4070bd0bb8064c73dd8d234137aa6f8e7381c2ec7b220fd993e71",
+  "subtitle": "Retro film camera filters and effects",
+  "tags": [
+   "camera",
+   "retro",
+   "film",
+   "vintage",
+   "photo",
+   "filters"
+  ]
+ },
+ "me.ipalibrary.ollibytinrocketolli": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Olli lets you create custom app icons and widgets for your iOS device. It includes a library of icon packs and widget styles. You can mix and match icons and widgets to personalize your home screen. The app works with the built-in Shortcuts app to set custom icons.",
+  "features": [
+   "Icon library",
+   "Widget styles",
+   "Customization"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7030e612d22ca4e176bc446e4f22cef5b102db11e2220a124f6cfa7f01f9949e",
+  "subtitle": "Custom icon packs and widgets",
+  "tags": [
+   "icons",
+   "widgets",
+   "customization",
+   "home screen",
+   "personalization",
+   "shortcuts"
+  ]
+ },
+ "me.ipalibrary.olympiayourfitnesstrainer": {
+  "category": "lifestyle",
+  "date": "2026-12-18",
+  "description": "Olympia \u2013 Your Fitness Trainer provides workout routines and fitness tracking. The app includes a variety of exercises and training plans. It offers tools to monitor progress and maintain a consistent fitness schedule.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "72f64327eb3a9c4ec73c3e798325f83f582a862bd9302fedafcdb6f23880251e",
+  "subtitle": "Personal fitness workouts and tracking",
+  "tags": [
+   "fitness",
+   "workout",
+   "trainer",
+   "exercise",
+   "tracking"
+  ]
+ },
+ "me.ipalibrary.oplayerfulloplayer": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "OPlayer Full is a media player that supports playing local video and audio files. It can access files stored on your device and also connect to network sources. The app offers playback controls and supports various file formats.",
+  "features": [
+   "Network playback",
+   "Local file playback"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5826054ed1205305248d7f43b3f203fe15ce78caee918beadf8d6ad7a004596a",
+  "subtitle": "Media player for local files with network support",
+  "tags": [
+   "player",
+   "video",
+   "audio",
+   "network",
+   "local",
+   "files"
+  ]
+ },
+ "me.ipalibrary.optikapromanualcamera": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Optika is a professional manual camera app that gives you full control over exposure, focus, and white balance. Adjust ISO, shutter speed, and aperture manually. Capture photos in RAW format for maximum editing flexibility. Supports exposure bracketing and focus peaking. Includes a histogram and zebra stripes for exposure monitoring. Offers a clean, intuitive interface for quick adjustments.",
+  "features": [
+   "Manual controls",
+   "RAW capture",
+   "Exposure bracketing",
+   "Focus peaking",
+   "Histogram"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1cb28852e37dfaaa0e9ebc9be96840de48c1144c2e6207f151af871beb20537b",
+  "subtitle": "Pro Manual Camera with full controls",
+  "tags": [
+   "camera",
+   "manual",
+   "raw",
+   "pro",
+   "photography",
+   "exposure"
+  ]
+ },
+ "me.ipalibrary.opusiptvplayerproopusiptvplayer": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Opus IPTV Player Pro is an IPTV player that supports M3U and M3U8 playlists. It allows you to load playlists from URLs or local files, organize channels, and play live streams. The app includes a built-in player with options for adjusting playback speed, aspect ratio, and audio track. It also offers a channel list with search and sorting, as well as an EPG (Electronic Program Guide) for supported playlists. The Pro version removes ads and unlocks all features.",
+  "features": [
+   "No Ads",
+   "Playlist Support",
+   "EPG Support",
+   "Playback Controls",
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "df7dc2ca1399879f4a273c534c7480361534d9513a4f14b07d6203678c006cb7",
+  "subtitle": "IPTV Player with playlist support and playback controls",
+  "tags": [
+   "iptv",
+   "player",
+   "m3u",
+   "playlist",
+   "streaming",
+   "epg"
+  ]
+ },
+ "me.ipalibrary.org24viporg24": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "ORG 24 VIP \u2013 ORG 24++ is an app developed by Koosha Torkzade. Version 2024.1.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b028d894aed8f46145213cb14b0dab57b50fcf58ee65c33dbe3cbdcda866ae4e",
+  "subtitle": "ORG 24 VIP \u2013 ORG 24++ by Koosha Torkzade",
+  "tags": [
+   "org24",
+   "vip",
+   "app"
+  ]
+ },
+ "me.ipalibrary.outplayeradvancedoutplayer": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Outplayer Advanced is a media player app. It plays video and audio files. The app supports various formats. It includes playback controls. This is the 2024.6 version.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "87d08ea37286e3d78be7deb0aebcda82a0c3415e3ce90fcf63d7f0eed4c211be",
+  "subtitle": "Outplayer Advanced \u2013 Outplayer++",
+  "tags": [
+   "media player",
+   "video",
+   "audio",
+   "playback",
+   "files"
+  ]
+ },
+ "me.ipalibrary.ovfeditorpremiumovfeditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "OVF Editor Premium is a photo editing application that provides advanced tools for editing and enhancing images. The app includes features for color adjustment, cropping, rotating, and applying filters. It supports high-resolution image processing and offers a user-friendly interface. The premium version removes ads and provides access to all features without limitations. The app is designed for both amateur and professional photographers who need a reliable editing tool on their mobile devices.",
+  "features": [
+   "No Ads",
+   "All features unlocked",
+   "High-resolution image processi",
+   "Advanced color adjustment tool",
+   "User-friendly interface"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6a4a3e76bfbe6926cc018bb116d63112e2f7d47e38a64c90d6cb639e84c5e8c4",
+  "subtitle": "Professional photo editing tool for iPhone and iPad",
+  "tags": [
+   "photo editor",
+   "image editing",
+   "filters",
+   "color adjustment",
+   "cropping",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.oxforddeluxeodeandote": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Oxford Deluxe (ODE and OTE) is a dictionary application developed by Enfour, Inc. It includes the Oxford Dictionary of English and the Oxford Thesaurus of English. Version 16.0.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "38cdd221a0b28e89cdc21be99cd76c97d122690b10841ff00a3a2b85d276e9ea",
+  "subtitle": "Oxford Deluxe (ODE and OTE) - Dictionary App",
+  "tags": [
+   "dictionary",
+   "oxford",
+   "english",
+   "thesaurus",
+   "reference"
+  ]
+ },
+ "me.ipalibrary.oxfordlearnersacademicdictoldae": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "The Oxford Learner\u2019s Academic Dict \u2013 OLDAE++ is a dictionary app from Oxford University Press. It provides definitions and information for academic English terms, designed for learners. Version 1.3 includes updated content and features.",
+  "features": [
+   "Updated content",
+   "Learner-focused definitions"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ed5e14e057ba7d043b447799a6006b86a3df9caff8f6f756a186f65f45b8edd7",
+  "subtitle": "Academic English dictionary for learners",
+  "tags": [
+   "dictionary",
+   "academic",
+   "english",
+   "learners",
+   "oxford"
+  ]
+ },
+ "me.ipalibrary.paletterepublicpropaletterepublic": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Palette Republic Pro \u2013 Palette Republic++ is a mobile application developed by Livintis W.L.L. Version 6.2. The app is available for download from the source IPALibrary.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f8baa253bfc3ad8590716d963fdfafba8836e2eb3bc743b25d6ae4221dc0ee39",
+  "subtitle": "Palette Republic Pro \u2013 Palette Republic++",
+  "tags": [
+   "palette",
+   "republic",
+   "pro",
+   "app"
+  ]
+ },
+ "me.ipalibrary.paradeopremiumparadeo": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Paradeo Premium (Paradeo++) is an app by Leonid Ilyaev. Version 1.6 is available. The app is listed as Paradeo Premium in the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "129afcdf1301615d3fd3d025542ede20fea389225d7e6b8346db3894ccf5f9c1",
+  "subtitle": "Paradeo Premium \u2013 Paradeo++ v1.6",
+  "tags": [
+   "paradeo",
+   "premium",
+   "app",
+   "leonid",
+   "ilyaev",
+   "v1.6"
+  ]
+ },
+ "me.ipalibrary.parallaxproparallax": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Parallax Pro is an app for creating parallax effects on images and videos. It provides tools to add depth and motion to your visuals. The app supports both image and video inputs, allowing you to export your creations in various formats.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "548d4aef553d0e6fae3c302ca0006261e0d5ac6b0b5890820151d96f523dc389",
+  "subtitle": "Create stunning parallax effects for images and videos",
+  "tags": [
+   "parallax",
+   "effects",
+   "video",
+   "image",
+   "editing"
+  ]
+ },
+ "me.ipalibrary.pascalswager": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Pascal\u2019s Wager is a dark fantasy action role-playing game developed by Giant Network. Version 1.11.7. Players engage in combat and exploration in a grim world.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0d6fdbe23becf4f591cc41ad21e3fecf511dff6b652c8dfe2115f7050aada399",
+  "subtitle": "Dark fantasy action RPG for mobile",
+  "tags": [
+   "action",
+   "rpg",
+   "dark",
+   "fantasy",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.pdfexpertpremiumpdfexpert": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PDF Expert Premium \u2013 PDF Expert++ is a utility app for working with PDF files. It allows viewing, editing, annotating, and signing PDFs. The app supports text editing, adding comments, highlighting, and filling forms. It also includes tools for merging, splitting, and compressing PDFs. Users can sync documents with cloud services. The premium version unlocks additional features.",
+  "features": [
+   "Premium unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9d5a30c6b82e4cae64d32b1d16fb31ec161a03dbf44dcdd5b8251aa341a1f91a",
+  "subtitle": "PDF reader, editor, annotator, and signer",
+  "tags": [
+   "pdf",
+   "reader",
+   "editor",
+   "annotate",
+   "sign",
+   "cloud"
+  ]
+ },
+ "me.ipalibrary.pdffactorypluspdffactoryplus": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PDF Factory Plus is a utility app for creating and managing PDF files. The app allows users to generate PDF documents from various sources. Version 1.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b5ea29c377de231331fbd3086400334b181aa0b41aef631dc1f063c1604f9cad",
+  "subtitle": "PDF creation and management tool",
+  "tags": [
+   "pdf",
+   "create",
+   "manage",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.peachypropeachy": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Peachy Pro \u2013 Peachy++ is an app developed by SHANTANU PTE. LTD. Version 2.9.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e19443f4b551348833efffb23a2a950a6e027d38a8645cccd05cb2483aef9568",
+  "subtitle": "Peachy Pro \u2013 Peachy++ v2.9.2",
+  "tags": [
+   "peachy",
+   "pro",
+   "app"
+  ]
+ },
+ "me.ipalibrary.penbookpremiumpenbook": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Penbook Premium is a note-taking app designed for Apple Pencil users. It offers a digital notebook experience with tools for writing, drawing, and organizing notes. The premium version unlocks additional features beyond the standard app, including advanced customization options and expanded notebook capabilities. Users can create multiple notebooks, use various pen and paper styles, and sync their work across devices. The app supports palm rejection, pressure sensitivity, and tilt for a natural writing feel. It also includes a search function to find handwritten notes quickly. Penbook Premium is available for iPhone and iPad.",
+  "features": [
+   "Apple Pencil support",
+   "Palm rejection",
+   "Search handwriting",
+   "Multiple notebooks",
+   "Sync across devices"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fe254eade57983d7873578e6ba241e0753ba594b04b45babbc0c0ee3fa54c252",
+  "subtitle": "Premium note-taking with Apple Pencil support",
+  "tags": [
+   "notes",
+   "apple pencil",
+   "writing",
+   "drawing",
+   "notebook",
+   "productivity"
+  ]
+ },
+ "me.ipalibrary.perfect365plusperfect365": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Perfect365 Plus is a photo editing app that lets you apply makeup looks to your photos. The app includes a variety of makeup products and tools. It works with your existing photos.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "eed701d723763c67da0307a96742ad404f3bebd100555d1e0c7f6eaad4b654bf",
+  "subtitle": "Makeup and photo editing app",
+  "tags": [
+   "makeup",
+   "photo",
+   "editing",
+   "beauty",
+   "selfie",
+   "looks"
+  ]
+ },
+ "me.ipalibrary.perfectmevipperfectme": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Perfect Me VIP \u2013 Perfect Me++ is an app. Version 2.7.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "05713b2f2f45e04446a2dd6faf2787b416afce23931d8bc89f3aa61ca79a72ae",
+  "subtitle": "Perfect Me VIP \u2013 Perfect Me++ v2.7.2",
+  "tags": [
+   "perfect me",
+   "vip",
+   "app"
+  ]
+ },
+ "me.ipalibrary.perfectpicpremiumperfectpic": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Perfect Pic Premium offers a range of photo editing tools. The app provides features to enhance, retouch, and modify images. It includes options for adjusting colors, applying filters, cropping, and adding effects. The premium version unlocks additional capabilities beyond the standard app. The app is designed for users who want to edit photos on their device.",
+  "features": [
+   "Premium features unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "02460b58a8257a0c9d1dd51f1b20c7e6b67ed8c7b7c1518f5a325d7de50e3faf",
+  "subtitle": "Premium photo editing with advanced tools",
+  "tags": [
+   "photo",
+   "editor",
+   "filters",
+   "effects",
+   "retouch",
+   "tools"
+  ]
+ },
+ "me.ipalibrary.perfectvideofullperfectvideo": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Perfect Video Full \u2013 Perfect Video++ is a video editing app that provides a range of tools for editing and enhancing videos. It includes features for trimming, merging, adding effects, and more. The app is designed to help users create and edit videos directly on their device.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4ddc1d0214763bb9429102c4f65f898208e3913126556a28597bbd26152fffcb",
+  "subtitle": "Advanced video editor with tools and effects",
+  "tags": [
+   "video",
+   "editor",
+   "edit",
+   "tools",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.personapropersona": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Persona Pro is an app for creating and managing personas. It allows users to organize persona profiles and related data. The current version is 1.9.12.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "554fea303b83c13595f42fe7d2fbbd3906310553ddb3f1da952358cd1fd0cab8",
+  "subtitle": "Persona management tool",
+  "tags": [
+   "persona",
+   "profiles",
+   "manage",
+   "organize"
+  ]
+ },
+ "me.ipalibrary.phonedrivefilestoragesync": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Phone Drive: File Storage Sync is a utility app for managing and syncing files on your device. It provides tools for file storage and synchronization. Version 8.2.9.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d396e1853f543a657773b4ab3491b9dfb773e23d3634060199b8d0a449deb6fa",
+  "subtitle": "File storage and sync utility",
+  "tags": [
+   "file",
+   "storage",
+   "sync",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.phontofullphonto": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Phonto Full \u2013 Phonto++ is an app for adding text to photos. The app version is 4.9.39. It provides tools for placing text on images. The source data does not include additional details about specific features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "168ca85b18c1ab8c0c5dddb960d356a6e8d9859d9c6f273bf3cf5667a654d924",
+  "subtitle": "Phonto Full \u2013 Phonto++ app for adding text to photos",
+  "tags": [
+   "photo",
+   "text",
+   "editor",
+   "font",
+   "image"
+  ]
+ },
+ "me.ipalibrary.photableplusphotable": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photable Plus is a photo editing application. It provides tools for editing and enhancing photos. The app is version 2.2.19. It is developed by Alpha Mobile Limited.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f8704658a08545ee9f91da59f8373b6c15a408c004f2559b513a04d7782219e1",
+  "subtitle": "Photo editing app with advanced tools",
+  "tags": [
+   "photo",
+   "editing",
+   "enhance",
+   "tools",
+   "photable"
+  ]
+ },
+ "me.ipalibrary.photoaieraserobjectremoval": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo AI Eraser-Object Removal is a photo editing tool that uses AI to remove unwanted objects, people, or text from images. The app allows you to select an area and erase it, with the AI filling in the background. It supports undo and redo, and you can zoom in for precise editing. The app is available for iOS and is updated regularly.",
+  "features": [
+   "AI-powered object removal",
+   "Undo and redo",
+   "Zoom for precise editing",
+   "Regular updates"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e2f4a37632a69c2f299a3da0f86faa7ac40732c320522724dfcae6208a0c7928",
+  "subtitle": "Remove unwanted objects from photos with AI",
+  "tags": [
+   "photo",
+   "eraser",
+   "object",
+   "removal",
+   "ai",
+   "edit"
+  ]
+ },
+ "me.ipalibrary.photodirectorpremiumphotodirector": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "PhotoDirector Premium is a full-featured photo editor with AI-powered tools for enhancing, retouching, and transforming images. It includes a wide range of editing options such as layer-based editing, special effects, and object removal. The app offers premium features like an AI Sky Replacement, AI Portrait, and Motion Effects for dynamic photos. It also provides a comprehensive set of adjustment tools, filters, and overlays to fine-tune your shots. The premium version unlocks all features and removes ads for a seamless editing experience.",
+  "features": [
+   "AI Sky Replacement",
+   "AI Portrait",
+   "Motion Effects",
+   "Object Removal",
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "aa269310d8fb53d1434062d21549f7487a463338adffa7cbfb6a27aed51365c0",
+  "subtitle": "Advanced photo editing with AI tools and premium features",
+  "tags": [
+   "photo",
+   "editor",
+   "ai",
+   "premium",
+   "effects",
+   "retouch"
+  ]
+ },
+ "me.ipalibrary.photoeditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Editor++ is a photo editing app that provides tools for enhancing and transforming images. It includes a variety of filters and effects to adjust colors, add textures, and apply artistic styles. Users can crop, rotate, and resize photos. The app offers a user-friendly interface and supports high-resolution image processing. Photo Editor++ also allows sharing edited photos directly to social media.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "87c27bf09ae8ba16cbaea32d43227874d53ffc4ef8cc5e1c0606db68e1b64aaa",
+  "subtitle": "Photo Editor with Filters and Effects",
+  "tags": [
+   "photo",
+   "editor",
+   "filters",
+   "effects",
+   "enhance",
+   "edit"
+  ]
+ },
+ "me.ipalibrary.photoeditorprophotoeditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Editor Pro offers a comprehensive set of photo editing tools. Apply filters, adjust colors, add effects, and enhance your images. The app includes features for cropping, rotating, and resizing photos. Use text overlays, stickers, and drawing tools to personalize your pictures. Edit with precision using brightness, contrast, saturation, and sharpness controls. Share your edited photos directly to social media or save them in high resolution. The app supports multiple aspect ratios and provides a simple, intuitive interface for quick edits.",
+  "features": [
+   "Multiple Filters",
+   "Color Adjustment",
+   "Text Overlay",
+   "Stickers",
+   "Drawing Tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "088172ff9fa66827702261fe8ac088b585b81b0b257a5a116a1a824ad023e229",
+  "subtitle": "Professional photo editing with filters, effects, and tools",
+  "tags": [
+   "photo editor",
+   "filters",
+   "effects",
+   "enhance",
+   "edit",
+   "image"
+  ]
+ },
+ "me.ipalibrary.photolabeditorprophotolab": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Lab Editor Pro offers a collection of photo editing tools. Apply filters, effects, and enhancements to images. The app provides a variety of options for adjusting photos. It is developed by VicMan LLC. The current version is 3.12.71.",
+  "features": [
+   "Filters",
+   "Effects",
+   "Enhancements",
+   "Photo adjustment tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "876516d1ad61403e3e58aed78f358dde5ce075be1e747647361aa716a131415e",
+  "subtitle": "Photo editing with filters and effects",
+  "tags": [
+   "photo",
+   "editor",
+   "filters",
+   "effects",
+   "enhance"
+  ]
+ },
+ "me.ipalibrary.photolabprohdpictureeditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Lab PROHD is a picture editor that provides a range of effects and filters to enhance photos. The app includes tools for editing images with various styles, such as artistic filters, frames, and retouching options. It is designed for users who want to apply professional-looking edits to their photos.",
+  "features": [
+   "Effects",
+   "Filters",
+   "Frames",
+   "Retouching"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e36c1b80464c9d0244b277bf2ce821c8d003ee7e96feb23c7299faab95f37106",
+  "subtitle": "Advanced photo editor with effects and filters",
+  "tags": [
+   "photo",
+   "editor",
+   "effects",
+   "filters",
+   "retouch",
+   "frames"
+  ]
+ },
+ "me.ipalibrary.photoleafpremiumphotoleaf": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "PhotoLeaf Premium \u2013 PhotoLeaf++ is a photo editing application that provides access to premium features. Version 1.1.2.",
+  "features": [
+   "Premium features unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f927d5348c28a0486d4997d89522034a51637a80f68d8917034f0ef89300f865",
+  "subtitle": "Photo editing app with premium features unlocked.",
+  "tags": [
+   "photo",
+   "edit",
+   "premium",
+   "unlocked",
+   "photo leaf"
+  ]
+ },
+ "me.ipalibrary.photoleappremiumphotoleap": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Photoleap Premium is a photo editing app from Lightricks Ltd. It includes a variety of editing tools, effects, and filters. The premium version unlocks additional features. This version is 2.118.",
+  "features": [
+   "Premium unlocked",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "65c775cab92b1ffc7b6a3f285f90fd24fa5b9ff0d46154dc2054bdca68e04fa2",
+  "subtitle": "Photo editing with premium tools",
+  "tags": [
+   "photo",
+   "editor",
+   "premium",
+   "effects",
+   "filters",
+   "lightricks"
+  ]
+ },
+ "me.ipalibrary.photomanagerpro": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Manager Pro is a photo and video management tool. It helps you organize, view, and manage media files on your device. The app provides tools for browsing, sorting, and transferring photos and videos.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d73f4b65ad8bc001ce4ed1022fa32da097689f2eaad8d8aef6f0dc23b5c15c4c",
+  "subtitle": "Organize and manage your photos efficiently.",
+  "tags": [
+   "photos",
+   "videos",
+   "organize",
+   "manage",
+   "transfer",
+   "media"
+  ]
+ },
+ "me.ipalibrary.photomathplusphotomath": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Photomath Plus is a math solver that scans printed or handwritten problems and provides step-by-step solutions. The app covers arithmetic, algebra, trigonometry, statistics, and calculus. It includes an animated tutorial for each solution. Users can access multiple solving methods. The app requires a camera for scanning problems.",
+  "features": [
+   "Step-by-step solutions",
+   "Animated tutorials",
+   "Multiple solving methods",
+   "Covers arithmetic to calculus"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3e8830d1148a7546ccf048368e87cbdca4e09515015c6e2912884e2b5f422468",
+  "subtitle": "Math solver with step-by-step explanations",
+  "tags": [
+   "math",
+   "solver",
+   "calculator",
+   "homework",
+   "education",
+   "scanner"
+  ]
+ },
+ "me.ipalibrary.photomatorlifetimephotomator": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Photomator is a photo editing app. This version, Photomator Lifetime, provides lifetime access to all features. The app includes tools for editing and enhancing photos. Version 3.4.3.",
+  "features": [
+   "Lifetime access"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3b7a4e8a755f7eb8db60c7b7e19a766b178947dd5ca6cef02a0517775c624f68",
+  "subtitle": "Photo editing app with lifetime access",
+  "tags": [
+   "photo",
+   "editing",
+   "photography",
+   "lifetime",
+   "tools"
+  ]
+ },
+ "me.ipalibrary.photoneprophotone": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Photone Pro \u2013 Photone++ is a utility app developed by Lightray Innovation GmbH. The current version is 3.5.5. The app is listed in the source as version 3.5.5. No additional features or functions are described in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dbcfd890be6d0946d27ade159073ba02d6f4c799de88882b174c69e1bab9c38b",
+  "subtitle": "Photone Pro \u2013 Photone++ Version 3.5.5",
+  "tags": [
+   "photone",
+   "pro",
+   "photone++",
+   "utility",
+   "app"
+  ]
+ },
+ "me.ipalibrary.photoofclarityaienhancer": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Of Clarity \u2013 AI Enhancer is a photo enhancement app. It uses artificial intelligence to improve the clarity of your photos. The app is developed by \u4fca \u94b1 and is currently at version 1.8.8.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d231db276add77dad1365cacfa044b927a38e96a397283007c637dad3dd0efd8",
+  "subtitle": "AI Photo Enhancer",
+  "tags": [
+   "photo",
+   "enhancer",
+   "ai",
+   "clarity",
+   "editor",
+   "app"
+  ]
+ },
+ "me.ipalibrary.photoprintingfullphotoprinting": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Printing Full \u2013 Photo Printing++ is a utility app that allows you to print photos directly from your iPhone. The app supports printing in various formats and provides options to customize print settings. It is designed for straightforward photo printing tasks.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0f93a7d612afa1462bc7ac3788d3fbd7129eea673cd8750d5c5d1bb7c6721e62",
+  "subtitle": "Print photos directly from your iPhone",
+  "tags": [
+   "print",
+   "photos",
+   "utility",
+   "iphone"
+  ]
+ },
+ "me.ipalibrary.photoretouchvipphotoretouch": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Retouch VIP \u2013 Photo Retouch++ is a photo editing app that lets you remove unwanted objects, people, or text from images. It includes AI-powered retouching tools to enhance portraits, fix blemishes, and adjust colors. The app provides a clean interface and works with photos from your gallery. No ads are mentioned in the source description.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1ebfc141f53b6cb4f82b4eea11145c0d6aecb48774877aee8dfcde5b529d9351",
+  "subtitle": "Remove objects, retouch photos with AI tools",
+  "tags": [
+   "photo",
+   "retouch",
+   "remove",
+   "objects",
+   "ai",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.photoroomprophotoroom": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "PhotoRoom Pro is a background editor that uses AI to cut out subjects from photos. It includes tools for background replacement, background removal, and photo editing. The app is available for iOS.",
+  "features": [
+   "AI Background Removal",
+   "Background Replacement",
+   "Photo Editing Tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b9cfb7468c0b8aff6f06eabfe43eb3c75e7e05256ad8c8a1c258dfeeb5e42ff7",
+  "subtitle": "Background editor with AI cutout and photo tools",
+  "tags": [
+   "photo",
+   "editor",
+   "background",
+   "cutout",
+   "remove",
+   "replace"
+  ]
+ },
+ "me.ipalibrary.photoshopexpresspremiumphotoshopexpress": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Photoshop Express Premium \u2013 Photoshop Express++ is a photo editing application developed by Adobe Inc. It allows users to edit photos with various tools and effects. The app is available in version 25.25.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b84b7f131131098fc55c30daef07a460949e13a07593954c6e001142d1448e0f",
+  "subtitle": "Photo editing app by Adobe Inc.",
+  "tags": [
+   "photo",
+   "editing",
+   "adobe"
+  ]
+ },
+ "me.ipalibrary.photosplashprophotosplash": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Photo Splash Pro lets you turn photos into black and white while keeping selected areas in color. The app offers a range of editing tools for creating splash effects. It supports high-resolution images and provides a simple interface for quick edits. Includes various filters and effects to enhance photos. The app is available for iOS devices.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "16ad353b9a9263e7dfefbf9a62e02cb0c516eca6caebe8f46889d688d5260c11",
+  "subtitle": "Photo Splash Pro \u2013 Color Splash Effect Editor",
+  "tags": [
+   "photo",
+   "splash",
+   "color",
+   "effect",
+   "editor",
+   "filter"
+  ]
+ },
+ "me.ipalibrary.photosyncpremiumphotosync": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PhotoSync Premium is a tool for transferring and backing up photos and videos between devices and cloud services. It supports transfer via Wi-Fi or mobile data, and works with popular cloud services. The app includes automatic backup, manual transfer, and the ability to sync in both directions. It offers multiple connection options, including QR code scanning and manual entry of IP addresses. The premium version includes additional features such as remote transfer and an expanded list of supported cloud services.",
+  "features": [
+   "Automatic backup",
+   "Two-way sync",
+   "Remote transfer",
+   "QR code connection"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "42cd312fb94c97cc11440dc37bae2ad6670f07ba71be50e9dbc8e04755c405a7",
+  "subtitle": "Transfer and back up photos and videos",
+  "tags": [
+   "photo",
+   "video",
+   "transfer",
+   "backup",
+   "sync",
+   "cloud"
+  ]
+ },
  "me.ipalibrary.picn2kcamera": {
   "category": "photo-video",
   "date": "2026-12-16",
@@ -91516,6 +92793,1353 @@
    "editing",
    "tools",
    "app"
+  ]
+ },
+ "me.ipalibrary.picretouchaipropicretouchai": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Pic Retouch AI Pro is a photo retouching app that uses artificial intelligence to enhance images. It offers various retouching tools to improve portraits and other photos.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b4fec7a22a8165588072314b02b287e6fca4cfff044cb27817928326fa923f03",
+  "subtitle": "AI-powered photo retouching tool",
+  "tags": [
+   "photo",
+   "retouch",
+   "ai",
+   "enhance",
+   "edit"
+  ]
+ },
+ "me.ipalibrary.picrolltinyscreenstitcher": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Picroll \u2013 Tiny Screen Stitcher is a tool for combining multiple screenshots into a single image. The app supports stitching screenshots vertically or horizontally. It is designed for small screen captures and offers a simple interface for arranging and merging images. The current version is 0.4.1.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e0b37a9a59d32b866b153f9c79c27e3d81afbf95a6efb6d5267a62f5676ea7d9",
+  "subtitle": "Tiny screen stitcher for combining screenshots",
+  "tags": [
+   "screenshots",
+   "stitching",
+   "image",
+   "merge",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.picsewpropicsew": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Picsew Pro is a tool for stitching screenshots into long images and adding markup. It supports vertical and horizontal stitching, cropping, and annotation tools. The app also includes a widget for quick access and a share extension for use with other apps.",
+  "features": [
+   "Stitch screenshots",
+   "Markup tools",
+   "Widget",
+   "Share extension"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ce6ccfed1d7b7d6b0ea2a1109165d0d3e0e3b230766120fcbb3fb8cdd00e2457",
+  "subtitle": "Screenshot stitching and markup tool",
+  "tags": [
+   "screenshot",
+   "stitch",
+   "markup",
+   "tool",
+   "image"
+  ]
+ },
+ "me.ipalibrary.picstitchpropicstitch": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Pic Stitch Pro lets you combine multiple photos and videos into collages. It provides over 240 layouts and templates, a full-screen editor, and options to customize borders, backgrounds, and stickers. The app includes a camera with photo capture, a collage preview feature, and high-resolution export. You can save your creations to your photo library or share them directly to social media.",
+  "features": [
+   "240+ layouts",
+   "Full-screen editor",
+   "Custom borders and backgrounds",
+   "Camera with photo capture",
+   "High-resolution export"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d59a00b7fd5f04f5d9bf962dc2260ee94cd2e51da7fd9e3ac0ce941c2d282fce",
+  "subtitle": "Photo and video collage maker with templates",
+  "tags": [
+   "collage",
+   "photo",
+   "video",
+   "layout",
+   "editor",
+   "export"
+  ]
+ },
+ "me.ipalibrary.pictominoes": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Pictominoes is a tile-matching game that combines classic dominoes with picture puzzles. Match adjacent tiles with matching pictures to clear the board. The game includes multiple levels and difficulty settings. Play through progressively challenging puzzles. Suitable for players who enjoy logic and pattern games.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a291a0e56c82434d8ce5ebca056429d2716f0b89c99dc402217f2df00a989e02",
+  "subtitle": "Picture-matching dominoes game",
+  "tags": [
+   "dominoes",
+   "puzzle",
+   "matching",
+   "tiles",
+   "logic",
+   "game"
+  ]
+ },
+ "me.ipalibrary.picturebirdpremiumpicturebird": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Picture Bird Premium is a bird identification app that helps users recognize bird species from photos. The app provides a database of birds and uses image recognition to match photos. It includes detailed information about each bird, such as appearance, habitat, and behavior. The premium version unlocks all features without ads.",
+  "features": [
+   "No Ads",
+   "Unlocked Premium Features"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "194047ef3c8fdc6963eef8d2c3e79b2fe31b054a0aea0043f6d41edcfc01329a",
+  "subtitle": "Picture Bird Premium \u2013 Picture Bird++",
+  "tags": [
+   "bird",
+   "identification",
+   "nature",
+   "photo",
+   "reference",
+   "wildlife"
+  ]
+ },
+ "me.ipalibrary.picturefishpremiumpicturefish": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Picture Fish Premium is an app that identifies pictures. It recognizes objects, plants, animals, and landmarks from photos. The app provides results about what is in the image.",
+  "features": [
+   "Identifies objects",
+   "Recognizes plants",
+   "Recognizes animals",
+   "Recognizes landmarks"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "79c6b7aeb105d6d064dea2cc8b37df39fef368c2e111ba6601e1bd66a81788b5",
+  "subtitle": "Picture Fish Premium \u2013 Picture Fish++",
+  "tags": [
+   "picture",
+   "identify",
+   "recognize",
+   "objects",
+   "plants",
+   "animals"
+  ]
+ },
+ "me.ipalibrary.pictureinsectpremiumpictureinsect": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Picture Insect Premium identifies insects and bugs using your camera or photos. The app provides information about the identified species. This premium version unlocks all features without ads.",
+  "features": [
+   "No Ads",
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6018bed8f253fc0428620442b530f7f8a74b6454c48145df25b7faa62c45be7a",
+  "subtitle": "Identify insects and bugs with AI",
+  "tags": [
+   "insect",
+   "identify",
+   "bug",
+   "camera",
+   "photo",
+   "species"
+  ]
+ },
+ "me.ipalibrary.picturemushroompremiumpicturemushroom": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Picture Mushroom Premium is an app that uses AI to identify mushrooms from photos. It provides detailed information about each species, including edibility, and helps users learn about fungi. The premium version unlocks all features without ads.",
+  "features": [
+   "No Ads",
+   "Unlocked",
+   "AI Identification"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a2b2b62fa67a6174b18780f3073fc179c7e7bfa6384d29bd8c5e759474330474",
+  "subtitle": "Identify mushrooms with AI",
+  "tags": [
+   "mushroom",
+   "identify",
+   "ai",
+   "fungi",
+   "nature"
+  ]
+ },
+ "me.ipalibrary.picturethisplatinumpicturethis": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "PictureThis Platinum identifies plants from photos, provides care information, and includes a garden management feature. The app offers a plant database and diagnostic tools for plant health. It supports photo capture and image upload for identification.",
+  "features": [
+   "Plant identification",
+   "Care guides",
+   "Garden management",
+   "Photo capture",
+   "Image upload"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5f8cd7f9904ae1bea1d170f0f3dd5b5b75dc42238bb69611956802618caeb42f",
+  "subtitle": "Plant identification tool with care guides",
+  "tags": [
+   "plants",
+   "identify",
+   "garden",
+   "care",
+   "photo",
+   "tool"
+  ]
+ },
+ "me.ipalibrary.pigmentpremiumpigment": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Pigment Premium is an adult coloring book app. It offers a variety of coloring pages and tools. The premium version provides additional content and features. The app is developed by Pixite Inc. and is currently at version 2.32.1.",
+  "features": [
+   "Premium content"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0afc4a4de2ccd97030eecf03c636b2293bfa862a2591930b486c242599b5680b",
+  "subtitle": "Adult coloring book with premium features",
+  "tags": [
+   "coloring",
+   "art",
+   "adult",
+   "premium",
+   "drawing"
+  ]
+ },
+ "me.ipalibrary.pinspropins": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Pins Pro is a utility app that lets you pin and manage content. It provides tools to keep important items accessible. The app includes features for organizing and sorting pinned items. It is developed by \u5fae\u5494\u4e16\u7eaa and is version 2.4.7.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8b2867db076d836f99072e4fd9a659a9cc1f36eb85ded5d10712c30cac99022f",
+  "subtitle": "Pin and organize content with ease",
+  "tags": [
+   "pin",
+   "organize",
+   "content",
+   "utility",
+   "manage"
+  ]
+ },
+ "me.ipalibrary.pixelmator": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Pixelmator is a full-featured image editing app for Mac. It provides tools for photo retouching, layer-based editing, painting, and graphic design. The app supports a wide range of image formats and includes features like color adjustment, filters, and effects. It is designed for both beginners and advanced users, offering a user-friendly interface with professional capabilities.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f3b21cca20cdbfb37b438fee76e05ecc89f56385b53e975137039726c3b9a583",
+  "subtitle": "Powerful image editor for Mac",
+  "tags": [
+   "image",
+   "editor",
+   "photo",
+   "mac",
+   "design",
+   "retouch"
+  ]
+ },
+ "me.ipalibrary.pixelpluspremiumpixel": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Pixel Plus Premium \u2013 Pixel++ is an app developed by MWM. This version is 1.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8d7834b7e536339dc4991a4e5bf920d82c52381a9d4840e4808d2045656946e4",
+  "subtitle": "Pixel Plus Premium \u2013 Pixel++",
+  "tags": [
+   "pixel",
+   "plus",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.pixenpixelarteditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Pixen is a pixel art editor that provides tools for creating and editing pixel art. It is designed for artists who work with pixel graphics. The app includes features such as layers, animation support, and various drawing tools. It allows users to zoom in and out for precise pixel-level editing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "718d9ac0196d1c5f6d1dd94b86d30268cd07a5a1c53539f3e852fbb21887d4bf",
+  "subtitle": "Create pixel art with a dedicated editor",
+  "tags": [
+   "pixel art",
+   "editor",
+   "drawing",
+   "layers",
+   "animation"
+  ]
+ },
+ "me.ipalibrary.plagueinc": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Plague Inc. is a strategy simulation game where you evolve a pathogen to infect and destroy humanity. The game involves balancing transmission, severity, and lethality to spread your disease globally while countering human responses. It includes a realistic world map and multiple game modes. This version is 1.23.",
+  "features": [
+   "Multiple game modes",
+   "Realistic world map"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bd73e6cd8a4bb8eae035e42048fdf29a6e608aa2dd34515439f84ede92f8312d",
+  "subtitle": "Strategy game about evolving a deadly plague.",
+  "tags": [
+   "strategy",
+   "simulation",
+   "plague",
+   "disease",
+   "evolve",
+   "pandemic"
+  ]
+ },
+ "me.ipalibrary.planit2d": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Planit2d is a 2D design and planning application. Version 2.0.2. It provides tools for creating and managing 2D layouts and plans.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "df7577273fd6553e8304d871724a1c13bc9e12a413425ebe3f6cfb5391abfbc7",
+  "subtitle": "2D design and planning tool",
+  "tags": [
+   "2d",
+   "design",
+   "planning",
+   "layout",
+   "tool"
+  ]
+ },
+ "me.ipalibrary.planner5dpremiumplanner5d": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Planner 5D Premium is a home design app that lets you create floor plans and interior designs. It is the premium version of Planner 5D, offering additional features for designing your dream home. The app includes a large catalog of furniture and decor items, and allows you to visualize your designs in 2D and 3D. It is suitable for both beginners and professionals.",
+  "features": [
+   "Premium version",
+   "Large furniture catalog",
+   "2D and 3D views"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ec16b701f907974e6bcccc1521da24fc74926680c4448b58d7afd55e4a63bf19",
+  "subtitle": "Home design and interior planning tool",
+  "tags": [
+   "home design",
+   "floor plan",
+   "interior",
+   "3d",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.plantaipremiumplantai": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "PlantAI Premium identifies plants from photos and provides care information. The app includes a plant library and care reminders. The Premium version unlocks all features.",
+  "features": [
+   "Unlocked",
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3872ab4c03fabca711b07d879f93bfe394a9ea889377f725f6fb8f9e42930a49",
+  "subtitle": "Identify plants and get care guides",
+  "tags": [
+   "plants",
+   "identification",
+   "care",
+   "garden",
+   "nature",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.plantparentpremiumplantparent": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Plant Parent Premium is the premium version of Plant Parent, a plant care app. It includes all features of the standard app. The app helps you manage plant care routines. It provides tools for tracking watering, fertilizing, and other care tasks. The premium version removes ads and unlocks all features. It is designed for plant owners who want a comprehensive care schedule.",
+  "features": [
+   "No Ads",
+   "Unlocked Features",
+   "Plant Care Tracking",
+   "Care Reminders"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2a7ece172083cda1c9bf26258e5997c3ebfca682a75983edf495e611c014c5ce",
+  "subtitle": "Premium plant care app with advanced tools",
+  "tags": [
+   "plants",
+   "care",
+   "reminders",
+   "tracking",
+   "garden",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.plantwithcare": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Plant with Care helps you keep track of your plants' care needs. The app allows you to log your plants, set reminders for watering, and monitor their health. Version 1.2 includes basic plant management features. It does not include advanced features like plant identification or disease detection.",
+  "features": [
+   "Reminders",
+   "Plant logging",
+   "Health tracking"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6944da6091b0bca14ff29a71d00f945ef9902e863b7febf0b5e7e26a0b101ac9",
+  "subtitle": "Plant care reminder and tracking app",
+  "tags": [
+   "plants",
+   "care",
+   "reminder",
+   "tracking",
+   "gardening"
+  ]
+ },
+ "me.ipalibrary.playdeadsinsidefullplaydeadsinside": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "INSIDE is a puzzle platformer game developed by Playdead. The game follows a boy who navigates a dark, atmospheric world filled with puzzles and dangers. Players control the boy as he explores the environment, solves puzzles, and evades enemies. The game is known for its minimalistic design and narrative. This version is the full game with no ads.",
+  "features": [
+   "Full game",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e40b6594fc137208e6b22fd5e6fa5d1243be61c8c8c6fb5c1acc4145966d2531",
+  "subtitle": "Award-winning dark puzzle platformer",
+  "tags": [
+   "puzzle",
+   "platformer",
+   "dark",
+   "atmospheric",
+   "adventure",
+   "playdead"
+  ]
+ },
+ "me.ipalibrary.playdeadslimbo": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "LIMBO is a dark, atmospheric puzzle-platformer. Guide a boy through a hazardous world. Solve environmental puzzles and avoid dangers. The game features a monochrome art style and ambient sound. The narrative is presented without text.",
+  "features": [
+   "Single player",
+   "Atmospheric sound",
+   "Puzzle solving"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e6db2b2d1f01e425e300a45380ccec30305b6106cfd327c993372079535eeaff",
+  "subtitle": "Dark puzzle platformer",
+  "tags": [
+   "limbo",
+   "puzzle",
+   "platformer",
+   "dark",
+   "atmospheric",
+   "singleplayer"
+  ]
+ },
+ "me.ipalibrary.playerxtremeproplayerxtreme": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PlayerXtreme Pro is a media player application that supports a wide range of video and audio formats. It includes features for organizing and playing media files. The app also offers network playback capabilities and supports various subtitle formats.",
+  "features": [
+   "Wide Format Support",
+   "Network Playback",
+   "Subtitle Support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1a0718d1b36a48f3ea44bfd2956e2fb6fe685f2c200e93059d9d83c4ac0b1a57",
+  "subtitle": "Media Player with Format Support",
+  "tags": [
+   "media player",
+   "video",
+   "audio",
+   "subtitles",
+   "network",
+   "playback"
+  ]
+ },
+ "me.ipalibrary.pocketanatomyfullpocketanatomy": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Pocket Anatomy Full \u2013 Pocket Anatomy++ is a comprehensive anatomy reference application. It provides detailed anatomical information for educational purposes. The app is designed for students and professionals in the medical field. It includes interactive content to explore the human body. Version 2.3 offers updated features and content.",
+  "features": [
+   "Interactive anatomy content",
+   "Detailed reference material",
+   "Educational tool"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f30f573a1efd2bc2386ddd577a84967c6ea3686d486b689af01c74d68b331997",
+  "subtitle": "Interactive anatomy reference for students and professionals",
+  "tags": [
+   "anatomy",
+   "medical",
+   "education",
+   "reference",
+   "human body",
+   "study"
+  ]
+ },
+ "me.ipalibrary.pocketcity": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Pocket City is a city-building simulation game. You can construct residential, commercial, and industrial zones. Manage city services like power, water, and emergency services. Keep your citizens happy by providing parks and entertainment. Complete quests and level up to unlock new buildings. The game includes a sandbox mode for creative building without constraints. Version 1.0.40.",
+  "features": [
+   "Sandbox Mode",
+   "Quests",
+   "City Services Management"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c095dca20f8c55e1e28b91bf67c6e699e038ff46830d329c45b685e787fd727b",
+  "subtitle": "Build and manage your own city simulation game",
+  "tags": [
+   "city",
+   "building",
+   "simulation",
+   "management",
+   "strategy",
+   "sandbox"
+  ]
+ },
+ "me.ipalibrary.pocketcity2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Pocket City 2 is a city-building simulation game. Build residential, commercial, and industrial zones. Manage city services, roads, and taxes. Respond to events and keep citizens happy. The game includes a sandbox mode for creative play.",
+  "features": [
+   "Sandbox mode",
+   "City management",
+   "Zoning",
+   "Event system"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cae3134c90de616828ab1130cea2a2accef4ba12d85642379f1fe35300956175",
+  "subtitle": "Build and manage your own city",
+  "tags": [
+   "city",
+   "builder",
+   "simulation",
+   "sandbox",
+   "management"
+  ]
+ },
+ "me.ipalibrary.pocketearthpro": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Pocket Earth PRO is an offline map and travel guide application. It provides maps for navigation without an internet connection. The app includes travel guide content for various locations. Version 3.8.3.",
+  "features": [
+   "Offline Maps"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "661f1dfae6d6f043a5844883b75089add4ae6f123b7cc5faceda84913d64293c",
+  "subtitle": "Offline maps and travel guide tool",
+  "tags": [
+   "offline",
+   "maps",
+   "travel",
+   "navigation",
+   "guide"
+  ]
+ },
+ "me.ipalibrary.polarisofficemobile": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Polaris Office Mobile lets you open, view, and edit Word, Excel, and PowerPoint files directly on your device. It supports creating new documents and managing files from your device storage. The app requires a compatible device and is not affiliated with the source platform.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "522259b19737160cf19a614b69edc8368be51bc014f78cf7cfbbe05c6357703c",
+  "subtitle": "View and edit documents on the go",
+  "tags": [
+   "office",
+   "documents",
+   "editor",
+   "files",
+   "productivity"
+  ]
+ },
+ "me.ipalibrary.policescannerpremiumpolicescanner": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Police Scanner Premium \u2013 Police Scanner++ lets you listen to live audio from police, fire, and other emergency services. The app provides access to a wide range of scanner feeds from various locations. It is designed for staying informed about local events and public safety communications. The app includes features for browsing and selecting feeds by location or type. It offers a simple interface for quick access to the audio streams. The app requires an internet connection to stream the live audio.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1324e1a74acfa7ff60f8633d59629808eada53a0fb3cc8efaf9ea7e80a0d9fc4",
+  "subtitle": "Listen to live police and fire scanner feeds.",
+  "tags": [
+   "police",
+   "scanner",
+   "audio",
+   "live",
+   "emergency",
+   "radio"
+  ]
+ },
+ "me.ipalibrary.polishpropolish": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Polish Pro \u2013 Polish++ is a language learning application. It provides tools for studying the Polish language, including grammar and vocabulary. The app is designed to help users learn and practice Polish.",
+  "features": [
+   "Grammar tools",
+   "Vocabulary tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "be44d793ba53bf8aba76c3c288f525db9c5c154689654dd320b707827c693961",
+  "subtitle": "Polish language learning app with grammar and vocabulary to\u2026",
+  "tags": [
+   "polish",
+   "language",
+   "learning",
+   "grammar",
+   "vocabulary"
+  ]
+ },
+ "me.ipalibrary.polybridge": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Poly Bridge is a physics-based puzzle game where you design and build bridges to help vehicles cross gaps. The game includes over 100 levels, a sandbox mode for free building, and a level editor to create and share your own challenges. It features realistic bridge physics and a variety of materials and building components. Version 1.2.2.",
+  "features": [
+   "100+ levels",
+   "Sandbox mode",
+   "Level editor",
+   "Realistic physics"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d6c2cbb44570438090a6965f6521fbe0749f88cb927c3687fb7d50f0703ae126",
+  "subtitle": "Bridge building physics puzzle game",
+  "tags": [
+   "bridge",
+   "puzzle",
+   "physics",
+   "building",
+   "simulation"
+  ]
+ },
+ "me.ipalibrary.pomelofilterspropomelofilters": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Pomelo Filters Pro provides a collection of photo filters and editing tools. The app includes a variety of filter effects to apply to images. It is the Pro version, offering additional features beyond the standard version. The app supports basic photo adjustments and enhancements.",
+  "features": [
+   "Photo filters",
+   "Editing tools",
+   "Pro version",
+   "Basic adjustments"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c08ed30843ffc1505d4bbd1cae5c12cfc016c37d973eef1924f7d90eed364e63",
+  "subtitle": "Photo filters and editing tools for iOS",
+  "tags": [
+   "photo",
+   "filters",
+   "editing",
+   "tools",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.postboxpocket": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "PostBox Pocket is a utility app for managing a virtual mailbox. Version 0.8.1.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "62dc2237ababda713394ccb72ba9c8f010f3103dc24ddfde44832f36b21dbcf7",
+  "subtitle": "Manage your virtual mailbox",
+  "tags": [
+   "mailbox",
+   "utility",
+   "virtual",
+   "manage"
+  ]
+ },
+ "me.ipalibrary.powerpdfpro": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Power PDF Pro is a utility for working with PDF files. It allows you to view, edit, annotate, and convert PDFs. The app supports creating PDFs from other formats and converting PDFs to Word, Excel, and other formats. It includes tools for merging, splitting, and organizing pages. You can also add signatures and fill forms.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3c7cd38059dc9571548819e3db32012550366830e6a28afb13ec5d1972986152",
+  "subtitle": "PDF editor, converter, and annotator",
+  "tags": [
+   "pdf",
+   "editor",
+   "converter",
+   "annotate",
+   "forms",
+   "signatures"
+  ]
+ },
+ "me.ipalibrary.ppsspp": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "PPSSPP is a PSP emulator that runs on many devices. It supports high resolution rendering, save states, and hardware acceleration. The app includes a built-in file browser for loading games. It does not come with any games; you must provide your own PSP game files.",
+  "features": [
+   "High resolution rendering",
+   "Save states",
+   "Hardware acceleration",
+   "Built-in file browser"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3d73e6ee831194f2dda9375c18ffbf96cf16212a1a0a9f1d5ca494b892af1c11",
+  "subtitle": "PSP emulator with high compatibility and customization",
+  "tags": [
+   "psp",
+   "emulator",
+   "gaming",
+   "retro",
+   "save states"
+  ]
+ },
+ "me.ipalibrary.prequelgoldprequel": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "PREQUEL Gold is the premium version of the PREQUEL app, offering a wide range of photo and video editing tools. The app includes advanced filters, effects, and editing features for creating stylized content. The Gold version provides access to all premium features without the need for in-app purchases. The app is designed for users who want to enhance their photos and videos with professional-looking effects.",
+  "features": [
+   "All premium features unlocked",
+   "Advanced filters and effects",
+   "Video editing tools",
+   "Photo editing tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b573d56f9270679ca227ccab1b9065c25c80d516f94ca29b5cd52304220fd795",
+  "subtitle": "Premium photo and video editor with advanced tools",
+  "tags": [
+   "photo editor",
+   "video editor",
+   "filters",
+   "effects",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.presetsforlightroompremiumpresetsforlightroom": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "This app provides a collection of presets for Adobe Lightroom. It includes various preset packs for photo editing. The app requires Lightroom to be installed to use the presets. Presets are imported into Lightroom for use in editing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "989c3a0ea8a23968ca01e4b2fb922cf63971e6d9a888656c688dbae76fec73a5",
+  "subtitle": "Lightroom presets collection",
+  "tags": [
+   "lightroom",
+   "presets",
+   "photo",
+   "editing",
+   "adobe"
+  ]
+ },
+ "me.ipalibrary.prettyupvipprettyup": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "PrettyUp VIP is a photo editing app that provides tools to enhance images. The app includes a variety of filters and effects to adjust photos. It offers features for retouching, color adjustment, and adding artistic elements. The VIP version unlocks additional content and tools.",
+  "features": [
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "eb6536eeb3f4612eebd74df935c93f27da818d90bae600d65f51045ece5be7e5",
+  "subtitle": "Photo editing with VIP features unlocked",
+  "tags": [
+   "photo",
+   "editor",
+   "filters",
+   "beauty",
+   "retouch",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.primesleeprecorderfullprimesleeprecorder": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Prime Sleep Recorder Full is a sleep tracking app that records and analyzes your sleep patterns. It provides detailed statistics and insights to help you understand your sleep quality. The app includes features for sleep recording and monitoring.",
+  "features": [
+   "Sleep Recording",
+   "Sleep Analysis",
+   "Statistics"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "642b04d8739f81293418ca8d2a5fe86a66cafab0eb5522f9b0b51079bbca9d9a",
+  "subtitle": "Sleep tracking and recording app",
+  "tags": [
+   "sleep",
+   "recorder",
+   "tracker",
+   "analysis",
+   "monitoring"
+  ]
+ },
+ "me.ipalibrary.printtosize": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Print to Size lets you print images at exact dimensions. Set the desired print size, position the image on the page, and print. Adjust scaling, alignment, and margins as needed. Supports common image formats. Useful for printing photos, templates, or graphics at a specified size.",
+  "features": [
+   "Exact size printing",
+   "Adjustable scaling",
+   "Alignment controls",
+   "Margin settings",
+   "Supports common image formats"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2f27f7bd920967ec7efe3453368ff993f30419b3df331e405f675b3a6d9f9437",
+  "subtitle": "Print images at exact sizes with precision",
+  "tags": [
+   "printing",
+   "image",
+   "size",
+   "scale",
+   "photo",
+   "print"
+  ]
+ },
+ "me.ipalibrary.prismapremiumprisma": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Prisma Premium is a photo editing app that transforms your photos into artwork using artificial intelligence. It offers a wide range of artistic filters inspired by famous art styles. The app allows you to apply these filters to your photos and share the results. This premium version includes all features unlocked, with no ads and access to the full filter collection.",
+  "features": [
+   "All filters unlocked",
+   "No ads",
+   "Premium version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6247e4714bd1be788d9bfe45b770f07d9afc471aec830b933ba1d6860f9f29dc",
+  "subtitle": "AI Photo Editor with Artistic Filters",
+  "tags": [
+   "photo",
+   "editor",
+   "art",
+   "filters",
+   "ai",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.procamerabymoment": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Pro Camera by Moment is a professional camera app that provides manual controls for exposure, focus, ISO, shutter speed, and white balance. It supports RAW photo capture and video recording with manual settings. The app offers a clean interface designed for photographers. It includes features like focus peaking, histogram, and zebra stripes to assist in exposure. The app works with Moment lenses and allows saving custom presets for quick access.",
+  "features": [
+   "Manual controls",
+   "RAW support",
+   "Focus peaking",
+   "Histogram",
+   "Zebra stripes"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0340d2d3d6df51e80956865f355e5cdeeb25840435b6b8cdd3d5470af7a611bd",
+  "subtitle": "Pro Camera by Moment - Advanced Camera Controls",
+  "tags": [
+   "camera",
+   "manual",
+   "raw",
+   "video",
+   "photography",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.procameraproprocamera": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ProCamera is a camera app offering manual controls and advanced photography tools. It includes features for adjusting exposure, focus, ISO, and shutter speed. The app provides a histogram, level indicator, and grid overlays. It supports RAW photo capture and includes a low-light mode. Video recording is available with manual settings. The app also offers a stabilization aid and a timer.",
+  "features": [
+   "Manual controls",
+   "RAW capture",
+   "Histogram",
+   "Low-light mode",
+   "Level indicator"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "58da3a9175cf79bf8384dc2ff4105114054bd3f9adea12faae5e081bd6ab8793",
+  "subtitle": "ProCamera Pro \u2013 advanced camera controls and tools",
+  "tags": [
+   "camera",
+   "manual",
+   "raw",
+   "photography",
+   "video",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.procamprocamera": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ProCam is a professional camera app offering manual controls, RAW photo capture, and video recording. It supports adjustable exposure, focus, ISO, shutter speed, and white balance. The app includes a histogram, zebra stripes, and focus peaking. It provides time-lapse, slow-motion, and 4K video recording. It also offers a stabilizer and grid overlay. ProCam includes a front camera mode and a self-timer.",
+  "features": [
+   "Manual controls",
+   "RAW support",
+   "4K video",
+   "Time-lapse",
+   "Slow-motion"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "09417e2b3ecec43ec275f7042e5d6abb05dc9978bba1c05bf1582062783acbde",
+  "subtitle": "Pro camera with manual controls and RAW support",
+  "tags": [
+   "camera",
+   "photo",
+   "video",
+   "manual",
+   "raw",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.proccdvipproccd": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "ProCCD VIP is the enhanced version of ProCCD, offering additional features for an improved experience. This version includes all the capabilities of the standard app with VIP access.",
+  "features": [
+   "VIP features included",
+   "Enhanced experience"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ab317f38e3ea8c3773d2091bd17b71ddafea45f8b13af29e7e4f2743dd6c0141",
+  "subtitle": "Enhanced ProCCD with VIP features",
+  "tags": [
+   "proccd",
+   "vip",
+   "enhanced",
+   "tools"
+  ]
+ },
+ "me.ipalibrary.procreate": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Procreate is a digital illustration app for iPad. It offers a wide range of brushes, including pencils, inks, and paints, with realistic textures. The app supports high-resolution canvases, multiple layers, and advanced color tools. It includes a QuickShape tool for perfect shapes, a ColorDrop feature for filling areas, and a Handoff tool to work with other apps. Procreate also provides a time-lapse recording of your artwork and a gallery to organize your pieces. It is designed for artists of all levels.",
+  "features": [
+   "Wide range of brushes",
+   "High-resolution canvases",
+   "Multiple layers",
+   "QuickShape tool",
+   "Time-lapse recording"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bde39b2da723ac56f60bfef7d222b35154589de30759ef6606e2581ecb419de5",
+  "subtitle": "Sketch, paint, and illustrate on iPad",
+  "tags": [
+   "art",
+   "drawing",
+   "painting",
+   "illustration",
+   "sketch",
+   "ipad"
+  ]
+ },
+ "me.ipalibrary.procreatedreams": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Procreate Dreams is an animation app for iPad that lets users create 2D animations, storyboards, and motion graphics. It offers a range of drawing and painting tools, a timeline for frame-by-frame animation, and support for multiple layers. The app includes features for adding audio, exporting projects in various formats, and working with Apple Pencil. It is designed for artists and animators of all levels.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "864793003af924c59c54b7e02ca1aa8b59b6b18bc29f1f53bb0c8dedeb3da60e",
+  "subtitle": "Animation app for iPad",
+  "tags": [
+   "animation",
+   "drawing",
+   "ipad",
+   "art",
+   "video",
+   "creative"
+  ]
+ },
+ "me.ipalibrary.procreatepocket": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Procreate Pocket is a drawing and painting app for iPhone. It provides a full set of brushes, layers, and tools for creating digital art. The app supports high-resolution canvases and offers a quick response with the Apple Pencil. It includes a color palette, blending modes, and an animation assist feature. The interface is designed for touch, with gestures for undo, redo, and zoom. Procreate Pocket allows exporting artwork in multiple formats, including PSD, PNG, and JPEG. It also offers a time-lapse recording of the drawing process. The app requires iOS 13.1 or later.",
+  "features": [
+   "High-resolution canvases",
+   "Full brush set",
+   "Layer support",
+   "Animation assist",
+   "Time-lapse recording"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "008865fd468aea5498a78cd27e3b2d99a94de6ae7f5eea2acb97f805c00c3d95",
+  "subtitle": "Sketch, paint, and create on the go",
+  "tags": [
+   "drawing",
+   "painting",
+   "art",
+   "sketch",
+   "animation",
+   "creative"
+  ]
+ },
+ "me.ipalibrary.promicrophonefullpromicrophone": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Pro Microphone Full turns your iPhone into a high-quality microphone for performances, presentations, meetings, and more. It offers real-time audio processing, volume metering, and a variety of sound effects. The app supports external audio interfaces and Bluetooth microphones, and provides a mixer with EQ, reverb, and echo controls. It also includes a built-in recorder to capture your audio.",
+  "features": [
+   "Real-time audio processing",
+   "Volume metering",
+   "Sound effects",
+   "External audio support",
+   "Recorder"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "140a41338c92d1d129197ddd70dde95e619a1c9dcc4e881ab6a8ab38fd11eb05",
+  "subtitle": "Turn your iPhone into a professional microphone",
+  "tags": [
+   "microphone",
+   "audio",
+   "recording",
+   "sound",
+   "mixer",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.promovierecorder": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ProMovie Recorder + is a video recording app that provides manual controls for exposure, focus, ISO, shutter speed, and white balance. It supports 4K video recording at 24, 25, 30, and 60 fps. The app includes a histogram, focus peaking, and zebra stripes to assist with exposure. It also offers time-lapse and slow-motion recording modes. Videos are saved in MP4 or MOV format.",
+  "features": [
+   "Manual Controls",
+   "4K Recording",
+   "Histogram",
+   "Focus Peaking",
+   "Zebra Stripes"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8c87eaf944b2852fe82033c223fcff5f6f12057131c72b83077b2cd73bdd5a3a",
+  "subtitle": "Advanced video recording with manual controls",
+  "tags": [
+   "video",
+   "recorder",
+   "manual",
+   "4k",
+   "pro",
+   "camera"
+  ]
+ },
+ "me.ipalibrary.proshot": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ProShot is a camera application that provides manual controls for photography. Version 9.5.6 includes features for adjusting exposure, focus, and other camera settings. The app supports capturing photos and videos with customizable options. It is designed for users who want more control over their device's camera.",
+  "features": [
+   "Manual controls",
+   "Customizable settings",
+   "Photo and video capture"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "db7cf8aec23a3af90942a0e88866913f80e6ba9260a37ed4b22e460c42aef92a",
+  "subtitle": "ProShot 9.5.6 \u2013 Camera utility app",
+  "tags": [
+   "camera",
+   "manual",
+   "photo",
+   "video",
+   "controls"
+  ]
+ },
+ "me.ipalibrary.protakeproprotake": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Protake Pro is a video recording application that provides advanced camera controls and professional features. It supports high-frame-rate recording, manual focus and exposure, and various video formats. The app includes tools for live histogram, focus peaking, and zebra stripes to assist with exposure and focus. It offers presets for different shooting scenarios and allows customizing the interface. No watermarks are added to recordings. The app does not include ads.",
+  "features": [
+   "High-frame-rate recording",
+   "Manual focus and exposure",
+   "Focus peaking",
+   "Zebra stripes",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a48d3a75e3d34048b4725bedf0e35dfae111e18e4a19a4d3e03b790415fac660",
+  "subtitle": "Professional video capture tool",
+  "tags": [
+   "video",
+   "recording",
+   "camera",
+   "pro",
+   "manual",
+   "capture"
+  ]
+ },
+ "me.ipalibrary.provideopremiumprovideo": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "ProVideo Premium is a video player app that lets you play videos on your iOS device. It supports a variety of video formats and offers a smooth playback experience. The premium version includes enhanced features such as an ad-free experience and access to all tools. The app is designed for users who want a reliable and feature-rich video player.",
+  "features": [
+   "Ad-free",
+   "Premium features unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "577b8da60530c260345e7a47f39e3a5862cf9b1876f03b6fc95095d7624ea717",
+  "subtitle": "Video player for iOS with premium features",
+  "tags": [
+   "video",
+   "player",
+   "premium",
+   "ad-free",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.prune": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Prune is a game about growing a tree. You trim branches to guide its growth toward sunlight, while avoiding obstacles. The game features a minimalist art style and a calm soundtrack. It includes multiple levels and a survival mode.",
+  "features": [
+   "Minimalist art",
+   "Calm soundtrack",
+   "Multiple levels",
+   "Survival mode"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "312c8f72d9aa662e81532264453501e0dc5ca2af57320403ba67c219fc06c14e",
+  "subtitle": "Grow a tree by cutting branches",
+  "tags": [
+   "tree",
+   "puzzle",
+   "minimalist",
+   "calm",
+   "strategy",
+   "survival"
+  ]
+ },
+ "me.ipalibrary.puzzledragonsstory": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "PUZZLE & DRAGONS STORY is a puzzle role-playing game. Match orbs to attack enemies and progress through story-driven levels. Version 1.0.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8e6c4621f602854538c4fe5f996266d3639ba24720559608a26e9343f8370e4b",
+  "subtitle": "Puzzle RPG adventure with match-3 mechanics",
+  "tags": [
+   "puzzle",
+   "rpg",
+   "dragons",
+   "match-3",
+   "adventure"
+  ]
+ },
+ "me.ipalibrary.puzzlement": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "puzzlement is a puzzle game developed by gamebra.in. Version 1.2. The app offers puzzle-solving gameplay.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "33a10740b62d6f0e46b8a1038dd6eadaca5c2ead49e928f50d1f621e5ba90d99",
+  "subtitle": "Puzzle game from gamebra.in",
+  "tags": [
+   "puzzle",
+   "game",
+   "brain",
+   "logic",
+   "entertainment"
+  ]
+ },
+ "me.ipalibrary.pythonista3": {
+  "category": "developer",
+  "date": "2026-12-18",
+  "description": "Pythonista 3 is a full development environment for writing Python scripts on iOS. It includes a code editor with syntax highlighting, an interactive prompt, and support for many built-in modules. The app allows you to create and run scripts directly on your device, and includes examples and documentation. It requires iOS 12 or later.",
+  "features": [
+   "Code editor with syntax highli",
+   "Interactive Python prompt",
+   "Built-in modules and examples",
+   "Run scripts on device",
+   "Documentation included"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9c8489667bba82c5bfbff2d2ff5aa6f3b6b18fddbc90bee44a59d1c91ac1a4d1",
+  "subtitle": "Python scripting and development on iOS",
+  "tags": [
+   "python",
+   "scripting",
+   "development",
+   "editor",
+   "ios",
+   "code"
+  ]
+ },
+ "me.ipalibrary.pytofullversionpyto": {
+  "category": "developer",
+  "date": "2026-12-18",
+  "description": "Pyto is a Python integrated development environment for iOS. This full version includes all features without limitations. The app provides a code editor, interpreter, and support for running Python scripts on your device. It allows you to create, edit, and execute Python programs. Includes a console for output and error messages. Supports multiple Python versions and libraries.",
+  "features": [
+   "Full version",
+   "No ads",
+   "All features unlocked",
+   "Code editor",
+   "Python interpreter"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "50c536e69e59a7275136b0230ac7bea8c30bdd31df4163005466e4a0d5306ae7",
+  "subtitle": "Python IDE for iOS with full version features",
+  "tags": [
+   "python",
+   "ide",
+   "code",
+   "programming",
+   "editor",
+   "script"
+  ]
+ },
+ "me.ipalibrary.qolorfulvipqolorful": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Qolorful VIP is the premium version of Qolorful. This version is 1.9.4.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f1dd468984d8c1c39159610ebebbc451bd67560d0dd5a208f233e555943979bd",
+  "subtitle": "Qolorful++ VIP version 1.9.4",
+  "tags": [
+   "qolorful",
+   "vip",
+   "premium",
+   "version"
+  ]
+ },
+ "me.ipalibrary.qrabberproqrabber": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "QRabber Pro is a QR code scanner and generator. It can scan QR codes using the device camera and also create QR codes from text or URLs. The app includes a history of scanned codes and supports sharing generated codes.",
+  "features": [
+   "QR scanning",
+   "QR generation",
+   "History",
+   "Sharing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d595612c71067f858d27e79124cca505df23d8fae7c326b3c72c0320ad501bc5",
+  "subtitle": "QR code scanner and generator",
+  "tags": [
+   "qr",
+   "scanner",
+   "generator",
+   "code",
+   "scan",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.quizletplusquizlet": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Quizlet Plus is a study app that provides tools for creating and using flashcards, practice tests, and study sets. It supports various study modes and helps users learn vocabulary, terms, and concepts. The app is developed by Quizlet Inc and is available in version 8.12.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a9f6ee8b17787b38ae05a60f884173052e40b6be3134f0315e961d23b93cf122",
+  "subtitle": "Study tools and flashcards app",
+  "tags": [
+   "study",
+   "flashcards",
+   "learning",
+   "education",
+   "quiz",
+   "vocabulary"
+  ]
+ },
+ "me.ipalibrary.rarevisionvhsretro80scam": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Rarevision VHS applies retro 80s VHS camcorder effects to your videos and photos. Includes authentic tracking noise, color bleed, static, and time-stamp overlays. Record in real time or apply effects to existing footage. Works on iPhone and iPad.",
+  "features": [
+   "Real-time effects",
+   "Time-stamp overlays",
+   "Tracking noise",
+   "Color bleed",
+   "Photo support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c005f26497b40277c85bf10cf65a5b138ad892ddbc6231134838b0dd89ab4404",
+  "subtitle": "Retro 80s VHS camcorder effects",
+  "tags": [
+   "vhs",
+   "retro",
+   "camcorder",
+   "video",
+   "effects",
+   "80s"
+  ]
+ },
+ "me.ipalibrary.rawpower": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "RAW Power is a professional photo editor designed for iOS. It supports editing RAW images and provides advanced controls for exposure, contrast, highlights, shadows, saturation, and more. The app offers non-destructive editing, allowing you to revert to the original at any time. It integrates with the Photos app and supports sharing to other apps.",
+  "features": [
+   "Non-destructive editing",
+   "RAW support",
+   "Advanced adjustments",
+   "Photos integration"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ad3eb0f86d3ede2fd31b150bf03a32f3ac0e99d8dca891168f68f66ea9213b37",
+  "subtitle": "Professional RAW photo editor for iOS",
+  "tags": [
+   "raw",
+   "photo",
+   "editor",
+   "ios",
+   "professional",
+   "non-destructive"
+  ]
+ },
+ "me.ipalibrary.rcamviprcam": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "RCam VIP is a camera application offering manual control over exposure, focus, and white balance. The app supports photo and video capture, including time-lapse and slow-motion modes. It includes a built-in editor for adjusting images before saving. The VIP version removes ads and unlocks all features.",
+  "features": [
+   "No Ads",
+   "Manual Controls",
+   "Time-Lapse",
+   "Slow-Motion",
+   "Built-in Editor"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "539d1cdf0f832ae5da9b72fa2163394685409a6b6e717a50027883c9a7765d78",
+  "subtitle": "Enhanced camera app with manual controls",
+  "tags": [
+   "camera",
+   "manual",
+   "photo",
+   "video",
+   "editor",
+   "vip"
+  ]
+ },
+ "me.ipalibrary.realbasspremiumrealbass": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Real Bass Premium is an application that provides a realistic bass guitar experience. The app allows users to play bass sounds on their device. It is available for use and has a version 6.12.5.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3ffb6c1db79f78e43f2afdb0a6220ebf1acae5dc676e60fe4a0eecd1116804cc",
+  "subtitle": "Real Bass Premium \u2013 Real Bass++",
+  "tags": [
+   "bass",
+   "music",
+   "instrument",
+   "sound",
+   "app"
+  ]
+ },
+ "me.ipalibrary.realdrumpremiumrealdrum": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Real Drum Premium is a realistic drum simulator that lets you play a variety of drum kits on your device. The app includes multiple drum sound packs and a responsive interface for drumming. It offers a full-screen playing area and supports both touch and keyboard input. The premium version provides access to all available drum kits and features without additional purchases.",
+  "features": [
+   "All drum kits unlocked",
+   "Multiple sound packs",
+   "Touch and keyboard input",
+   "Full-screen drumming"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1ed022f434aafce6bf075c3eea99cd96a088b2b79c1945aeaa24f014c6f44b24",
+  "subtitle": "Realistic drum kit with multiple sound packs",
+  "tags": [
+   "drums",
+   "music",
+   "simulator",
+   "realistic",
+   "premium",
+   "percussion"
+  ]
+ },
+ "me.ipalibrary.realguitarpremiumrealguitar": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Real Guitar Premium is a virtual guitar simulator that lets you play realistic guitar sounds on your device. It includes a variety of guitar models and sound effects to simulate playing an actual guitar. The app provides an interactive fretboard and strings for playing chords and melodies. It supports recording and playback of your performances.",
+  "features": [
+   "Realistic guitar sounds",
+   "Multiple guitar models",
+   "Recording and playback",
+   "Interactive fretboard"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "36095879c5299c2d7aca0d8ce11dd024ecdd64e145e45a2d5474e637ede6c5a9",
+  "subtitle": "Virtual guitar simulator with realistic sounds",
+  "tags": [
+   "guitar",
+   "simulator",
+   "music",
+   "instrument",
+   "sounds",
+   "record"
   ]
  },
  "me.keet.HDRezka": {
@@ -93689,6 +96313,29 @@
    "ranking"
   ]
  },
+ "opensource.pikapika": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Pikapika is an easy-to-use, ad-free client for browsing Bika (\u54d4\u5494) comics. It is available on Windows, macOS, Linux, Android, and iOS. The app supports downloading comics for offline reading and allows transferring downloads between devices.",
+  "features": [
+   "Ad-free",
+   "Supports downloads",
+   "Offline reading",
+   "Cross-platform",
+   "Transfer downloads between dev"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "22310125f844339b7e698e303bc523325573853376532af50943f647406e37c5",
+  "subtitle": "Ad-free client for browsing Bika comics on multiple platfor\u2026",
+  "tags": [
+   "comics",
+   "bika",
+   "reader",
+   "offline",
+   "download",
+   "cross-platform"
+  ]
+ },
  "org.TFLinks.app": {
   "category": "other",
   "date": "2026-11-07",
@@ -94703,18 +97350,17 @@
  },
  "org.provenance-emu.provenance.alpha": {
   "category": "games",
-  "date": "2026-12-09",
-  "description": "The official no-extensible Alpha version with bundle ID Alpha (42bbe8f). It does not contain commercial game ROMs or BIOS. This is a standalone release.",
+  "date": "2026-12-18",
+  "description": "Alpha builds of Provenance from the develop branch. These builds include the latest features and fixes but may contain bugs. Install alongside the stable version to test new features without losing your stable install. Supports 60+ retro gaming systems including NES, SNES, N64, Genesis, PlayStation, GBA, and many more.",
   "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "c2ef90eb63d184cd6f4fdb1c8110a942e8554a0e4f6be9e8c29f5b2fa66fc107",
-  "subtitle": "Alpha ROM No Extensible Edition",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f7c67dc13f52376409c83a8a8099239ded5288f4aafe874a0d3155052573ab63",
+  "subtitle": "Test latest retro emulator builds",
   "tags": [
+   "retro",
+   "emulator",
+   "gaming",
    "alpha",
-   "rom",
-   "bundle",
-   "no-extensible",
-   "unstable",
    "provenance"
   ]
  },
