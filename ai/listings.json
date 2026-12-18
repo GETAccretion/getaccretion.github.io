@@ -1933,25 +1933,21 @@
  },
  "app.molinete.aerio": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "AerioTV is a media player for iPhone, iPad, and tvOS that supports user-configured Dispatcharr, Xtream Codes, and M3U/EPG sources. It provides live TV, video-on-demand, radio, and recording features. The app does not include media or playlists; use only sources you are authorized to access. Requires iOS 18.0 or later.",
+  "date": "2026-12-18",
+  "description": "AerioTV plays IPTV services and playlists that you configure yourself. The app relies on your own IPTV sources and does not include any built-in content. Upstream project: https://github.com/jonzey231/AerioTV",
   "features": [
-   "Live TV",
-   "Video-on-demand",
-   "Radio",
-   "Recording",
-   "M3U/EPG support"
+   "User-configured IPTV",
+   "Playlist support"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "328fa5e2fa9a36197221bb2cb61f780b97c87703b73a0593194009d95dd465ce",
-  "subtitle": "Player for Dispatcharr, Xtream Codes, and M3U/EPG sources",
+  "src_hash": "a08201de1d273655a5a474fc413c4080f443e4194ec9449a2427604877cc37eb",
+  "subtitle": "Play your own IPTV services and playlists",
   "tags": [
    "iptv",
-   "m3u",
-   "epg",
-   "live tv",
-   "vod",
-   "radio"
+   "playlist",
+   "streaming",
+   "tv",
+   "player"
   ]
  },
  "app.monelyze.Budget": {
@@ -3855,25 +3851,25 @@
  },
  "cn.bobochang.sonar": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Sonar is a native music player for iOS 17+, macOS 14+, and Android 8.0+. It supports offline local music playback for MP3, FLAC, M4A, and WAV files, with automatic ID3 metadata and synchronized LRC lyrics. Online querying is available through NetEase via ChKSz. QQ Music, Kugou, and other sources are temporarily hidden and disabled. Existing favorites and backups are preserved; tracks from disabled sources are marked unavailable and excluded from playback. It provides local playlists, JSON backup, synchronized lyrics, and playback queues. The Mac app combines a menu bar library with a notch player; displays without a notch use a top capsule. Both surfaces share playback and library state. Th\u2026",
+  "date": "2026-12-18",
+  "description": "Sonar is a native music player for iOS 17+, macOS 14+, and Android 8.0+. It supports offline local music playback (MP3, FLAC, M4A, WAV) with automatic ID3 metadata and synchronized LRC lyrics. It also supports online querying through NetEase and ChKSz. QQ Music, Kugou, and other sources are temporarily hidden and disabled. Existing favorites and backups are preserved; tracks from disabled sources are marked unavailable and excluded from playback. Sonar provides local playlists, synchronized lyrics, and playback queues. The Mac app combines a menu bar library with a notch player; displays without a notch use a top capsule. Both surfaces share playback and library state. The Android client is\u2026",
   "features": [
-   "Offline playback",
+   "Offline local playback",
    "Synchronized lyrics",
    "Local playlists",
-   "JSON backup",
-   "Playback queues"
+   "Playback queues",
+   "JSON backup controls (Mac and "
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cc59a8473e14e667552d28a6126ff1afa0404c1eb628a46ba111c90d430778d1",
-  "subtitle": "Offline music player for iOS, macOS, Android",
+  "src_hash": "f83b0368779f6af27e57af8726b0a7ef1b151d474288ce9132bdd78b09c27b2a",
+  "subtitle": "Native music player for iOS, macOS, and Android",
   "tags": [
    "music",
    "player",
    "offline",
    "lyrics",
-   "local",
-   "backup"
+   "playlist",
+   "local"
   ]
  },
  "cn.bswbw.AppsDump": {
@@ -6733,23 +6729,20 @@
   ]
  },
  "com.SideStore.SideStore": {
-  "category": "developer",
-  "date": "2026-12-03",
-  "description": "SideStore is an untethered, community-driven alternative app store for non-jailbroken iOS devices. It resigns and installs .ipa files with your personal Apple ID and refreshes them in the background, so sideloading no longer requires AltServer.",
-  "features": [
-   "Untethered",
-   "Background refresh",
-   "No AltServer needed"
-  ],
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "SideStore is an iOS application that allows you to sideload apps onto your iOS device with just your Apple ID. The IPA is directly linked to the official assets of the project's GitHub releases, requiring self-signing for installation.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7ac42f16322f6f01ab60b24a7e05b34a247f7ac001580bb55a15dd0d78abe8ff",
-  "subtitle": "Sideload apps on iOS without a PC",
+  "src_hash": "ba5a6e1187161fb31656cd8cd7aef7df6ce9e4546bffa1528fe4d102bb9789fe",
+  "subtitle": "Sideload apps on iOS with your Apple ID",
   "tags": [
-   "sideloading",
-   "ipa",
-   "app-store",
+   "sideload",
    "ios",
-   "untethered"
+   "apple-id",
+   "ipa",
+   "github",
+   "utilities"
   ]
  },
  "com.SimpleBitStudios.VikingHeroTD": {
@@ -13880,24 +13873,24 @@
  },
  "com.calebtrueman.spitify": {
   "category": "entertainment",
-  "date": "2026-11-06",
-  "description": "Stream, play local files, or download music, podcasts, and audiobooks for offline listening. Control playback through your car or phone. No account is required to use the app, and recommendations are learned directly on your device to protect your privacy.",
+  "date": "2026-12-18",
+  "description": "Spitify lets you play your own music files, podcasts, and audiobooks on Android and iPhone. Listen on your phone or through your car's playback controls. No Spitify account is required, and recommendations are learned on your device.\n\nFeatures include a home screen with quick picks, generated playlists, Jump back in, Recently added, and top artists. The app is built with Kotlin, Jetpack Compose, and Media3 on Android, and SwiftUI, AVFoundation, and iOS 17+ on iPhone.",
   "features": [
-   "No Account Required",
-   "Offline Listening",
-   "Car Playback Support",
-   "Local File Playback",
-   "Online Streaming"
+   "No account required",
+   "On-device recommendations",
+   "Car playback controls",
+   "Generated playlists"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "b91fef01d8f05ee8eb0039b1729e40a88f9054fc8c7463463dcccf78feb56af4",
-  "subtitle": "Music, podcasts, and audiobooks for your device.",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7154e827d1e450aaeaa4ed07c8597c500ea35913914c4a359e7fcbfa518cdcad",
+  "subtitle": "Play your own music, podcasts, and audiobooks.",
   "tags": [
    "music",
    "podcasts",
    "audiobooks",
-   "streaming",
-   "offline"
+   "player",
+   "android",
+   "iphone"
   ]
  },
  "com.caliberfitness.app": {
@@ -18945,6 +18938,29 @@
    "audio"
   ]
  },
+ "com.dtl21.Recon-Bolt": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "A third-party iOS companion for Valorant. It provides match stats, rank history, and store rotation. The default subscription includes versions with home screen and lock screen widgets, using 2 App IDs. To save an App ID, download the NoWidgets IPA from the upstream release page and sideload manually. Both versions share the same main app Bundle ID, so they cannot be installed as two separate apps; switching may overwrite the current installation. This is not an official Riot product; check Riot's third-party application policy before logging in.",
+  "features": [
+   "Match stats",
+   "Rank history",
+   "Store rotation",
+   "Home screen widgets",
+   "Lock screen widgets"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "33a02c377722fa4d761e0c941e9dc8b8f2fc9c6148a09315b406db57250d531c",
+  "subtitle": "Valorant stats, rank history, and shop rotation",
+  "tags": [
+   "valorant",
+   "stats",
+   "rank",
+   "shop",
+   "widget",
+   "companion"
+  ]
+ },
  "com.duanju.duanjuApp": {
   "category": "utilities",
   "date": "2026-11-12",
@@ -20867,24 +20883,24 @@
  },
  "com.example.Mirarr": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "Mirarr is an open-source cross-platform app for movies and TV shows. The official unsigned GitHub Release IPA can be signed by SideStore. Use only with media sources you are authorized to access. Requires iOS 13 or later.",
+  "date": "2026-12-18",
+  "description": "Mirarr is an app for browsing movie and TV series information and managing viewing records. Content availability depends on the services you connect to. This app is based on an open-source project.",
   "features": [
-   "Open source",
-   "Cross-platform",
-   "Official GitHub release",
-   "SideStore signing supported"
+   "Browse movie info",
+   "Browse TV series info",
+   "Manage watch history",
+   "Open-source based"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e6d0e28560011c288d5cf85560e8a67dd5c0d66d45018ad20778a30bc85a3233",
-  "subtitle": "Open-source cross-platform movie and TV app",
+  "src_hash": "58646638fd8a7e1fc0c376b61201ea6f20dc9af1b8223ba0c0ca5b1b296a51bb",
+  "subtitle": "Browse movies and shows, manage watch history",
   "tags": [
    "movies",
    "tv",
-   "streaming",
-   "open-source",
-   "ios",
-   "media"
+   "watchlist",
+   "history",
+   "entertainment",
+   "open-source"
   ]
  },
  "com.example.acela": {
@@ -22267,19 +22283,18 @@
  },
  "com.flectar.mail": {
   "category": "utilities",
-  "date": "2026-12-09",
-  "description": "Flectar Mail is an email client built for speed. It offers native performance, instant startup, and uses about 20 MB of private memory at idle. The app was discovered via GitHub popularity signals, with 3581 repository stars at the time of addition; this is not a user rating. Please note that the package is not security-audited or endorsed. Review the upstream project before installing.",
+  "date": "2026-12-18",
+  "description": "Flectar Mail is a preview version of an email client for iOS. Before using it with a real mailbox, check upstream support and privacy documentation.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7d08aad55c06056ddeffe638ee05829e3ef528d3f0c9acd71adcfafc27c6735c",
-  "subtitle": "Fast, native email client with low memory use",
+  "src_hash": "51a36789d952f75487bc67044bac66a01be26aabda8bf80f3923fde53103bb2f",
+  "subtitle": "iOS email client preview",
   "tags": [
    "email",
    "client",
-   "fast",
-   "native",
-   "low-memory",
-   "mail"
+   "ios",
+   "mail",
+   "preview"
   ]
  },
  "com.fleurbudget": {
@@ -28215,24 +28230,18 @@
  },
  "com.guohuiyuan.musicdl": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "MusicDL is a cross-platform music search and download app. It is provided as an unsigned iOS IPA for self-signing. Use it only to access content you are authorized to download. The app was automatically discovered and is not security-audited or endorsed. Review the upstream project before installing.",
-  "features": [
-   "Cross-platform",
-   "Music search",
-   "Music download",
-   "Unsigned IPA for self-signing"
-  ],
+  "date": "2026-12-18",
+  "description": "MusicDL provides music search and download from multiple sources. Please only obtain authorized content. The upstream project is available on GitHub.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8d9dde842ea1a96706befadbfa2c6d108013c8330a9c4ebd458225da238c41c7",
-  "subtitle": "Cross-platform music search and download tool for authorize\u2026",
+  "src_hash": "e1b009f9ec85208fb4087d673105effa24e480c25b9278f25185e1298df4f068",
+  "subtitle": "Multi-source music search and download",
   "tags": [
    "music",
-   "download",
    "search",
-   "ipa",
-   "ios",
-   "self-sign"
+   "download",
+   "multi-source",
+   "authorized"
   ]
  },
  "com.guthookhikes.ATHiker": {
@@ -29246,19 +29255,19 @@
  },
  "com.henge.app": {
   "category": "utilities",
-  "date": "2026-11-07",
-  "description": "Henge emulates macOS on iOS and iPadOS, installed directly on the device. This is the first release of the emulator.",
+  "date": "2026-12-18",
+  "description": "Henge lets you run macOS virtual environments on your iPhone or iPad. Note that it consumes significant system resources. The project is based on an upstream open-source project by Leviidev.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d34210a55067cd3730b08f1e2cd6d11f176f56770da779494137d7b149dbee9f",
-  "subtitle": "Run macOS on iPhone and iPad",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "69d78f613915e01765a1f11a88c8784e69e486046afbd8df7d840ddca92f9bc3",
+  "subtitle": "Run macOS virtual environments on iPhone or iPad",
   "tags": [
    "macos",
-   "emulator",
-   "ios",
-   "ipados",
-   "sideload",
-   "utility"
+   "virtualization",
+   "iphone",
+   "ipad",
+   "utility",
+   "emulator"
   ]
  },
  "com.hentaipark.hentaiPark": {
@@ -36776,23 +36785,19 @@
   ]
  },
  "com.jevon.pocket8": {
-  "category": "developer",
-  "date": "2026-11-03",
-  "description": "Pocket8 is a native iOS application developed by jevonlipsey. It includes a native engine that runs on iOS. The app is associated with FastSign and CertFish, which provide a way to sideload apps onto iOS devices.",
-  "features": [
-   "Native Engine",
-   "Sideloading"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "2627b960ce80a8d005671b7c22447dbf159457315a71a90bbd4cab243a70a2a7",
-  "subtitle": "Native iOS engine for sideloading apps",
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Pocket8 lets you browse and run PICO-8 virtual console cartridges on iOS. It is based on the upstream project at github.com/jevonlipsey/pico-ios.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d3b800c068a181f9e5b265c570541687189f6a27c787580da94245de3144f513",
+  "subtitle": "Run PICO-8 cartridges on iOS",
   "tags": [
-   "developer",
-   "sideload",
-   "ios",
-   "native",
-   "engine",
-   "certfish"
+   "pico-8",
+   "cartridges",
+   "retro",
+   "emulator",
+   "ios"
   ]
  },
  "com.jeyluta.camera7pro": {
@@ -40549,6 +40554,29 @@
    "secure"
   ]
  },
+ "com.lollipopkit.toolbox": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "ServerBox is a cross-platform toolbox for monitoring and managing Linux, Unix, and Windows servers. It provides live metrics, SSH/Mosh terminals, file management, container and virtualization management, remote desktop, and an AI Agent. All tools are integrated into a single app.",
+  "features": [
+   "Live metrics",
+   "SSH/Mosh terminals",
+   "File management",
+   "Containers and virtualization",
+   "Remote desktop"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3ad57d7c7c31f4d8b2e4943debd7462b9c684e37bfbdcbb439b4f69f34442496",
+  "subtitle": "Server monitoring and management toolbox",
+  "tags": [
+   "server",
+   "monitoring",
+   "ssh",
+   "linux",
+   "windows",
+   "management"
+  ]
+ },
  "com.londonappstudio.Charging-Animation": {
   "category": "utilities",
   "date": "2026-10-14",
@@ -42823,23 +42851,17 @@
  },
  "com.minh-ton.Reynard": {
   "category": "utilities",
-  "date": "2026-12-08",
-  "description": "Reynard is a web browser for iOS that uses the Gecko engine, providing desktop-class rendering and support for extensions. It requires iOS 13 or later. The app is based on the upstream release and is provided as a non-jailbroken IPA. It is licensed under GPL-3.0 and distributed directly from the upstream GitHub release without repackaging.",
-  "features": [
-   "Desktop-class rendering",
-   "Extension support",
-   "Open source (GPL-3.0)",
-   "Direct from upstream release"
-  ],
+  "date": "2026-12-18",
+  "description": "Reynard Browser is an iOS browser based on Gecko. Some sites or system integration features may be limited.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "370c31157a43d69abae89f59c2ce2375867deaf7e4e72dba3e476770afc1cb83",
-  "subtitle": "Gecko-based iOS browser with desktop-class rendering",
+  "src_hash": "f422d42fb81b02b752ba4a110af50a96bd2d068888343112162812147295ea8d",
+  "subtitle": "Gecko-based iOS browser with limited site integration",
   "tags": [
    "browser",
    "gecko",
    "ios",
-   "extensions",
-   "open-source"
+   "web"
   ]
  },
  "com.miniclip.8ballpoolmult": {
@@ -44193,22 +44215,26 @@
   ]
  },
  "com.music.bitchord": {
-  "category": "photo-video",
-  "date": "2026-11-04",
-  "description": "BitChord is a modern YouTube music client featuring clean aesthetics inspired by Apple Music. It supports word-synced lyrics for playback.",
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "BitChord is a native SwiftUI app for iOS that lets you search, browse, and play the YouTube Music catalogue. It includes synced lyrics from a dozen providers, downloads, crossfade, Automix, SMB and WebDAV library support, Last.fm scrobbling, and Listen Together. Requires iOS 17 or later.",
   "features": [
-   "Word-Synced Lyrics"
+   "Synced lyrics",
+   "Downloads",
+   "Crossfade",
+   "Automix",
+   "Listen Together"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e957885bd9934b32310e59df5b462a04c5625ab9c17843e55c11732b186e57b7",
-  "subtitle": "Modern YouTube music client with synced lyrics",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c58e24b0d46ec174d283821a088f5badb5f28557940a81ce1306b3d85c4136c1",
+  "subtitle": "Native SwiftUI YouTube Music client with lyrics and downloa\u2026",
   "tags": [
-   "youtube",
+   "youtube music",
    "music",
-   "client",
    "lyrics",
-   "apple-music",
-   "modern"
+   "downloads",
+   "swiftui",
+   "ios"
   ]
  },
  "com.music.bitchord.1.0.1": {
@@ -52782,6 +52808,26 @@
    "tweaks"
   ]
  },
+ "com.reelflow.app": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "ReelFlow is a video player app. It downloads the IPA file directly from the project's GitHub Release official assets. Users need to sign and install the app themselves.",
+  "features": [
+   "Direct GitHub Release download",
+   "Self-signing required"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a9df6bd7243f760a3c414ab0071f936300197a821aa15cd2d4472211cea75c28",
+  "subtitle": "Video player with direct GitHub release installs",
+  "tags": [
+   "video",
+   "player",
+   "github",
+   "ipa",
+   "install",
+   "sign"
+  ]
+ },
  "com.reezo.RezooPipCam": {
   "category": "photo-video",
   "date": "2026-11-02",
@@ -55622,6 +55668,22 @@
    "assistant"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a1452": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Stremio 2.1.1 Beta 25 is a beta version of the Stremio media center app. This IPA file is provided by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9853c6f15f987f507da5601b966c8a7f3fa2b6ede779bfcf91b8522e3affc61b",
+  "subtitle": "Beta 25 of Stremio 2.1.1",
+  "tags": [
+   "stremio",
+   "beta",
+   "media",
+   "video",
+   "streaming"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a1682": {
   "category": "photo-video",
   "date": "2026-12-18",
@@ -55634,6 +55696,20 @@
    "photo",
    "editor",
    "polarr"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a1948": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Snappier IPTV is an IPTV player app. It plays IPTV streams. The app is from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ab0b1ac06505dec46e25b8149a778672cfec053d283cac96c1606ca809b92fc4",
+  "subtitle": "IPTV player",
+  "tags": [
+   "iptv",
+   "player",
+   "streams"
   ]
  },
  "com.shrubhub.moes.a1757008016.a2103": {
@@ -56163,6 +56239,23 @@
    "sharing"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a8824": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Spotify 9.2.0 Moe Eevee Revived by jaydenjcp Pro is a version of the Spotify app. It is provided by Moe's App Hub. The app is labeled as Pro and Revived. The source text does not describe features or functionality beyond this version and naming.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2b7b7ddec36342cad05b7c79ba8d10084a841173a18e7533618008d8d2cbdd2b",
+  "subtitle": "Spotify 9.2.0 Moe Eevee Revived by jaydenjcp Pro",
+  "tags": [
+   "spotify",
+   "music",
+   "streaming",
+   "pro",
+   "revived",
+   "app"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a8847": {
   "category": "other",
   "date": "2026-12-18",
@@ -56211,6 +56304,16 @@
    "moe"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a9382": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Syfer is an app developed by Moe's App Hub. The available description is minimal and does not provide further details about the app's features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d3617352f2621411b6dee2f7ffe41d50bf8d7b79ae338f58663e07ee8a9868f7",
+  "subtitle": "Syfer by Moe's App Hub",
+  "tags": []
+ },
  "com.shrubhub.moes.a1757008016.a9548": {
   "category": "developer",
   "date": "2026-12-16",
@@ -56223,6 +56326,25 @@
    "esign",
    "moe's app hub",
    "developer tools"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a9581": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Soundcloud 8.52.1 Adfree is an iOS release entry for SoundCloud: The Music You Love. This version is ad-free. The app provides access to SoundCloud's music catalog, including tracks, playlists, and discovery features. The listing includes version 8.52.1, file size, icon, and install details.",
+  "features": [
+   "Ad-free"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "66e88cd9728005e84575ab9c8557565a55b178d769602d88c529d168b9499007",
+  "subtitle": "SoundCloud music player without ads",
+  "tags": [
+   "music",
+   "soundcloud",
+   "adfree",
+   "player",
+   "streaming",
+   "audio"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9788": {
@@ -56369,6 +56491,20 @@
    "enhance"
   ]
  },
+ "com.shrubhub.moes.a1758407187.a7956": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Stik Debug 2.2.2 is a debug release intended for testing purposes. This version is not available on the App Store. It includes version, file size, icon, and installation details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d3c4d8953b1e9908b1d60364d753e6b4d3a5acd1a4e9a206c3d25a969f9a8175",
+  "subtitle": "Debug build for testing",
+  "tags": [
+   "debug",
+   "testing",
+   "release"
+  ]
+ },
  "com.shrubhub.moes.a1758516364.a8817": {
   "category": "utilities",
   "date": "2026-12-17",
@@ -56428,6 +56564,38 @@
   "subtitle": "Hevy Pro by Moe's App Hub",
   "tags": []
  },
+ "com.shrubhub.moes.a1758660713.a5514": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Stndrd Pro is an app developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "da6ca26dec20aad20e39e5eea7545f57c2335029274ab8c90c95f6b9bba1e7c9",
+  "subtitle": "Stndrd Pro from Moe's App Hub",
+  "tags": [
+   "stndrd",
+   "pro",
+   "moes",
+   "app",
+   "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1758660766.a8390": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "SNOW Pro is a photo and video editing application. It offers a range of editing tools for enhancing images and videos. The app provides various filters and effects to apply to your media. It supports basic editing functions like cropping, adjusting brightness, and adding text overlays. SNOW Pro allows you to import media from your device's gallery. You can also capture new photos or videos directly within the app. The app includes a user-friendly interface for easy navigation. It saves edited media in high resolution.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3b5c495aab4ac41f94ce5706fd8a9381d4e86e0b552fac380e2bb2cd02c84a4e",
+  "subtitle": "Photo and video editing app",
+  "tags": [
+   "photo",
+   "video",
+   "editor",
+   "filters",
+   "effects"
+  ]
+ },
  "com.shrubhub.moes.a1758660798.a7595": {
   "category": "other",
   "date": "2026-12-18",
@@ -56452,6 +56620,20 @@
   "src_hash": "6ae0717104d12284cdde7e4704574689d660beb2ca40ccc46cc164b01f853eb4",
   "subtitle": "Fitbod",
   "tags": []
+ },
+ "com.shrubhub.moes.a1758660911.a5300": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SnapEdit is a photo editing application developed by Moe's App Hub. The app provides basic photo editing capabilities. It is available for download.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "faa710b34625392ba892e9845aa57234f402c8a6cb8145eaf346cd7c0df69c24",
+  "subtitle": "Photo editing tool from Moe's App Hub",
+  "tags": [
+   "photo",
+   "edit",
+   "app"
+  ]
  },
  "com.shrubhub.moes.a1758661523.a6940": {
   "category": "utilities",
@@ -56558,6 +56740,22 @@
    "moe"
   ]
  },
+ "com.shrubhub.moes.a1758662238.a2887": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Shapr3D is a 3D modeling app developed by Moe's App Hub. The app provides tools for creating and editing 3D models. It is designed for users who need a straightforward 3D modeling solution.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c49e1ce8fadeda1776c61d8659c8471f6e5ac5d89cdbcdd9a729f0fecfbdd6e6",
+  "subtitle": "3D modeling app from Moe's App Hub",
+  "tags": [
+   "3d",
+   "modeling",
+   "design",
+   "cad",
+   "tools"
+  ]
+ },
  "com.shrubhub.moes.a1758662330.a5747": {
   "category": "other",
   "date": "2026-12-17",
@@ -56611,6 +56809,19 @@
    "display"
   ]
  },
+ "com.shrubhub.moes.a1758662912.a4340": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Superagent is an app developed by Moe's App Hub. No additional features or details are provided in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "eefce4efea83aeb3fc91b379b60e9477d819bec09391b2ae6c89b71c59b88d09",
+  "subtitle": "Superagent app from Moe's App Hub",
+  "tags": [
+   "superagent",
+   "moe's app hub"
+  ]
+ },
  "com.shrubhub.moes.a1758662968.a2643": {
   "category": "utilities",
   "date": "2026-12-16",
@@ -56653,6 +56864,41 @@
    "distance tracker",
    "fitness",
    "health"
+  ]
+ },
+ "com.shrubhub.moes.a1758663011.a1964": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Renovate AI is a tool that uses artificial intelligence to help you visualize home renovation ideas. It can generate images of renovated rooms based on your input. The app is designed to assist with planning and inspiration for home improvement projects. It is developed by Moe's App Hub.",
+  "features": [
+   "AI-generated room images",
+   "Renovation visualization"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e7f5bf16d1f9137dbf9328bbd25e0943024e1233535c51ed6d9777298c792d52",
+  "subtitle": "AI Home Renovation Visualizer",
+  "tags": [
+   "ai",
+   "renovation",
+   "home",
+   "visualization",
+   "interior",
+   "design"
+  ]
+ },
+ "com.shrubhub.moes.a1758663047.a1537": {
+  "category": "lifestyle",
+  "date": "2026-12-18",
+  "description": "Six Pack Abs - Abs Workout is a fitness app developed by Moe's App Hub. The app provides workouts focused on abdominal exercises to help users train their core muscles.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ae672554dc1d1845946a884cbf380a2f627fe93b09d421264ddff18aeb2819e0",
+  "subtitle": "Six Pack Abs - Abs Workout",
+  "tags": [
+   "abs",
+   "workout",
+   "fitness",
+   "core"
   ]
  },
  "com.shrubhub.moes.a1758759820.a7418": {
@@ -56735,6 +56981,44 @@
    "productivity"
   ]
  },
+ "com.shrubhub.moes.a1759246108.a8938": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "SoundCloud GO Unlocked 8.86.0 Pro provides access to SoundCloud's music streaming service. This version includes the GO subscription features unlocked, allowing you to listen to tracks offline and without ads. The app is from Moe's App Hub.",
+  "features": [
+   "Unlocked GO",
+   "Offline listening",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0dd245cbc06b12842ec0a6ef5b6a7d49a60dc892360c48ee96bdc4da5e746792",
+  "subtitle": "SoundCloud GO Unlocked Version 8.86.0",
+  "tags": [
+   "soundcloud",
+   "music",
+   "streaming",
+   "unlocked",
+   "offline",
+   "no ads"
+  ]
+ },
+ "com.shrubhub.moes.a1759776437.a1342": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Shadow Rocket 2.2.72 Pro Moe is an app developed by Moe's App Hub. The description from the source contains no additional factual information about the app's features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "16dcf1c86dd57a001b2e0a2314fff42869e738771de5acf7ac636dc5281c035b",
+  "subtitle": "Shadow Rocket 2.2.72 Pro Moe",
+  "tags": [
+   "shadow",
+   "rocket",
+   "pro",
+   "moe",
+   "app",
+   "hub"
+  ]
+ },
  "com.shrubhub.moes.a1759872538.a5622": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -56788,6 +57072,22 @@
    "chat"
   ]
  },
+ "com.shrubhub.moes.a1760679599.a3413": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Swiftgram Pro is a modified version of the Telegram messaging app. It adds a menu that opens when you hold down the 'ask a question' button. The app includes a patch labeled TGExtra and PREMIUM. No further details are provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d4c054722ab63f7ddcacf8e63cb7315e54afbbeb3dc9e36a89c91441221cf5de",
+  "subtitle": "Advanced Telegram client with menu",
+  "tags": [
+   "telegram",
+   "messaging",
+   "menu",
+   "modified",
+   "premium"
+  ]
+ },
  "com.shrubhub.moes.a1760726513.a5908": {
   "category": "other",
   "date": "2026-12-16",
@@ -56837,6 +57137,22 @@
    "utility"
   ]
  },
+ "com.shrubhub.moes.a1760733088.a4290": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Spatial Camera lets you capture spatial photos and videos directly on your iPhone. It uses the device's camera to create immersive 3D content that can be viewed on compatible devices. The app provides a simple interface for recording and saving spatial media.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b43ff1981fde8c51b3c1ba8300162084da421cb4a30c270788ae8f41595993dd",
+  "subtitle": "Capture spatial photos and videos",
+  "tags": [
+   "spatial",
+   "camera",
+   "3d",
+   "photo",
+   "video"
+  ]
+ },
  "com.shrubhub.moes.a1761765899.a3710": {
   "category": "other",
   "date": "2026-12-17",
@@ -56884,6 +57200,23 @@
    "release",
    "version",
    "install"
+  ]
+ },
+ "com.shrubhub.moes.a1763748503.a7455": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Swiftgram Crack Files 1.1-7 is an iOS release entry for Swiftgram, a Telegram mod client, on Moe's App Hub. The entry includes version, file size, and icon information for the client.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5bc690751c45c677639d25c62186cea0c3dec38151309251d14a4f64ed3b7ec1",
+  "subtitle": "Swiftgram Telegram mod client release entry",
+  "tags": [
+   "swiftgram",
+   "telegram",
+   "mod",
+   "client",
+   "ios",
+   "release"
   ]
  },
  "com.shrubhub.moes.a1764736160.a2702": {
@@ -57038,6 +57371,22 @@
    "social"
   ]
  },
+ "com.shrubhub.moes.a1768418940.a1946": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Swiftgram Pro is a messaging app that offers an extra version with additional features. The app includes a settings menu where users can hold down the \"ask a question\" option.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9a21a402595a2e59bd17a2a7e412e98743f0bc9580ab89b2fef465487fc0037f",
+  "subtitle": "Swiftgram Pro 13.0 TG Extra 1.7.7",
+  "tags": [
+   "messaging",
+   "swiftgram",
+   "telegram",
+   "extra",
+   "settings"
+  ]
+ },
  "com.shrubhub.moes.a1768769212.a1511": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -57053,6 +57402,23 @@
    "example",
    "resource",
    "setup"
+  ]
+ },
+ "com.shrubhub.moes.a1769231115.a3988": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Reddit 2026.45.1 MoesReddit 4.7.1 Moe is a modified version of the Reddit app. It includes a mod menu that can be opened by holding down with three fingers. The app is provided by Moe's App Hub.",
+  "features": [
+   "Mod menu"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "016d4addf7c4023a55adccb2dff3850681d927d58cd60c13dedb69bd470e8a9b",
+  "subtitle": "Reddit client with mod menu",
+  "tags": [
+   "reddit",
+   "mod",
+   "menu",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1769715272.a7026": {
@@ -57121,6 +57487,39 @@
    "hub"
   ]
  },
+ "com.shrubhub.moes.a1772060639.a8488": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Red Dead Redemption 2 Kamo Hacks is a non-App-Store release entry on Moe's App Hub. It provides version, file size, and install details. No further features or content are specified.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dc8488f79fdb0982570f61dbe1abe6b2cd5f2016e79f76cdf5e8d49bf7ce06dc",
+  "subtitle": "Non-App-Store entry for RDR2 fan tool",
+  "tags": [
+   "red dead redemption 2",
+   "kamo",
+   "hacks",
+   "non-app-store",
+   "install",
+   "details"
+  ]
+ },
+ "com.shrubhub.moes.a1772074753.a1762": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Satella Elite 2026 is a utility app released outside the App Store. It provides version, file size, and usage information. The app is available through Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d2e42bfcaed25e293f8339d5e661deedad8985f1bd376e91021bbad9ba08ead4",
+  "subtitle": "Utility release with version and file size details",
+  "tags": [
+   "utility",
+   "release",
+   "version",
+   "file-size",
+   "usage"
+  ]
+ },
  "com.shrubhub.moes.a1772164553.a2455": {
   "category": "other",
   "date": "2026-12-17",
@@ -57137,6 +57536,20 @@
    "run",
    "phone",
    "native"
+  ]
+ },
+ "com.shrubhub.moes.a1775161063.a6699": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remodex 1.3 Pro is a remote control app by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9278160fbde24487f001390a564fe5602562ef98d19c7a864fae7355d8a879b6",
+  "subtitle": "Remote control app",
+  "tags": [
+   "remote",
+   "control",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1776873562.a1009": {
@@ -57170,6 +57583,38 @@
    "photo",
    "video",
    "sharing"
+  ]
+ },
+ "com.shrubhub.moes.a1778444395.a1634": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Swiftgram Pro includes a feature to hold down and ask a question under the settings. The app includes SG Pro.",
+  "features": [
+   "Premium"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c17ea059956cfcc850bb0ff1a3f58b847fa0b224c4ae2bc9a56982f2911206db",
+  "subtitle": "Swiftgram Pro 13.0 with Premium features",
+  "tags": [
+   "swiftgram",
+   "pro",
+   "premium",
+   "settings",
+   "question"
+  ]
+ },
+ "com.shrubhub.moes.a1779210558.a6136": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remodex 1.6 is a remote control application developed by Moe's App Hub. The app allows you to control compatible devices remotely.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "af434216cf48c52dc51101c3e3b2df046aa7555c9a0ab14ab961d182021f3eb6",
+  "subtitle": "Remote control app from Moe's App Hub",
+  "tags": [
+   "remote",
+   "control",
+   "device"
   ]
  },
  "com.shrubhub.moes.a1779293035.a1591": {
@@ -57219,6 +57664,23 @@
    "moe",
    "patched",
    "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1781213117.a4442": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "SoundCloud 8.86.0 Nexa vaxmg B5 is an entertainment app developed by Moe's App Hub. The description in the source does not provide any additional details about features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7b9a4258b376fab573ff2dfbc731ccd66026359653a7880d41d8301aea946bf3",
+  "subtitle": "SoundCloud 8.86.0 Nexa vaxmg B5",
+  "tags": [
+   "soundcloud",
+   "music",
+   "audio",
+   "streaming",
+   "entertainment",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1784255506.a1598": {
@@ -57321,6 +57783,21 @@
    "videos"
   ]
  },
+ "com.shrubhub.moes.a1789672464.a3215": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Spotify 9.2.0 Liquid Glass Edition Vitrine 1.0B16 is available for download from Moe's App Hub. This version is presented as a Liquid Glass Edition with a Vitrine build.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2184326e8a1b01ff91fc313c79bec41f1e6903f67733cc439f19b849211b2c62",
+  "subtitle": "Spotify 9.2.0 Liquid Glass Edition",
+  "tags": [
+   "spotify",
+   "music",
+   "edition",
+   "download"
+  ]
+ },
  "com.shrubhub.moes.a1790613010.a6710": {
   "category": "other",
   "date": "2026-12-17",
@@ -57368,6 +57845,37 @@
    "social"
   ]
  },
+ "com.shrubhub.moes.a1791483435.a4374": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Spotify 9.1.90 Moe Vitrine 1.0 B 7 is a version of the Spotify app from Moe's App Hub. The source description provides no further details about features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b33d95d4faf31627b534f215ed85ece1e351f870bf0f886a4c7b6b855b0aedf7",
+  "subtitle": "Spotify 9.1.90 Moe Vitrine 1.0 B 7",
+  "tags": [
+   "spotify",
+   "music",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1793212948.a1269": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "SmartTube is a YouTube client for iOS developed by Moe's App Hub. It provides an alternative way to watch YouTube videos on your device.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8463cd0125f625a5fc908ac7fe80373d80f4e533450562f8c9dccb9dbe3a86bd",
+  "subtitle": "YouTube client for iOS",
+  "tags": [
+   "youtube",
+   "client",
+   "video",
+   "ios",
+   "streaming",
+   "watch"
+  ]
+ },
  "com.shrubhub.moes.a1793982741.a4491": {
   "category": "other",
   "date": "2026-12-17",
@@ -57382,6 +57890,20 @@
    "run",
    "native",
    "henge"
+  ]
+ },
+ "com.shrubhub.moes.a1794431724.a6731": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Regitela 1.0.0 Moe Just Patch is a patch released by Moe's App Hub. This is version 1.0.0 of the patch.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1f02ea78e0dced1f2e6d69a759ae45382e984063ea27837875111114cecac489",
+  "subtitle": "Regitela 1.0.0 Patch by Moe's App Hub",
+  "tags": [
+   "patch",
+   "regitela",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1794431730.a9261": {
@@ -73240,25 +73762,25 @@
  },
  "com.xycz.simple-live": {
   "category": "entertainment",
-  "date": "2026-11-30",
-  "description": "Simple Live is an open-source live stream aggregator built with Flutter. It supports live streams and chat from Huya, Douyu, Bilibili, Douyin, Kuaishou, and other platforms. It also includes public IPTV live sources. Features include favorites, tags, history, chat word filtering, import/export of settings, and sync via room service, LAN, or WebDAV.",
+  "date": "2026-12-18",
+  "description": "Simple Live is an open-source live streaming aggregator built with Flutter. It supports live streams and danmaku from Huya, Douyu, Bilibili, Douyin, and Kuaishou. It also includes public IPTV channels. Features include favorites, tags, watch history, danmaku word blocking, configurable import/export, and synchronization via room service, local network, or WebDAV.",
   "features": [
    "Open Source",
-   "Multi-platform Support",
+   "Multi-platform",
+   "Danmaku Support",
    "IPTV Included",
-   "Sync via LAN/WebDAV",
-   "Import/Export Config"
+   "Sync via WebDAV"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "79a08f02c06274c741eab4717104afc7cbcca9fe5a04fdc64699acdafc984349",
-  "subtitle": "Multi-platform live stream aggregator with chat and IPTV",
+  "src_hash": "9e5123c7d584c5a4737a3cc1f91e79c9b4462579cab5daeff29b2d8243be50c1",
+  "subtitle": "Multi-platform live streaming aggregator",
   "tags": [
    "live",
-   "stream",
-   "aggregator",
+   "streaming",
+   "danmaku",
    "iptv",
    "flutter",
-   "opensource"
+   "aggregator"
   ]
  },
  "com.yadux.Speak4Me": {
@@ -77887,17 +78409,19 @@
  },
  "dev.margbug.mydouyin.ios": {
   "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "MyDouyin is a community iOS app distributed as a stable upstream IPA. It was automatically discovered using GitHub popularity and recent-activity signals, with 4946 repository stars at the time of addition (this is not a user rating). The package is not security-audited or endorsed; review the upstream project before installing.",
+  "date": "2026-12-18",
+  "description": "\u7531 margbug01 \u7ef4\u62a4\u7684\u6296\u97f3\u5185\u5bb9\u6d4f\u89c8\u5ba2\u6237\u7aef\u3002\u670d\u52a1\u53d8\u5316\u53ef\u80fd\u5f71\u54cd\u529f\u80fd\u3002\u4e0a\u6e38\u9879\u76ee\uff1ahttps://github.com/margbug01/MyDouyin",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "53143036237783d2d634212201107f11a75f97b8881e0402876cd933ef8c2438",
-  "subtitle": "Community iOS app distributed as a stable upstream IPA",
+  "src_hash": "25e1cc6553fdeaf4b1c7a5b0f7a6d3ec2ed73fe7c50202b643572f8b5f5a5d9b",
+  "subtitle": "\u6296\u97f3\u5185\u5bb9\u6d4f\u89c8\u5ba2\u6237\u7aef",
   "tags": [
-   "community",
-   "ipa",
-   "github",
-   "ios"
+   "douyin",
+   "client",
+   "browse",
+   "content",
+   "video",
+   "entertainment"
   ]
  },
  "dev.melee.melee-pc.KMT3995P5V": {
@@ -78183,20 +78707,24 @@
   ]
  },
  "dev.twilitrealm.dusk": {
-  "category": "other",
-  "date": "2026-10-20",
-  "description": "Dusklight is a reverse-engineered reimplementation of Twilight Princess. It aims to be as accurate as possible to the original.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "48b116763f8df8e8d94612ede7f6217124a71e1a74b9389cf70268f167bf84dd",
-  "subtitle": "Reverse-engineered Twilight Princess reimplementation",
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Dusklight is a reverse-engineered reimplementation of Twilight Princess. It aims to be as accurate as possible to the original while also providing new options, enhancements, and tools to customize your experience. Dusklight does not provide any copyrighted assets. You must provide your own copy of the original game. At a minimum, Dusklight requires a GPU with support for D3D12, Vulkan 1.1+, or Metal. For older devices, best-effort support is provided for D3D11 and OpenGL ES (Android), but will not achieve full accuracy or performance. Your experience with specific hardware, operating systems, and drivers may vary. Dusklight currently supports all commercial discs except for Wii's Korean re\u2026",
+  "features": [
+   "Accurate to original",
+   "New options",
+   "Enhancements",
+   "Customization tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "746a45c076a3ecb9fe12af7a7c1fdd741950e3f59a7bc2f9df15e472be48b7d3",
+  "subtitle": "Reverse-engineered reimplementation of Twilight Princess",
   "tags": [
-   "dusklight",
-   "twilight",
-   "princess",
+   "twilight princess",
    "reimplementation",
-   "reverse",
-   "engineered"
+   "emulator",
+   "game",
+   "zelda"
   ]
  },
  "dev.vita3k.Vita3KIos": {
@@ -80465,6 +80993,23 @@
    "retro"
   ]
  },
+ "io.github.ccch1mneyyy.dshgo": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "DSH Go is a community iOS app distributed as a stable upstream IPA. It was automatically discovered using GitHub popularity and recent-activity signals, with 61,838 repository stars at the time of addition (this is not a user rating). The app is not security-audited or endorsed; review the upstream project before installing.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "331006a930302c8221cc0c60c5424c1bc57c420ab3f388fe5f7b2280a1a3e4e8",
+  "subtitle": "Community iOS app distributed as stable upstream IPA",
+  "tags": [
+   "ios",
+   "community",
+   "ipa",
+   "github",
+   "upstream",
+   "app"
+  ]
+ },
  "io.github.clabeuhtegrite.cartouche": {
   "category": "games",
   "date": "2026-11-16",
@@ -81519,25 +82064,25 @@
  },
  "io.linuxserver.sealskinisolation": {
   "category": "utilities",
-  "date": "2026-11-05",
-  "description": "SealSkin runs desktop applications in isolated containers on a server you control and streams them to any browser or phone. A browser extension turns every link, file, download, and text selection into something you open remotely instead of locally, so nothing from the web ever runs on the device in front of you. With nothing installed, the server's own web app does the same from any browser. It is built on Selkies and the LinuxServer.io application images.",
+  "date": "2026-12-18",
+  "description": "SealSkin runs desktop applications in isolated containers on a server you control and streams them to any browser or phone. A browser extension turns every link, file, download, and text selection into something you open remotely instead of locally, so nothing from the web ever runs on the device in front of you. With nothing installed, the server's own web app does the same from any browser. It is built on Selkies and the LinuxServer.io application images. Clients include the extension zips, the APK, the IPA, and the server as a static executable for Linux on x86_64 and ARM64.",
   "features": [
-   "Isolated Containers",
-   "Browser Extension",
-   "Remote Streaming",
-   "Self-Hosted",
-   "No Local Execution"
+   "Isolated containers",
+   "Browser extension",
+   "Server-side streaming",
+   "Cross-platform clients",
+   "Self-hosted"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e9a77f2cbf30606ac5bcd68cc4a6acf0639b8f78dad11f0a6f234e854cf58282",
-  "subtitle": "Stream desktop apps from your server to any device",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "14205957748c9b3e04e8c35402164018debc36fd5554be36c58e16a18e9a1a40",
+  "subtitle": "Run desktop apps in isolated containers, stream to any brow\u2026",
   "tags": [
-   "remote desktop",
-   "container streaming",
-   "self hosted",
-   "browser extension",
-   "isolated apps",
-   "selkies"
+   "remote",
+   "streaming",
+   "containers",
+   "browser",
+   "security",
+   "self-hosted"
   ]
  },
  "io.lonepalm.Retro": {
@@ -81777,19 +82322,18 @@
  },
  "io.s2arm.games": {
   "category": "games",
-  "date": "2026-12-09",
-  "description": "S2Arm lets you run your own Switch games natively on iPhone, iPad, Mac, and Android (Beta). Game code is rewritten to ARM64, with graphics rendered directly to Metal on Apple devices and Vulkan on Android. One app for your whole library. Note: The package is not security-audited or endorsed; review the upstream project before installing.",
+  "date": "2026-12-18",
+  "description": "S2Arm is a tool for running Switch games that you provide yourself. Compatibility varies depending on the game and device. The project is based on the upstream project at github.com/jhaizhou-ops/S2Arm.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d9bf1c2fbf0c563af1032efd46184fabda22f1ae9d6ee7b71ddc16c9f8c5b4f2",
-  "subtitle": "Run Switch games natively on Apple devices and Android",
+  "src_hash": "fc4c5a179400e3a676165f814e02f62feb79d23a7bcba7817c55e599844c1355",
+  "subtitle": "Run your own Switch games on ARM devices",
   "tags": [
    "switch",
    "emulator",
-   "arm64",
-   "metal",
-   "vulkan",
-   "android"
+   "arm",
+   "games",
+   "run"
   ]
  },
  "io.seeable.logogen": {
@@ -82137,20 +82681,19 @@
   ]
  },
  "it.rortos.realflightsimulator": {
-  "category": "games",
-  "date": "2026-11-04",
-  "description": "RFS Real Flight Simulator for iOS provides an immersive experience allowing players to take control of various aircraft.",
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "RFS is a realistic flight simulator featuring detailed aircraft models and real-time flight operations. The app is paid and was created by GLESign.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d7b549b5b976026c0d31e1d78338b8db15aac31ae0895fff3eb0bec8b89397b6",
-  "subtitle": "Real Flight Simulator for iOS",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e0a586d33a094fed902376c62e0e1f07d495a2527950b78dccd75847fdcb61f1",
+  "subtitle": "Realistic Flight Simulator with Detailed Aircraft",
   "tags": [
-   "flight simulator",
+   "flight",
+   "simulator",
    "aircraft",
-   "immersive",
-   "ios",
-   "simulation",
-   "aviation"
+   "real-time",
+   "realistic"
   ]
  },
  "itss.proxmate.ios": {
@@ -94142,6 +94685,1736 @@
    "record"
   ]
  },
+ "me.ipalibrary.realpadspremiumrealpads": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Real Pads Premium \u2013 Real Pads++ is a virtual drum pad app that lets you play and record sounds. Version 6.13.0. The app provides a set of pads that trigger audio samples. It includes a recording feature to capture your performances.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8e305101c1c7cbc53d84cc281ec59a3e51ab845d1a2e692587c2970f428d65f5",
+  "subtitle": "Virtual drum pads with sound recording",
+  "tags": [
+   "drums",
+   "pads",
+   "music",
+   "recording",
+   "sounds",
+   "virtual"
+  ]
+ },
+ "me.ipalibrary.rebelinc": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Rebel Inc. is a strategy game where you manage a counter-insurgency operation. You must stabilize a region by balancing military action, civilian development, and governance while facing insurgent threats. The game includes campaign levels, a variety of governors with different skills, and a realistic simulation of political and economic factors.",
+  "features": [
+   "Multiple campaign levels",
+   "Different governors to choose ",
+   "Balance military and civilian ",
+   "Realistic political and econom"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e3c2cf5c84ab74217a37b9d106d814568645229a8cc6eb2dc89c29c0574cb9f0",
+  "subtitle": "A political and military strategy game",
+  "tags": [
+   "strategy",
+   "simulation",
+   "military",
+   "politics",
+   "rebel",
+   "counterinsurgency"
+  ]
+ },
+ "me.ipalibrary.redditfilterreddit": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "RedditFilter \u2013 Reddit++ is a client for the Reddit social news platform. The app provides a filtered interface for browsing Reddit content. It includes a feature to filter posts. The app is distributed via IPALibrary.",
+  "features": [
+   "Filter posts"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fed9e7b0dc7dd2945351db04995a31e31308e2af0f86ec10f1958a7d5d554c1a",
+  "subtitle": "RedditFilter \u2013 Reddit++",
+  "tags": [
+   "reddit",
+   "client",
+   "filter",
+   "social",
+   "news",
+   "browse"
+  ]
+ },
+ "me.ipalibrary.redreign": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Red Reign is a strategy game where you build and defend your base against waves of enemies. Command units, manage resources, and upgrade defenses to survive increasingly difficult attacks. The game features multiple levels and a campaign mode.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "03cd45980e2bb2cb683c3d0d4435548e0f6cef57b7c86327f4aa6147ba5073aa",
+  "subtitle": "Strategy game with base building and battles",
+  "tags": [
+   "strategy",
+   "base",
+   "defense",
+   "campaign",
+   "battles"
+  ]
+ },
+ "me.ipalibrary.reelsappproreelsapp": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Reelsapp Pro \u2013 Reelsapp++ is an app for viewing and managing reels. Version 6.4 is available.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5b73ea0eacc07980dd26751c5db57bdcbfe797b0ef022851495deb038b3a7ba3",
+  "subtitle": "Reelsapp Pro \u2013 Reelsapp++ version 6.4",
+  "tags": [
+   "reels",
+   "video",
+   "viewer",
+   "manager"
+  ]
+ },
+ "me.ipalibrary.refaceproreface": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Reface Pro is a face swap application that lets you put your face into videos, GIFs, and photos. The app includes a collection of templates and effects. It provides tools for creating and sharing face-swapped content. The app is developed by NEOCORTEXT.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d0aed375925ee97b8109cba90ec6f42998f858698d9b24eb563661ae97e748ad",
+  "subtitle": "Face swap app with video and photo tools",
+  "tags": [
+   "face swap",
+   "video",
+   "photo",
+   "gif",
+   "templates",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.relensprorelens": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ReLens Pro is a camera app that provides manual controls for exposure, focus, ISO, and shutter speed. It includes a histogram, focus peaking, and zebra stripes. The app offers RAW photo capture and a built-in editor with adjustments for color, light, and detail. It supports 4K video recording with frame rate options. The interface is designed for quick access to settings. No account is required for basic use.",
+  "features": [
+   "RAW Capture",
+   "4K Video",
+   "Manual Controls",
+   "Focus Peaking",
+   "Histogram"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c0003e3747ad64cf4d812e1bd1d47e9df8dc5cd7ecd74d7c7b2a821cbc5ecd83",
+  "subtitle": "Professional camera controls and editing tools",
+  "tags": [
+   "camera",
+   "manual",
+   "raw",
+   "video",
+   "editor",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.remotecontrolforlgnoadslgremote": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "This app provides a remote control for LG televisions. It allows you to control your LG TV from your device. The app includes a no-ads version. It offers a convenient way to manage your TV without a physical remote.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cbd6a09b8b4a11bf334f6471b8caaf480f9ecdfdc0ba9ed51020ec6a162ecae3",
+  "subtitle": "LG Remote++ \u2013 control your LG TV",
+  "tags": [
+   "lg",
+   "remote",
+   "tv",
+   "control",
+   "no ads"
+  ]
+ },
+ "me.ipalibrary.remotedesktoprdp": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remote Desktop \u2013 RDP lets you connect to Windows computers from your iPhone or iPad. Use the standard Remote Desktop Protocol to access your PC's desktop, run applications, and manage files remotely. The app supports multiple connections and includes a configurable toolbar for quick actions. It works over Wi-Fi and cellular networks.",
+  "features": [
+   "Multiple connections",
+   "Configurable toolbar",
+   "Supports RDP protocol"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "268e0eb408be01ce4d05760a9a1fad4aee0ab7e90bcde41cc573becccc580f9c",
+  "subtitle": "Connect to Windows PCs from your iOS device",
+  "tags": [
+   "rdp",
+   "remote",
+   "desktop",
+   "windows",
+   "connect"
+  ]
+ },
+ "me.ipalibrary.remotemousekeyboardpro": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remote Mouse & Keyboard Pro turns your phone into a wireless mouse and keyboard for your computer. It supports touchpad, keyboard, and media controls. The app works over Wi-Fi and includes a remote desktop feature. It is designed for Windows and macOS.",
+  "features": [
+   "Wireless mouse",
+   "Wireless keyboard",
+   "Media controls",
+   "Remote desktop",
+   "Wi-Fi connection"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "04bb839bf609ecc34009c14c4164fa67239cdd07290e9540a745264518796e25",
+  "subtitle": "Control your PC from your phone",
+  "tags": [
+   "remote",
+   "mouse",
+   "keyboard",
+   "control",
+   "pc",
+   "wi-fi"
+  ]
+ },
+ "me.ipalibrary.remotenumpadkeyboard": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remote NumPad Keyboard turns your iPhone or iPod touch into a wireless numeric keypad for your computer. It works over Wi-Fi or Bluetooth. The app displays a numeric keypad on your device, and you can type numbers and basic operators directly into any application on your computer that accepts text input. You can also use it as a remote control for presentations, media players, and other software that responds to keyboard shortcuts. The app supports customizable key layouts and key repeat. It requires a companion app on your computer to receive input.",
+  "features": [
+   "Wi-Fi and Bluetooth connection",
+   "Customizable key layouts",
+   "Key repeat support",
+   "Works with any text input",
+   "Remote control for presentatio"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f55f0ecfc67ddffea489045e90f721d3ce230961edac44738ad684e0146cdb4f",
+  "subtitle": "Turn your iPhone into a wireless numeric keypad",
+  "tags": [
+   "keyboard",
+   "numpad",
+   "remote",
+   "bluetooth",
+   "wifi",
+   "productivity"
+  ]
+ },
+ "me.ipalibrary.remotixvncrdpnear": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remotix is a remote desktop client that supports VNC, RDP and NEAR protocols. It allows you to connect to and control computers from your device. The app includes features for managing connections, such as saving and organizing servers. It provides secure connections with encryption options. The app is designed for professional use, offering a full-featured remote access solution.",
+  "features": [
+   "Supports VNC",
+   "Supports RDP",
+   "Supports NEAR",
+   "Secure connections",
+   "Server management"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ea2707b00e5f4499da823aa1c57d572a9f064faeb1a9a2829e4bcb293b825acf",
+  "subtitle": "Remote desktop client for VNC, RDP and NEAR",
+  "tags": [
+   "remote",
+   "desktop",
+   "vnc",
+   "rdp",
+   "near",
+   "access"
+  ]
+ },
+ "me.ipalibrary.removebackgroundcollartse": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Remove Background \u2013 Collart SE is an app that uses AI to remove backgrounds from images. It supports editing photos and can export results as PNG or JPEG. The app offers a simple interface for quick background removal and image processing.",
+  "features": [
+   "AI-powered background removal",
+   "Export as PNG or JPEG",
+   "Simple interface"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a26a88971723ba4d5cb08dd6ebf3a57e81b833e797003cac1bc1b56981544341",
+  "subtitle": "Remove image backgrounds with AI",
+  "tags": [
+   "background removal",
+   "photo editing",
+   "ai",
+   "png",
+   "jpeg",
+   "image"
+  ]
+ },
+ "me.ipalibrary.retouchaifullretouchai": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Retouch AI Full is a photo editing application that uses artificial intelligence to enhance and retouch images. The app provides tools for removing unwanted objects, improving clarity, and applying filters. It is designed for quick and easy photo improvements without manual editing skills.",
+  "features": [
+   "AI-powered retouching",
+   "Object removal",
+   "Clarity enhancement",
+   "Filter application"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c5716706f6189100890764cd4f2b512653ecd009a1eaa3c87e6d66db13424c9b",
+  "subtitle": "AI-powered photo retouching tool",
+  "tags": [
+   "ai",
+   "photo",
+   "retouch",
+   "editor",
+   "enhance"
+  ]
+ },
+ "me.ipalibrary.retouchfullretouch": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Retouch Full \u2013 Retouch++ is a retouching application by Anthony Durbin, version 2.5. The app provides tools for editing and enhancing images. It is available as a full version with advanced features for photo retouching.",
+  "features": [
+   "Full Version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5f8cfc19b5c7bfad10d97f08bf42d3a3a981fa4d1cebca3545c980a84edcfd6b",
+  "subtitle": "Retouch Full \u2013 Retouch++ v2.5",
+  "tags": [
+   "retouch",
+   "photo",
+   "edit",
+   "enhance",
+   "full"
+  ]
+ },
+ "me.ipalibrary.reviveaiproreviveai": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Revive AI Pro enhances old, blurry, or damaged photos using AI. It restores faces, improves resolution, and repairs scratches and tears. The app works offline and supports batch processing. It includes a comparison slider to view before and after results. No watermark is added to edited images.",
+  "features": [
+   "No Watermark",
+   "Offline Mode",
+   "Batch Processing",
+   "Face Restoration",
+   "Before/After Slider"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4adfb4cbaa91bd069c222e5b6e0496df677a7c3ff6256739be73ee9c9aeb80d0",
+  "subtitle": "Revive old photos with AI enhancement",
+  "tags": [
+   "photo",
+   "restore",
+   "enhance",
+   "ai",
+   "old",
+   "repair"
+  ]
+ },
+ "me.ipalibrary.rfsrealflightsimulator": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "RFS \u2013 Real Flight Simulator is a flight simulator app by RORTOS SRL. It features realistic flight dynamics, a wide selection of aircraft, and detailed global airports. The app includes a variety of missions and challenges, as well as the ability to customize your flight experience. It supports both casual and professional flight simulation, with real-time weather and air traffic.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9a6eb754a7b69e624b046568a7865189364ac9997648c886ac6361c2cc91ac05",
+  "subtitle": "Realistic flight simulation with global airports and detail\u2026",
+  "tags": [
+   "flight",
+   "simulator",
+   "aircraft",
+   "airports",
+   "simulation",
+   "realistic"
+  ]
+ },
+ "me.ipalibrary.rockidentifierpremiumrockidentifier": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Rock Identifier Premium is an app that uses AI to identify rocks and minerals from photos. The app provides a database of rock and mineral information. The premium version unlocks additional features. Version 2.5.42.",
+  "features": [
+   "AI identification",
+   "Premium unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d3d8bf766329e5b4f34b886d8d1f252a4478569d940341716102a0f3bf0579d6",
+  "subtitle": "Identify rocks and minerals with AI",
+  "tags": [
+   "rock",
+   "mineral",
+   "identify",
+   "ai",
+   "geology",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.rollitphototransferapp": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Rollit transfers photos between devices. The app is version 3.1 and developed by chaman chlach. It provides a way to move images from one device to another.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "36411326d2a7359e04133f36e817df1b91d2bba3ac9a286ae373002b5bb7ec09",
+  "subtitle": "Photo transfer app for moving images between devices.",
+  "tags": [
+   "photo",
+   "transfer",
+   "images",
+   "move",
+   "devices"
+  ]
+ },
+ "me.ipalibrary.rometotalwar": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "ROME: Total War is a strategy game set in ancient Rome. Players command armies, manage cities, and engage in turn-based campaigns and real-time battles. The game includes multiple factions and historical scenarios.",
+  "features": [
+   "Turn-based campaign",
+   "Real-time battles",
+   "Multiple factions",
+   "Historical scenarios"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c28da27f80b6a52695a98b187d9b51b5e61103c6cdaf8f43ff79454c31797dbd",
+  "subtitle": "Strategy game with historical battles",
+  "tags": [
+   "strategy",
+   "rome",
+   "total war",
+   "battles",
+   "campaign",
+   "history"
+  ]
+ },
+ "me.ipalibrary.rometotalwaralexander": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "ROME: Total War \u2013 Alexander is a strategy game set in the ancient world. This is the Alexander expansion for the original ROME: Total War game, version 2.0.1, developed by Feral Interactive Ltd. The app is available for iPad and iPhone. It is a port of the historical expansion pack.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0e77bbc7f918e0f904ec7d789ef38e80f477b6928d35deaad67974dc8ea8c37d",
+  "subtitle": "Rome: Total War \u2013 Alexander expansion for iPad and iPhone.",
+  "tags": [
+   "strategy",
+   "rome",
+   "alexander",
+   "total war",
+   "historical",
+   "expansion"
+  ]
+ },
+ "me.ipalibrary.rometotalwarbi": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "ROME: Total War \u2013 BI is the expansion to Rome: Total War, set in the late Roman Empire. It includes new factions, units, and a campaign map. The game is developed by Feral Interactive Ltd. Version 2.0.1.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f440f1aa401faa4953654727c8bdf0aef1016de7e8d2a40d338bca3f8a10288c",
+  "subtitle": "Rome: Total War - Barbarian Invasion",
+  "tags": [
+   "rome",
+   "total war",
+   "barbarian invasion",
+   "strategy",
+   "historical",
+   "expansion"
+  ]
+ },
+ "me.ipalibrary.rop": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "rop is a text-based adventure game. The app is version 4.0 and is developed by gamebra.in. The source does not provide additional details about the gameplay or features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a6541e70e86c06457f731900504e4c5b6365e72c4b3180650f38376ab71c3fcc",
+  "subtitle": "Text-based adventure game",
+  "tags": [
+   "text",
+   "adventure",
+   "game"
+  ]
+ },
+ "me.ipalibrary.roulettepremiumroulette": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Roulette Premium is a roulette simulation app. It offers a virtual roulette wheel for entertainment. The app includes various betting options and a realistic experience. It is available for users who enjoy casino-style games. The app does not involve real money gambling.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6f276fd2e54c487773b926e18c996adbd446bc392f63262d423352e5a9116e2f",
+  "subtitle": "Roulette Premium \u2013 Roulette++ by Komorebi Inc.",
+  "tags": [
+   "roulette",
+   "casino",
+   "simulation",
+   "game",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.sambadeamigopartytogo": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Samba de Amigo: Party-To-Go is a rhythm game developed by SEGA. Version 1.0.1. The app offers a party experience with maraca-based gameplay. It includes various songs and challenges. The game is designed for solo or multiplayer play, with a focus on timing and movement. No additional details are provided in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "730925ae0ec91448fba0e8b838e3ef8ca7010e9dd84bbc885da26e22f24d47fc",
+  "subtitle": "Samba de Amigo: Party-To-Go by SEGA",
+  "tags": [
+   "rhythm",
+   "party",
+   "sega",
+   "music",
+   "maracas",
+   "game"
+  ]
+ },
+ "me.ipalibrary.samuraishodownii": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "SAMURAI SHODOWN II is a classic fighting game developed by SNK CORPORATION. Version 1.2.1. Engage in sword-based combat with a roster of samurai and warriors. The game features traditional one-on-one fighting mechanics, special moves, and a focus on timing and strategy. Includes multiple game modes and character selection.",
+  "features": [
+   "Classic SNK fighting",
+   "Sword-based combat",
+   "Multiple characters",
+   "Special moves",
+   "Multiple modes"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "17a3098d22ccc937f16b5d7d4bb6dc201ae441f4a5120ee9fee16b00eb6e028c",
+  "subtitle": "Classic SNK fighting game with epic sword battles",
+  "tags": [
+   "fighting",
+   "samurai",
+   "snk",
+   "classic",
+   "action",
+   "sword"
+  ]
+ },
+ "me.ipalibrary.samuraishodownivacaneogeo": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "SAMURAI SHODOWN IV ACA NEOGEO is a fighting game developed by SNK CORPORATION. This is the arcade version originally released for NeoGeo. The game features traditional weapon-based combat and a roster of samurai characters. It includes classic modes and is part of the ACA NEOGEO series, offering a faithful port of the arcade original.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d74afb3fb02516713c5b65c2b565acfd50d574b1e1cfa06630145cf76b154a35",
+  "subtitle": "Classic NeoGeo fighting game",
+  "tags": [
+   "fighting",
+   "arcade",
+   "neogeo",
+   "snk",
+   "samurai",
+   "classic"
+  ]
+ },
+ "me.ipalibrary.scannerlens": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Scanner Lens turns your device's camera into a document scanner. Capture images of documents, receipts, and notes, then enhance and save them as PDFs or images. The app includes features for cropping, rotating, and adjusting color and contrast to improve readability. It also supports multi-page scanning and sharing via email or other apps.",
+  "features": [
+   "Multi-page scanning",
+   "PDF export",
+   "Image enhancement",
+   "Crop and rotate",
+   "Share options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b14eb93a71c88f354c76398f64511426252584293db1965837757dc2727b27e5",
+  "subtitle": "Scan documents with your camera",
+  "tags": [
+   "scanner",
+   "document",
+   "pdf",
+   "camera",
+   "ocr",
+   "scan"
+  ]
+ },
+ "me.ipalibrary.scannerproocrtextscanner": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Scanner Pro \u2013 OCR Text Scanner converts images and documents into editable text using optical character recognition. The app can capture photos of documents, receipts, or notes, then extract text from them. It supports saving scanned text for later use. Version 2.1.5 includes standard scanning and text extraction features.",
+  "features": [
+   "OCR Text Recognition",
+   "Image Capture",
+   "Text Extraction"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7fd86590115bdb636911ff7d92feb35b6ab2ea8cf3f949cf87d82cf59716ca24",
+  "subtitle": "OCR Text Scanner for Documents and Images",
+  "tags": [
+   "scanner",
+   "ocr",
+   "text",
+   "document",
+   "image",
+   "editable"
+  ]
+ },
+ "me.ipalibrary.scannerproplusscannerpro": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Scanner Pro Plus is a document scanning app. It lets you scan paper documents, receipts, and other items. The app includes tools to edit scanned images. You can share documents from the app. This version is 8.30.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "34510a44767f8269638f73f86343ec6733030bf10dadcaa26c9107a2048c7e6d",
+  "subtitle": "Scan, edit, and share documents",
+  "tags": [
+   "scanner",
+   "document",
+   "scan",
+   "edit",
+   "share"
+  ]
+ },
+ "me.ipalibrary.scinsta": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "SCInsta is a social media app developed by SoCuul. Version 406.0 (T0.8.1). The app is available from IPALibrary. The description in the source does not provide further details about its features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c71b6d4d7b2377b9b6c578888726564e0dcd787f015ce9c642a8fa38ce80a88c",
+  "subtitle": "SCInsta social media app version 406.0",
+  "tags": [
+   "social",
+   "app",
+   "scinsta",
+   "socuul"
+  ]
+ },
+ "me.ipalibrary.scipromath": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "SciPro Math is a scientific calculator app that provides a range of mathematical functions. It includes standard operations, trigonometric functions, logarithms, and more. The app supports both degree and radian modes. It features a clear and simple interface for quick calculations.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0eeb56684348ee237d5177faad0e91eef8c95b7443b4eba43cdfa94be7fd0cee",
+  "subtitle": "Scientific Calculator with Advanced Functions",
+  "tags": [
+   "calculator",
+   "scientific",
+   "math",
+   "functions",
+   "trigonometry",
+   "logarithms"
+  ]
+ },
+ "me.ipalibrary.scmusicplussoundcloud": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "SCMusicPlus is an unofficial SoundCloud client that lets you stream and manage your favorite tracks. The app includes a download manager, background playback, and a built-in equalizer. You can browse your feed, search for songs, and control playback with a custom mini player. The interface is optimized for one-handed use.",
+  "features": [
+   "Download Manager",
+   "Background Playback",
+   "Built-in Equalizer",
+   "Custom Mini Player"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c527d8bc77bc8d61cee7a474b278706dc3bb847909d9cf4d31c74987c979fd72",
+  "subtitle": "Unofficial SoundCloud app with advanced controls",
+  "tags": [
+   "soundcloud",
+   "music",
+   "streaming",
+   "download",
+   "equalizer"
+  ]
+ },
+ "me.ipalibrary.scorecamproscorecam": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "ScoreCam Pro is a camera app that overlays scores and timers on video. It allows you to add scoreboards, timers, and text to your recordings. The app supports multiple scoreboards and customizable colors. It includes a built-in editor for trimming and merging clips. You can export videos in HD quality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0894a23024c5bb0c2bd8ec64a0550104f89a5eb8c4865f1846f56a102df60948",
+  "subtitle": "ScoreCam Pro \u2013 ScoreCam++",
+  "tags": [
+   "camera",
+   "score",
+   "timer",
+   "video",
+   "overlay",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.screenmirroringapp": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Screen Mirroring+ App allows you to mirror your phone screen to a TV or other compatible display. The app supports screen mirroring, casting, and streaming. It is compatible with many devices and platforms, including smart TVs, streaming devices, and computers. The app provides a simple and easy-to-use interface for connecting and mirroring your screen. It requires a compatible receiver and a stable Wi-Fi connection. The app is available for iOS and includes a tutorial to help you get started.",
+  "features": [
+   "Screen mirroring",
+   "Casting",
+   "Streaming",
+   "Tutorial"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1433fd85a918709dcf2a42777297c2d98329643d9387f29120a39e799e720043",
+  "subtitle": "Mirror phone screen to TV",
+  "tags": [
+   "mirror",
+   "screen",
+   "cast",
+   "tv",
+   "stream",
+   "display"
+  ]
+ },
+ "me.ipalibrary.screenmirroringchromecast": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Screen Mirroring + Chromecast lets you mirror your phone screen to a TV or Chromecast device. It supports casting photos, videos, and other content. The app requires a Wi-Fi connection and a compatible receiver. It is developed by Kraus und Karnath GbR 2Kit Consulting.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f6ec7f8c4eb1dba2ceacec2573d1a431f26ed2cb8ea9f5bb4fbbe74179a74b5c",
+  "subtitle": "Mirror phone screen to TV",
+  "tags": [
+   "mirror",
+   "chromecast",
+   "screen",
+   "tv",
+   "cast",
+   "stream"
+  ]
+ },
+ "me.ipalibrary.screenmirroringforfiretv": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Screen Mirroring+ for Fire TV lets you display your phone's screen on your Fire TV. The app supports mirroring of videos, photos, and other content. It works with Fire TV devices and requires a Wi-Fi connection. The app is developed by Kraus und Karnath GbR 2Kit Consulting. Version 3.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "739312c4befcb8b9b9630993c0039e592653bc75f673257ee7d25ae72e8e79d3",
+  "subtitle": "Mirror your phone screen to Fire TV",
+  "tags": [
+   "screen mirroring",
+   "fire tv",
+   "mirror",
+   "stream",
+   "phone",
+   "tv"
+  ]
+ },
+ "me.ipalibrary.screenmirroringforroku": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Screen Mirroring + for Roku lets you mirror your device's screen to Roku devices. Version 3.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "44fc02e8f604180eb1c28281284136e11df5072be67b0530aa5ec795a9a6daea",
+  "subtitle": "Mirror your screen to Roku devices",
+  "tags": [
+   "screen mirroring",
+   "roku",
+   "mirror",
+   "display",
+   "streaming",
+   "tv"
+  ]
+ },
+ "me.ipalibrary.screenshotslfullscreenshotsl": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "screenshotSL Full \u2013 screenshotSL++ is a utility app for taking and managing screenshots. Version 1.1.0 includes features for capturing screen images and organizing them. The app provides tools for editing and sharing screenshots directly from the interface.",
+  "features": [
+   "Screenshot capture",
+   "Screenshot editing",
+   "Screenshot organization",
+   "Share options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3d5cae49553c1a98b6c36bdfdd9c78c8b662b1b4afa08aa238dcdb5e23d6c8b2",
+  "subtitle": "Advanced screenshot tool for iOS",
+  "tags": [
+   "screenshot",
+   "capture",
+   "edit",
+   "organize",
+   "share",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.scrlpremiumscrl": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SCRL Premium \u2013 SCRL++ is an app by Appostrophe AB. Version 9.33. The source data does not provide a description of the app's functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c9804c4b8e961ba585b32398be77097456f962458b1a9a6c39fa266c5d470cd0",
+  "subtitle": "SCRL Premium \u2013 SCRL++",
+  "tags": []
+ },
+ "me.ipalibrary.scrollit2xvisualmessenger": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Scrollit 2X is a messaging app focused on visual communication. It allows users to send messages with visual elements. The app is developed by AMAXIM APPS, INC. Version 2.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c4c7437aa6678338a0449c3d47fdbff6606765765d14328bb20c2c5a6feb8c8b",
+  "subtitle": "Visual messaging app",
+  "tags": [
+   "messaging",
+   "visual",
+   "social",
+   "communication"
+  ]
+ },
+ "me.ipalibrary.sessionbandjazz2": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SessionBand Jazz 2 provides jazz backing tracks for practice and performance. The app includes a collection of playable jazz songs with adjustable tempo and key. It offers a metronome and recording function. The interface allows switching between different instruments for practice. This version includes the app's full track library. No additional details are provided in the source text.",
+  "features": [
+   "Adjustable tempo",
+   "Adjustable key",
+   "Metronome",
+   "Recording function",
+   "Multiple instruments"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "83f8ef3893c38b29e051d09911d846b9f2ef5c8a1429fe870558697a780a19c4",
+  "subtitle": "Jazz backing tracks and practice tools",
+  "tags": [
+   "jazz",
+   "music",
+   "backing tracks",
+   "practice",
+   "metronome",
+   "recording"
+  ]
+ },
+ "me.ipalibrary.sessionbandjazz3": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SessionBand Jazz 3 provides jazz backing tracks for practicing and performing. The app includes a variety of jazz styles and allows you to play along with a virtual band. Version 2.5.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7a0e21630c0069044f9afa8a55c22e90c689e1680753ccef6bd41fda2dc92ef1",
+  "subtitle": "Jazz backing tracks and band session app",
+  "tags": [
+   "jazz",
+   "backing tracks",
+   "music",
+   "practice",
+   "band",
+   "session"
+  ]
+ },
+ "me.ipalibrary.sextrackerbynicepremiumnice": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Sex Tracker by Nice Premium \u2013 Nice++ is a utility app that lets you log intimate activities with your partner. It records dates, times, and other details, and provides statistics over time. The app includes a history view and basic charting of your logged data. It is designed for personal use and privacy, with no cloud storage or account requirements.",
+  "features": [
+   "Detailed logging",
+   "History view",
+   "Statistics and charts",
+   "Privacy-focused"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2088d3c06480c56c4a8e3303e5b7fd690b298a818442f26e1647078fc1288fc6",
+  "subtitle": "Track and log intimate moments with detailed stats",
+  "tags": [
+   "sex tracker",
+   "intimacy",
+   "relationship",
+   "log",
+   "statistics"
+  ]
+ },
+ "me.ipalibrary.shadowboxingpremiumshadowboxing": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Shadow Boxing Premium is an app for shadow boxing training. Version 2.29.1. It provides a shadow boxing experience.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fd46903b66a0d819ac3d405b3344748b444bfd8408d8708bc22fc301d32c12e9",
+  "subtitle": "Shadow Boxing Premium \u2013 Shadow Boxing++",
+  "tags": [
+   "shadow boxing",
+   "boxing",
+   "training",
+   "fitness",
+   "workout"
+  ]
+ },
+ "me.ipalibrary.shadowhunterspecialedition": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Shadow Hunter: Special Edition is an action game. The Special Edition includes enhanced features and content. This version is 12.134.3.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "525d58f4f4207f2d5cf196f6c811bb7eb6eb1e2de9fcad10295765814783a596",
+  "subtitle": "Action game with enhanced edition features",
+  "tags": [
+   "action",
+   "game",
+   "shadow",
+   "hunter",
+   "special",
+   "edition"
+  ]
+ },
+ "me.ipalibrary.shadowofdeathpremiumgames": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Shadow Of Death: Premium Games is an action role-playing game developed by Brave HK Limited. The app version is 4.3.0. The game focuses on combat and character progression in a dark fantasy setting. The source data does not provide further details about gameplay mechanics, story, or features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ef1191fa4c3bdb37eb085e086a51a5d2b6ca6555f7f95c355fd6e4bc791dbc37",
+  "subtitle": "Shadow Of Death: Premium Games - Action RPG",
+  "tags": [
+   "shadow of death",
+   "action",
+   "rpg",
+   "dark fantasy",
+   "combat"
+  ]
+ },
+ "me.ipalibrary.shadowrocket": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Shadowrocket is a network debugging and proxy client for iOS devices. It supports HTTP, HTTPS, SOCKS5, and other protocols. The app allows users to manage proxy rules, monitor network traffic, and configure connections. It includes features for import and export of configuration files.",
+  "features": [
+   "HTTP/HTTPS/SOCKS5 support",
+   "Proxy rules management",
+   "Network traffic monitoring",
+   "Configuration import/export"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9f7f540638b6ed7b11ae76c40df480f74a0eaf1f4929dd02d6e642125cf2d755",
+  "subtitle": "Network debugging and proxy client for iOS",
+  "tags": [
+   "proxy",
+   "network",
+   "debugging",
+   "http",
+   "socks5",
+   "rules"
+  ]
+ },
+ "me.ipalibrary.shotonfullshoton": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Shot On Full \u2013 Shot On++ is an app that provides a camera experience. Version 1.5.8. The app is available for download from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5d5ea457532cc93a0d0467df5545fda1b55ac2199c31c63e012d28d8fb6cc5fc",
+  "subtitle": "Shot On Full \u2013 Shot On++",
+  "tags": [
+   "shot",
+   "full",
+   "camera",
+   "app"
+  ]
+ },
+ "me.ipalibrary.simplekfd": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "SimpleKFD is a utility app for iOS devices that provides access to the KFD exploit. It allows users to apply customizations and modifications to their device. The app is developed by Lrdsnow and is currently at version 1.4.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6319a9d36c5ac806a4e6796fe4a06fcd7fde733d5e1c56fe5dc13f55cf845c44",
+  "subtitle": "SimpleKFD - KFD exploit tool for iOS",
+  "tags": [
+   "kfd",
+   "exploit",
+   "ios",
+   "customization",
+   "tool",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.simurelayfullsimurelay": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Simurelay Full is a relay control simulator. It lets you test relay logic and control sequences. The app provides a simulated environment for relay operations.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b5f88b398d203700f0b36c6f55c99a4cb3a19163f88fd139cd055798234f2f4f",
+  "subtitle": "Simulation relay control app",
+  "tags": [
+   "simulation",
+   "relay",
+   "control",
+   "testing"
+  ]
+ },
+ "me.ipalibrary.sketchbookpremiumsketchbook": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SketchBook Premium is a drawing and painting app with a full-featured interface. It provides a natural sketching experience with a range of brushes and tools. The app supports layers, guides, and a clean workspace. It is designed for artists and hobbyists.",
+  "features": [
+   "Premium Unlocked",
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d830f14a971d24f05ee925f26579f5ed538ed32921855dd8972389ef13f60945",
+  "subtitle": "SketchBook Premium \u2013 SketchBook++",
+  "tags": [
+   "sketchbook",
+   "drawing",
+   "painting",
+   "art",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.sketchtreepromyartpad": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Sketch Tree Pro \u2013 My Art Pad is a drawing application. Version 1.9.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "71da0f6bba8b9034bdea57532a16102f772d83ef2be3487fdc359a514220eda4",
+  "subtitle": "Sketch Tree Pro \u2013 My Art Pad",
+  "tags": [
+   "sketch",
+   "draw",
+   "art",
+   "pad",
+   "drawing"
+  ]
+ },
+ "me.ipalibrary.skysafari": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SkySafari is an astronomy app that lets you explore the night sky. Version 7.6.4. It provides a view of celestial objects and supports navigation through the sky. The app is developed by Simulation Curriculum Corp.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "239d42e4604a8e998d63306f51b0ce566c4ec63280671c7b034a2932fe713323",
+  "subtitle": "Astronomy app for exploring the night sky",
+  "tags": [
+   "astronomy",
+   "sky",
+   "stars",
+   "planets",
+   "space",
+   "night"
+  ]
+ },
+ "me.ipalibrary.slaythespire": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Slay the Spire+ is a card battle roguelike. Players climb a spire, facing enemies and events, and collect cards to build a deck. The game offers strategic combat with unique relics and characters. This version includes all content from the original game with no ads or in-app purchases.",
+  "features": [
+   "No Ads",
+   "No In-App Purchases"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cbc52b79073046e604547a5ea485bbad76ea55ad711e573b0014f1c6f43ee453",
+  "subtitle": "Card battle roguelike",
+  "tags": [
+   "card",
+   "roguelike",
+   "strategy",
+   "deck",
+   "spire"
+  ]
+ },
+ "me.ipalibrary.sleeprecorderplusfullsleeprecorderplus": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Sleep Recorder Plus Full is a sleep tracking and recording app. It records sounds during sleep and provides analysis. The app includes features for sleep monitoring and playback. Version 4.5.9.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b927bf2ca198dd5e8bbf930b6b66e0fd448feda22561d9c947d1aaca6f8ec126",
+  "subtitle": "Sleep tracking and recording app",
+  "tags": [
+   "sleep",
+   "recorder",
+   "tracking",
+   "analysis",
+   "monitoring"
+  ]
+ },
+ "me.ipalibrary.slenderrising": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Slender Rising is a horror survival game developed by Michael Hegemann. Version 1.7. Navigate dark environments while avoiding the Slender Man. The game uses your device's accelerometer for controls. Collect pages to progress. Survive as long as possible.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bf71ec1e3d89f1a50fb5755b9d6f24306e7a105da3da25b3e3793b671ad3066f",
+  "subtitle": "Horror survival game based on Slender Man",
+  "tags": [
+   "horror",
+   "slender",
+   "survival",
+   "game",
+   "dark"
+  ]
+ },
+ "me.ipalibrary.slenderrising2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Slender Rising 2 is a horror survival game where you explore dark environments and avoid the Slender Man. The game features multiple levels, each with increasing difficulty, and requires you to collect pages while managing your sanity. The latest version 1.3 introduces new content and improvements.",
+  "features": [
+   "Multiple levels",
+   "Increasing difficulty",
+   "New content in v1.3"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "480d974523ddab3694f065e1b3dfa390c3a927ab3540aa3434a8b65a93568609",
+  "subtitle": "Horror survival game with new levels and challenges",
+  "tags": [
+   "horror",
+   "survival",
+   "slender",
+   "levels",
+   "challenge"
+  ]
+ },
+ "me.ipalibrary.slicefractions": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Slice Fractions is an educational game that teaches fractions through puzzle solving. The app presents a series of levels where players slice through ice and lava to clear a path for a mammoth. Each level introduces fraction concepts such as parts of a whole, numerator and denominator, and equivalent fractions. The game is designed for children and includes a progress report for parents. No ads are mentioned in the app.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b4ace4a2016ebfb6c6af0c0132a58f0ee0a2c26961575cd193a996aaad88e77b",
+  "subtitle": "Learn fractions through puzzles",
+  "tags": [
+   "fractions",
+   "math",
+   "puzzle",
+   "kids",
+   "educational",
+   "game"
+  ]
+ },
+ "me.ipalibrary.slideboxpremiumslidebox": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Slidebox Premium \u2013 Slidebox++ is a photo manager and organizer app. It helps you sort and clean your photo library. The app allows you to quickly organize photos into albums, delete unwanted ones, and manage your camera roll efficiently. It is version 2.115.0.",
+  "features": [
+   "Premium version",
+   "Quick sorting",
+   "Album organization"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b9c647897cc2d6577d84e572de0a2d5249f40a38279df73db03a4fbcb931283c",
+  "subtitle": "Photo manager and organizer with premium features",
+  "tags": [
+   "photo",
+   "manager",
+   "organizer",
+   "album",
+   "clean",
+   "sort"
+  ]
+ },
+ "me.ipalibrary.slowshuttercam": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Slow Shutter Cam lets you capture long exposure photos on your iPhone. Adjust shutter speed, ISO, and focus manually. Use it for light trails, motion blur, and low-light scenes. The app includes a real-time preview, a timer, and a stabilization guide. It supports both rear and front cameras. Photos are saved at full resolution.",
+  "features": [
+   "Manual controls",
+   "Real-time preview",
+   "Timer",
+   "Stabilization guide",
+   "Front camera support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d0b73e2a59c0888444c423e7698d7a04f2d516b2debcf1c4c7854c238811d5db",
+  "subtitle": "Capture long exposure photos with manual control",
+  "tags": [
+   "long exposure",
+   "camera",
+   "manual",
+   "shutter",
+   "light trails",
+   "motion blur"
+  ]
+ },
+ "me.ipalibrary.smartairprinterprosmartairprinter": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Smart Air Printer Pro \u2013 Smart Air Printer++ is a utility app for wireless printing. Version 1.3.3. The app allows you to print documents and photos directly from your device without needing a physical connection. It supports standard printing functions for everyday use. The app is designed to work with air printers, providing a simple interface for managing print jobs.",
+  "features": [
+   "Wireless Printing",
+   "Photo Printing",
+   "Document Printing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3d4aeb409ad05e48a3f27d19c45ad47db0d1edb8e8eaf7dd69c323331118990a",
+  "subtitle": "Print documents and photos wirelessly from your device.",
+  "tags": [
+   "printer",
+   "wireless",
+   "print",
+   "documents",
+   "photos",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.smarttvremotepremiumsmarttvremote": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Smart TV Remote Premium lets you control your TV using your smartphone. The app provides a remote control interface for your television. It includes features such as a power button, volume control, channel navigation, and input selection. The app works with various TV models. It requires a Wi-Fi connection between the phone and the TV. The app is available for Android devices. The description does not specify compatibility with all TV brands. The app has a clean interface for easy navigation. The premium version removes ads. The app has been updated to version 1.7.",
+  "features": [
+   "No Ads",
+   "Remote Control Interface",
+   "Wi-Fi Connection",
+   "Power Button",
+   "Volume Control"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1ea13463c1701cf93067ed31a3ae7ead1d01f328eb6a4159f2603a45d79c341a",
+  "subtitle": "Control your TV with your phone",
+  "tags": [
+   "tv",
+   "remote",
+   "control",
+   "smart",
+   "wi-fi",
+   "phone"
+  ]
+ },
+ "me.ipalibrary.snapmarkupannotationtool": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Snap Markup is an annotation tool for marking up photos. It allows adding text, arrows, and shapes to images. The app is designed for quick edits and annotations.",
+  "features": [
+   "Text annotation",
+   "Arrow annotation",
+   "Shape annotation",
+   "Photo editing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7d7693e549c6bc0954540ac033b0b3dd317b4d59c789f35aa68386258eb1c76a",
+  "subtitle": "Annotate photos with text, arrows, and shapes.",
+  "tags": [
+   "annotation",
+   "markup",
+   "photo",
+   "edit",
+   "text",
+   "shapes"
+  ]
+ },
+ "me.ipalibrary.snowvipsnow": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "SNOW VIP \u2013 SNOW++ is a mobile app version 12.4.7. The app is provided by SNOW Corporation. No further details are available from the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "62c2623319c99a1ce5003485605f282c0f8c7a2d1f0d77f8ad98327bc4809472",
+  "subtitle": "SNOW VIP \u2013 SNOW++ v12.4.7",
+  "tags": [
+   "snow",
+   "vip",
+   "app"
+  ]
+ },
+ "me.ipalibrary.sonicdreamteam": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Sonic Dream Team is a 3D platformer from SEGA. Version 1.1.2. Features classic Sonic characters and fast-paced levels.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "23734e48c2c82237e3c5c5429cfba9812a82893e460e967779d39f0affc81fc1",
+  "subtitle": "3D Sonic adventure",
+  "tags": [
+   "sonic",
+   "3d",
+   "platformer",
+   "sega",
+   "adventure"
+  ]
+ },
+ "me.ipalibrary.soor": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Soor is a music player app for iOS. It provides playback controls for your music library. Version 3.5.9.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "74457d6da282ae3006da05b27b3f710f1f8e4c8bf73873e20e80bcb567d9aead",
+  "subtitle": "Music player for iOS with playback controls",
+  "tags": [
+   "music",
+   "player",
+   "ios",
+   "playback"
+  ]
+ },
+ "me.ipalibrary.soundhoundmusicdiscovery": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "SoundHound\u221e \u2013 Music Discovery identifies songs playing around you, shows lyrics, and helps you discover new music. The app provides real-time song recognition and displays artist and album information. It also allows you to search for songs by humming or singing. Includes a history of recognized songs and integration with music streaming services.",
+  "features": [
+   "Real-time song recognition",
+   "Lyrics display",
+   "Hum or sing to search",
+   "Song history",
+   "Streaming service integration"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f9a4d202efc97309ad3feca6f16f2eb75b08a722f92f5096698de2434b98d970",
+  "subtitle": "Identify songs, get lyrics, and discover music",
+  "tags": [
+   "music",
+   "song",
+   "lyrics",
+   "recognize",
+   "discover",
+   "search"
+  ]
+ },
+ "me.ipalibrary.soundlabaudioeditorprosoundlab": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "SoundLab Audio Editor Pro \u2013 SoundLab++ is a comprehensive audio editing tool. It supports recording, editing, and mixing audio tracks. The app includes a variety of effects such as reverb, echo, and equalizer. It allows trimming, splitting, and merging audio clips. Users can export files in multiple formats including MP3, WAV, and AAC. The app also provides a noise reduction feature to clean up recordings.",
+  "features": [
+   "Multitrack mixing",
+   "Effects library",
+   "Noise reduction",
+   "Multiple export formats"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4f189b01df09bee9e4c8796f1d08b45a4436a1d6b8ca62e4fe9f42784591f09e",
+  "subtitle": "Advanced audio editor with effects and tools",
+  "tags": [
+   "audio",
+   "editor",
+   "recording",
+   "mixing",
+   "effects",
+   "export"
+  ]
+ },
+ "me.ipalibrary.spacemarshals2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Space Marshals 2 is a tactical sci-fi shooter game developed by Pixelbite. The game is version 1.4.7 and is available on iOS. It features turn-based combat, stealth mechanics, and a story-driven campaign set in a space western universe. Players engage in missions across various environments, using a variety of weapons and gadgets. The game emphasizes strategic planning and environmental interaction.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bc8ffdc781996e252b0a90d9d7d0aec00067ea807ead1d23c8f6981552d60841",
+  "subtitle": "Space Marshals 2 - Tactical Sci-Fi Shooter",
+  "tags": [
+   "tactical",
+   "shooter",
+   "sci-fi",
+   "stealth",
+   "campaign",
+   "strategy"
+  ]
+ },
+ "me.ipalibrary.spectra": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Spectra is an app developed by Spectre Software Inc. The current version is 1.5.8.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "77d9e899b9e9e82a2e69cfac3ae99d753b0586c84a55ae68f9ecaee904e56433",
+  "subtitle": "Spectra app by Spectre Software Inc., version 1.5.8.",
+  "tags": [
+   "spectra",
+   "app",
+   "spectre",
+   "software",
+   "version"
+  ]
+ },
+ "me.ipalibrary.speedometerspeedbox": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Speedometer Speed Box measures your current speed using GPS. It displays speed in kilometers per hour or miles per hour. The app includes a digital speedometer and a trip distance counter. You can calibrate the speed display for accuracy. The app works offline and does not require an internet connection.",
+  "features": [
+   "GPS-based speed",
+   "Digital display",
+   "Trip counter",
+   "Calibration",
+   "Offline"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9ddaf76e06e88d2c6fab9e47daed3ddee4d437c432361f972c70f50bb824858a",
+  "subtitle": "Speedometer Speed Box - GPS speed tracker",
+  "tags": [
+   "speedometer",
+   "gps",
+   "speed",
+   "trip",
+   "offline",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.speedtestnoadsspeedtest": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Speedtest No Ads \u2013 Speedtest++ is an internet speed test app. It measures download and upload speeds, and ping. The app is ad-free. Version 5.2.1.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b6458d5b21b2be4313110392d033478e773ea6ecd80e60e0278090850e5f2eaa",
+  "subtitle": "Internet speed test with no ads",
+  "tags": [
+   "speedtest",
+   "internet",
+   "speed",
+   "ping",
+   "download",
+   "upload"
+  ]
+ },
+ "me.ipalibrary.splitscreenmultitaskingweb": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Split Screen: MultiTasking Web lets you browse two websites side by side in split-screen view. The app supports multitasking by displaying two web pages simultaneously. It includes features for managing multiple tabs and viewing content in a split layout.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "06bdaec1ac4c729260a7215d3c60f665ea05d5ff717afdbbbe94d08852cfd093",
+  "subtitle": "Split-screen browser for multitasking",
+  "tags": [
+   "split-screen",
+   "multitasking",
+   "browser",
+   "web",
+   "tabs"
+  ]
+ },
+ "me.ipalibrary.spongebobsquarepantsbfbb": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "SpongeBob SquarePants: BfBB is a game app developed by HandyGames. Version 1.2.4. The app is based on the SpongeBob SquarePants franchise. It is available on iOS. The app's content is not described in detail in the source. The source provides only the app name, developer, version, and source (IPALibrary). No additional features or gameplay details are specified.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1e09a9e8dd2d7e02867243fe7bbb09d1ea31ecd026acb31f6e6f03c2782310c2",
+  "subtitle": "SpongeBob SquarePants: BfBB by HandyGames",
+  "tags": [
+   "spongebob",
+   "squarepants",
+   "bfbb",
+   "handygames",
+   "game",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.stardewvalley": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Stardew Valley is a farming simulation game where you take over your grandfather's old farm plot. You can grow crops, raise animals, craft goods, and explore caves. The game includes local multiplayer, so you can play with friends. It features pixel art graphics and an original soundtrack.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b6dd346f425bf062ffb83b7b8cce1cde56848bdb22dc57b2db929f159eee85d2",
+  "subtitle": "Farm, craft, and build a new life in the valley",
+  "tags": [
+   "farming",
+   "simulation",
+   "multiplayer",
+   "pixel-art",
+   "crafting",
+   "exploration"
+  ]
+ },
+ "me.ipalibrary.starlightexplorethestars": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Starlight is a stargazing app that lets you explore the night sky. It provides a view of stars and constellations. The app is designed for astronomy enthusiasts and casual users alike.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0291d38d1367d0b1ca8740bbacd3d00fac28d3bc04260e153fd0322b9143800e",
+  "subtitle": "Explore stars and constellations with ease",
+  "tags": [
+   "stargazing",
+   "astronomy",
+   "stars",
+   "constellations",
+   "sky",
+   "explore"
+  ]
+ },
+ "me.ipalibrary.statusmagic": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "StatusMagic lets you customize the status bar on your iPhone. The app provides options to change what is displayed in the status bar area.",
+  "features": [
+   "Customize status bar"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3afd2cc8aada3120d94016d49bb09dfea0dd377042b408bdcdb1f1738f5f4f95",
+  "subtitle": "Customize your iPhone status bar",
+  "tags": [
+   "status",
+   "bar",
+   "customize",
+   "iphone",
+   "tweak"
+  ]
+ },
+ "me.ipalibrary.stemzprostemz": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Stemz Pro \u2013 Stemz++ is an app developed by MWM. Version 2.16.01. The app is available from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e27c820f626ea68763f7c1d3fb2504891c24aad7bbe733308cf734856d2f3881",
+  "subtitle": "Stemz Pro \u2013 Stemz++ v2.16.01",
+  "tags": [
+   "stemz",
+   "pro",
+   "stemz++",
+   "app"
+  ]
+ },
+ "me.ipalibrary.stepsappprostepsapp": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "StepsApp Pro tracks your daily steps, distance, and calories using the built-in motion sensors. It displays your activity on a daily, weekly, and monthly basis with charts and statistics. The app includes a step count widget for your home screen and integrates with the Health app. It offers a clean and simple interface.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c0ad4332dd922cd8695d85396b19fcf7d1110980e14ae7bea5d583a5682174f2",
+  "subtitle": "Track steps, distance, and calories daily",
+  "tags": [
+   "steps",
+   "health",
+   "tracker",
+   "fitness",
+   "widget",
+   "activity"
+  ]
+ },
+ "me.ipalibrary.stopmotionstudiopro": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Stop Motion Studio Pro is a professional stop motion animation app that lets you create high-quality animations. The app includes a full-featured editor, manual camera controls, and support for 4K resolution. It offers frame-by-frame editing, onion skinning, and the ability to add audio. The interface is designed for precise control over your animation projects.",
+  "features": [
+   "4K resolution support",
+   "Manual camera controls",
+   "Onion skinning",
+   "Frame-by-frame editing",
+   "Audio support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "387accb64525608cd293d8791c915c95f9f235d4d76829836282386434ceb3f4",
+  "subtitle": "Professional stop motion animation tool for iOS",
+  "tags": [
+   "stop motion",
+   "animation",
+   "4k",
+   "video",
+   "editor",
+   "film"
+  ]
+ },
+ "me.ipalibrary.stormrainsounds": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Storm Rain Sounds provides a collection of storm and rain sound effects for relaxation, sleep, or focus. The app includes various audio options to create a calming atmosphere. Version 1.70.",
+  "features": [
+   "Various rain sounds",
+   "Storm effects"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ac8df3773eb31b639e3ff84d414650304ee7a24f5d203659b0000f0834df060a",
+  "subtitle": "Relaxing storm and rain sound effects",
+  "tags": [
+   "rain",
+   "storm",
+   "sounds",
+   "relax",
+   "sleep",
+   "focus"
+  ]
+ },
+ "me.ipalibrary.storychicvipstorychic": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "StoryChic VIP is a mobile application developed by Hangzhou Zhipai Technology Co. Version 5.4.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f278bd15180aa8f57995f88f9f3cbe62217ab314d9e4a70a4131281e6d76c36c",
+  "subtitle": "StoryChic VIP \u2013 StoryChic++",
+  "tags": [
+   "storychic",
+   "vip",
+   "app"
+  ]
+ },
+ "me.ipalibrary.storytoysjunglebook": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "StoryToys Jungle Book is an interactive storybook for children based on Rudyard Kipling's classic tale. It features 3D scenes, animations, and read-along narration. The app includes mini-games and activities that encourage exploration. It is designed for young readers and supports multiple languages.",
+  "features": [
+   "3D scenes",
+   "Read-along narration",
+   "Mini-games",
+   "Multiple languages"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b5058fed1dbdb3caf3fe146035eb4a4c4913fc21aaf0fead15bad7032b198bd2",
+  "subtitle": "Interactive storybook for kids",
+  "tags": [
+   "storybook",
+   "jungle book",
+   "kids",
+   "interactive",
+   "3d",
+   "narration"
+  ]
+ },
+ "me.ipalibrary.storyzpremiumstoryz": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "StoryZ Premium \u2013 StoryZ++ is a mobile application developed by Andor Communications Private Limited. The current version is 1.5.0. The app is available for download from IPALibrary. No additional features or functionality are described.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "03c28386feac7552e7f50fc6b97e58097ac18a82e83e5c9992d2b37d802e7f9a",
+  "subtitle": "StoryZ Premium \u2013 StoryZ++",
+  "tags": [
+   "storyz",
+   "premium",
+   "storyz++",
+   "app",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.streemeiptvstreaming": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Streeme: IPTV Streaming lets you watch IPTV channels. It supports M3U playlists and Xtream Codes. The app is developed by AreaEngineering Ltd and is currently at version 1.0.50.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f2bbeb4fb5e1a54669076236cfe7824ea3a72670cecf56cb9373e0b563eca7f5",
+  "subtitle": "IPTV streaming with M3U and Xtream support",
+  "tags": [
+   "iptv",
+   "streaming",
+   "m3u",
+   "xtream",
+   "tv",
+   "channels"
+  ]
+ },
+ "me.ipalibrary.streetfighterivce": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Street Fighter IV CE is a fighting game that includes iconic characters and classic gameplay. The app is version 1.08.02. It features the core combat mechanics of the Street Fighter series, allowing players to engage in one-on-one battles. The game offers a variety of modes and characters as described in the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ae5094cac5fd387401be6d57fd5e0f9d956f468ab3919f78d070fa0cfef87402",
+  "subtitle": "Classic fighting game with iconic characters",
+  "tags": [
+   "fighting",
+   "street fighter",
+   "capcom",
+   "classic",
+   "combat",
+   "game"
+  ]
+ },
+ "me.ipalibrary.streetkart1gokartgame": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Street Kart is an arcade-style go kart racing game. The game features various tracks and karts. It includes multiple game modes. The current version is 1.5.5.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ead5610a09a55388c8cb894793bc4f5a67401209c56748242b3e4a7fa8f587fb",
+  "subtitle": "Arcade Go Kart Racing Game",
+  "tags": [
+   "racing",
+   "kart",
+   "arcade",
+   "game",
+   "tracks"
+  ]
+ },
+ "me.ipalibrary.subtitlesviewerpro": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Subtitles Viewer PRO lets you load and view subtitle files while playing videos. It supports common subtitle formats and provides playback controls. The app is designed for use with videos stored on your device.",
+  "features": [
+   "Supports multiple subtitle for",
+   "Playback controls",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "352e70ba852d262fa9cd4fa41bfaea15413d09979c48455971ffc03ce41fb271",
+  "subtitle": "Load and view subtitles with any video",
+  "tags": [
+   "subtitles",
+   "video",
+   "player",
+   "captions",
+   "files"
+  ]
+ },
+ "me.ipalibrary.superbrothersssepmicro": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Superbrothers: S&S EP Micro is a short, self-contained action-adventure game from Capybara Games. It is a compact companion to the larger Sword & Sworcery universe, offering a condensed experience with a focus on exploration and atmosphere. The game features a minimal narrative and hand-crafted pixel art. Version 1.20.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3708f60f6368f3703bdedfaffe4fa759bf0d2b3f08ef90417685eb306c40e7a5",
+  "subtitle": "A miniature sword and sorcery adventure",
+  "tags": [
+   "adventure",
+   "pixel",
+   "sword",
+   "sworcery",
+   "capybara",
+   "micro"
+  ]
+ },
+ "me.ipalibrary.superimposex": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Superimpose X is a photo editing app for compositing and blending images. It allows you to combine multiple photos, adjust opacity, and use masking tools. The app supports layers and provides a range of editing options. It is available for iOS.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5ac1560e607d6db579a0629d346333ab78525d66738cc70b51bc0f0dba746ec6",
+  "subtitle": "Photo compositing and blending tool",
+  "tags": [
+   "photo",
+   "compositing",
+   "blending",
+   "layers",
+   "masking",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.survivalcraft2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Survivalcraft 2 is a sandbox game where you explore, mine resources, craft tools and build shelters. The game offers a survival mode with day and night cycles, weather, and a world that can be modified. It includes a creative mode for building without limits. The game supports multiplayer via local network.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9a20370a18d7a5855a11caa7e3e531bb9bc2c71c798561116ad35e04d26754e5",
+  "subtitle": "Sandbox survival game with crafting and exploration",
+  "tags": [
+   "sandbox",
+   "survival",
+   "crafting",
+   "exploration",
+   "multiplayer",
+   "building"
+  ]
+ },
+ "me.ipalibrary.swallmovie": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Swall Movie++ is a video player app that provides playback controls for your videos. It supports various video formats and offers a user-friendly interface. The app includes features such as play/pause, seek, and volume adjustment. It is designed for local video playback on your device.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0b6d8b4f85970fb71ec633de66c0df634d9d6a0817bfd0152aa72b50c18797f5",
+  "subtitle": "Video player with playback controls",
+  "tags": [
+   "video",
+   "player",
+   "playback",
+   "local",
+   "media"
+  ]
+ },
+ "me.ipalibrary.swiftinteractivetutorials": {
+  "category": "developer",
+  "date": "2026-12-18",
+  "description": "Swift Interactive Tutorials++ offers a series of interactive lessons to help you learn the Swift programming language. The app provides step-by-step tutorials with hands-on coding exercises. Content covers fundamentals and practical examples. Version 3.1 includes updated lessons and improved performance.",
+  "features": [
+   "Interactive Lessons",
+   "Hands-on Exercises",
+   "Updated Content"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0b95070ae202e119f908370dc5749e894372478a19a2b152c3a8c57b163c1fb7",
+  "subtitle": "Learn Swift with Interactive Lessons",
+  "tags": [
+   "swift",
+   "programming",
+   "tutorial",
+   "coding",
+   "learn"
+  ]
+ },
  "me.keet.HDRezka": {
   "category": "other",
   "date": "2026-10-27",
@@ -95008,18 +97281,25 @@
   ]
  },
  "net.flist.solstice": {
-  "category": "other",
-  "date": "2026-11-06",
-  "description": "Solstice is a mobile variant of Horizon.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "250ea7ab53de54a1944d7cc8da34c0a65dcd6599f44d35387473330d5378502f",
-  "subtitle": "Mobile variant of Horizon",
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Solstice is a third-party tool for social platforms. It offers profile matching, automatic ad posting, link previews, and caching. Profile matching automatically compares your profile with others to determine compatibility. Automatic ad posting repeatedly posts and rotates ads on selected channels. Link previews show a preview of an image or video when you hover over a link. Caching speeds up profile loads and other actions. Note: The Horizon project and its maintainers are not responsible for Solstice, including bugs, crashes, data loss, security issues, or behavior differences. Report issues to Solstice, not Horizon.",
+  "features": [
+   "Profile matching",
+   "Automatic ad posting",
+   "Link previews",
+   "Caching"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d4141a6422c66738d8838039b65a08bb16c74a29cf469b85e520dbd8c1c7089d",
+  "subtitle": "Compatibility matching and ad tools for social platforms",
   "tags": [
-   "horizon",
-   "mobile",
-   "variant",
-   "solstice"
+   "social",
+   "matching",
+   "ads",
+   "preview",
+   "cache",
+   "tool"
   ]
  },
  "net.gameduo.bbc": {
@@ -96974,24 +99254,22 @@
  },
  "org.ipawatch.app": {
   "category": "utilities",
-  "date": "2026-12-13",
-  "description": "IPA Watch tracks GitHub releases for sideloaded iOS apps and hands IPAs to SideStore, AltStore, Feather or LCSign. The IPA is unsigned; sideload or sign it with SideStore, AltStore, Feather or a compatible installer. MIT licensed and open source. Requires iOS 16.0 or later. An optional GitHub token is stored in the Keychain, and no signing credentials are requested. The optional Local Network permission is used only for the optional device-pairing and installed-apps scan. The optional beta update-source search contacts the developer's search service, a closed backend.",
+  "date": "2026-12-18",
+  "description": "IPA Watch subscribes to GitHub Releases and tracks IPA releases for selected iOS apps. It is developed by Amer Alotaibi and is based on the upstream project at https://github.com/ahalotaibi/IPA-Watch.",
   "features": [
-   "Open Source",
-   "iOS 16.0 or later",
-   "Optional GitHub token",
-   "Optional Local Network scan"
+   "GitHub Releases tracking",
+   "IPA release notifications"
   ],
-  "model": "tokenlab:DeepSeek-V4.1-Flash",
-  "src_hash": "bfa07a75ae1c1eee6fd12135087c5820c0fe0703e9a85c696015a0590b89d73a",
-  "subtitle": "Track GitHub IPA releases and send to sideload tools",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "10604f5df7d03137a69f9edaa9b651af4e53935cc79aa7c5255bceba4eb9ac83",
+  "subtitle": "Track iOS App IPA Releases via GitHub",
   "tags": [
-   "ipa",
    "github",
-   "sideload",
-   "altstore",
-   "sidestore",
-   "releases"
+   "releases",
+   "ipa",
+   "tracking",
+   "ios",
+   "utility"
   ]
  },
  "org.jellyfin.swiftfin": {
@@ -97277,24 +99555,22 @@
  },
  "org.ppsspp.ppsspp": {
   "category": "games",
-  "date": "2026-12-10",
-  "description": "PPSSPP is a PSP emulator that lets you play your PSP ISOs on iOS. It supports Vulkan and Metal graphics, save states, networking, and cheats. The app is licensed under GPL-2.0+ and requires iOS 11 or later. The bundle ID org.ppsspp.ppsspp is verified from the IPA.",
+  "date": "2026-12-18",
+  "description": "PPSSPP is a PSP emulator that runs games from your own collection. It supports resolution upscaling, external controllers, and save states. The project is open source, with the upstream code available on GitHub.",
   "features": [
-   "Vulkan/Metal support",
-   "Save states",
-   "Networking",
-   "Cheats"
+   "Resolution upscaling",
+   "External controller support",
+   "Save states"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6d18bcc64e1e499d41e24999e97fe7a1c1ade8902dca6bfdf43b1edcfcb0c7ca",
-  "subtitle": "PSP emulator with Vulkan/Metal, save states, networking",
+  "src_hash": "4760d272d8b53e32b66db309de259bb323225a08ef0f8204459320ca545c25f7",
+  "subtitle": "PSP emulator for running your own games",
   "tags": [
    "psp",
    "emulator",
    "games",
-   "vulkan",
-   "metal",
-   "save states"
+   "save states",
+   "controller"
   ]
  },
  "org.ppsspp.ppsspp-free": {
@@ -97830,24 +100106,19 @@
  },
  "oss.krtirtho.spotube.stable": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "Spotube 5 (Legacy) is a Flutter-based open-source music client that streams from YouTube Music and Piped. It does not require a Spotify premium account. This version is kept for older devices, as the current Spotube 6 requires iOS 18.2 and uses a new bundle ID. Use only with music sources you are authorized to access. Licensed under GPL-3.0.",
-  "features": [
-   "Open-source",
-   "No Spotify premium required",
-   "Streams from YouTube Music",
-   "Streams from Piped"
-  ],
+  "date": "2026-12-18",
+  "description": "This is the iOS version of Spotube 5, intended for older systems. The app may be affected by changes to upstream services or plugins.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3a94e4f10bb0f33c7d28f6f9b1a1fdee1f2444b33146356803e22a5892c255c1",
-  "subtitle": "Open-source music client for older iOS devices",
+  "src_hash": "6146e8833346611f0b7fef854cdfe3a4033ab796c83d5d5e815ad67320cc1026",
+  "subtitle": "Legacy iOS version for older systems",
   "tags": [
+   "spotube",
    "music",
-   "open-source",
-   "youtube",
-   "piped",
+   "player",
    "legacy",
-   "flutter"
+   "ios",
+   "old"
   ]
  },
  "overlook.fing": {
@@ -99637,26 +101908,20 @@
   ]
  },
  "thebaselab.VS-Code": {
-  "category": "developer",
-  "date": "2026-12-08",
-  "description": "Code App is a full code editor for iOS and iPadOS. It provides syntax highlighting, local files, Git integration, a terminal, and language runtimes in a VS Code-like interface. Requires iOS 16 or later. The app is about 369 MB in size. It is released under the MIT license and is a direct upstream GitHub release with no repackaging.",
-  "features": [
-   "Syntax highlighting",
-   "Local files",
-   "Git integration",
-   "Terminal",
-   "Language runtimes"
-  ],
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Code App provides a code editor, terminal, and local language runtime environment, suitable for development work on iPhone and iPad. It is an upstream project available on GitHub.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "31b2755dd73e14ac8628f8f7ce0a65a2f8a94591a170bd225e6f54ebff226e99",
-  "subtitle": "Code editor for iOS and iPadOS with Git and terminal",
+  "src_hash": "bb42908f9d1225e6bda8721397dd9c539dd18f2eee4ddb7b33747c7845901cb5",
+  "subtitle": "Code editor, terminal, and local runtime for iPhone and iPad",
   "tags": [
    "code",
    "editor",
-   "git",
    "terminal",
-   "ios",
-   "ipados"
+   "runtime",
+   "iphone",
+   "ipad"
   ]
  },
  "thewonderofyou.Feather": {
