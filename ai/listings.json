@@ -483,6 +483,23 @@
    "traveler"
   ]
  },
+ "MikeMichael225.qBitControl": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "qBitControl is a remote client for managing qBittorrent downloads on iOS devices. It allows you to add torrents, browse files, monitor download progress, and manage torrents. The app provides real-time statistics and a native iOS user interface.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1eac4dfb33526fabd417f88c2c2ec417392c8dd9c3c59dede8888551e56858e0",
+  "subtitle": "Remote client for qBittorrent on iOS",
+  "tags": [
+   "qbitcontrol",
+   "qbittorrent",
+   "remote",
+   "torrent",
+   "download",
+   "ios"
+  ]
+ },
  "MovieBox.aflame": {
   "category": "entertainment",
   "date": "2026-10-30",
@@ -1542,6 +1559,29 @@
    "photo",
    "pro",
    "ios"
+  ]
+ },
+ "app.eyad.TrueCamera": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "TrueCamera is a native iPhone camera app that uses Apple's on-device Vision models to set real ISO, shutter, focus, and white balance, with independent manual overrides. One shutter captures maximum-quality RAW plus a Live Photo. Choose AI, camera, or manual control for exposure, focus, and white balance. Features geometric stabilization. No generated image content, and images are never uploaded.",
+  "features": [
+   "RAW + Live Photo",
+   "Manual Overrides",
+   "AI Control",
+   "Geometric Stabilization",
+   "No Uploads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8ba53ed23ae3861b286908c271997f849ff46360a489a13e6cb280dfc473772d",
+  "subtitle": "Native RAW camera with manual controls",
+  "tags": [
+   "camera",
+   "raw",
+   "manual",
+   "vision",
+   "iphone",
+   "privacy"
   ]
  },
  "app.fathom.emulator": {
@@ -20153,19 +20193,25 @@
  },
  "com.emp0ry.mirushin": {
   "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "MiruShin is a media app built with Flutter for discovering content, tracking via AniList, using addons, and smooth playback on desktop and mobile.",
-  "features": [],
+  "date": "2026-12-18",
+  "description": "Browse titles and artwork from TMDB and AniList, save titles to your library, and track episodes or chapters. You can start as a guest. MiruShin comes without videos, chapters, or preinstalled playback addons. For playback and reading, connect a source you have permission to use.\n\nGetting started:\n\u2022 Catalogs: Select the logo at the top left to switch between TMDB and AniList. On compact screens, use More. If your build needs a TMDB Read Access Token, enter it under Settings \u2192 Connections \u2192 API Connections.\n\u2022 Library: Open a title to save it and set its status or progress. Connecting AniList also gives you access to your profile, activity, favourites, and reviews.",
+  "features": [
+   "No videos or preinstalled addo",
+   "Guest access",
+   "TMDB and AniList catalogs",
+   "Track episodes and chapters",
+   "AniList profile integration"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3977a237a7ac372ff7a7327497436b3b50a6b86e76544a17e4c70cff809900e7",
-  "subtitle": "Modern media discovery and tracking app",
+  "src_hash": "f4d47485eca3f732355f31b24c986469894a84d88e4c809646b69a2d13a40520",
+  "subtitle": "Browse, track, and organize your media library.",
   "tags": [
-   "anime",
-   "media",
-   "tracking",
+   "tmdb",
    "anilist",
-   "addons",
-   "playback"
+   "tracking",
+   "library",
+   "catalog",
+   "episodes"
   ]
  },
  "com.emrecanacer.AILanguage": {
@@ -28598,20 +28644,20 @@
   ]
  },
  "com.hammerandchisel.discord": {
-  "category": "social",
-  "date": "2026-12-08",
-  "description": "Unofficial Discord client modifications sharing Discord's bundle identifier, so only one can be installed under this ID at a time. The newest listed build is Unbound and includes multiple app extensions that can consume signing App IDs. KettuTweak is an older Discord build and may no longer be compatible with Discord's current service. These projects are not affiliated with Discord; plugins and modified clients carry compatibility, trust and account-policy risks. Back up important app data before replacing an existing Discord installation.",
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Unbound is a modified Discord client for iOS distributed by the maintainer. It uses the same bundle identifier as the official Discord app, which may trigger platform risk controls. The release includes the maintainer\u2019s public iOS loader. Upstream source code is available at https://github.com/marioparaschiv/unbound.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5dd858fe02098e51f397cc9db1f03e34f2787ae12593abd7edd7be3a32eb6602",
-  "subtitle": "Modified Discord clients with compatibility risks",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "19dca69f14421869557e39dd70f70ac5ee6e705a31c706e921eabbea4865868d",
+  "subtitle": "Modified Discord client for iOS",
   "tags": [
    "discord",
-   "mod",
+   "modified",
+   "ios",
+   "loader",
    "unbound",
-   "kettutweak",
-   "client",
-   "unofficial"
+   "client"
   ]
  },
  "com.hammerandchisel.discord.344.1.rain.tweak.0.10.0.patched": {
@@ -44504,18 +44550,24 @@
  },
  "com.mxfia19.TwitchUnblock": {
   "category": "entertainment",
-  "date": "2026-12-13",
-  "description": "Watch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot.",
+  "date": "2026-12-18",
+  "description": "TwitchUnblock lets you watch any live stream or VOD on Twitch at full quality without a subscription. The app removes recognized ad segments before playback; during ad breaks the stream continues via an alternative source or a 360p preview. Subscribers or Turbo users see no ads through their accounts. It works on iPhone, iPad, and Apple TV, requires no setup beyond optional Twitch sign\u2011in, and is an open\u2011source project built with AI assistance.",
   "features": [
-   "No Ads"
+   "No Subscription",
+   "Fewer Ads",
+   "Open Source",
+   "AI Built"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "e4dc7e95337f325c4be863572c0826c5e85b63518a019490485fa31368662f09",
-  "subtitle": "Twitch Unblock",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "26f8d1570d9d1622805b7187b7cc79ddb7b329eada18f987f994fb275228421b",
+  "subtitle": "Watch Twitch free, full quality",
   "tags": [
    "twitch",
-   "unblock",
-   "watch"
+   "streaming",
+   "adblock",
+   "opensource",
+   "appletv",
+   "free"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
@@ -55652,6 +55704,23 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a1418": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "This app is a modified version of TikTok, version 47.7.0, with additional tweaks. The app includes a blog page with instructions for logging in, as the source states: 'If you dont know how to login read my blog page.' No further features are described.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f0194b5b8593a9ef97c8f54c184bc68ad5db37503e879f54e479347bb078bf40",
+  "subtitle": "TikTok with login guidance",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "login",
+   "modified",
+   "app"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a1449": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -55684,6 +55753,39 @@
    "streaming"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a1465": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Turrit 1.4.4 TGExtra includes a hidden menu. To open it, hold down on 'ask turrit' under settings. The menu is called TGMenu.",
+  "features": [
+   "TGMenu"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "060e25d86f711129f762b3f1ce78c6b01bcb95e621ab8c1b5ae9c989bf4c817a",
+  "subtitle": "Turrit with TGExtra and TGMenu",
+  "tags": [
+   "turrit",
+   "tgmenu",
+   "settings",
+   "menu",
+   "tool"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a1558": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Twitch is an iOS release entry for Twitch: Live Streaming on Moe's App Hub. It includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "0e38f9fce2a13379aac95c08253a0cb72249708bf1fb20760b205ccfe186f89f",
+  "subtitle": "Twitch Streamer App",
+  "tags": [
+   "twitch",
+   "streaming",
+   "app",
+   "ios"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a1682": {
   "category": "photo-video",
   "date": "2026-12-18",
@@ -55696,6 +55798,21 @@
    "photo",
    "editor",
    "polarr"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a1941": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Theostipsv1.0 is an app developed by Moe's App Hub. The available description is limited, providing only the app name and developer information.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e3a1aafdcf40a2847ff823df6b68add875d0d91e1271bbc721bdf54368e60d17",
+  "subtitle": "Theostipsv1.0 by Moe's App Hub",
+  "tags": [
+   "theostips",
+   "moe's",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a1948": {
@@ -55888,6 +56005,39 @@
   "subtitle": "Photoleap 2.120 Pro by Moe's App Hub",
   "tags": []
  },
+ "com.shrubhub.moes.a1757008016.a3917": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Thunder Vpn 10 is a VPN application that provides a secure and private connection. It is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "29b4b08591a3295aed4233f56b65015bdc01b7d86e197971aaf099744744671b",
+  "subtitle": "Fast and secure VPN service",
+  "tags": [
+   "vpn",
+   "security",
+   "privacy",
+   "connection",
+   "network"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a4719": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Unzip5.13 is a utility for extracting and compressing archive files. Developed by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "41144aaecab3461ec7347967f1454a4af7b57fbd17ec3d75597452f3f3cca05b",
+  "subtitle": "File extraction and compression utility",
+  "tags": [
+   "unzip",
+   "archive",
+   "extract",
+   "compress",
+   "utility",
+   "tool"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a4838": {
   "category": "other",
   "date": "2026-12-17",
@@ -55961,6 +56111,23 @@
    "download"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a5783": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "TOR Browser 4.0.16 Moe Pro from Moe's App Hub. This app provides a TOR browser experience. The source text does not include additional details about features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6b291dcb2bb6fe2a46e64e407377cf8350c8cace7b3a1ac5ee6369cca89faaaf",
+  "subtitle": "TOR Browser 4.0.16 Moe Pro",
+  "tags": [
+   "tor",
+   "browser",
+   "privacy",
+   "security",
+   "proxy",
+   "anonymous"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a5831": {
   "category": "social",
   "date": "2026-12-17",
@@ -56018,6 +56185,40 @@
   "subtitle": "Postbox from Moe's App Hub",
   "tags": [
    "postbox"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a6498": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Vinegar is an app developed by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f53a7f050fa2c1268ede17962ab52d1a9d60f561a98aa2d1e027c3632a68ee94",
+  "subtitle": "App by Moe's App Hub",
+  "tags": [
+   "vinegar",
+   "moe",
+   "app",
+   "hub",
+   "ios",
+   "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a6631": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Videoleap 2.81 Pro is an iOS release entry for Videoleap: AI Video Editor, distributed via Moe's App Hub. The listing includes version information, file size, app icon, and installation details for the Pro version.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e2258ae302eb3fed82d44a4fff6cc5fc3ec5be009bd64e76024792dc1ae5d2f3",
+  "subtitle": "AI Video Editor for iOS",
+  "tags": [
+   "videoleap",
+   "video editor",
+   "ai",
+   "ios",
+   "pro version",
+   "moe's app hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a6635": {
@@ -56422,6 +56623,122 @@
    "hub"
   ]
  },
+ "com.shrubhub.moes.a1757106556.a2478": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok is a social media app for creating and sharing short videos. This version includes a feature that provides instructions for logging in. For users who need help with the login process, additional guidance is available on the developer's blog page.",
+  "features": [
+   "Login instructions"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e3ec9d9bfba1fa3353d6337a5eeaaa9cd2d17c3e96510b4cfaa8b3565bbf38bf",
+  "subtitle": "Social video app with login help",
+  "tags": [
+   "tiktok",
+   "video",
+   "social",
+   "login",
+   "short videos"
+  ]
+ },
+ "com.shrubhub.moes.a1757106595.a2955": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 VibeTok 1.77 Moe is a social app for viewing and sharing videos. It includes a blog page that explains how to log in to the app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cc509779f4f2a3b03dc170e0b0f80ab0a62494534c88961df513f39708015876",
+  "subtitle": "Social video app with login help",
+  "tags": [
+   "tiktok",
+   "vibetok",
+   "social",
+   "video",
+   "login",
+   "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1757106632.a1625": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "This app is a version of TikTok with the identifier 47.7.0 LRD 3.5. It is provided by Moe's App Hub. The app includes a blog page with instructions on how to log in for users who are unfamiliar with the process.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a52393a9cea2074cd915a752915a2e90671e53e1f572187eedb66972ec071eb1",
+  "subtitle": "TikTok 47.7.0 LRD 3.5 Moe",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "login",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757106678.a9088": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 43.8.0 EOS Beta 10 Moe is an iOS release entry for TikTok - Videos, Shop & LIVE, available on Moe's App Hub. This entry provides version, file size, icon, and install details for the app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f079229bdb225219b2a1d3a5ab6061b2dbaa45d248ad3e665307bd63dc4243dc",
+  "subtitle": "TikTok 43.8.0 EOS Beta 10 Moe for iOS",
+  "tags": [
+   "tiktok",
+   "ios",
+   "beta",
+   "videos",
+   "shop",
+   "live"
+  ]
+ },
+ "com.shrubhub.moes.a1757106738.a3197": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 43.9.0 DL 2.1.4 Moe is an iOS release entry for TikTok - Videos, Shop & LIVE on Moe's App Hub, with version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8c9b10d485e24e8843e0fc2f2fcef606d3d213728b160c1e435f62e8dc029ecd",
+  "subtitle": "TikTok 43.9.0 DL 2.1.4 Moe",
+  "tags": [
+   "tiktok",
+   "videos",
+   "shop",
+   "live",
+   "ios",
+   "moe's app hub"
+  ]
+ },
+ "com.shrubhub.moes.a1757106780.a5787": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok version 47.7.0 with Moe BHTTPP 1.9.3. For login instructions, refer to the developer's blog page.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f551d02705943c0aea4fdb833fe6a453120c72c3a17bc62dc046a89d18e10f4a",
+  "subtitle": "TikTok 47.7.0 with Moe BHTTPP 1.9.3",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "login",
+   "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1757227420.a8283": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Textastic 10.9.10 Pro is a text editing tool developed by Moe's App Hub. The app provides text editing capabilities for users.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3224158e6351ec7d8a2a01486a6e6af8f06aaecac44b47f61924b27ab095ca30",
+  "subtitle": "Textastic 10.9.10 Pro",
+  "tags": [
+   "text",
+   "editor",
+   "pro",
+   "tool"
+  ]
+ },
  "com.shrubhub.moes.a1758404111.a1361": {
   "category": "other",
   "date": "2026-12-16",
@@ -56518,6 +56835,21 @@
    "utility",
    "installer",
    "non-app-store"
+  ]
+ },
+ "com.shrubhub.moes.a1758516433.a5039": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "TFLinks is a non-App-Store iOS utility release on Moe's App Hub. It provides version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "43ccec86be9bbd635868cb0e19e4ba45e879d39b8db0e48e6a3d0a7c3cd98129",
+  "subtitle": "Non-App-Store iOS utility with install details",
+  "tags": [
+   "ios",
+   "utility",
+   "install",
+   "details"
   ]
  },
  "com.shrubhub.moes.a1758659552.a5935": {
@@ -56635,6 +56967,22 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1758660965.a1611": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Tiny Decisions is a simple tool for making quick random choices. It helps you decide between options when you're unsure. The app is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e233ae28738d0eeb6b651ad8e954fa2ebf86959de9c1fda997862075ad7f26ef",
+  "subtitle": "Quick random choice picker",
+  "tags": [
+   "random",
+   "choice",
+   "decision",
+   "picker",
+   "tool"
+  ]
+ },
  "com.shrubhub.moes.a1758661523.a6940": {
   "category": "utilities",
   "date": "2026-12-17",
@@ -56680,6 +57028,22 @@
    "tool"
   ]
  },
+ "com.shrubhub.moes.a1758661691.a2394": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Threads Saver 455.0.0 Pro is an app developed by Moe's App Hub. It is designed to save Threads content.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1e404d01b168a2b477002a47a90ad59cd15bed6fb75a8be1bd4aa8d16f1e5167",
+  "subtitle": "Threads Saver 455.0.0 Pro",
+  "tags": [
+   "threads",
+   "saver",
+   "download",
+   "save",
+   "social"
+  ]
+ },
  "com.shrubhub.moes.a1758661749.a2988": {
   "category": "utilities",
   "date": "2026-12-17",
@@ -56722,6 +57086,23 @@
   "src_hash": "43776657971831ec91aa857dbadf23ef7375b63c52ecdadcd9176626e4d6f226",
   "subtitle": "LingoDeer Pro from Moe's App Hub",
   "tags": []
+ },
+ "com.shrubhub.moes.a1758662071.a6892": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "VEED Captions is an iOS application distributed as an IPA file via Smart Upload.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3fc32b40a509eec1715b6fa47f0357d11a4ec3cd57a5612fb9698755b6d3d13f",
+  "subtitle": "VEED Captions iOS app",
+  "tags": [
+   "veed",
+   "captions",
+   "ipa",
+   "ios",
+   "smart",
+   "upload"
+  ]
  },
  "com.shrubhub.moes.a1758662127.a8996": {
   "category": "other",
@@ -56951,6 +57332,23 @@
   "subtitle": "GlowUp 3.3.1 Pro by Moe's App Hub",
   "tags": []
  },
+ "com.shrubhub.moes.a1758833360.a8953": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "TuneInradio 40.1.0 pro is an iOS release entry for TuneIn Radio: Music & Sports. It provides version, file size, icon, and install details. The app is available on Moe's App Hub for iOS.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fce2bfe304b8544adf17e9d4a8092a8973ea3a4adde002a99657eb97b5f8a091",
+  "subtitle": "TuneIn Radio: Music & Sports iOS Release",
+  "tags": [
+   "tunein",
+   "radio",
+   "music",
+   "sports",
+   "ios",
+   "release"
+  ]
+ },
  "com.shrubhub.moes.a1758833410.a3075": {
   "category": "entertainment",
   "date": "2026-12-18",
@@ -57002,6 +57400,23 @@
    "no ads"
   ]
  },
+ "com.shrubhub.moes.a1759517260.a9974": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 SY 2.1 Moe is a social media app that allows users to view and share videos. The app includes a feature for login assistance, with guidance provided via a blog page for users who are unsure how to log in. The developer offers this version of the app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "37d1c7cfaeba6774bc8a1adb182b7c078027aac6df427085632f0964caed8579",
+  "subtitle": "Social video app with login guidance",
+  "tags": [
+   "video",
+   "social",
+   "login",
+   "tiktok",
+   "share",
+   "watch"
+  ]
+ },
  "com.shrubhub.moes.a1759776437.a1342": {
   "category": "other",
   "date": "2026-12-18",
@@ -57019,6 +57434,23 @@
    "hub"
   ]
  },
+ "com.shrubhub.moes.a1759776528.a3822": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Vidi 1.8.2 Pro is an application developed by Moe's App Hub. The current version is 1.8.2.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5cd216accedb467a7c34485ee8d24bff3f3ec0e10827752d898523dd9d8d2e90",
+  "subtitle": "Vidi 1.8.2 Pro by Moe's App Hub",
+  "tags": [
+   "vidi",
+   "moe",
+   "app",
+   "hub",
+   "pro",
+   "version"
+  ]
+ },
  "com.shrubhub.moes.a1759872538.a5622": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -57034,6 +57466,23 @@
    "education",
    "tool",
    "pro"
+  ]
+ },
+ "com.shrubhub.moes.a1759872586.a6602": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Video Lite 6.2 is a video app from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ae673369ae5cf150a90310508e60032726b02d87682012926b0199789627e458",
+  "subtitle": "Lightweight video player",
+  "tags": [
+   "video",
+   "lite",
+   "moes",
+   "app",
+   "hub",
+   "photo"
   ]
  },
  "com.shrubhub.moes.a1759872622.a9445": {
@@ -57185,6 +57634,23 @@
    "hub"
   ]
  },
+ "com.shrubhub.moes.a1762895401.a3201": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "This is an iOS release entry for TikTok - Videos, Shop & LIVE on Moe's App Hub. The version is 41.3.0 with RX 1.5.4, and comment flags are working. It includes version, file size, and icon information.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4e0e249acec9b31da04ce4f919db6b92d365b8501334e6300f27c65ae4842285",
+  "subtitle": "TikTok 41.3.0 RX 1.5.4 with Comment Flags",
+  "tags": [
+   "tiktok",
+   "video",
+   "live",
+   "shop",
+   "rx",
+   "comment"
+  ]
+ },
  "com.shrubhub.moes.a1762922824.a3919": {
   "category": "social",
   "date": "2026-12-16",
@@ -57217,6 +57683,45 @@
    "client",
    "ios",
    "release"
+  ]
+ },
+ "com.shrubhub.moes.a1764534729.a8043": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "This app is a modified version of TikTok 41.3.0 with MoeMulti 6.6, a multi-account tool. It allows you to open the Moe Multi interface by holding the Profile button or your name, or by tapping the battery icon in Profile. It is not intended for use with ESign. All other features are as described in the original TikTok app.",
+  "features": [
+   "Multi-account support",
+   "MoeMulti 6.6"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a31cc14588f8ff46cfaa145e9080213b98c636a1a3cad9ab19b97cdc052d488d",
+  "subtitle": "Social video app with multi-account support",
+  "tags": [
+   "tiktok",
+   "multi-account",
+   "social",
+   "video",
+   "moemulti"
+  ]
+ },
+ "com.shrubhub.moes.a1764701364.a5841": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "UHF IPTV version 1.100.0 is an ad-free IPTV player from Moe's App Hub for streaming television content.",
+  "features": [
+   "No Ads",
+   "IPTV Player"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dce26c9bcc4ef657987f2bb887373b11f8cd41e1cdb545eb326c76c705582b77",
+  "subtitle": "Ad-free IPTV player for live TV streaming",
+  "tags": [
+   "iptv",
+   "player",
+   "streaming",
+   "adfree",
+   "tv",
+   "video"
   ]
  },
  "com.shrubhub.moes.a1764736160.a2702": {
@@ -57282,6 +57787,25 @@
    "adfree",
    "video",
    "client"
+  ]
+ },
+ "com.shrubhub.moes.a1765813755.a4971": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "This app provides access to TikTok with Moe Multi, a feature that allows multiple accounts. Do not sign with ESign. To open Moe Multi, hold the Profile button or use a three-finger gesture. For login help, see the app's help section.",
+  "features": [
+   "Multi-account support",
+   "Gesture control"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1256f6fe89e2ad46ce1cfc5ea3378caa7969c6cb02409adcdd3a0e17abd39d03",
+  "subtitle": "TikTok with Moe Multi for multi-account access",
+  "tags": [
+   "tiktok",
+   "multi-account",
+   "gesture",
+   "login",
+   "moe multi"
   ]
  },
  "com.shrubhub.moes.a1767045804.a9915": {
@@ -57355,6 +57879,44 @@
    "video"
   ]
  },
+ "com.shrubhub.moes.a1767499111.a7435": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok is a social video platform where users can create, share, and watch short videos. This version includes a cracked login workaround, allowing access without standard login. For login instructions, refer to the developer's blog page. The app provides features for browsing, creating, and interacting with content.",
+  "features": [
+   "Cracked login",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8b7b687bf41fa6044d63e5b9f4d773d412827609447dec99b6070b62859c8bb6",
+  "subtitle": "Social video app with cracked login workaround",
+  "tags": [
+   "tiktok",
+   "video",
+   "social",
+   "cracked",
+   "login",
+   "short videos"
+  ]
+ },
+ "com.shrubhub.moes.a1767499171.a1026": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "This app provides access to TikTok version 47.7.0 with cracked features. It includes a login guide available on the developer's blog page. Note: This is not an official TikTok app.",
+  "features": [
+   "Cracked features"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ad831d34572598ed19fb187724ae8e26c5baae5f54a9b6b4f87b9378d73cdb4c",
+  "subtitle": "TikTok 47.7.0 with cracked features",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "cracked",
+   "login"
+  ]
+ },
  "com.shrubhub.moes.a1767805749.a5206": {
   "category": "social",
   "date": "2026-12-17",
@@ -57369,6 +57931,23 @@
    "tweaked",
    "modified",
    "social"
+  ]
+ },
+ "com.shrubhub.moes.a1768239037.a2310": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok is a social media app for creating and watching short videos. This version is modified. Login instructions are available on the developer's blog page.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "663f80b394bba056cf2829df57c4ec6af7d91c030052f09c1257c26f600da7a2",
+  "subtitle": "TikTok 47.7.0 EOS 1.0 B10 Cracked",
+  "tags": [
+   "tiktok",
+   "short videos",
+   "social",
+   "modified",
+   "cracked",
+   "login"
   ]
  },
  "com.shrubhub.moes.a1768418940.a1946": {
@@ -57386,6 +57965,16 @@
    "extra",
    "settings"
   ]
+ },
+ "com.shrubhub.moes.a1768431327.a4203": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "hold down with 3 fingers for 4 seconds to open the mod menu",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "29cf0916d9d8433ba8190f5d4b1167514e3c4c09226c7301249a8e98e4daa42a",
+  "subtitle": "Twitch Adfree Moe",
+  "tags": []
  },
  "com.shrubhub.moes.a1768769212.a1511": {
   "category": "utilities",
@@ -57552,6 +58141,39 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1775438850.a6951": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 with TTKillerPlus 2.3.7. Includes instructions for login on the developer's blog page.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9cf6bf986279682ae133028d4609b33d1fe346e348bc191b1ec9a626a6b9854e",
+  "subtitle": "TikTok 47.7.0 with TTKillerPlus 2.3.7",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "app",
+   "tool"
+  ]
+ },
+ "com.shrubhub.moes.a1776406804.a3230": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "iOS release entry for Twitch live streaming, includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f381a7850841c7b299111c79c84e03e689ef67901255e0c80ab9e22f1df31407",
+  "subtitle": "Twitch 29.0 Tweach 2.3.1 iOS release",
+  "tags": [
+   "twitch",
+   "live",
+   "streaming",
+   "ios",
+   "release",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1776873562.a1009": {
   "category": "photo-video",
   "date": "2026-12-17",
@@ -57566,6 +58188,43 @@
    "codec",
    "media",
    "playback"
+  ]
+ },
+ "com.shrubhub.moes.a1776873611.a4164": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Twitch 32.0 Tweach 2.4.1 from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "04506edd0be1bc8c19465b4ff526497fdedede7589a20a246a77418ebc387fcf",
+  "subtitle": "Twitch client version 32.0 with Tweach 2.4.1",
+  "tags": [
+   "twitch",
+   "client",
+   "moe",
+   "app",
+   "hub",
+   "entertainment"
+  ]
+ },
+ "com.shrubhub.moes.a1776873777.a5494": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "This Twitch client includes a mod menu that lets you import an ad\u2011block configuration file from a provided link to enable ad blocking.",
+  "features": [
+   "Mod Menu",
+   "Adblock Import"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c40a53194183d36ccfe1aefd2f3d9706f4bc099d5cff6ee62fda517df1fa0c5a",
+  "subtitle": "Twitch mod with adblock import",
+  "tags": [
+   "twitch",
+   "mod",
+   "adblock",
+   "client",
+   "entertainment",
+   "moes"
   ]
  },
  "com.shrubhub.moes.a1776979936.a3686": {
@@ -57683,6 +58342,22 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1783999915.a2195": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 Moe RuskTok 2.0 by Moe's App Hub. Login instructions are available on the developer's blog page.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1d1b32cbcf4732302ef73831c94057cc67ca2a66f8a2c9d3cb301cc62175ab13",
+  "subtitle": "TikTok 47.7.0 Moe RuskTok 2.0",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "app",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1784255506.a1598": {
   "category": "social",
   "date": "2026-12-16",
@@ -57747,6 +58422,24 @@
    "modified"
   ]
  },
+ "com.shrubhub.moes.a1787341870.a1135": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 Moe InfiniTok 0.2 is a version of the TikTok app from Moe's App Hub. It includes the InfiniTok 0.2 feature. The app allows users to view and create short videos. This description is based solely on the source information provided.",
+  "features": [
+   "InfiniTok 0.2"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "188ac980546df9a440d3e35555440614c26300295104c1118c47117969d87fd4",
+  "subtitle": "TikTok 47.7.0 with InfiniTok 0.2",
+  "tags": [
+   "tiktok",
+   "video",
+   "short",
+   "social",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1788294021.a7853": {
   "category": "social",
   "date": "2026-12-17",
@@ -57762,6 +58455,37 @@
    "video",
    "sharing",
    "mod"
+  ]
+ },
+ "com.shrubhub.moes.a1789339062.a3564": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 Moe ASJ 1.4 is a version of the TikTok app distributed by Moe's App Hub. The app provides access to TikTok's social video platform.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6680049b289214488a859255b286761ae4ccaee7e13123dc385bac8b72ccaa75",
+  "subtitle": "TikTok 47.7.0 Moe ASJ 1.4",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1789344438.a9098": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "TikTok 47.7.0 Moe GTok 2.5 is a version of the TikTok app provided by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "595b1581f7a914d85a8542bd118b1b8f4f1ce207d7451ba9e62e8f51a3c4cdec",
+  "subtitle": "Social video app from Moe's App Hub",
+  "tags": [
+   "tiktok",
+   "video",
+   "social",
+   "moe",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1789619839.a5248": {
@@ -57845,6 +58569,25 @@
    "social"
   ]
  },
+ "com.shrubhub.moes.a1791167942.a9698": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Twitch Unblock 1.7.1 is a Twitch ad\u2011blocking client developed by Moe's App Hub.",
+  "features": [
+   "Ad Blocking"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f94292e379a70c79729d9701266b5f6b5fe0bc958d91a1b8594fcc2668576faa",
+  "subtitle": "Ad\u2011free Twitch client",
+  "tags": [
+   "twitch",
+   "adblock",
+   "client",
+   "moe",
+   "entertainment",
+   "unblock"
+  ]
+ },
  "com.shrubhub.moes.a1791483435.a4374": {
   "category": "entertainment",
   "date": "2026-12-18",
@@ -57890,6 +58633,22 @@
    "run",
    "native",
    "henge"
+  ]
+ },
+ "com.shrubhub.moes.a1794430446.a2468": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Threads 455.0 Moe ThreadsPulse 1.24.3 New Tweak from Moe's App Hub. This version includes the ThreadsPulse 1.24.3 tweak. The app is a social networking client for the Threads platform. It provides access to Threads features with the added tweak. No further details are provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2ad0af39de866f46c30ba61b7f0e272edcf88f071e828b8076788bb08fa9dc24",
+  "subtitle": "Threads 455.0 Moe ThreadsPulse 1.24.3 New Tweak",
+  "tags": [
+   "threads",
+   "social",
+   "tweak",
+   "threadspulse",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1794431724.a6731": {
@@ -61799,24 +62558,20 @@
  },
  "com.stremiox.app.native": {
   "category": "entertainment",
-  "date": "2026-12-11",
-  "description": "VortX is a media app for Apple TV, iPhone, iPad, Mac, Android phones, tablets and TVs, with a web app in your browser. Bring your add-ons, debrid and Usenet services and personal media servers, pick a source and keep your profiles, Library and progress together with a VortX account. VortX is Apple first. Android is available as a technical preview, so expect missing features and rough edges compared with the Apple apps. Current release includes tools in the profile picker to back up, repair, restore and verify your account, or export diagnostics, without opening a profile. AetherEngine is available on iPhone, iPad and Mac, alongside Apple TV, as a player you can choose. Saved playlists and\u2026",
+  "date": "2026-12-18",
+  "description": "VortX introduces playback controls that adapt to smaller screens. Apple devices can process large account updates in the background. Android reuses sorted results when the list stays the same. Watch Party allows sign in with an adult profile to start or join a room using a private invitation. Invite friends by sharing a link that lasts up to 30 minutes, or use Pair by phone to enter a friend's invitation.",
   "features": [
-   "Account backup, repair, restor",
-   "AetherEngine player",
-   "Saved playlists and queues",
-   "Play next"
+   "Beta 2",
+   "Watch Party",
+   "No Ads"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c2fd04a5ce111ff6641ab0541d0df15cfe53055abb38b7cdb43bd64d4b855869",
-  "subtitle": "Media app for Apple TV, iPhone, iPad, Mac, Android, and web",
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "d7c26cf11f9ce733cd56954ca6ba902275e565dcfdd6bb7ad6c4d2e4df2b0061",
+  "subtitle": "VortX - Watch Party & Beta 2",
   "tags": [
-   "media",
-   "streaming",
-   "apple tv",
-   "android",
-   "web",
-   "playlist"
+   "watch",
+   "party",
+   "beta"
   ]
  },
  "com.stromming.Plants": {
@@ -64894,20 +65649,13 @@
  },
  "com.twindesk.ios": {
   "category": "utilities",
-  "date": "2026-12-08",
-  "description": "TwinDesk connects your computers and phone/iPhone to work as one unified desk. It was automatically discovered via GitHub popularity and recent-activity signals. The package is not security-audited or endorsed; review the upstream project before installing.",
+  "date": "2026-12-18",
+  "description": "Connects your iPhone to a computer for cross-device collaboration. Only connect trusted devices.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "4efbf0deab0aaa282fc9e20f285404b1e8d7db1b75ceff51405e092ec2787c71",
-  "subtitle": "All your computers and phone as one desk",
-  "tags": [
-   "desk",
-   "computers",
-   "phone",
-   "iphone",
-   "unified",
-   "productivity"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "ec4e81fd8c697182706d6472c6ee4a533f2c3eb0e3720b9db4499d97ceb94c36",
+  "subtitle": "TwinDesk",
+  "tags": []
  },
  "com.twitchyfinger.itunes.minilegend": {
   "category": "games",
@@ -96413,6 +97161,1810 @@
    "tutorial",
    "coding",
    "learn"
+  ]
+ },
+ "me.ipalibrary.tadaaslr": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Tadaa SLR is a camera app that gives you manual control over focus, exposure, and other settings. It simulates a shallow depth of field for DSLR-like bokeh effects. You can adjust focus point, exposure compensation, and ISO. The app includes a built-in library to organize your photos.",
+  "features": [
+   "Manual focus",
+   "Exposure compensation",
+   "ISO control",
+   "Bokeh effect",
+   "Photo library"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2f846112247b1d04cbf6eeaa4008d9de4b92ce5fcc5da2e06a341fc37e0e4b5e",
+  "subtitle": "Manual camera controls and depth effects",
+  "tags": [
+   "camera",
+   "manual",
+   "bokeh",
+   "depth of field",
+   "exposure",
+   "photo"
+  ]
+ },
+ "me.ipalibrary.taikonotatsujinpoptapbeat": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Taiko no Tatsujin Pop Tap Beat is a rhythm game where players tap to the beat of popular songs. The game includes a variety of tracks and offers a drumming experience with simple controls. It is developed by Bandai Namco Entertainment Inc. and the current version is 1.16.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "204f8200fc6c2b5556c82ea3dddddcb9da171d184592a18b50280f9d418e3ccd",
+  "subtitle": "Rhythm game with popular songs and drumming gameplay",
+  "tags": [
+   "rhythm",
+   "music",
+   "drum",
+   "tap",
+   "bandai namco"
+  ]
+ },
+ "me.ipalibrary.tailornoadstailor": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Tailor No Ads \u2013 Tailor++ is the ad-free version of Tailor++, version 2.1.1. The app provides the same functionality as Tailor++ without advertisements.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e878b4a4c72c1becf20e3962b2971d866e13d8fbef63e1f57e06a8584a0cceec",
+  "subtitle": "Ad-free version of Tailor++",
+  "tags": [
+   "tailor",
+   "ad-free",
+   "utilities"
+  ]
+ },
+ "me.ipalibrary.tcpudpdebugger": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "TCP UDP Debugger is a network debugging tool that allows users to test and analyze TCP and UDP connections. The app provides a user interface for creating and managing network connections, sending and receiving data, and inspecting network traffic. It supports both TCP and UDP protocols. The current version is 2.9.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4df157386bc2edb4ac12f81f3c42b6a60a82426e917cf029df020aa0d3e2a755",
+  "subtitle": "Network debugging tool for TCP and UDP protocols.",
+  "tags": [
+   "tcp",
+   "udp",
+   "network",
+   "debugger",
+   "protocol",
+   "tool"
+  ]
+ },
+ "me.ipalibrary.teleprompterpremiumteleprompter": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Teleprompter Premium is a teleprompter app for reading scripts while recording video or speaking. It includes features for script management and customizable display. The app allows users to create and edit scripts, adjust scroll speed, and control the display. It supports importing scripts and exporting text. The premium version removes ads and provides additional features.",
+  "features": [
+   "No Ads",
+   "Script Import",
+   "Text Export",
+   "Adjustable Scroll Speed",
+   "Customizable Display"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c4f34bd05a85180b09a1b44cfd72a4ca3cac39f8141a5805c87ed88465d3479d",
+  "subtitle": "Teleprompter for video scripts and speeches",
+  "tags": [
+   "teleprompter",
+   "script",
+   "video",
+   "speech",
+   "presentation",
+   "recording"
+  ]
+ },
+ "me.ipalibrary.tempoprotempo": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Tempo Pro \u2013 Tempo++ is a video editing application that provides tempo and speed adjustment features. Version 4.50.2. The app allows users to modify video playback speed and apply tempo-related effects. It is developed by QuVideo Inc.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "42733930278cd9df24070fb4ed646be2d9a6c88addc27e6da16ad85483abbe53",
+  "subtitle": "Video speed and editing tool with tempo controls.",
+  "tags": [
+   "video",
+   "speed",
+   "tempo",
+   "editing",
+   "effects"
+  ]
+ },
+ "me.ipalibrary.teraboxpremiumterabox": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "TeraBox Premium offers cloud storage with a focus on additional space and premium capabilities. The app includes a feature to view hidden content. This version is 4.5.5 and is provided by FLEXTECH INC.",
+  "features": [
+   "Premium features",
+   "Extra storage space",
+   "View hidden content"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d321ec57697d976de611275a00a422f74ec6163f2a37d5752131b23e817924b3",
+  "subtitle": "Cloud storage with extra space and premium features",
+  "tags": [
+   "cloud",
+   "storage",
+   "premium",
+   "space",
+   "hidden",
+   "files"
+  ]
+ },
+ "me.ipalibrary.terraria": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Terraria is a 2D sandbox adventure game. The app is version 1.4.5.6. It is developed by 505 Games (US), Inc.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "405387eaab65a2e0804a1bc6b52d644620853ef8d1af0c02d6c5f5d4b6a5f2cf",
+  "subtitle": "Sandbox adventure game",
+  "tags": [
+   "sandbox",
+   "adventure",
+   "2d",
+   "terraria"
+  ]
+ },
+ "me.ipalibrary.teslagrad": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Teslagrad is a puzzle platformer where you use electromagnetic powers to navigate a mysterious tower. The game features hand-drawn art and a story told without words. It includes a variety of puzzles that require the use of magnetic forces and contraptions. The game is the full version, with no in-app purchases.",
+  "features": [
+   "No In-App Purchases",
+   "Hand-Drawn Art",
+   "Wordless Story",
+   "Electromagnetic Puzzles"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3a6030c87da1ab85397680d8be03c7a846e6ccf90c23704a82a17b6e618daf3a",
+  "subtitle": "Puzzle Platformer with Electromagnetic Mechanics",
+  "tags": [
+   "puzzle",
+   "platformer",
+   "electromagnetic",
+   "tower",
+   "indie",
+   "physics"
+  ]
+ },
+ "me.ipalibrary.textasticcodeeditor": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Textastic Code Editor is a text and code editor for iOS. It supports syntax highlighting for many programming languages and provides editing features for code files. The app includes a file browser and can open files from various sources. Version 10.0.3.",
+  "features": [
+   "Syntax highlighting",
+   "File browser",
+   "Open files from various source"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dd286044bb7e53f4886a716961b0975995e8945493a7da67467858a6fc6853d5",
+  "subtitle": "Code editor for iOS with syntax highlighting",
+  "tags": [
+   "code editor",
+   "syntax highlighting",
+   "text editing",
+   "programming",
+   "files",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.textkraftpocket": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Textkraft Pocket is a text editor for iPhone. It supports Markdown, letting you add headers, bold, italics, lists, links, and more with simple syntax. You can preview formatted text, edit multiple notes, and save them to your device. The app is designed for writing on the go, offering a clean interface and offline access to your notes. It includes features like word count, character count, and the ability to export notes as plain text or HTML.",
+  "features": [
+   "Markdown support",
+   "Live preview",
+   "Multiple notes",
+   "Offline access",
+   "Export to text or HTML"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "783bf1479686f0bf60c8edf142a4d83ba845608df08793d556b3ee47da9dfab1",
+  "subtitle": "Write and format text with Markdown support on iPhone",
+  "tags": [
+   "markdown",
+   "editor",
+   "notes",
+   "writing",
+   "text",
+   "offline"
+  ]
+ },
+ "me.ipalibrary.thedocumentconverterpremiumthedocumentconverter": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "The Document Converter Premium lets you convert files between popular document formats on your iPhone or iPad. It supports converting PDFs, Word documents, Excel spreadsheets, PowerPoint presentations, and more. The app provides a simple interface to select files and choose the output format. It works with files stored on your device or in cloud services like iCloud, Dropbox, and Google Drive. Converted files can be saved locally or exported to other apps. The premium version unlocks all features and removes limitations.",
+  "features": [
+   "Premium Unlocked",
+   "All Formats Supported",
+   "Cloud Import"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6b6cffc68c127b880c16d0e98d6789743d3da87e74759091791059223566383a",
+  "subtitle": "Convert documents between formats on iOS",
+  "tags": [
+   "converter",
+   "pdf",
+   "word",
+   "excel",
+   "powerpoint",
+   "cloud"
+  ]
+ },
+ "me.ipalibrary.thehouseofdavinci2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "The House of Da Vinci 2 is a 3D puzzle adventure game. Solve mechanical puzzles, uncover hidden objects, and escape from dangerous situations. Explore the world of the Renaissance inventor and his secrets. This is the paid full version, no ads or in-app purchases.",
+  "features": [
+   "No ads",
+   "No in-app purchases"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ec00f9d6383d7540ebb166b471609518af275a98995beeb95561b7bce7c7f77c",
+  "subtitle": "3D Puzzle Adventure Game",
+  "tags": [
+   "puzzle",
+   "adventure",
+   "3d",
+   "mystery",
+   "escape",
+   "da vinci"
+  ]
+ },
+ "me.ipalibrary.thehouseofdavinci3": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "The House of Da Vinci 3 is a puzzle adventure game. It is the third installment in the series. The game involves solving puzzles and exploring environments. Version 1.1.1 is available.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0f641ca9239d835f35861ba2e2d3295786287dcac6ab222a5fffbc801a7a29ff",
+  "subtitle": "Puzzle adventure game",
+  "tags": [
+   "puzzle",
+   "adventure",
+   "da vinci",
+   "mystery",
+   "escape room"
+  ]
+ },
+ "me.ipalibrary.thekingoffighters97": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "THE KING OF FIGHTERS \u201997 is a classic fighting game developed by SNK CORPORATION. This version is 1.3.1. The game includes the original KOF \u201997 roster and gameplay. Players can engage in team-based battles. The app offers a mobile adaptation of the arcade classic.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4fdb2ce5af752dc3728529c8547d8ffe8e60c7451e8294906a4c7817363303d9",
+  "subtitle": "Classic fighting game for mobile",
+  "tags": [
+   "fighting",
+   "kof",
+   "classic",
+   "mobile",
+   "snk",
+   "arcade"
+  ]
+ },
+ "me.ipalibrary.thekingoffighters98": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "THE KING OF FIGHTERS \u201998 is a fighting game developed by SNK CORPORATION. Version 1.3.1 includes a roster of classic characters and the game's signature team-based battles. The app provides the original arcade experience with touch controls adapted for mobile.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "923c1e1ff47d0bf69c03c6e4439d53fb0401448e052c27283d9b063afa672b13",
+  "subtitle": "Classic SNK fighting game for mobile",
+  "tags": [
+   "fighting",
+   "snk",
+   "arcade",
+   "retro",
+   "kof",
+   "action"
+  ]
+ },
+ "me.ipalibrary.thekingoffightersi2012": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "THE KING OF FIGHTERS-i 2012 is a 2D fighting game featuring over 30 characters from the King of Fighters series. Players can engage in team battles, combining three fighters per team. The game includes a variety of modes such as single-player, versus, and online play. It offers touch controls optimized for mobile devices.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a39be15a271f0df20320403ead8602c727dee7e29bf3c3d706c02c689ba3dd66",
+  "subtitle": "Classic 2D fighting game with 30+ characters",
+  "tags": [
+   "fighting",
+   "kof",
+   "snk",
+   "action",
+   "2d",
+   "classic"
+  ]
+ },
+ "me.ipalibrary.theroom": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "The Room is a puzzle game where you explore a series of strange and intricate boxes. Each box contains hidden mechanisms and compartments that you must discover and unlock by manipulating their parts. The game focuses on tactile interaction: you can rotate, zoom, and swipe to interact with the objects. Solve puzzles by finding clues and using tools. The game features atmospheric graphics and sound. Version 1.0.5.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "53d9dd9f4637e2d082b3ebd70fa4badcd52cc83d022a82b4bc6dd859185b4f5e",
+  "subtitle": "A mysterious puzzle game with tactile 3D objects",
+  "tags": [
+   "puzzle",
+   "3d",
+   "mystery",
+   "box",
+   "tactile",
+   "atmospheric"
+  ]
+ },
+ "me.ipalibrary.theroomoldsins": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "The Room: Old Sins is a puzzle game. You explore a doll's house and solve mechanical puzzles to progress. The game features detailed graphics and interactive environments.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "579078e2e01a5ba31e486d9b9aa5f389335f5b4655a39969050a4a16422481a9",
+  "subtitle": "A puzzle game with intricate mechanical boxes",
+  "tags": [
+   "puzzle",
+   "mechanical",
+   "interactive",
+   "dollhouse",
+   "mystery"
+  ]
+ },
+ "me.ipalibrary.theroomthree": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "The Room Three is a puzzle game where you explore intricate environments and solve mechanical puzzles. The game features a dark, atmospheric setting and a narrative that unfolds as you progress. You interact with objects, discover hidden mechanisms, and unlock new areas. The current version is 1.0.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7dad0ff3a8c4cf690a5062efb1cc4f8ec8e4a35fc8cd173ae9efa4c58cbfa923",
+  "subtitle": "A puzzle adventure in a mysterious world",
+  "tags": [
+   "puzzle",
+   "mystery",
+   "adventure",
+   "mechanical",
+   "atmospheric",
+   "exploration"
+  ]
+ },
+ "me.ipalibrary.theroomtwo": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "The Room Two is a puzzle game where you interact with a series of intricate 3D objects and environments. Solve mechanical puzzles by examining clues, unlocking compartments, and uncovering hidden mechanisms. The game features a dark, atmospheric setting and focuses on tactile exploration and logical deduction.",
+  "features": [
+   "3D puzzle gameplay",
+   "Tactile interactions",
+   "Atmospheric story"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d682bcff45d54873607a41c566a8be5b17d15ce86cfc5619da61535b9c53c006",
+  "subtitle": "Mysterious puzzle game with tactile 3D objects",
+  "tags": [
+   "puzzle",
+   "3d",
+   "mystery",
+   "mechanical",
+   "atmospheric",
+   "exploration"
+  ]
+ },
+ "me.ipalibrary.thethreebillygoatsgruff": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "This app presents the classic fairy tale of The Three Billy Goats Gruff. It is an interactive story experience designed for children and families. The app includes the original tale with illustrations and interactive elements. Version 2.1 of the app is available for download.",
+  "features": [
+   "Interactive story",
+   "Classic fairy tale",
+   "Illustrations"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "563e285c18cb0ed8fbd81bbaf14fe9354bea09602c12226855b7fec522105d1a",
+  "subtitle": "Interactive story of three goats and a troll",
+  "tags": [
+   "story",
+   "fairy tale",
+   "kids",
+   "interactive",
+   "book"
+  ]
+ },
+ "me.ipalibrary.thiseasyphotolabels": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "This: Easy Photo Labels lets you add text labels to your photos. You can place text on images, adjust its position, and customize the appearance. The app provides tools for adding and editing labels directly on your photos.",
+  "features": [
+   "Simple text label tool",
+   "Adjustable label position",
+   "Customizable appearance"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cee2cfd7d3415c88ae872bdd71b762f3d11926046060ab6ac1e6e6bf20e4bcfa",
+  "subtitle": "Add text labels to photos easily",
+  "tags": [
+   "photo",
+   "label",
+   "text",
+   "edit",
+   "overlay"
+  ]
+ },
+ "me.ipalibrary.thiswarofmine": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "This War of Mine is a war survival game based on the experiences of civilians in a besieged city. The game focuses on managing shelter, resources, and the wellbeing of your group. You make decisions about scavenging, crafting, and trading while dealing with the moral consequences of your actions. Version 1.8.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5012e84f41fd8c620653e39b81ee6f55c4e5cafe8cbb85bd6e159df6cf7ad741",
+  "subtitle": "Survival strategy game about civilian life in war",
+  "tags": [
+   "war",
+   "survival",
+   "strategy",
+   "civilian",
+   "simulation"
+  ]
+ },
+ "me.ipalibrary.thumperpocketedition": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Thumper: Pocket Edition is a rhythm violence game developed by Drool LLC. It features intense, fast-paced gameplay combining rhythm and action. The game is the mobile version of the acclaimed Thumper, offering the full experience on iOS. Version 1.27.",
+  "features": [
+   "Full Game",
+   "Rhythm-based Action",
+   "Intense Gameplay"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4ee5a3b12c96cf8f41d67e24ba19197ca17811556bf914013bacbc79585eac7b",
+  "subtitle": "Rhythm violence game for mobile",
+  "tags": [
+   "thumper",
+   "rhythm",
+   "music",
+   "action",
+   "game",
+   "violence"
+  ]
+ },
+ "me.ipalibrary.timecutviptimecut": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Time Cut VIP \u2013 Time Cut++ is a time management application developed by \u7acb\u4e9a \u6797. The app helps users track and manage their time effectively. Version 2.6.2 includes various features to improve productivity and time organization.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c80e2001c8efb2a0f1a4329433a28fbeedfe57cd92fd3f835462043bf91199a4",
+  "subtitle": "Advanced Time Management Tool",
+  "tags": [
+   "time",
+   "management",
+   "productivity",
+   "tracker",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.timemarknowatermarktimemark": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Timemark No Watermark \u2013 Timemark++ is a camera app that adds timestamps to photos and videos. It records the date and time directly onto your media. The app includes a built-in gallery for viewing and managing your timestamped files. It supports both front and rear cameras and allows you to adjust the timestamp format and position. The app does not add a watermark to your photos or videos.",
+  "features": [
+   "No Watermark",
+   "Timestamp on Photos",
+   "Timestamp on Videos",
+   "Adjustable Format",
+   "Built-in Gallery"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6ff4b8046a8632e8699459ba4ea8ea8eba5dd57d7e23a0cb45d8f3cfb17e712c",
+  "subtitle": "Watermark-free timestamp camera and gallery app",
+  "tags": [
+   "timestamp",
+   "camera",
+   "watermark",
+   "date",
+   "time"
+  ]
+ },
+ "me.ipalibrary.timestampcamerapro": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Timestamp Camera Pro is a photo and video app that adds a timestamp overlay to your captures. It displays the current date and time on photos and videos. The app is useful for documentation, evidence, and record-keeping. Version 1.150.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8b3e7ecb9c07542c153569cadd9d567c03cdd6a14ab746a74e970ee7dbf41edf",
+  "subtitle": "Timestamp Camera Pro - Add Date and Time to Photos",
+  "tags": [
+   "timestamp",
+   "camera",
+   "photo",
+   "video",
+   "date",
+   "time"
+  ]
+ },
+ "me.ipalibrary.timestampcameraprotimestampcamera": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Timestamp Camera Pro is a camera app that adds date and time stamps to photos and videos. The app allows you to customize the timestamp format and position. It records videos with a timestamp overlay. Photos can be taken with the current date and time displayed. The app supports various timestamp formats including YYYY-MM-DD, MM/DD/YYYY, and DD/MM/YYYY. It also includes a video timestamp feature that shows time in the video. The app is designed for easy use.",
+  "features": [
+   "Custom timestamp format",
+   "Timestamp on photos",
+   "Timestamp on videos",
+   "Position adjustment",
+   "No watermark"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4ee560b308972b03b11ea28a03166e4cf3af7531695d612c69ed51901ca87939",
+  "subtitle": "Timestamp camera with date and time overlay",
+  "tags": [
+   "timestamp",
+   "camera",
+   "video",
+   "photo",
+   "date",
+   "time"
+  ]
+ },
+ "me.ipalibrary.tinyrunner": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Tiny Runner is a simple running game. Control a small character as it moves forward automatically. Tap to jump and avoid obstacles. The game gets faster as you progress. Version 2.81.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c1d75d3fc522bee1b458a8c634cc4714079db4bbf1e2629987118ee644fe99b8",
+  "subtitle": "Run, jump, and dodge obstacles in a tiny world.",
+  "tags": [
+   "running",
+   "jump",
+   "obstacle",
+   "arcade",
+   "simple"
+  ]
+ },
+ "me.ipalibrary.tinywings": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Tiny Wings is a game where you control a bird that cannot fly. The bird must use the slopes of hills to gain speed and stay airborne. The goal is to travel as far as possible before the day ends. The game features simple one-touch controls and a colorful, whimsical world. It includes multiple islands to discover and challenges to complete.",
+  "features": [
+   "Simple one-touch controls",
+   "Colorful graphics",
+   "Multiple islands",
+   "Challenges"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "550994490a5093ab53f6a45e783e51457364fc5fd333813a2d5bffb14e0e96b5",
+  "subtitle": "A fun and addictive bird flight game",
+  "tags": [
+   "bird",
+   "flight",
+   "arcade",
+   "physics",
+   "casual",
+   "endless"
+  ]
+ },
+ "me.ipalibrary.titanquesthd": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Titan Quest HD is an action role-playing game originally developed by Iron Lore Entertainment and now published by HandyGames. This version includes the original game content and expansions, offering a full campaign with mythological settings. Players create a character and adventure through ancient Greece, Egypt, and other lands, battling creatures and collecting loot. The game features both melee and ranged combat, as well as magic abilities. It supports single-player and online multiplayer modes.",
+  "features": [
+   "Original campaign",
+   "Expansions included",
+   "Online multiplayer",
+   "Character customization",
+   "Loot system"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f9699c32c2557fc0cedf7a42ee5af66b5f0caee11743a02de8d2f3d94996cd38",
+  "subtitle": "Classic action RPG port with original content",
+  "tags": [
+   "action",
+   "rpg",
+   "mythology",
+   "multiplayer",
+   "loot",
+   "campaign"
+  ]
+ },
+ "me.ipalibrary.titanquestlegendaryedition": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Titan Quest: Legendary Edition is an action RPG set in the ancient world. The app includes the base game and all expansions, offering a vast campaign. Players can choose from multiple character classes and customize their skills. The game features a loot system with various items and equipment. It is developed by HandyGames. Version 3.0.5339.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f9e97326158770e20617fe1cd0506719c7a851db9e39e912b2337854d314c376",
+  "subtitle": "Legendary Edition",
+  "tags": [
+   "rpg",
+   "action",
+   "ancient",
+   "loot",
+   "campaign"
+  ]
+ },
+ "me.ipalibrary.tivimaxiptvplayerpremiumtivimax": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Tivimax IPTV Player Premium \u2013 Tivimax++ is an IPTV player that supports M3U playlists and Xtream Codes. It allows users to watch live TV, movies, and series. The app includes a built-in player, EPG support, and the ability to manage multiple playlists. It offers a user-friendly interface for browsing channels and content.",
+  "features": [
+   "M3U Support",
+   "Xtream Codes Support",
+   "EPG Support",
+   "Multiple Playlists",
+   "Built-in Player"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "74c1843677fab73655cefc683056c1f3800bb0aaf1de3525697a97b373234c33",
+  "subtitle": "IPTV Player with M3U and Xtream Codes Support",
+  "tags": [
+   "iptv",
+   "m3u",
+   "xtream",
+   "player",
+   "epg",
+   "live tv"
+  ]
+ },
+ "me.ipalibrary.tocaboo": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Toca Boo is a hide-and-seek game where you play as a friendly ghost. Sneak around the house and scare the family members without being caught. Explore different rooms and find the best hiding spots. The game features a story mode with multiple levels and a free play mode.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "aa31573f6013a752acc299ccf6869bb48e8ec970c520e607070e1ccc39b4c9a0",
+  "subtitle": "Hide and seek with a friendly ghost",
+  "tags": [
+   "ghost",
+   "hide and seek",
+   "scary",
+   "family",
+   "kids",
+   "toca"
+  ]
+ },
+ "me.ipalibrary.tocahairsalon2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Toca Hair Salon 2 is a hair styling game where players can cut, color, style, and decorate hair on various characters. The app includes a range of tools such as scissors, clippers, combs, and a variety of colors and accessories. Players can also wash and dry hair, and take photos of their creations. The game is designed for children and encourages creativity and experimentation. No in-app purchases or third-party ads are mentioned. The app is developed by Toca Boca AB.",
+  "features": [
+   "No in-app purchases",
+   "No third-party ads",
+   "Creative tools",
+   "Character customization",
+   "Photo mode"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "afaa65c7dfdeb57bbe147ecd92251f1f6c8425fdde3b42217448484f5cdad51b",
+  "subtitle": "Hair salon game for kids with styling tools and characters",
+  "tags": [
+   "hair salon",
+   "kids",
+   "styling",
+   "creativity",
+   "toca boca",
+   "dress up"
+  ]
+ },
+ "me.ipalibrary.tocahairsalonme": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Toca Hair Salon Me lets you style hair in creative ways. You can cut, color, and decorate your hair using various tools. The app includes options for different hairstyles and colors. It is designed for imaginative play.",
+  "features": [
+   "Creative styling tools",
+   "Multiple hairstyles",
+   "Color options"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4b4c1289c5945a9081aacc70fcbed55488d9a60202b9679053e98361238033e0",
+  "subtitle": "Stylize your hair and try new looks.",
+  "tags": [
+   "hair",
+   "salon",
+   "styling",
+   "kids",
+   "creative",
+   "play"
+  ]
+ },
+ "me.ipalibrary.tocakitchen2": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Toca Kitchen 2 lets you cook and serve food to four characters. Choose from a variety of ingredients, prepare them in different ways, and watch the characters react to your cooking. Experiment with recipes and see what they like or dislike.",
+  "features": [
+   "4 characters to serve",
+   "Multiple ingredients to cook",
+   "Varied cooking methods",
+   "No timers or scores"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "26e03e8fdd1f67eb83e652e4e84875dc2ed1bce006b137b4d885ab2d75c59201",
+  "subtitle": "Cook and serve food to your friends",
+  "tags": [
+   "cooking",
+   "food",
+   "kids",
+   "creative",
+   "simulation",
+   "toca boca"
+  ]
+ },
+ "me.ipalibrary.tocalifehospital": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Toca Life: Hospital is a role-playing game where you explore a hospital setting. You can treat patients, use medical tools, and discover different areas like an ambulance, reception, and operating room. The app features interactive characters and items, allowing you to create your own stories. It is designed for kids and encourages imaginative play without rules or time limits.",
+  "features": [
+   "Interactive hospital scenes",
+   "Multiple characters to choose",
+   "Medical tools and equipment",
+   "Open-ended play",
+   "No time limits or rules"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "11d16c7559110cc456cedff1433dbd523a36eb08395e8f9355a79371fb1a23de",
+  "subtitle": "Role-play hospital adventures with Toca Boca characters",
+  "tags": [
+   "hospital",
+   "roleplay",
+   "kids",
+   "toca",
+   "medical",
+   "imagination"
+  ]
+ },
+ "me.ipalibrary.tocalifepets": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Toca Life: Pets lets you create your own pet stories in a colorful world. Take care of animals, feed them, bathe them, and play with them. Explore different locations like a pet salon, a park, and a veterinary clinic. The app is designed for kids and encourages creativity and open-ended play. Version 1.4.",
+  "features": [
+   "Open-ended play",
+   "Multiple locations",
+   "Pet care activities",
+   "Kid-friendly"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "70743a4644bf750f3b3f7b6b68041d5f4c789ca1e2362057d43429d02a872178",
+  "subtitle": "Create pet stories in a colorful world",
+  "tags": [
+   "pets",
+   "kids",
+   "play",
+   "stories",
+   "animals",
+   "creative"
+  ]
+ },
+ "me.ipalibrary.tocalifevacation": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Toca Life: Vacation lets you create your own vacation story. Visit a tropical island, a ski resort, and a city. Meet new characters, try different activities, and explore the world. Pack your bags and go on a trip with Toca Life.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "df90f2ba8c57bc40fac7c73383f4804bf4cee9ceaa8e293cfed690c33533b3ae",
+  "subtitle": "Build your dream vacation",
+  "tags": [
+   "vacation",
+   "toca",
+   "life",
+   "adventure",
+   "kids",
+   "explore"
+  ]
+ },
+ "me.ipalibrary.tocamini": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Toca Mini is a creative app where you can design and customize your own characters. Start with a blank canvas and use your fingers to draw, paint, and decorate. Choose from a variety of colors, patterns, and accessories. Your creations can be saved to your photo album. This version includes all content from the original app.",
+  "features": [
+   "All content included",
+   "Save creations to photo album",
+   "Easy finger painting"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d585153b3e10775e92943ced7b1aa52c48bc7dafd2d26e403bca2ffdce919859",
+  "subtitle": "Create your own monster characters",
+  "tags": [
+   "drawing",
+   "creativity",
+   "kids",
+   "characters",
+   "art",
+   "design"
+  ]
+ },
+ "me.ipalibrary.tocanature": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Toca Nature lets you create and nurture your own natural world. Shape landscapes, plant trees, and grow forests. As your environment develops, animals will move in. Observe them, feed them, and see how they interact with the world you've built. The game offers a sandbox experience with no rules or time limits, encouraging free exploration and creativity.",
+  "features": [
+   "No Ads",
+   "No In-App Purchases",
+   "Kid-Safe"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6583a489ad6580c6f600c1bfa03cddc19e1c60d0baf45e5f1d36b3ef97da747d",
+  "subtitle": "Build nature and watch it grow",
+  "tags": [
+   "nature",
+   "sandbox",
+   "creative",
+   "animals",
+   "kids",
+   "exploration"
+  ]
+ },
+ "me.ipalibrary.tocatailor": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Toca Tailor lets you design and sew clothes for characters. Choose from a variety of fabrics, patterns, and accessories. Then, dress up characters and put on a fashion show. The app is designed for kids and encourages creativity and imagination.",
+  "features": [
+   "Fabric selection",
+   "Pattern customization",
+   "Accessories",
+   "Fashion show mode",
+   "Kid-friendly design"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c13104ef4c78cd1bef0e0c4a13ac3ab070566051ea619b1bdbfb5a320aab59a0",
+  "subtitle": "Create and customize outfits for your own fashion shows",
+  "tags": [
+   "fashion",
+   "dress-up",
+   "creative",
+   "kids",
+   "sewing",
+   "style"
+  ]
+ },
+ "me.ipalibrary.tokaido": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Tokaido is a digital adaptation of the board game. Players travel the Tokaido road in Japan, visiting locations and collecting items. The game is played over several rounds, with players moving along the road and choosing actions at each location. The digital version includes the base game and expansions.",
+  "features": [
+   "Base game included",
+   "Expansions included",
+   "Single-player mode",
+   "Multiplayer mode"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c4a4cefeeedbee94f355da938b6efd848c88767bbb4d812cd7537a1af2951128",
+  "subtitle": "Digital adaptation of the board game",
+  "tags": [
+   "tokaido",
+   "board game",
+   "japan",
+   "strategy",
+   "multiplayer",
+   "single-player"
+  ]
+ },
+ "me.ipalibrary.toonhubprotoonhub": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "ToonHub Pro \u2013 ToonHub++ is a mobile application. Version 3.7.0. It provides features as described in the app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9042668bf507e8f9f634ff89d48bdd7a8caaea912236021d5961d0e30c1b9969",
+  "subtitle": "ToonHub Pro \u2013 ToonHub++",
+  "tags": []
+ },
+ "me.ipalibrary.toonmeprotoonme": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ToonMe Pro \u2013 ToonMe++ version 0.10.74 is a photo editing application that transforms photos into cartoon-style images. The app offers a variety of effects to convert regular pictures into animated or illustrated looks. It includes tools for applying artistic filters and adjustments. The interface allows users to select photos and apply cartoon transformations. No additional features or details are specified beyond the core cartoon effect functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "44aa66b9aa18ae96994caab8b8f98652be09636fed446b53c4376c94e0b17704",
+  "subtitle": "Cartoon photo effects app",
+  "tags": [
+   "cartoon",
+   "photo",
+   "effects",
+   "filters",
+   "edit",
+   "toon"
+  ]
+ },
+ "me.ipalibrary.toontapprotoontap": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "ToonTap Pro \u2013 ToonTap++ gives you access to all premium features, including an ad-free experience, a cheat menu, and all in-app purchases unlocked. Version 1.26.",
+  "features": [
+   "No Ads",
+   "Cheat Menu",
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "17ab1ffd156d81c0be4e7f58d1da99f3e79f8895531984305d8193ec141853c7",
+  "subtitle": "Unlock all toons and tools with one tap",
+  "tags": [
+   "toontap",
+   "pro",
+   "toontap++",
+   "cheat",
+   "unlocked",
+   "no-ads"
+  ]
+ },
+ "me.ipalibrary.touchretouchplustouchretouch": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "TouchRetouch Plus is a photo editing app that removes unwanted objects from images. It offers tools for object removal, clone stamp, and healing brush. The app supports high-resolution images and includes batch processing. It requires an internet connection for some features.",
+  "features": [
+   "Object removal",
+   "Clone stamp",
+   "Healing brush",
+   "Batch processing"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "78e1656ea1c6fd054854bfa6c0df610fbd0d8b7732cd5debe7e0e905b59b5def",
+  "subtitle": "TouchRetouch Plus \u2013 Remove unwanted objects from photos",
+  "tags": [
+   "photo",
+   "retouch",
+   "object removal",
+   "clone stamp",
+   "healing",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.townsmenpremium": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Townsmen Premium is a medieval city building simulation. Build and manage a thriving settlement by constructing buildings, managing resources, and fulfilling the needs of your citizens. The game offers a variety of buildings and production chains to develop your town from a small village to a bustling city. It includes a campaign with multiple missions and a sandbox mode for free play.",
+  "features": [
+   "Premium version",
+   "No in-app purchases",
+   "Campaign mode",
+   "Sandbox mode",
+   "Multiple buildings"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6aa950a39c312957ca2b29aee8aa7c25a252c23ed933b7a9feac6b7197feff31",
+  "subtitle": "Medieval city builder simulation game",
+  "tags": [
+   "medieval",
+   "city builder",
+   "simulation",
+   "strategy",
+   "management",
+   "offline"
+  ]
+ },
+ "me.ipalibrary.trolldecrypt": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "TrollDecrypt is a utility that decrypts iOS applications on your device. It operates locally, processing apps without requiring an external server. The app supports the current version 1.2.3 and is intended for users who need to decrypt apps for personal use or development purposes.",
+  "features": [
+   "Local decryption",
+   "Supports iOS apps",
+   "Version 1.2.3"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ae74b822cca17131a1c500e6de48ed8e119c4d1025e3a5598e9bdeb1bc5190eb",
+  "subtitle": "Decrypt iOS apps locally with TrollDecrypt",
+  "tags": [
+   "decrypt",
+   "ios",
+   "apps",
+   "utility",
+   "local",
+   "trollstore"
+  ]
+ },
+ "me.ipalibrary.trollinstallermdc": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "TrollInstallerMDC is an app that installs TrollStore on devices that support MDC (MacDirtyCow). It requires iOS 14.0 to 16.6.1 and an arm64 device. The app is signed with a development certificate and is intended for personal use only.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e653e73abe19a50c11e280463269b759fd36baed10fe7f74654d4707fe26f51b",
+  "subtitle": "Install TrollStore on MDC-supported devices",
+  "tags": [
+   "trollstore",
+   "installer",
+   "mdc",
+   "jailbreak",
+   "ios",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.tropico": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Tropico is a simulation game where you play as El Presidente, the ruler of a Caribbean island nation. You are tasked with managing the island's economy, politics, and infrastructure. The game involves building structures, managing resources, and making decisions to keep your citizens happy while maintaining your power. Version 1.4.3.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ca94ddda0cad43a70d6edf3bdbedeea255b52d87d9d0716195b5b739fa790b34",
+  "subtitle": "Build and rule your own island nation.",
+  "tags": [
+   "tropico",
+   "simulation",
+   "strategy",
+   "island",
+   "ruler",
+   "city"
+  ]
+ },
+ "me.ipalibrary.trueskate": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "True Skate is a skateboarding simulation where you control the board with your fingers. Perform tricks, ollies, and flips by swiping and flicking. Progress through challenges and unlock new skateboards. The game simulates realistic physics and offers a smooth, responsive experience. Play on a virtual skatepark with ramps, rails, and obstacles. Available for iOS devices.",
+  "features": [
+   "Realistic physics",
+   "Gesture controls",
+   "Multiple skateparks",
+   "Unlockable boards",
+   "Challenges"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6980aedc9be8b719c9013acbc56fd21d00bd436798627d1f37dd02a6b31b4777",
+  "subtitle": "Realistic skateboarding simulation with gesture controls",
+  "tags": [
+   "skateboarding",
+   "simulation",
+   "tricks",
+   "skate",
+   "board",
+   "physics"
+  ]
+ },
+ "me.ipalibrary.tunefacebodyphotoeditorpremiumbodyeditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Tune Face & Body is a photo editor app that lets you adjust facial features and body shape in your photos. The app includes tools for face tuning, body reshaping, and other editing options. It is available as a premium version with the BodyEditor++ feature. The app is designed for users who want to edit portraits and body images on their device.",
+  "features": [
+   "Premium version",
+   "Face tuning",
+   "Body reshaping",
+   "Photo editing tools"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f87909dccc6857b7cc756882a7ad2bae9278f45e584ffae2721d018383451b83",
+  "subtitle": "Face and body photo editor with premium tools",
+  "tags": [
+   "photo",
+   "editor",
+   "face",
+   "body",
+   "tuning",
+   "reshape"
+  ]
+ },
+ "me.ipalibrary.turmoil": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Turmoil+ is a management simulation game where you build an oil empire in the 19th century. You start with a small plot of land and use your earnings to upgrade equipment, hire workers, and expand your operations. The game features a single-player campaign with multiple levels, as well as a sandbox mode for unlimited play. You can also compete in online leaderboards to compare your profits with other players.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "77a0188614065093b67faa17d84e1b91ebf452c12b14d1166694924dc4a1c7fc",
+  "subtitle": "Oil tycoon management game",
+  "tags": [
+   "oil",
+   "tycoon",
+   "management",
+   "simulation",
+   "single-player",
+   "sandbox"
+  ]
+ },
+ "me.ipalibrary.tutorialsforiosprogramming": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "This app provides tutorials for iOS programming. It includes a collection of lessons and examples to help users learn and practice coding for iOS devices. The content covers various topics related to iOS development.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "31ae914ee4e6c5c26b8bf7e64aba3afceab79788a6b509e954e85a66cc4a454a",
+  "subtitle": "Learn iOS programming with step-by-step tutorials.",
+  "tags": [
+   "ios",
+   "programming",
+   "tutorials",
+   "coding",
+   "learning"
+  ]
+ },
+ "me.ipalibrary.tvcastchromecastpremiumtvcastchromecast": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Chromecast Premium enables you to stream videos and other content from your device to Chromecast-enabled TVs. The app provides a simple way to cast web videos, local media, and other supported content to your television screen. It includes a browser for finding videos and offers playback controls once casting is active. The premium version removes ads and unlocks additional features.",
+  "features": [
+   "No Ads",
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "29e4994dd73a58006fa2dd2a2af20355b701153298d6a1260f1128d9254617b5",
+  "subtitle": "Stream videos to Chromecast devices",
+  "tags": [
+   "chromecast",
+   "streaming",
+   "video",
+   "cast",
+   "tv",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.tvcastproforchromecast": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Pro for Chromecast lets you stream videos, music, and other media from your device to Chromecast-enabled TVs or speakers. The app supports casting from your device's media library and from web content. Version 3.10 includes support for the latest Chromecast devices and improved connection stability.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f8fcab945a0af357f00be24bed221669d5dfc094b41a2c760c570906fe687729",
+  "subtitle": "Stream videos and music to Chromecast devices",
+  "tags": [
+   "chromecast",
+   "streaming",
+   "video",
+   "music",
+   "cast",
+   "tv"
+  ]
+ },
+ "me.ipalibrary.tvcastprofordlnasmarttv": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Pro for DLNA Smart TV lets you stream videos and music from your device to a DLNA-compatible Smart TV. The app supports DLNA and is designed for use with Smart TVs, gaming consoles, and other DLNA-capable devices. It provides a simple interface for casting media content over your local network.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e1055a7bd478d48bd22aadd3f8c8265dc94095f676578bf562cf487ecd6aad8b",
+  "subtitle": "Stream videos and music to your DLNA Smart TV",
+  "tags": [
+   "dlna",
+   "smart tv",
+   "streaming",
+   "media",
+   "cast",
+   "video"
+  ]
+ },
+ "me.ipalibrary.tvcastproforfiretv": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Pro for Fire TV lets you stream videos, music, and photos from your smartphone or tablet to your Fire TV device. The app supports popular streaming websites and offers a built-in web browser for direct video playback. You can control playback with your mobile device and use additional features like playlists, subtitles, and audio track selection. The app works over your Wi-Fi network.",
+  "features": [
+   "No Ads",
+   "Built-in browser",
+   "Playlist support",
+   "Subtitle support",
+   "Audio track selection"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "09c359ea65af189069acd3312a21bc4da29ec95d574a4ad4cbe692a3a518e03d",
+  "subtitle": "Stream videos from phone to Fire TV",
+  "tags": [
+   "stream",
+   "fire tv",
+   "video",
+   "cast",
+   "phone",
+   "media"
+  ]
+ },
+ "me.ipalibrary.tvcastproforgooglecast": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Pro for Google Cast version 3.6 from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "453bdcd55f1292f04d26e3da28254a83fd8b801718c9abf781fea6c3195d425d",
+  "subtitle": "TV Cast Pro for Google Cast",
+  "tags": []
+ },
+ "me.ipalibrary.tvcastproforlgwebos": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Pro for LG webOS version 3.6 is an IPALibrary app.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "5f02ca1b074f8b9c9cd9065dfb427af5c315a06edb95ccf503f03c402d40f92e",
+  "subtitle": "TV Cast Pro for LG webOS",
+  "tags": []
+ },
+ "me.ipalibrary.tvcastproforroku": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "App available for Roku. Version 3.12. Source: IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "b05751b1b73de5d4bfea87c27ce7d8684ca84689c7cc82f7fc6d9fa7a97018cd",
+  "subtitle": "TV Cast Pro for Roku",
+  "tags": []
+ },
+ "me.ipalibrary.tvcastproforsamsungtv": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "TV Cast Pro is an app designed for Samsung TV. Version is 3.7. Source is IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "5e27f2d058644ba1c4680416a67146d6183c711a68b2724c723c910d3909dbfb",
+  "subtitle": "TV Cast Pro for Samsung",
+  "tags": []
+ },
+ "me.ipalibrary.twitternoads": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "Twitter No Ads version 9.46 (T1.5.0) is a modified Twitter client distributed via IPALibrary. The app provides the standard Twitter social networking experience with the advertised removal of advertising content. Published under the Twitter developer name.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "919c71df09c89ba88ad07ade1c6df26ee6964e8be277bf18dbb68fc070c9a111",
+  "subtitle": "Twitter client without advertisements",
+  "tags": [
+   "twitter",
+   "social",
+   "no-ads",
+   "client",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.ucbrowser": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "UC Browser version 11.3.5 from UC Browser. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c36bb596a6a5f5281820689436bcf6ab12c6b28c1b313182ff5339dd22bd31ec",
+  "subtitle": "Web browser version 11.3.5",
+  "tags": [
+   "browser",
+   "web",
+   "internet",
+   "uc",
+   "utility",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.udictionaryproudictionary": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "UDictionary Pro \u2013 UDictionary++ is a dictionary and translation application developed by Youdao (Hong Kong) Limited. Version 4.6.4. The app provides language reference and translation capabilities.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a228193130361b7759683ae824bcb05ce2404cee31dd5610789bd1cb0bb21cd4",
+  "subtitle": "Dictionary and translation tool by Youdao",
+  "tags": [
+   "dictionary",
+   "translation",
+   "language",
+   "reference",
+   "youdao",
+   "education"
+  ]
+ },
+ "me.ipalibrary.ultimateflightsimulatorpro": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Ultimate Flight Simulator Pro version 7.0 is a flight simulation app.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a3308679a18883839a659bacfc78b1b561eedae07e67e2be6a4b0accc00019af",
+  "subtitle": "Version 7.0 flight simulator",
+  "tags": [
+   "flight",
+   "simulator",
+   "pro",
+   "version7",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.unidreamprounidream": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "UniDream Pro \u2013 UniDream++ version 6.8.5. Available via IPALibrary. Developer: \u5999 \u674e. Category: other.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4b918ce8c572596f40d9470c9a7a1acd489f7916b5c45d127d55d26db72aedbd",
+  "subtitle": "UniDream Pro \u2013 UniDream++ v6.8.5",
+  "tags": [
+   "unidream",
+   "pro",
+   "unidream++",
+   "ios",
+   "app",
+   "version"
+  ]
+ },
+ "me.ipalibrary.unleashthelight": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Unleash the Light is an app by Cartoon Network, version 4.0.2, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fa601808936e8f242fc2f79bf98a085c0a918c60650277283f43607829fab5a2",
+  "subtitle": "Unleash the Light by Cartoon Network",
+  "tags": [
+   "unleash",
+   "light",
+   "cartoon",
+   "network",
+   "ipalibrary",
+   "4.0.2"
+  ]
+ },
+ "me.ipalibrary.unrulyheroes": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Unruly Heroes version 3.2 developed by Perfect Game Speed. An action adventure game featuring multiple playable characters with unique abilities. Players navigate through levels inspired by Journey to the West mythology, solving puzzles and battling enemies.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6a0992516cadf009da0a9f4dc24504bcaf97f5a79481c91b179fdc50b30e9e2b",
+  "subtitle": "Action adventure game by Perfect Game Speed",
+  "tags": [
+   "action",
+   "adventure",
+   "puzzle",
+   "platformer",
+   "mythology",
+   "multiplayer"
+  ]
+ },
+ "me.ipalibrary.unzipprounzip": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Unzip Pro \u2013 Unzip++ version 4.13 is an app for extracting and compressing archive files.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9d8a22de58ac2bdbc5a5135d398a38b44420837c5d3f7069c8b0180ef513eee0",
+  "subtitle": "File compression and extraction tool",
+  "tags": [
+   "unzip",
+   "archive",
+   "compression",
+   "file",
+   "utility",
+   "pro"
+  ]
+ },
+ "me.ipalibrary.utm": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "UTM version 4.0.9. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "e8f6b67bc30c14446cb0558ab7aa6bbe8bc7d50ab1fea4c107899d7471bd7cde",
+  "subtitle": "UTM version 4.0.9",
+  "tags": [
+   "utm"
+  ]
+ },
+ "me.ipalibrary.uyouplus": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "uYouPlus version 19.08.2-3.0.3 from IPALibrary. Developer listed as Google LLC. Category: other.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a902214b9a1c9d4075459ceb95132be8913b2d514e04f90491b01a64592b80b8",
+  "subtitle": "Modified YouTube client version 19.08.2-3.0.3",
+  "tags": [
+   "youtube",
+   "modified",
+   "video",
+   "media",
+   "player",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.varlensprovarlens": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Varlens Pro \u2013 Varlens++ version 7.4.6 by Aura Marker Studio Co. Available via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3b8275d055c4cd2826c4d0c78d31fafc0eae90c9af6dffe369a8a8a97470fed7",
+  "subtitle": "Varlens Pro \u2013 Varlens++ v7.4.6",
+  "tags": [
+   "varlens",
+   "pro",
+   "aura",
+   "marker",
+   "studio",
+   "ipalibrary"
+  ]
+ },
+ "me.ipalibrary.vcusprovcus": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "VCUS Pro \u2013 VCUS++ is an app version 2.1.170 sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5d9db484d4bde4a29bc8ecf657c924b433e8f77e27e197fc6c67d1158d548681",
+  "subtitle": "VCUS Pro \u2013 VCUS++ version 2.1.170",
+  "tags": [
+   "vcus",
+   "pro",
+   "vcus++",
+   "2.1.170",
+   "ipalibrary",
+   "app"
+  ]
+ },
+ "me.ipalibrary.vditprovdit": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "VDIT Pro \u2013 VDIT++ by ImgBase, version 2.1.1, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1cfbe3c270628684d015466c37d5c98e0dd4c86c9acd8524178e95f0ec77f651",
+  "subtitle": "VDIT Pro \u2013 VDIT++",
+  "tags": [
+   "vdit",
+   "pro",
+   "imgbase",
+   "ipalibrary",
+   "video",
+   "editing"
+  ]
+ },
+ "me.ipalibrary.verylittlenightmares": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Very Little Nightmares+ is a puzzle-platformer adventure game developed by Bandai Namco Entertainment Inc. This version 1.3.1 follows the story of the Girl in the Yellow Raincoat as she navigates a hostile mansion filled with enemies and environmental puzzles. The game features touch controls optimized for mobile devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "614cd26f27245896a60ea7581ea9531272bc1046d1272cd4c1c116a24a22a1d1",
+  "subtitle": "Puzzle-platformer adventure game",
+  "tags": [
+   "puzzle",
+   "platformer",
+   "adventure",
+   "bandai namco",
+   "horror",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.videditfullvidedit": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Videdit Full is an image editing tool developed by \u77e5\u521a \u5218. Version 23.08.08 from IPALibrary. Features include basic image manipulation capabilities.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "ec8f04c226a0c616361885b42d7ee3fcc82b9dd9341a0e157aecd51f107a745d",
+  "subtitle": "Videdit Full",
+  "tags": [
+   "image",
+   "edit",
+   "videdit"
+  ]
+ },
+ "me.ipalibrary.videoeditorwithmusiceffectpremiumvideoeditorwithmusiceffect": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Video Editor With Music Effect Premium is a video editing app that allows users to add music effects to their videos. Version 8.3. Developed by Add Music to Video Maker & Editor LLC.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c8d4b3280398717c7ffd859c7365ba912c9a149c5684cc939687b2726e4407f2",
+  "subtitle": "Video editor with music effects",
+  "tags": [
+   "video",
+   "editor",
+   "music",
+   "effects",
+   "premium",
+   "editing"
+  ]
+ },
+ "me.ipalibrary.videoleappremiumvideoleap": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Videoleap Premium version 2.76 developed by Lightricks Ltd. Distributed via IPALibrary. This is a premium version of the Videoleap video editing application.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "05f0c7984ef1018a430d56806da93d0f89b8f836bbf40689c1946909fda64fe7",
+  "subtitle": "Video editor by Lightricks Ltd.",
+  "tags": [
+   "videoleap",
+   "video editor",
+   "lightricks",
+   "premium",
+   "ipa",
+   "editing"
+  ]
+ },
+ "me.ipalibrary.videolitenoadsvideolite": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Video Lite No Ads \u2013 Video Lite++ is an ad\u2011free video player for iOS. Version 4.18.103. Provides video playback without advertisements.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "66ef94a8815070bb7ed9616ff2d37ad726be158ea3eb6821a118887586456cae",
+  "subtitle": "Ad-free video player for iOS",
+  "tags": [
+   "video",
+   "lite",
+   "no-ads",
+   "player",
+   "media",
+   "ios"
+  ]
+ },
+ "me.ipalibrary.videoramaprovideorama": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Videorama Pro is an app for video management. Version 2.7.7. Source: IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "5a06052021296a799b6219127fded2eb123fdc0cc1a1b802759bbbf6d3f06157",
+  "subtitle": "Videorama Pro",
+  "tags": [
+   "video",
+   "tracker"
+  ]
+ },
+ "me.ipalibrary.videoshopprovideoshop": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Videoshop Pro \u2013 Videoshop++ is a video editing application. Current version is 8.4.5.4, sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a1e19513391ff94e2784bbc42783eb1e885eb932af01a69f9ac1194203a2e8f8",
+  "subtitle": "Video editing app, version 8.4.5.4",
+  "tags": [
+   "videoshop",
+   "video",
+   "editing",
+   "pro",
+   "ipa",
+   "library"
+  ]
+ },
+ "me.ipalibrary.videoshowvipvideoshow": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "App available for download. Version 6.0.1.1 from IPALibrary. Developer is VIDEOSHOW PTE. LTD.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "5ba96bf767dc92246cea00a17dc1fa97dda8b5c73b2646ffa567be6d9ade7652",
+  "subtitle": "VideoShow VIP - VideoShow++",
+  "tags": []
+ },
+ "me.ipalibrary.videostarprovideostar": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "App for sharing and viewing videos. Version 14.1.5 from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "1d1c0f6d93b8b58c565841fc3292095d1d55d69392b4b3ccedaab4e42cb09825",
+  "subtitle": "Video Star Pro \u2013 Video Star++",
+  "tags": []
+ },
+ "me.ipalibrary.videoteleprompterprovideoteleprompter": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Video Teleprompter Pro \u2013 Video Teleprompter++ by Teleprompter Apps Ltd. Version 3.9.19. Category: photo-video. Source: IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fc5c5f1dc710e1ff3fbcd3f424fcb406ab79c8ab4b6fe5ca2fbc5e826f940084",
+  "subtitle": "Professional video teleprompter app",
+  "tags": [
+   "teleprompter",
+   "video",
+   "recording",
+   "professional",
+   "speech",
+   "prompt"
+  ]
+ },
+ "me.ipalibrary.vidhubprovidhub": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "VidHub Pro is a video sharing application. Version 2.0.5 from IPALibrary.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "74d24a0178e3419cb6e5950aee1bbda83e5e0ca781ccd7ba2b30f9c5bfa941f2",
+  "subtitle": "Video Hub Pro",
+  "tags": []
+ },
+ "me.ipalibrary.vidlist": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "VidList is an iOS application developed by VidList Team. Current version 0.6 (build 1).",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6b0009da360b6bd9c6d26c2c41e3e361373a01a527c71b4d398ede043eeb87bd",
+  "subtitle": "Video list application",
+  "tags": [
+   "vidlist",
+   "video",
+   "list",
+   "ios",
+   "app",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.visualpianoprovisualpiano": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Visual Piano Pro \u2013 Visual Piano++ is an iOS application developed by Ronny Weidemann. Version 1.2 provides a visual piano interface for learning and practicing piano skills.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b2e5e09b4fd918f908defb5cc08ecb1f543a6cc9561a448d58dfbb35521a60cf",
+  "subtitle": "Visual piano learning and practice app",
+  "tags": [
+   "piano",
+   "music",
+   "learning",
+   "visual",
+   "practice",
+   "education"
+  ]
+ },
+ "me.ipalibrary.vivacutprovivacut": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "VivaCut Pro \u2013 VivaCut++ is a video editing application developed by Hangzhou Qumeng Technology Co. The current version is 4.4.8 and is distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5a968a4e97b39f92e0aeabc39a84899559152c1880501f8e0bd14df5606a11a0",
+  "subtitle": "Professional video editing tool",
+  "tags": [
+   "video",
+   "editor",
+   "pro",
+   "vivacut",
+   "editing",
+   "cut"
+  ]
+ },
+ "me.ipalibrary.vivavideovipvivavideo": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "VivaVideo VIP \u2013 VivaVideo++ version 9.34.5 by QuVideo Inc. This is a modified VIP release distributed via IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fa4c86f1c4c35f4d835271cf4b3ec70ce0385c4fe4e971cf123711ff46f3da23",
+  "subtitle": "VIP version of VivaVideo video editor",
+  "tags": [
+   "vivavideo",
+   "video-editor",
+   "vip",
+   "quvideo",
+   "ipa",
+   "modded"
+  ]
+ },
+ "me.ipalibrary.vmakeprovmake": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Vmake Pro \u2013 Vmake++ version 2.0.300 from Pixocial Technology Singapore Pte Ltd. Category: other.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "821fb97893b80dcdb740888d98d5a359179208153a3e06959136b356fa8b38fe",
+  "subtitle": "Vmake Pro \u2013 Vmake++ by Pixocial Technology",
+  "tags": [
+   "vmake",
+   "pro",
+   "pixocial",
+   "singapore",
+   "technology",
+   "ipa"
+  ]
+ },
+ "me.ipalibrary.vmxprovmx": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "VMX Pro \u2013 VMX++ version 1.1.5 by Andor Communications Private Limited. Source: IPALibrary. No additional details provided in source data.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ebcc8831fe9b07b3a384eb4ac3a1ca9ac1a0e32cd6412010d754d2e5b8301f9e",
+  "subtitle": "VMX Pro by Andor Communications",
+  "tags": [
+   "vmx",
+   "pro",
+   "andor",
+   "communications",
+   "ios",
+   "app"
+  ]
+ },
+ "me.ipalibrary.vnvideoeditorprovnvideoeditor": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "VN Video Editor Pro is a video editing application developed by Ubiquiti Labs. Version 1.96 distributed via IPALibrary. The app provides video editing capabilities for mobile devices.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5d9647a0c6cbc2057384753415c1b8bacd3eaf4edb29456ff010b27bbebd52f5",
+  "subtitle": "Professional video editing tool",
+  "tags": [
+   "video",
+   "editor",
+   "editing",
+   "vn",
+   "pro",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.voicechangernoadsvoicechanger": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Voice Changer No Ads \u2013 Voice Changer++ by One Pixel Studio (version 1.1.1) lets you record or import audio and apply voice effects. The app name indicates it runs without advertisements.",
+  "features": [
+   "No Ads"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0228f8c515352995fbb91e49cde93e2885a73e08ece5c3c58d8b04742f7a28ec",
+  "subtitle": "Change your voice with effects and no ads",
+  "tags": [
+   "voice changer",
+   "audio effects",
+   "record",
+   "no ads",
+   "entertainment"
+  ]
+ },
+ "me.ipalibrary.voipuzzlegame": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "VOI is a puzzle game developed by gamebra.in. Current version is 1.1.4. The app falls under the games category.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7275ed3696c232d11a7aa0bceea8ae02f358de6ce1da07266d4729d0770fcbe3",
+  "subtitle": "Minimalist puzzle game by gamebra.in",
+  "tags": [
+   "puzzle",
+   "game",
+   "voi",
+   "gamebra.in",
+   "minimalist"
+  ]
+ },
+ "me.ipalibrary.volocopremiumvoloco": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Voloco Premium \u2013 Voloco++ version 8.11.2 from IPALibrary. Premium version of the Voloco audio processing app.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4c2feaf47c155cc7ec0e9ed8a39ff0f41b5d5b5f91ba4c3fb73e95288caf5b2c",
+  "subtitle": "Voloco Premium \u2013 Voloco++ v8.11.2",
+  "tags": [
+   "voloco",
+   "premium",
+   "audio",
+   "ipa",
+   "library",
+   "v8"
+  ]
+ },
+ "me.ipalibrary.voltagedivider": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Voltage Divider by Ditty Labs, LLC. Version 1.0.3. App for calculating voltage divider circuit values.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "61e085e95ca116a326ddb040d8e3cab807df590758628aded7df4e080a855791",
+  "subtitle": "Voltage divider calculator tool",
+  "tags": [
+   "calculator",
+   "electronics",
+   "voltage",
+   "circuit",
+   "engineering",
+   "tool"
+  ]
+ },
+ "me.ipalibrary.vrecordervipvrecorder": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "V Recorder VIP \u2013 V Recorder++ is a screen recording application for iOS. This VIP version is at version 1.8.0.1 and is sourced from IPALibrary.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "292ed599c25b384a3f4cfdcd20780b8e1007d2b0ea5969f5e2af6b7b943553d1",
+  "subtitle": "Screen recorder with VIP features",
+  "tags": [
+   "screen",
+   "recorder",
+   "vip",
+   "ios",
+   "video",
+   "capture"
   ]
  },
  "me.keet.HDRezka": {
