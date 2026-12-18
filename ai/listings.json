@@ -10415,20 +10415,19 @@
   ]
  },
  "com.apalonapps.wlf": {
-  "category": "other",
-  "date": "2026-12-14",
-  "description": "WeatherLive provides weather information with the subscription features unlocked. The app's premium content is accessible without additional payment. The source does not specify which features are included beyond the unlocked subscription.",
+  "category": "lifestyle",
+  "date": "2026-12-18",
+  "description": "Weather provides weather forecasts. The app includes Pro features.",
   "features": [
-   "Subscription Unlocked"
+   "Pro features"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ac1a406aa6dec3b41f51fb8bb46a41c8bd29f3b083f74e8d7ada87111f09b928",
-  "subtitle": "Weather app with subscription unlocked",
+  "src_hash": "ee781998b9d7b35236f4c6695d47f192de818cbaea5ed54e4f1d2d71e9783790",
+  "subtitle": "Weather forecast app with Pro features",
   "tags": [
    "weather",
    "forecast",
-   "subscription",
-   "unlocked"
+   "pro"
   ]
  },
  "com.app-livity": {
@@ -20466,6 +20465,29 @@
    "game"
   ]
  },
+ "com.epiboly.legado": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Aminark's open-source iOS reader that prioritizes compatibility with reading book sources. Supports bookshelf, search, reading layout, local TXT files, text-to-speech, and RSS. The app does not provide book sources or an online library; users must import their own sources.",
+  "features": [
+   "Open Source",
+   "Bookshelf",
+   "Search",
+   "Reading Layout",
+   "Local TXT"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d607f216efe8178fb5b3fce583e0eae944a2d8e3fed523b848f4d6917b863f70",
+  "subtitle": "Open-source iOS reader with book sources",
+  "tags": [
+   "reader",
+   "ios",
+   "rss",
+   "txt",
+   "bookshelf",
+   "text-to-speech"
+  ]
+ },
  "com.epicgames.FortniteGame": {
   "category": "games",
   "date": "2026-10-25",
@@ -23498,6 +23520,29 @@
    "on-device"
   ]
  },
+ "com.gabrieleforghieri.ygmusic": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "yG Music is an iPhone app for streaming and managing your music library. It provides access to your music through a yG account, and also works with a Navidrome server. Features include Home, mix, Smart Shuffle and Autoplay, gapless playback, lyrics, Connect between your devices, and downloads for offline listening.",
+  "features": [
+   "Smart Shuffle",
+   "Autoplay",
+   "Gapless Playback",
+   "Offline Downloads",
+   "Connect"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bc54d993e1b6a503d5a44e49f31aa1d24524cbd0445134a59d7adf931f17b48d",
+  "subtitle": "Stream, mix, download and connect across devices.",
+  "tags": [
+   "music",
+   "streaming",
+   "offline",
+   "lyrics",
+   "navidrome",
+   "iphone"
+  ]
+ },
  "com.gageadiel.reference.gageref": {
   "category": "utilities",
   "date": "2026-10-25",
@@ -25042,24 +25087,21 @@
   ]
  },
  "com.google.ios.youtube": {
-  "category": "entertainment",
-  "date": "2026-12-14",
-  "description": "YouProEXTRA is a YouTube IPA builder with customizable tweaks, also known as Youtubemaxxing. The app uses the upstream project at GitHub (mrdrvt99/YouProEXTRA) and downloads IPA files directly from the official GitHub Release assets. You need to sign and install the IPA yourself.",
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTubeOLED is a video player application that comes with Premium features injected. The app allows users to watch videos without interruptions. It is provided by an unknown developer and is categorized under photo and video. The app is designed for video playback and includes the premium experience directly within the app.",
   "features": [
-   "Customizable tweaks",
-   "IPA builder",
-   "GitHub Release assets"
+   "Premium Injected"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6c65e8620a328b33823ffe11ae55a95d6468591349a7c07d4a371e9ea9079f07",
-  "subtitle": "Custom YouTube IPA builder with tweaks",
+  "src_hash": "32741aa72afb11ba3ef772942c7ef5b7982d37ff4039c6e1073d8ec2ee8229aa",
+  "subtitle": "Video player with Premium injected",
   "tags": [
    "youtube",
-   "ipa",
-   "tweaks",
-   "builder",
-   "github",
-   "install"
+   "video",
+   "player",
+   "premium",
+   "streaming"
   ]
  },
  "com.google.ios.youtube.asjtube.1.4.0": {
@@ -28830,6 +28872,23 @@
    "modified"
   ]
  },
+ "com.hangying.player": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "\u822a\u6620 is a local video player based on the FSPlayer playback engine, supporting iPhone and iPad. This package is an unsigned IPA; installation requires re-signing with your own Apple ID certificate.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8e5f0136c798c951e30a6ef43e804a39048e9f14dc667552368dd9d61c83588b",
+  "subtitle": "Local video player for iPhone and iPad",
+  "tags": [
+   "video",
+   "player",
+   "local",
+   "ios",
+   "iphone",
+   "ipad"
+  ]
+ },
  "com.hanlinzhou.SameDeviceCarPlayPoC": {
   "category": "utilities",
   "date": "2026-12-09",
@@ -29789,6 +29848,28 @@
    "ios",
    "video",
    "tv"
+  ]
+ },
+ "com.hobson.huilife": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "\u6167\u751f\u6d3b controls water dispensers. Start or stop water dispensing from within the app, or quickly via Shortcuts and Siri using phrases like \"\u7528\u6167\u751f\u6d3b\u63a5\u6c34\", \"\u6167\u751f\u6d3b\u5f00\u59cb\u63a5\u6c34\", or \"\u6167\u751f\u6d3b\u505c\u6c34\". Supports huilife:// links to directly open the app, optionally with a device ID (e.g., ?did=). Automatically remembers the last used device; Shortcuts defaults to that device, or the first in the list if none is recorded. This package is an unsigned IPA; you must re-sign it with your own Apple ID certificate for installation.",
+  "features": [
+   "Siri Integration",
+   "Shortcuts Support",
+   "URL Scheme",
+   "Remembers Last Device"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e03843e02feca3a9afb5344dd182331e6549a4ced6b0b239c952362c0ceac22f",
+  "subtitle": "Control water dispensers via app, Siri, or shortcuts",
+  "tags": [
+   "water",
+   "dispenser",
+   "siri",
+   "shortcuts",
+   "control",
+   "utilities"
   ]
  },
  "com.hole.master.eat.world.game": {
@@ -31054,6 +31135,29 @@
    "grounded",
    "health",
    "support"
+  ]
+ },
+ "com.ifeelok.zvstudio": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "ZV Studio \u662f\u7d22\u5c3c ZV-E10 \u7684 iOS \u5f71\u50cf\u4f34\u4fa3\uff0c\u66ff\u4ee3\u96be\u7528\u7684\u5b98\u65b9 App\u3002\u529f\u80fd\uff1aWi-Fi \u76f4\u8fde\u76f8\u673a\uff08192.168.122.1\uff09\uff0c\u6d4f\u89c8\u7167\u7247\u65f6\u95f4\u8f74\uff1b\u52fe\u9009\u6279\u91cf\u5bfc\u5165\uff0c\u5206\u5757\u4e0b\u8f7d\uff0c\u5b9e\u65f6\u8fdb\u5ea6\uff1b\u6211\u7684\u56fe\u5e93\u4e0e\u6ee4\u955c\u7f16\u8f91\u5668\uff1a\u80f6\u7247\u9884\u8bbe + \u5bcc\u58eb\u80f6\u7247\u6a21\u62df\uff0c\u4e00\u952e\u5f00\u5173\u3001\u5f3a\u5ea6\u3001\u957f\u6309\u770b\u539f\u56fe\uff1b\u6309\u9700\u5bfc\u5165 3D LUT\uff08.cube\uff09\uff1a\u5206\u4eab\u83dc\u5355 / \u76f4\u94fe / JSON \u6e05\u5355\uff0c\u53ef\u81ea\u5b9a\u4e49\u5206\u7ec4\uff0c\u4e0d\u968f App \u5206\u53d1\uff1b\u9065\u63a7\u62cd\u6444\uff08\u53d6\u666f\u5931\u8d25\u4ecd\u53ef\u7528\u5feb\u95e8\uff09\u3002\u652f\u6301 iOS 26/27\uff0c\u4e3a LiveContainer \u4fa7\u8f7d\u8bbe\u8ba1\u3002\u6ce8\u610f\uff1a\u672a\u7b7e\u540d IPA\uff0c\u8bf7\u901a\u8fc7 LiveContainer \u6216 SideStore \u5b89\u88c5\u3002",
+  "features": [
+   "Wi-Fi \u76f4\u8fde\u76f8\u673a",
+   "\u6279\u91cf\u5bfc\u5165",
+   "\u6ee4\u955c\u7f16\u8f91\u5668",
+   "3D LUT \u5bfc\u5165",
+   "\u9065\u63a7\u62cd\u6444"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "08c7d86e534005a4a80fa63ca32cc67ce21bebf0e07eaed96547d240f49e664d",
+  "subtitle": "ZV-E10 \u5f71\u50cf\u4f34\u4fa3\uff0c\u66ff\u4ee3\u5b98\u65b9 App",
+  "tags": [
+   "sony",
+   "zv-e10",
+   "camera",
+   "wifi",
+   "import",
+   "filter"
   ]
  },
  "com.iflow.lastbeacon.ios": {
@@ -55704,6 +55808,24 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a1044": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Walli 2.0.21 Pro is a utility app from Moe's App Hub. This version is the Pro release, offering the full feature set without limitations.",
+  "features": [
+   "Unlocked Pro features"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "69fb30c3eedb75cb427ad143fdfa9f3fbc068e1bd15cbd2a3e99098bed0da62c",
+  "subtitle": "Pro version with unlocked features",
+  "tags": [
+   "walli",
+   "pro",
+   "utility",
+   "app",
+   "moe's app hub"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a1418": {
   "category": "social",
   "date": "2026-12-18",
@@ -55961,6 +56083,23 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a3089": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 11.89 Moe TwiGalaxy 1.13 Spoofed is a version of the TwiGalaxy app, released by Moe's App Hub. The version is 1.13 and is marked as 'spoofed'. No additional details are provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9435f35d90e1bbc5f03e51317aa3f98185766af9f0e9656012d2d384714844c5",
+  "subtitle": "TwiGalaxy 1.13 Spoofed by Moe's App Hub",
+  "tags": [
+   "twigalaxy",
+   "spoofed",
+   "x",
+   "version",
+   "app",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a3276": {
   "category": "photo-video",
   "date": "2026-12-18",
@@ -56021,6 +56160,22 @@
    "network"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a4528": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Vpnphantom is a VPN application developed by Moe's App Hub. The app provides VPN functionality for users.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5d7ab9692d882d38f82517184c8e3f8d4ac6d4e5d63e0ee8b0280e4726710504",
+  "subtitle": "VPN service by Moe's App Hub",
+  "tags": [
+   "vpn",
+   "security",
+   "privacy",
+   "network",
+   "proxy"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a4719": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -56052,6 +56207,23 @@
    "15.5",
    "release",
    "details"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a5162": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 20.10.4 YTPlus 5.2 Beta 4 Cyan Edition is an iOS release entry for YouTube. It includes version information, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2644aae485c1ea4029e8d29616e946ec26b6f100be2b54e84d5ecde276e3dbbe",
+  "subtitle": "YouTube 20.10.4 with YTPlus tweaks",
+  "tags": [
+   "youtube",
+   "ios",
+   "ytplus",
+   "cyan",
+   "beta",
+   "tweak"
   ]
  },
  "com.shrubhub.moes.a1757008016.a5344": {
@@ -56141,6 +56313,22 @@
    "social",
    "app",
    "hub"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a5851": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Vpn from Moe's App Hub. This app provides VPN functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a7538a109f15f89a0a2fcab9e366dc3c5ae242872105bcd63406b0191decd34c",
+  "subtitle": "Secure VPN from Moe's App Hub",
+  "tags": [
+   "vpn",
+   "security",
+   "privacy",
+   "network",
+   "tool"
   ]
  },
  "com.shrubhub.moes.a1757008016.a5910": {
@@ -56236,6 +56424,21 @@
    "details"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a6920": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "YTmusic 9.14 Ultimate 2.4.1 is an iOS release entry for YouTube Music, available on Moe's App Hub. It includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1f0f3df8f1d885164d181dfb8c00744e9472456a645efcb6dcfda299534173ea",
+  "subtitle": "YouTube Music app entry for iOS",
+  "tags": [
+   "youtube",
+   "music",
+   "ios",
+   "app"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a6984": {
   "category": "other",
   "date": "2026-12-16",
@@ -56285,6 +56488,23 @@
    "version"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a7340": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Webssh 33.2 Pro is an SSH client that allows you to establish secure shell connections to remote servers. The app is designed for users who need to manage servers via SSH. It provides a web-based interface for initiating and handling SSH sessions. The app is developed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b5e183c9b9313e2c4fc10a9861ebb8144fcf5caeecf2ed507101bafd673503ba",
+  "subtitle": "SSH client for web sessions",
+  "tags": [
+   "ssh",
+   "client",
+   "web",
+   "remote",
+   "server",
+   "shell"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a7562": {
   "category": "lifestyle",
   "date": "2026-12-17",
@@ -56312,6 +56532,20 @@
    "developer",
    "utility",
    "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a7753": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Xs is a utility app developed by Moe's App Hub. The app provides basic utility functions for users.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0f750ca320b45ec5187385a06b912e89e66b7003048a8d68fdbdc7de40caa819",
+  "subtitle": "Utility app from Moe's App Hub",
+  "tags": [
+   "utility",
+   "app",
+   "tools"
   ]
  },
  "com.shrubhub.moes.a1757008016.a7945": {
@@ -56388,6 +56622,21 @@
    "jit",
    "emulator",
    "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757008016.a8345": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Vpn Superx is a VPN application developed by Moe's App Hub. It provides virtual private network functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "5304be7ba02c11463258715a4fcfd3294e99491bf9d38ccaa958c372deefa66a",
+  "subtitle": "VPN service by Moe's App Hub",
+  "tags": [
+   "vpn",
+   "security",
+   "privacy",
+   "network"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8648": {
@@ -56548,6 +56797,22 @@
    "audio"
   ]
  },
+ "com.shrubhub.moes.a1757008016.a9593": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Youtube 21.45.4 Moe YTPlus 5.2.1 Free is a modified version of the YouTube app, developed by Moe's App Hub. It includes YTPlus features. The app is provided free of charge.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dfbdb01a980edea256395033a39f46191d25e94c343fcb829d117bd0815f9b50",
+  "subtitle": "YouTube client with YTPlus features",
+  "tags": [
+   "youtube",
+   "video",
+   "streaming",
+   "modified",
+   "free"
+  ]
+ },
  "com.shrubhub.moes.a1757008016.a9788": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -56602,6 +56867,72 @@
    "1.7",
    "moe",
    "app"
+  ]
+ },
+ "com.shrubhub.moes.a1757017627.a3645": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube version 21.45.4 with YTKillerPlus 6.8 stable mods. This version includes modifications from the YTKillerPlus project. The source text does not specify details of the mods or features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "0290accfaa3755bb26db48bfc6f44354d6fe5bd1b7f894cfde31d1f6cbd0c185",
+  "subtitle": "YouTube with YTKillerPlus mods",
+  "tags": [
+   "youtube",
+   "mods",
+   "ytkillerplus",
+   "video",
+   "stable"
+  ]
+ },
+ "com.shrubhub.moes.a1757017764.a8118": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Youtube 21.08.3 LRD 1.13 Moe is an iOS release entry for YouTube on Moe's App Hub, with version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f712540c2addad443bafd98d7223f9b0b6188c89221e00aa46ed7920688745b2",
+  "subtitle": "YouTube iOS release entry with version and install details",
+  "tags": [
+   "youtube",
+   "ios",
+   "release",
+   "video",
+   "install"
+  ]
+ },
+ "com.shrubhub.moes.a1757018539.a5457": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Youtube 21.26.4 DLTube 2.16.4 Moe Patched is a patched version of the YouTube app, version 21.26.4, combined with DLTube version 2.16.4. It is provided by Moe's App Hub. The app allows downloading videos and includes a patched status. No other details are provided.",
+  "features": [
+   "Download videos"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7acb80859b1229f432728eea6e72ff9d2638be1fa2dd9b884f2011905e31ae71",
+  "subtitle": "Patched YouTube with download feature",
+  "tags": [
+   "youtube",
+   "dl",
+   "tube",
+   "patched",
+   "download",
+   "video"
+  ]
+ },
+ "com.shrubhub.moes.a1757018667.a5902": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "This app provides video functionality. Access additional features by performing a four-finger hold. Do not sign with ESign.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f94d0fbded900d27ab3a23d01aa90c58723afc919e395ec467f3f1031ffc3e9a",
+  "subtitle": "Video App with Multi-Function Access",
+  "tags": [
+   "video",
+   "multi",
+   "moe",
+   "stable"
   ]
  },
  "com.shrubhub.moes.a1757022116.a7071": {
@@ -56822,6 +57153,40 @@
    "release"
   ]
  },
+ "com.shrubhub.moes.a1758407722.a2726": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 11.89 Moe BH 4.4 Spoofed is an application from Moe's App Hub. The version is 11.89 and the build is 4.4. It is marked as spoofed, indicating a modified or altered version.",
+  "features": [
+   "Spoofed"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8beb4cd86e79f1a348b64ddb5251de0df5a55e646b80f03af485b31c324e8228",
+  "subtitle": "X 11.89 Moe BH 4.4 Spoofed",
+  "tags": [
+   "x",
+   "moe",
+   "spoofed",
+   "app",
+   "version"
+  ]
+ },
+ "com.shrubhub.moes.a1758407754.a3125": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 11.75 DL 2.1.6 Moe is an iOS release entry for X on Moe's App Hub. It provides version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "daec6bbf6a9288187c4ab2835832c85bfc34aa94f869c611248c29387841284d",
+  "subtitle": "X 11.75 DL 2.1.6 Moe iOS release entry",
+  "tags": [
+   "x",
+   "release",
+   "ios",
+   "version",
+   "details"
+  ]
+ },
  "com.shrubhub.moes.a1758516364.a8817": {
   "category": "utilities",
   "date": "2026-12-17",
@@ -56852,6 +57217,22 @@
    "details"
   ]
  },
+ "com.shrubhub.moes.a1758657043.a8761": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Wallcraft 3.42 Pro Moe is a wallpaper application that provides a collection of wallpapers. The app offers a user-friendly interface for browsing and setting wallpapers on your device.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cf567f593dc389583b55068449b7138162772fb1965794887eaa075fe720cb2d",
+  "subtitle": "Wallpaper app with curated collections",
+  "tags": [
+   "wallpaper",
+   "wallpapers",
+   "background",
+   "images",
+   "pro"
+  ]
+ },
  "com.shrubhub.moes.a1758659552.a5935": {
   "category": "social",
   "date": "2026-12-17",
@@ -56867,6 +57248,22 @@
    "app",
    "version",
    "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1758660348.a6150": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "VSCO 441.0.1 Pro is a photo and video editing app. It provides tools for editing images and videos, including filters and adjustment features. The app is distributed by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f844520396426c646f77965c48fccbf10bf63ccb375e84f97f6cf34a80b2cfe8",
+  "subtitle": "Photo and video editor with presets and tools",
+  "tags": [
+   "photo",
+   "video",
+   "editor",
+   "filters",
+   "presets"
   ]
  },
  "com.shrubhub.moes.a1758660579.a4060": {
@@ -56895,6 +57292,21 @@
   "src_hash": "6d1db228ac7d9534a532e25b499abee477a79aed214272c6c094612977044e1e",
   "subtitle": "Hevy Pro by Moe's App Hub",
   "tags": []
+ },
+ "com.shrubhub.moes.a1758660640.a3186": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Widgetsmith pro is an iOS app for creating and customizing widgets. The listing includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8c07dc678fd38cf0286ba09921740157e71eba9a67429c5faaac6ff1a2551c7d",
+  "subtitle": "iOS widget customization app",
+  "tags": [
+   "widget",
+   "customization",
+   "ios",
+   "home screen"
+  ]
  },
  "com.shrubhub.moes.a1758660713.a5514": {
   "category": "other",
@@ -56952,6 +57364,22 @@
   "src_hash": "6ae0717104d12284cdde7e4704574689d660beb2ca40ccc46cc164b01f853eb4",
   "subtitle": "Fitbod",
   "tags": []
+ },
+ "com.shrubhub.moes.a1758660858.a6419": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Wallpapers Central Pro is the iOS version of Wallpapers Central, providing access to the same wallpaper collection. The app includes version and file size details and is available for installation on compatible devices.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8d8268be45fb69edc5688d2334f8b1781da07674746bad421a83a21b5745a3fa",
+  "subtitle": "Official iOS app for Wallpapers Central",
+  "tags": [
+   "wallpapers",
+   "ios",
+   "collection",
+   "images",
+   "backgrounds"
+  ]
  },
  "com.shrubhub.moes.a1758660911.a5300": {
   "category": "other",
@@ -57150,6 +57578,23 @@
    "education",
    "play",
    "learning"
+  ]
+ },
+ "com.shrubhub.moes.a1758662776.a2803": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Windy Pro is an iOS release entry for Windy.app \u2014 Wind, Tides, Radar. It includes version, file size, icon, and install details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2427ce833afc0c6dfad9472a09d2b52709fb936be95b4d462fdd06a0e5dfb5fb",
+  "subtitle": "Windy.app - Wind, Tides, Radar",
+  "tags": [
+   "windy",
+   "tides",
+   "radar",
+   "wind",
+   "weather",
+   "ios"
   ]
  },
  "com.shrubhub.moes.a1758662883.a2687": {
@@ -57415,6 +57860,22 @@
    "tiktok",
    "share",
    "watch"
+  ]
+ },
+ "com.shrubhub.moes.a1759517364.a7181": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.41.5 Moe SY 2.0 Moe is a modified version of the YouTube app from Moe's App Hub. It offers an alternative interface for watching videos.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a3da9b632a4ed76987bcc89a089222b056ca9176a0e64f46775e0175c9393ee6",
+  "subtitle": "YouTube client with customizations",
+  "tags": [
+   "youtube",
+   "video",
+   "client",
+   "modified",
+   "custom"
   ]
  },
  "com.shrubhub.moes.a1759776437.a1342": {
@@ -57789,6 +58250,22 @@
    "client"
   ]
  },
+ "com.shrubhub.moes.a1765350182.a4738": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Install this IPA, tap the circle, click enable login, then login like normal. After you are logged in, you can install a new IPA.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a08701d8753ffc35b43f65341494c852fa8a894f085ed0ad7aaaf36c7b90419f",
+  "subtitle": "X Login Fix IPA For X Read Instructions",
+  "tags": [
+   "login",
+   "ipa",
+   "install",
+   "fix",
+   "x"
+  ]
+ },
  "com.shrubhub.moes.a1765813755.a4971": {
   "category": "social",
   "date": "2026-12-18",
@@ -57879,6 +58356,47 @@
    "video"
   ]
  },
+ "com.shrubhub.moes.a1767418206.a7299": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.24.3 Moe DLTube 2.16.3 Cracked from Moe's App Hub. This app is a modified version of YouTube with additional features. It includes DLTube version 2.16.3, which suggests download capabilities. The app is cracked, meaning premium features are unlocked. No further details are provided.",
+  "features": [
+   "Cracked",
+   "Unlocked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "12493a201b0311befcdf3e97083296478b719c3bf8dc74db5aa6f216af27817c",
+  "subtitle": "YouTube client with download and cracked features",
+  "tags": [
+   "youtube",
+   "video",
+   "download",
+   "cracked",
+   "premium",
+   "mod"
+  ]
+ },
+ "com.shrubhub.moes.a1767418254.a3524": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "Youtube 21.45.4 Moe LRD 1.13 Cracked is a modified version of the YouTube app, provided by Moe's App Hub. It includes the LRD 1.13 patch, which unlocks certain features. The app offers the standard YouTube video playback and browsing experience, with additional modifications for enhanced access. No further details are provided in the source text.",
+  "features": [
+   "Cracked",
+   "LRD 1.13 patch",
+   "Unlocked features"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b5da89cf63a8e07f0e9b66cbeb0399b43f0c49b8f6db692c19762fc980d904f4",
+  "subtitle": "YouTube client with unlocked features",
+  "tags": [
+   "youtube",
+   "video",
+   "player",
+   "cracked",
+   "mod",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1767499111.a7435": {
   "category": "social",
   "date": "2026-12-18",
@@ -57915,6 +58433,25 @@
    "video",
    "cracked",
    "login"
+  ]
+ },
+ "com.shrubhub.moes.a1767639400.a9026": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 11.89 Moe DL 2.1.6 Cracked Spoofed DL Cracked from Moe's App Hub.",
+  "features": [
+   "Cracked",
+   "Spoofed"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fc5f82187ead35d7741da68c8f642d63ea7cbdf2590cf26ed8eef1fdb0b400a5",
+  "subtitle": "X 11.89 Moe DL 2.1.6 Cracked Spoofed DL",
+  "tags": [
+   "cracked",
+   "spoofed",
+   "dl",
+   "moe",
+   "x"
   ]
  },
  "com.shrubhub.moes.a1767805749.a5206": {
@@ -58043,6 +58580,26 @@
    "regram",
    "oled",
    "social"
+  ]
+ },
+ "com.shrubhub.moes.a1770927442.a3128": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "YouTube Music 9.45.2 Ultimate Enhanced 2.4.1 is a modified version of the YouTube Music app, offering an enhanced listening experience. It includes all standard YouTube Music features such as browsing songs, albums, and playlists, plus additional enhancements for a better user experience. This version comes with unlocked premium features and an ad-free environment for uninterrupted music playback.",
+  "features": [
+   "Ad-free",
+   "Unlocked",
+   "Enhanced"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a270fbce94e50aac7f729c32f00cc4ba6417614dfd412626e2eb5d62af674dde",
+  "subtitle": "Enhanced YouTube Music with extra features",
+  "tags": [
+   "music",
+   "streaming",
+   "audio",
+   "enhanced",
+   "ad-free"
   ]
  },
  "com.shrubhub.moes.a1772057135.a2174": {
@@ -58244,6 +58801,54 @@
    "sharing"
   ]
  },
+ "com.shrubhub.moes.a1777317933.a3342": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 12.43 Moe BH 4.4 is an app developed by Moe's App Hub. The app is identified by the version number 12.43 and the build name Moe BH 4.4. No additional features or functionalities are described in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "316cb365d53d57a5c4512ddb4a134bb2e388085e6e9431dc26c5d2a29eede70a",
+  "subtitle": "X 12.43 Moe BH 4.4 by Moe's App Hub",
+  "tags": []
+ },
+ "com.shrubhub.moes.a1777317975.a1223": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 12.43 Moe DL 2.1.6 is an app developed by Moe's App Hub. The version is 2.1.6 and it is labeled as 12.43. The source indicates it is cracked, but no additional details are provided about its functionality or features.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "46eadba9f4c14962b5b9e35591b1657ce9eeddf01d51ba831b5ca64326641e22",
+  "subtitle": "X 12.43 Moe DL 2.1.6",
+  "tags": [
+   "x",
+   "moe",
+   "dl",
+   "cracked",
+   "version",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1777318077.a9841": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "X 12.43 Moe Multi 8.7 is a Twitter-themed app that manages multiple accounts. Use a three-finger hold to open Moe Multi settings. Enable the 'Moes login fix' option in the Moe Multi menu. Do not sign with ESign.",
+  "features": [
+   "Login fix option",
+   "Three-finger gesture",
+   "Multi-account support"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "edcb2b28d7db1d194def99fff3e6211aa278a174ef153275bab735cd02f6b929",
+  "subtitle": "Twitter-themed multi-account manager with settings menu",
+  "tags": [
+   "twitter",
+   "multi-account",
+   "login",
+   "fix",
+   "settings",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1778444395.a1634": {
   "category": "other",
   "date": "2026-12-18",
@@ -58342,6 +58947,36 @@
    "app"
   ]
  },
+ "com.shrubhub.moes.a1783998851.a7340": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.24.3 Moe YouMod 1.3.0 from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e0d977b147a00d6963d6b4738c3deb901676b572b4c063e857580f3401f42240",
+  "subtitle": "YouTube 21.24.3 Moe YouMod 1.3.0",
+  "tags": [
+   "youtube",
+   "video",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1783998879.a7271": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube version 21.24.3 modified as Moe YouPro 0.3 by Moe's App Hub. This is a modified version of the YouTube app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b52f29e4334e5c9ca1b1ded982467f0b1ac23a593f78a057060f4e3e0a93b161",
+  "subtitle": "YouTube 21.24.3 Moe YouPro 0.3",
+  "tags": [
+   "youtube",
+   "modified",
+   "app",
+   "video",
+   "moe"
+  ]
+ },
  "com.shrubhub.moes.a1783999915.a2195": {
   "category": "social",
   "date": "2026-12-18",
@@ -58358,6 +58993,66 @@
    "moe"
   ]
  },
+ "com.shrubhub.moes.a1784080268.a9052": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Moe Multi is a tool that provides access to its settings via a three-finger hold. It includes a Moe Multi menu with an option to enable Moe's login fix. The app should not be signed with ESign.",
+  "features": [
+   "Three-finger hold to open sett",
+   "Moe Multi menu",
+   "Login fix option"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7570e978f61c97169c1176d4bf742165e357f96d3eeef55fc4fba9bdae36c512",
+  "subtitle": "Moe Multi settings and login fix tool",
+  "tags": [
+   "moe",
+   "multi",
+   "settings",
+   "login",
+   "fix"
+  ]
+ },
+ "com.shrubhub.moes.a1784080465.a3855": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "X 12.43 Moe TwiGalaxy 1.14 is an app developed by Moe's App Hub. The source description provides no further details.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ed22d3b5d330b8cdbd8d100eaaa4033927e5cc86f6f26b76540421a77e755cd8",
+  "subtitle": "TwiGalaxy 1.14 by Moe's App Hub",
+  "tags": []
+ },
+ "com.shrubhub.moes.a1784171284.a4620": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "YouTube Music 9.26.2 is a music streaming app. The source text provides no additional details about features or functionality.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "535583f45fcb54b2dc48c20ccee3390470a3a0177a526d4985e8f8d8e23122a9",
+  "subtitle": "YouTube Music 9.26.2 by Moe's App Hub",
+  "tags": [
+   "music",
+   "streaming",
+   "youtube"
+  ]
+ },
+ "com.shrubhub.moes.a1784208275.a1417": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "This app provides YouTube with additional Multi settings. To open the Multi settings, use the button under the YouTube settings, or hold anywhere within the app. Note: Do not sign with esign.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e35fb3468b64798e27712ab020d70d35a3fdcfa604ebee49de49a7ad9024c4d6",
+  "subtitle": "YouTube with Multi Settings",
+  "tags": [
+   "youtube",
+   "multi",
+   "settings",
+   "video",
+   "music"
+  ]
+ },
  "com.shrubhub.moes.a1784255506.a1598": {
   "category": "social",
   "date": "2026-12-16",
@@ -58372,6 +59067,198 @@
    "themed",
    "replies",
    "posting"
+  ]
+ },
+ "com.shrubhub.moes.a1784308782.a8867": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.45.4 Moe YTPlus 6.0 is a paid version of the YouTube app. It is distributed by Moe's App Hub. The app includes YTPlus features, which are not detailed in the provided information. This listing is based solely on the source description.",
+  "features": [
+   "Paid version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d26a71ba4bdd746cdf0d0d51f360e44a1f871b91211fa878caff88bcb1951954",
+  "subtitle": "Paid version of YouTube with YTPlus features",
+  "tags": [
+   "youtube",
+   "ytplus",
+   "paid",
+   "video",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1784605604.a5405": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "This app combines YouTube version 21.45.4 with DLTube version 2.16.3. The package is cracked. It is distributed by Moe's App Hub. No other details are provided.",
+  "features": [
+   "Cracked"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "27a4c30f5da71158cbf18900a194b4e1c0e74534df5c872036cbce362ebeebfc",
+  "subtitle": "YouTube 21.45.4 Moe DLTube 2.16.3 Cracked",
+  "tags": [
+   "youtube",
+   "dltube",
+   "cracked",
+   "video",
+   "download"
+  ]
+ },
+ "com.shrubhub.moes.a1784605622.a5146": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.29.03 with Moe LRD 1.13 from Moe's App Hub. This version includes the Moe LRD 1.13 modification. The app provides video streaming and sharing features as available in YouTube. The source text does not specify additional functionality beyond the standard YouTube experience.",
+  "features": [
+   "Modified with Moe LRD 1.13"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "bf28c063e41ad7368f2d81bde9cc411899fc8232a4b5c18b7ce2b625b7fc66f9",
+  "subtitle": "YouTube 21.29.03 with Moe LRD 1.13",
+  "tags": [
+   "youtube",
+   "video",
+   "streaming",
+   "mod",
+   "cracked",
+   "moe"
+  ]
+ },
+ "com.shrubhub.moes.a1784605639.a7214": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.29.03 Moe YTPlus 5.2.1 Free is a YouTube client app from Moe's App Hub. It provides access to YouTube content with additional features as described in the source.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f5c0d573e5a9da62ebb326f2f1825e997e24c946e21cfa29f1befdd5b7d1e299",
+  "subtitle": "YouTube client with extra features",
+  "tags": [
+   "youtube",
+   "client",
+   "video",
+   "streaming",
+   "music",
+   "free"
+  ]
+ },
+ "com.shrubhub.moes.a1784605662.a6921": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "This app is a modified version of YouTube version 21.29.03, packaged with Moe Multi version 10.16. It is noted as not as stable as version 21.24.3. Do not sign with ESign. Use a four-finger hold to open Moe Multi.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "9b21c7f1ea21fc5b2b87dc758fd5019101cd4d827572f8a7311b2883a1d3331f",
+  "subtitle": "Moe Multi 10.16 for YouTube 21.29.03",
+  "tags": [
+   "youtube",
+   "modified",
+   "multi",
+   "tweaked",
+   "video",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1784605684.a1911": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.45.4 Moe SY 2.0 is a modified version of the YouTube app from Moe's App Hub. This version includes the Moe SY 2.0 tweak. The app provides the standard YouTube video streaming experience. No additional features are described.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cba2ebe73e7b10c3de373a45d9913c7301eb4dc03299156c95635cedfbb6fce8",
+  "subtitle": "YouTube client with Moe SY 2.0 tweaks",
+  "tags": [
+   "youtube",
+   "video",
+   "streaming",
+   "modified",
+   "moe",
+   "sy"
+  ]
+ },
+ "com.shrubhub.moes.a1784605700.a7919": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.45.4 Moe YouMod 2.0 is a modded version of the YouTube app. It includes features from YouMod 2.0. This version is provided by Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f717101de7a49b579a53822df79e926287fffb86fa0671041e10a75fddd6e09c",
+  "subtitle": "YouTube 21.45.4 Moe YouMod 2.0",
+  "tags": [
+   "youtube",
+   "video",
+   "mod",
+   "youmod",
+   "streaming",
+   "app"
+  ]
+ },
+ "com.shrubhub.moes.a1784605714.a2631": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.45.4 Moe YouPro 0.3 is a modified version of the YouTube app developed by Moe's App Hub. It provides access to YouTube content with additional features not present in the standard app.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "06b08b759938cf47c1c7c10b438aca62276d9b276fce6f9c33effed7daf10644",
+  "subtitle": "YouTube client with custom features",
+  "tags": [
+   "youtube",
+   "video",
+   "streaming",
+   "modified",
+   "custom"
+  ]
+ },
+ "com.shrubhub.moes.a1784605746.a8202": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.29.03 Moe YTK 5.9.7.2 from Moe's App Hub. Version 5.9.7.2 is not stable, use version 21.24.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "d9b2f9d3216ad27a9f033d7f8164d3c66afa983ab08aed6dfe6eda9c706d0056",
+  "subtitle": "YouTube 21.29.03 Moe YTK 5.9.7.2 not stable use 21.24",
+  "tags": [
+   "youtube",
+   "video",
+   "app",
+   "hub",
+   "unstable"
+  ]
+ },
+ "com.shrubhub.moes.a1784605762.a4997": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube 21.29.03 Moe YTPlus 5.2.2 is a modified version of the YouTube app, offering additional features beyond the standard version. This app provides an enhanced viewing experience with options for customization and control.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "db6c5f940c4539c8315c8ddb0261c40d3060925ffb88b89a313d5ef502ebf2d0",
+  "subtitle": "YouTube with enhanced features and customization",
+  "tags": [
+   "youtube",
+   "video",
+   "player",
+   "customization",
+   "mod",
+   "ytplus"
+  ]
+ },
+ "com.shrubhub.moes.a1786032057.a8791": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube version 21.45.4 with YTKACE version 1.1.7. This app provides the standard YouTube experience with additional features from the YTKACE tweak. It includes a cheat menu for customization. No ads are present. The app is not affiliated with Google or YouTube.",
+  "features": [
+   "No Ads",
+   "Cheat Menu"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6e00478fd6b556f690eb487cea54c8198c2904242a638ad28b41c61e58e22e3a",
+  "subtitle": "YouTube with YTKACE tweaks",
+  "tags": [
+   "youtube",
+   "ytkace",
+   "tweak",
+   "mod",
+   "video",
+   "no ads"
   ]
  },
  "com.shrubhub.moes.a1786463103.a6992": {
@@ -58665,6 +59552,23 @@
    "moe"
   ]
  },
+ "com.shrubhub.moes.a1794431727.a7837": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WQFilesMoe cache cleaner is a utility app that helps clean cache files on your device. Version 0.9.6 patched.",
+  "features": [
+   "Patched version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fdecb2ba52431f71d6feb0f6933ce71166cbd50ed0ac52f3804b1c3ed54a24d3",
+  "subtitle": "Cache cleaner utility",
+  "tags": [
+   "cache",
+   "cleaner",
+   "utility",
+   "files"
+  ]
+ },
  "com.shrubhub.moes.a1794431730.a9261": {
   "category": "developer",
   "date": "2026-12-16",
@@ -58727,6 +59631,23 @@
   "src_hash": "171b968fa0d6e22bb14a1bf5029100de7f4e7731bd5896dca8630d235924e4f9",
   "subtitle": "HermesEnablerMoe Patched by Moe's App Hub",
   "tags": []
+ },
+ "com.shrubhub.moes.a1794687122.a7972": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "This app is a version of X (Twitter) with a Moe NFB 7.3.1 build. It includes a Home tab where holding the Twitter logo at the top opens settings. The app is developed by @orionblur and sourced from GitHub.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "79bc3ec571d53d99bc1ae2dd28c5d0604a18d55ac9a3e8bf95ba09f4e8c58467",
+  "subtitle": "X 12.43 Moe NFB 7.3.1",
+  "tags": [
+   "x",
+   "twitter",
+   "moe",
+   "nfb",
+   "settings",
+   "home"
+  ]
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
@@ -74054,26 +74975,26 @@
   ]
  },
  "com.wqguard.app": {
-  "category": "developer",
-  "date": "2026-11-14",
-  "description": "WQGuard is a security analysis tool for iOS 26.2+ and iOS 27.x. It provides a zero-dependency, 100% physical read-only sandbox escape detection engine. The app performs Mach-O static binary auditing and offers multi-platform firmware CVE protection. Designed for security researchers and developers to analyze iOS system integrity and binary vulnerabilities.",
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WQGuard is a zero-dependency, 100% physical read-only sandbox escape detection engine for iOS 26.2+ and iOS 27.x. It performs Mach-O static binary auditing and provides multi-device firmware CVE protection.",
   "features": [
-   "Zero Dependencies",
+   "Zero Dependency",
+   "100% Physical Read-Only",
    "Sandbox Escape Detection",
-   "Mach-O Binary Audit",
-   "Firmware CVE Protection",
-   "Read-Only Operation"
+   "Mach-O Static Audit",
+   "Multi-Device Firmware CVE Prot"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "1f61ef2dd8ebb5be8d85477351354704668c5cf0ea423a7293ff7adbd950fab3",
-  "subtitle": "Zero-dependency iOS sandbox escape detection and binary aud\u2026",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "4183cff0374dfde968d3b16563d917a6d0462a978eed03983e9a684baa1d2935",
+  "subtitle": "iOS Sandbox Escape Detection & Binary Audit",
   "tags": [
    "security",
-   "ios",
    "sandbox",
-   "binary-analysis",
+   "mach-o",
+   "audit",
    "cve",
-   "mach-o"
+   "ios"
   ]
  },
  "com.wrngwrld.Chanyan": {
@@ -74739,24 +75660,25 @@
  },
  "com.yingshib.xg": {
   "category": "entertainment",
-  "date": "2026-11-12",
-  "description": "Flutter multi-platform short drama and video client containing all station sources, which can be toggled individually in settings. Supports following dramas, viewing history, multiple users, local downloads, and backup. This version includes all station sources and uses independent bundle ID com.guoapp.all, allowing simultaneous installation with versions containing only specific sources. Older package versions cannot be updated in-place, and previous settings, watch history, and downloads will not migrate automatically. Installation packages are released by upstream sources and require self-signing. Station source availability depends on the source and network conditions. The application d\u2026",
+  "date": "2026-12-18",
+  "description": "\u5c0f\u679c\u5f71\u89c6 is a Flutter-based multi-platform client for short dramas and video content, formerly known as \u771f\u679c\u9274. It supports tracking shows, viewing history, multiple user profiles, local downloads, and backup. The app is based on the official iOS package of com.yingshib.xg. The installation package requires self-signing, and additional media sources are configured by the user. Licensed under GPL-3.0.",
   "features": [
-   "Multi-source support",
-   "Drama tracking",
-   "Viewing history",
-   "Multiple users",
-   "Local downloads"
+   "Track Shows",
+   "Watch History",
+   "Multi-User",
+   "Local Downloads",
+   "Backup"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9bc0c76832a794f4d988173cde6e92131049d8884a977e7171ae38df7a1017c9",
-  "subtitle": "Flutter multi-platform short drama and video client",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8f3e960c44286f780cba1beca679cbb9705b8736bd1c0d2ca95c34eba2dbdb75",
+  "subtitle": "Multi-platform short drama and video client with tracking,\u2026",
   "tags": [
-   "drama",
    "video",
-   "client",
+   "drama",
    "flutter",
-   "streaming"
+   "tracking",
+   "downloads",
+   "backup"
   ]
  },
  "com.yoc.Steps.watchkitapp": {
@@ -75109,25 +76031,24 @@
  },
  "com.zanzibarr.zanzibarr": {
   "category": "entertainment",
-  "date": "2026-12-09",
-  "description": "Zanzibarr turns Usenet into a personal streaming library. Point it at any .nzb file and the video starts playing in seconds, with no download queue, no waiting for the full file, and no disk space used. You can seek to the final scene of a 4K remux before the first act would have finished downloading. Version 2.3 adds a TMDB catalog and local tracking library, letting you browse localized movie and series shelves, inspect cast and season details, track titles, and mark movies or individual episodes as watched. Indexer searches always use the original English title (Title Year or Title SxxExx), while the catalog stays localized.",
+  "date": "2026-12-18",
+  "description": "Zanzibarr turns Usenet into a personal streaming library. Point it at any .nzb and the video starts playing in seconds, without a download queue, waiting for the full file, or using disk space. You can scrub to the final scene of a 4K remux before the first act would have finished downloading. The app uses a disciplined engine to provide this experience.",
   "features": [
-   "No Download Queue",
-   "No Waiting for Full File",
-   "No Disk Space Needed",
-   "TMDB Catalog",
-   "Local Tracking Library"
+   "Instant playback from .nzb",
+   "No disk space usage",
+   "No download queue",
+   "Scrub to any part of video"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "371f6f8953d403b2b435ce0f9adb7ded5194ee1d9292ceccefe2eff45935ec8b",
-  "subtitle": "Stream Usenet videos instantly from .nzb files",
+  "src_hash": "4d3ccc52826e473331e5f24a1cfbadbe75db5a4b6beb6f4b80a6da8335645bb5",
+  "subtitle": "Stream Usenet videos instantly, no downloads needed",
   "tags": [
    "usenet",
    "streaming",
    "nzb",
    "video",
-   "movies",
-   "series"
+   "player",
+   "instant"
   ]
  },
  "com.zarz.mornye": {
@@ -98965,6 +99886,556 @@
    "ios",
    "video",
    "capture"
+  ]
+ },
+ "me.ipalibrary.waazyvipwaazy": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Waazy VIP \u2013 Waazy++ is a video downloader app that allows you to download videos from various websites. The app is developed by VIDEOSHOW PTE. LTD. and is available in version 2.6.0. It provides a VIP experience with additional features for downloading and managing video content.",
+  "features": [
+   "VIP features",
+   "Video downloader"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "875e88a199b22e624c434dff84726ba31f6189d627bae626aae9ad233ef12bf4",
+  "subtitle": "VIP video downloader with advanced features",
+  "tags": [
+   "video",
+   "downloader",
+   "vip",
+   "download"
+  ]
+ },
+ "me.ipalibrary.wallcraftprowallcraft": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Wallcraft Pro is a wallpaper application offering a wide range of high-quality wallpapers. It includes curated collections and exclusive content. The app supports various devices and screen resolutions, and allows users to save wallpapers directly to their device.",
+  "features": [
+   "Exclusive collections",
+   "High-quality wallpapers",
+   "Multiple resolutions",
+   "Save wallpapers"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e6edf221dccd478264ad24847905a84d1184f4c7a26ca9ef4dfba4d8414a0a90",
+  "subtitle": "Wallpaper app with exclusive collections",
+  "tags": [
+   "wallpaper",
+   "background",
+   "hd",
+   "4k",
+   "collection",
+   "save"
+  ]
+ },
+ "me.ipalibrary.wallpaperscentralfullwallpaperscentral": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Wallpapers Central Full offers a large collection of wallpapers for your device. Browse and download wallpapers in high resolution. The app provides a simple way to find and set new wallpapers.",
+  "features": [
+   "Large collection",
+   "High resolution",
+   "Simple browsing",
+   "Easy download"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "16e27dc3dd3169dae4aa1b39f85caa52c302cbe705f43d8070164442f2fbd790",
+  "subtitle": "High-quality wallpapers for your device",
+  "tags": [
+   "wallpapers",
+   "backgrounds",
+   "download",
+   "hd",
+   "images",
+   "personalization"
+  ]
+ },
+ "me.ipalibrary.wdbfontoverwrite": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WDBFontOverwrite allows users to overwrite system fonts on their iOS device. It requires a jailbroken device or an exploit to function. The app can replace fonts used by the system, which may affect the appearance of the user interface. Use with caution as it can cause display issues.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2d566d8fef97324af65c484d12a5bf13291f28b978f0c853a994745aa94d02be",
+  "subtitle": "Overwrite system fonts on iOS",
+  "tags": [
+   "fonts",
+   "system",
+   "jailbreak",
+   "ios",
+   "customization",
+   "overwrite"
+  ]
+ },
+ "me.ipalibrary.wdbremovethreeapplimit": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WDBRemoveThreeAppLimit removes the three-app limit on iOS devices, allowing you to install and use more apps. It is a tool that works with the iOS system to bypass the restriction.",
+  "features": [
+   "Removes three-app limit"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "cbd6b55a51d90bccb023a26867bd8ec3f1c3cfaa987170d81d775382dab28021",
+  "subtitle": "Remove three-app limit on iOS",
+  "tags": [
+   "ios",
+   "jailbreak",
+   "app-limit",
+   "tweak",
+   "utility"
+  ]
+ },
+ "me.ipalibrary.wearfitprovipwearfitpro": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Wearfit Pro VIP \u2013 Wearfit Pro++ is a health and fitness application that allows you to track your daily activities. The app supports syncing with compatible wearable devices to monitor steps, sleep, heart rate, and other health metrics. It provides data visualization and insights to help you understand your fitness progress. The VIP version may include additional features or unlock content, but specific details are not provided.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "3f4d9a38e5e97f5ce61fae82785d0bb3e1d0d115afacae63c8a4b964d3353e97",
+  "subtitle": "Fitness and health tracking app",
+  "tags": [
+   "fitness",
+   "health",
+   "tracking",
+   "wearable",
+   "activity"
+  ]
+ },
+ "me.ipalibrary.weathernowlocalforecast": {
+  "category": "lifestyle",
+  "date": "2026-12-18",
+  "description": "WEATHER NOW \u00b0 provides local weather forecasts. The app displays current conditions, temperature, and weather alerts. It offers a simple interface for checking the forecast in your area. Version 2.9.2.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "472ee5deeb7872ace26d71a2f0059bc89ae9dd8d756385fe46332dfda0e26fab",
+  "subtitle": "Local forecast app with current conditions and alerts",
+  "tags": [
+   "weather",
+   "forecast",
+   "local",
+   "temperature",
+   "alerts",
+   "conditions"
+  ]
+ },
+ "me.ipalibrary.websshprowebssh": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WebSSH Pro \u2013 WebSSH++ is an SSH client that lets you connect to remote servers from your iOS device. It supports SSH, SFTP, and Telnet connections. The app includes a built-in terminal, supports keyboard shortcuts, and offers connection management with saved sessions. It allows for terminal customization and supports various authentication methods, including password and key-based authentication. The app works with both local and remote networks.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "32dd73a271ac1f24581db9309c3bb0f5e81f80edd5c5a173c59e3d4b4875cde8",
+  "subtitle": "SSH and terminal client for iOS",
+  "tags": [
+   "ssh",
+   "terminal",
+   "sftp",
+   "telnet",
+   "remote",
+   "client"
+  ]
+ },
+ "me.ipalibrary.wechat2wechatclone": {
+  "category": "social",
+  "date": "2026-12-18",
+  "description": "WeChat 2 is a clone of the popular WeChat app. It includes messaging and social networking features. Version 8.0.62.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "66b7df51218185b9d143eb5f2b8baef7ac3bb111ea0b425a588f2ad801fa3676",
+  "subtitle": "WeChat Clone with Messaging and Social Features",
+  "tags": [
+   "wechat",
+   "clone",
+   "messaging",
+   "social"
+  ]
+ },
+ "me.ipalibrary.wedjfullpackwedj": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "WeDJ Full Pack is a DJ application that provides a complete set of tools for mixing music. The app includes a full feature set for creating and performing DJ sets. It is designed for both beginners and professionals, offering intuitive controls and advanced functionality.",
+  "features": [
+   "Full feature set",
+   "Professional DJ tools",
+   "Intuitive controls",
+   "Advanced functionality"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a253277ae6ea1d303468e70a1aa0343036c476f242228cc3412569aad1d05792",
+  "subtitle": "Professional DJ app with full feature set",
+  "tags": [
+   "dj",
+   "music",
+   "mixing",
+   "audio",
+   "controller",
+   "performance"
+  ]
+ },
+ "me.ipalibrary.whitebalancemeterkev": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "White Balance Meter \u2013 KEV is a tool for photographers to measure and set white balance. It provides accurate readings to help adjust camera settings for correct color temperature. The app is designed for use in various lighting conditions to achieve neutral whites.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c6c4ebf6225cddaa7f6b3553ed3528c70072230ad532b0eca751e8ebd1c5f785",
+  "subtitle": "Precision white balance measurement for photography",
+  "tags": [
+   "white balance",
+   "photography",
+   "color temperature",
+   "meter",
+   "camera",
+   "tools"
+  ]
+ },
+ "me.ipalibrary.whitelist": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "Whitelist lets you control which apps can be opened on your device. When enabled, only the apps you choose are allowed to run. All others are blocked from launching. Version 1.1.0.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e68bbf887eb9366dc748c3b68b79209ff70c73c9ca71311497480137cf3ae3e3",
+  "subtitle": "Block apps from launching",
+  "tags": [
+   "whitelist",
+   "app",
+   "blocker",
+   "control",
+   "launch"
+  ]
+ },
+ "me.ipalibrary.whitenight": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "White Night is a survival horror game with a film noir aesthetic. Navigate a dark mansion, solve puzzles, and avoid threats while uncovering the story. Includes the full game with all content.",
+  "features": [
+   "Full game",
+   "No ads",
+   "No in-app purchases"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "23dce5b9713da81402b1c47b237fa5527f03fde3a144065f8a1985267fcaac44",
+  "subtitle": "Survival horror noir puzzle adventure",
+  "tags": [
+   "horror",
+   "noir",
+   "puzzle",
+   "survival",
+   "adventure",
+   "mystery"
+  ]
+ },
+ "me.ipalibrary.wifimasterprowificom": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WiFi Master Pro \u2013 WiFi.com by LinkSure Network Holding Pte. Limited is a tool for managing WiFi connections. It allows users to connect to WiFi networks, view network information, and manage saved networks. The app also provides a feature to share WiFi hotspots and check network speed. It includes a built-in browser and a speed test tool. The app requires permission to access location and storage for saving network profiles.",
+  "features": [
+   "WiFi connection manager",
+   "Network speed test",
+   "Hotspot sharing",
+   "Built-in browser",
+   "Network information display"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "7c6d3da8da17c72200fe9c07d3acef5d35c0fbfe5db5fc4537de1bea3096ff3b",
+  "subtitle": "WiFi connection and hotspot management tool",
+  "tags": [
+   "wifi",
+   "network",
+   "connection",
+   "speed",
+   "hotspot",
+   "manager"
+  ]
+ },
+ "me.ipalibrary.wildfulnessmeditaterelax": {
+  "category": "lifestyle",
+  "date": "2026-12-18",
+  "description": "Wildfulness: Meditate & Relax is a meditation and relaxation app. It provides calming sounds to help users meditate, relax, and reduce stress. The app includes features to support a mindfulness practice, offering a selection of nature sounds and ambient audio.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1029561029de0576f730964a254d595123964fb02b855d6df8a9a1351c38fee1",
+  "subtitle": "Meditate and relax with calming sounds",
+  "tags": [
+   "meditation",
+   "relax",
+   "sounds",
+   "stress",
+   "mindfulness"
+  ]
+ },
+ "me.ipalibrary.winkvipwink": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Wink VIP \u2013 Wink++ version 1.5.80 is an app developed by Xiamen Meitu Technology Co. The app is listed as Wink VIP \u2013 Wink++. No further details are provided in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "70285dc8f7bb113e69b5f86ed4d26f60894c5de6e27097d9f52b50ef12ff5d6c",
+  "subtitle": "Wink VIP \u2013 Wink++ by Xiamen Meitu Technology Co.",
+  "tags": [
+   "wink",
+   "vip",
+   "wink++"
+  ]
+ },
+ "me.ipalibrary.wizibelaudiovisualizer": {
+  "category": "entertainment",
+  "date": "2026-12-18",
+  "description": "Wizibel is an audio visualizer that generates real-time visuals based on the sound playing on your device. It listens to the audio and displays animated graphics that react to the music. The app includes various visual styles and customization options for colors and effects. It is developed by Klevgr\u00e4nd produkter AB.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "84bbd94c58bebf836ebb7067668d0e3e42c65eddf4135fa869d30f015f8e9396",
+  "subtitle": "Audio visualizer with real-time visuals",
+  "tags": [
+   "audio",
+   "visualizer",
+   "music",
+   "visuals",
+   "reactive"
+  ]
+ },
+ "me.ipalibrary.wonderboxtheadventuremaker": {
+  "category": "games",
+  "date": "2026-12-18",
+  "description": "Wonderbox: The Adventure Maker lets you create your own adventure levels and explore worlds built by other players. Build with blocks, add characters, and set objectives. Play through adventures made by the community. The app includes a level editor and a player mode.",
+  "features": [
+   "Level Editor",
+   "Community Worlds"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fb85f7e796f98bedea94087d3c984ec8afd2838fd8cf6c9fb9d5b0672a436f79",
+  "subtitle": "Create and explore adventure worlds",
+  "tags": [
+   "adventure",
+   "creation",
+   "editor",
+   "levels",
+   "sandbox",
+   "build"
+  ]
+ },
+ "me.ipalibrary.worldclockpromobile": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "World Clock Pro Mobile displays current time in multiple cities worldwide. It includes a time zone converter to compare times across locations. The app allows you to add and manage a list of cities for quick reference.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fe77737234d80abf04c6f7fb2399be05b59512aec75b2350cd72a7ba1d612764",
+  "subtitle": "World clock with time zones and converter",
+  "tags": [
+   "world clock",
+   "time zone",
+   "converter",
+   "cities",
+   "time"
+  ]
+ },
+ "me.ipalibrary.wpsofficevipwpsoffice": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "WPS Office VIP is an office suite app that includes tools for creating, editing, and viewing documents, spreadsheets, and presentations. The VIP version provides access to premium features without additional purchase. It supports common file formats such as DOC, XLS, PPT, PDF, and TXT. The app includes functions for editing text, working with formulas, and presenting slides. It also offers PDF tools, cloud storage integration, and file sharing capabilities.",
+  "features": [
+   "VIP Unlocked",
+   "No Ads",
+   "PDF Tools",
+   "Cloud Integration"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "6c92061e6e9a44b0eb991fa0ca86ab96d242eddea0ae3efecd4366efda9c4cbe",
+  "subtitle": "Office suite with premium features unlocked",
+  "tags": [
+   "office",
+   "document",
+   "spreadsheet",
+   "presentation",
+   "pdf",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.xingtuvipxingtu": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Xingtu VIP \u2013 Xingtu++ is an app developed by \u6df1\u5733\u5e02\u8138\u840c\u79d1\u6280\u6709\u9650\u516c\u53f8. The current version is 8.4.1. The app is listed in the category 'other' in its source. No further functionality or features are described in the source material.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b21aaf498db248598440e84b4ba86b53ca587b3f0bc5eee5ce5dd138043e9460",
+  "subtitle": "Xingtu VIP \u2013 Xingtu++ 8.4.1",
+  "tags": [
+   "xingtu",
+   "vip",
+   "app",
+   "8.4.1"
+  ]
+ },
+ "me.ipalibrary.yorafootball": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Yora Football++ is a mobile application version 1.1. The app is provided as an IPA file. No additional features or functions are described in the source text.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "dee6572320e74956f345ca85f03d23a8720d2b850aae49fd4bcd4e41371e1c37",
+  "subtitle": "Yora Football++ v1.1",
+  "tags": [
+   "football",
+   "yora",
+   "app",
+   "ipa",
+   "mobile"
+  ]
+ },
+ "me.ipalibrary.youcammakeuppremiumyoucammakeup": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "YouCam Makeup Premium lets you try on virtual makeup and beauty looks in real time. The app includes a large collection of makeup styles, an AI-powered beauty camera, and tools to touch up photos. It works with video so you can see how looks change as you move. The premium version removes ads, unlocks all makeup items, and provides access to new monthly looks.",
+  "features": [
+   "No Ads",
+   "Unlocked Makeup Items",
+   "New Looks Monthly"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "8376f9b05c38e1cceae03936c8356f360114c89def1a39ad311510119cb92e2c",
+  "subtitle": "Virtual makeup try-on and beauty camera",
+  "tags": [
+   "makeup",
+   "beauty",
+   "camera",
+   "virtual try-on",
+   "photo editor"
+  ]
+ },
+ "me.ipalibrary.youcamnailspremiumyoucamnails": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "YouCam Nails Premium lets you preview nail art on your own hands using augmented reality. The app provides a large collection of nail designs, colors, and patterns. You can apply designs to photos or use the live camera view. Save and share your favorite looks. The premium version unlocks all content and removes ads.",
+  "features": [
+   "All designs unlocked",
+   "No ads",
+   "AR preview",
+   "Photo editor",
+   "Share looks"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "ffa5fbc603f0f9f62f3bcefa5ba38280a7ba8e653649e2c8473a6fab70aa9751",
+  "subtitle": "Try on nail designs with realistic previews",
+  "tags": [
+   "nails",
+   "beauty",
+   "ar",
+   "preview",
+   "design",
+   "editor"
+  ]
+ },
+ "me.ipalibrary.youcamperfectpremiumyoucamperfect": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "YouCam Perfect Premium is a photo editing app that provides tools for enhancing photos. It includes features for retouching, adding effects, and applying filters. The app offers a premium version with additional capabilities.",
+  "features": [
+   "Premium version"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "840a34a2dc265812ac493fa665c5692529218d7d76a31a1b478452364c2390ce",
+  "subtitle": "YouCam Perfect Premium \u2013 YouCam Perfect++",
+  "tags": [
+   "photo",
+   "editor",
+   "retouch",
+   "filters",
+   "effects",
+   "premium"
+  ]
+ },
+ "me.ipalibrary.youcutproyoucut": {
+  "category": "utilities",
+  "date": "2026-12-18",
+  "description": "YouCut Pro \u2013 YouCut++ is a video editing application. It provides tools for trimming, cutting, merging, and editing video clips. The app also includes features for adding music, text, and filters to videos. It supports exporting videos in various resolutions and aspect ratios.",
+  "features": [
+   "No Ads",
+   "Unlocked",
+   "Cheat Menu"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "c06e2c7782223701ecacf0534aa9ec88157afba4f3c6a8cff4d0fb7f555c230d",
+  "subtitle": "Video Editor & Maker",
+  "tags": [
+   "video editor",
+   "trim",
+   "cut",
+   "merge",
+   "music",
+   "filters"
+  ]
+ },
+ "me.ipalibrary.youtubereborn": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "YouTube Reborn is a version of the YouTube app, version 19.04.3 (T4.1.2). The app is from Google LLC.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "2379ced11ffd11d2a1e8c2f5d9975d1d824069e114b8db784ed46f22f0198daa",
+  "subtitle": "YouTube Reborn 19.04.3 (T4.1.2)",
+  "tags": [
+   "youtube",
+   "reborn",
+   "google",
+   "video",
+   "app"
+  ]
+ },
+ "me.ipalibrary.ytmusicultimate": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "YTMusicUltimate is a music streaming application that allows you to listen to songs and playlists. The app provides offline playback functionality, enabling you to enjoy music without an active internet connection. It is designed for users who want a dedicated music experience.",
+  "features": [
+   "Offline playback"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a4dccec2cc97960cfe8a2b0661183aab844d684c152529c8f17494510acf10d6",
+  "subtitle": "Music streaming app with offline playback",
+  "tags": [
+   "music",
+   "streaming",
+   "offline",
+   "playlist"
+  ]
+ },
+ "me.ipalibrary.zingaipremiumzingai": {
+  "category": "other",
+  "date": "2026-12-18",
+  "description": "Zing AI Premium provides personalized workout plans and coaching using artificial intelligence. The app adapts training routines based on user progress and goals. It includes a variety of exercises and fitness tracking features. The premium version unlocks all content and removes ads.",
+  "features": [
+   "Personalized AI coaching",
+   "Adaptive workout plans",
+   "Fitness tracking",
+   "Unlocked content",
+   "No ads"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f638b417e11cd2bfb81a94192dbdf1dbccbe821a745d8b72b7ca9e721b8bd146",
+  "subtitle": "AI Fitness Coach with Personalized Workouts",
+  "tags": [
+   "ai",
+   "fitness",
+   "workout",
+   "coach",
+   "personalized",
+   "tracking"
+  ]
+ },
+ "me.ipalibrary.zoevideoplayerpro": {
+  "category": "photo-video",
+  "date": "2026-12-18",
+  "description": "ZOE is a video player app that plays video files on your device. It includes playback controls such as play, pause, and seek. The app supports common video formats. No additional features are described in the provided information.",
+  "features": [],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "fe52ac6eee89e9ab12e1ea0c230f9435167207ca4dbd38cd174c40f8369f765f",
+  "subtitle": "Video player with playback controls",
+  "tags": [
+   "video",
+   "player",
+   "playback",
+   "controls"
   ]
  },
  "me.keet.HDRezka": {
