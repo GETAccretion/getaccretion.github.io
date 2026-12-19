@@ -17867,24 +17867,24 @@
  },
  "com.devz.cod4ios": {
   "category": "games",
-  "date": "2026-12-07",
-  "description": "COD4iOS is a port of Call of Duty 4: Modern Warfare (2007) for iPhone, iPad, and Android, based on KisakCOD. It includes both single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. The port is still in development, so expect bugs and differences between devices and servers. You need your own copy of the original PC game; Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data.",
+  "date": "2026-12-19",
+  "description": "COD4iOS is a port of Call of Duty 4: Modern Warfare (2007) for iPhone and iPad, based on KisakCOD. It includes single-player and CoD4x multiplayer in one app, with touch controls and Xbox-style controller support. The port is still in development, so expect bugs and differences between devices and servers. You need your own copy of the original PC game; Modern Warfare Remastered files will not work. The source and IPA do not include the retail game data. Cross-play is supported between iOS, Android, Nintendo Switch, and PC players.",
   "features": [
-   "Single-player",
-   "CoD4x multiplayer",
+   "Cross-play multiplayer",
    "Touch controls",
-   "Controller support"
+   "Controller support",
+   "Single-player and multiplayer"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a9841e13393e99709c873b5e4ccfa2c282d974dfa5b12cc0652153f01055192f",
-  "subtitle": "Play Call of Duty 4 on iOS",
+  "src_hash": "b4bf74b955e950fc30ff2a85efc2ef1d1323d92ba954025de062f965b742870c",
+  "subtitle": "CoD4 port for iOS with multiplayer cross-play",
   "tags": [
+   "cod4",
    "call of duty",
-   "modern warfare",
-   "port",
    "multiplayer",
-   "ios",
-   "android"
+   "shooter",
+   "port",
+   "ios"
   ]
  },
  "com.devz.mc360": {
@@ -20192,25 +20192,25 @@
  },
  "com.emp0ry.mirushin": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Browse titles and artwork from TMDB and AniList, save titles to your library, and track episodes or chapters. You can start as a guest. MiruShin comes without videos, chapters, or preinstalled playback addons. For playback and reading, connect a source you have permission to use.\n\nGetting started:\n\u2022 Catalogs: Select the logo at the top left to switch between TMDB and AniList. On compact screens, use More. If your build needs a TMDB Read Access Token, enter it under Settings \u2192 Connections \u2192 API Connections.\n\u2022 Library: Open a title to save it and set its status or progress. Connecting AniList also gives you access to your profile, activity, favourites, and reviews.",
+  "date": "2026-12-19",
+  "description": "MiruShin is a cross-platform media player, manga reader, and personal library. It supports AniList tracking, addons, and a Watch with Friends feature. The app allows you to organize and access your media and manga in one place.",
   "features": [
-   "No videos or preinstalled addo",
-   "Guest access",
-   "TMDB and AniList catalogs",
-   "Track episodes and chapters",
-   "AniList profile integration"
+   "Cross-platform",
+   "Manga reader",
+   "Personal library",
+   "AniList tracking",
+   "Addons"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f4d47485eca3f732355f31b24c986469894a84d88e4c809646b69a2d13a40520",
-  "subtitle": "Browse, track, and organize your media library.",
+  "src_hash": "4c2c836a02df142b91a60e4c9c9a3244e4e1b6b3bb04833aa6bafd84fe25ac1e",
+  "subtitle": "Cross-platform media player, manga reader, and library with\u2026",
   "tags": [
-   "tmdb",
-   "anilist",
-   "tracking",
+   "media player",
+   "manga reader",
    "library",
-   "catalog",
-   "episodes"
+   "anilist",
+   "addons",
+   "watch together"
   ]
  },
  "com.emrecanacer.AILanguage": {
@@ -30174,26 +30174,26 @@
   ]
  },
  "com.huamu013.ZhihuMinusMinus": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "\u57fa\u4e8e React Native (Expo) \u6784\u5efa\u7684\u8f7b\u91cf\u7ea7\u7b2c\u4e09\u65b9\u77e5\u4e4e\u5ba2\u6237\u7aef\uff0c\u65e0\u5e7f\u544a\uff0c\u652f\u6301\u591a\u8d26\u53f7\u5207\u6362\u3001\u6e38\u5ba2\u6a21\u5f0f\u3001\u5168\u5c40\u4e3b\u9898\u8272\u81ea\u5b9a\u4e49\u4e0e\u6df1\u8272\u6a21\u5f0f\uff0c\u53ef\u67e5\u770b\u70ed\u699c\u3001\u63a8\u8350\u3001\u56de\u7b54\u3001\u6587\u7ae0\u3001\u60f3\u6cd5\u4e0e\u8bc4\u8bba\u533a\uff0c\u5e76\u652f\u6301\u4ece GitHub Releases \u81ea\u52a8\u66f4\u65b0\u3002",
+  "category": "developer",
+  "date": "2026-12-19",
+  "description": "ZhihuMinusMinus is a lightweight third\u2011party Zhihu client built with React Native (Expo). It contains no advertisements, supports multiple account switching and a guest mode, offers global theme color customization and dark mode, and lets users browse hot lists, recommendations, answers, articles, ideas, and comments. The app can automatically update from GitHub Releases.",
   "features": [
    "No Ads",
-   "\u591a\u8d26\u53f7\u5207\u6362",
-   "\u6e38\u5ba2\u6a21\u5f0f",
-   "\u81ea\u5b9a\u4e49\u4e3b\u9898",
-   "\u81ea\u52a8\u66f4\u65b0"
+   "Multi-Account",
+   "Guest Mode",
+   "Theme Customization",
+   "Dark Mode"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "f7ae60886a4d90782126a9cf05d31ee810306ef2eb82ce65f2af330c9a17c550",
-  "subtitle": "\u8f7b\u91cf\u7ea7\u77e5\u4e4e\u5ba2\u6237\u7aef",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "112eb4e4a049271b073b5c2a5751e5feb7c8e1b8c5d80abb1fe4c19cad6d7c58",
+  "subtitle": "Lightweight third\u2011party Zhihu client",
   "tags": [
-   "\u77e5\u4e4e",
-   "\u5ba2\u6237\u7aef",
-   "\u8f7b\u91cf\u7ea7",
-   "\u591a\u8d26\u53f7",
-   "\u4e3b\u9898",
-   "\u81ea\u52a8\u66f4\u65b0"
+   "zhihu",
+   "client",
+   "react-native",
+   "open-source",
+   "no-ads",
+   "auto-update"
   ]
  },
  "com.huamurui.ZhihuMinusMinus": {
@@ -59651,23 +59651,24 @@
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "LocalDevVPN is a local VPN that enables SideStore and StikJIT to work on iOS without a Mac. This fork includes a /32 route fix for the iOS 26.4+ subnet lockdown. It allows installing or renewing apps via SideStore using a free Apple account. It works with anisette server (jarvis.local:6969 / Tailscale :8449). No computer or USB cable is needed after the initial installation. Stable version 1.1.6 (build 1, 2026-08-15). This app is created and maintained by Siam Sadik, under the NOASSERTION license.",
+  "date": "2026-12-19",
+  "description": "LocalDevVPN is a local VPN that lets SideStore and StikJIT work on iOS without a Mac. This fork includes a /32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows installing and renewing apps through SideStore using a free Apple account. Works with the server anisette (jarvis.local:6969 / Tailscale :8449). No computer or USB cable needed after initial setup. Stable version: 1.1.6 (build 1, 2026-08-15). Created and maintained by SiamSadik under the NOASSERTION license. Source code available on GitHub.",
   "features": [
    "No Mac required",
-   "Free Apple account support",
-   "No USB cable after setup"
+   "Free Apple account",
+   "Server anisette support",
+   "Stable version 1.1.6"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "14a0327dc67081893725aeb9e6d219456c9465c8daeb4fe6943ced8021fc12fc",
-  "subtitle": "Local VPN for SideStore & StikJIT on iOS",
+  "src_hash": "81b64202508aa7815e40e7929af30a92b1710cc837bee38ae43e875578cd3d11",
+  "subtitle": "Local VPN for SideStore and StikJIT on iOS without a Mac.",
   "tags": [
    "vpn",
    "sidestore",
    "stikjit",
    "ios",
    "local",
-   "network"
+   "developer"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -63479,20 +63480,17 @@
  },
  "com.stremiox.app.native": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "VortX introduces playback controls that adapt to smaller screens. Apple devices can process large account updates in the background. Android reuses sorted results when the list stays the same. Watch Party allows sign in with an adult profile to start or join a room using a private invitation. Invite friends by sharing a link that lasts up to 30 minutes, or use Pair by phone to enter a friend's invitation.",
-  "features": [
-   "Beta 2",
-   "Watch Party",
-   "No Ads"
-  ],
+  "date": "2026-12-19",
+  "description": "What's new in Beta 3:\n\n- Next episode can start loading the video with six minutes left. Press Play Next or let the countdown finish to use the same prepared episode.\n\n- Skip Intro responds across the whole button. Player controls have more space and stronger contrast.\n\nWatch Party:\n\nSign in with an adult profile and open Watch Party to start a room or join with a private invitation. On TV, look beside Surprise me on Home or after Settings in the menu. On a phone, tap the two-person icon in the top bar. You can also open Watch Party in the player.\n\n- Invite friends. Share the link privately. It contains the room key and lasts up to 30 minutes. On TV, Pair by phone lets you enter a friend's\u2026",
+  "features": [],
   "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "d7c26cf11f9ce733cd56954ca6ba902275e565dcfdd6bb7ad6c4d2e4df2b0061",
-  "subtitle": "VortX - Watch Party & Beta 2",
+  "src_hash": "64980134f391a889a8c006b8481937ecf503d868193e2bf1a89d2b99e515bd6e",
+  "subtitle": "VortX Beta 3 Watch Party",
   "tags": [
-   "watch",
-   "party",
-   "beta"
+   "watchparty",
+   "beta",
+   "video",
+   "app"
   ]
  },
  "com.stromming.Plants": {
@@ -79840,24 +79838,19 @@
  },
  "dev.ibuilder.app": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game. No game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple.",
-  "features": [
-   "On-device conversion",
-   "Shader translation",
-   "Sign and play",
-   "Experimental"
-  ],
+  "date": "2026-12-19",
+  "description": "iBuilder turns a Switch game dump you own into a native iOS build on the iPhone itself: extract, rewrite, translate the shaders, sign and play. Experimental: results differ per game. No game, firmware or key is included or downloaded. Use it only with your own games and the prod.keys of your own console. Not affiliated with Nintendo or Apple. What the app can do depends on the certificate you install it with: see the README.",
+  "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e3953f89d6a78e482eb318c46cfb396862b767df0929b2508c4a490a8aa0610e",
-  "subtitle": "Convert your Switch game dumps into native iOS builds",
+  "src_hash": "f3ec0f68957142fb77c00bbbdd2798c918c59d243c642503b138e1414a7f0e1a",
+  "subtitle": "Convert your Switch game dumps to iOS builds on-device",
   "tags": [
    "switch",
+   "game",
    "converter",
    "ios",
-   "build",
-   "game",
-   "shader"
+   "shaders",
+   "experimental"
   ]
  },
  "dev.infinityf4p.tiebapure": {
@@ -80225,18 +80218,25 @@
  },
  "dev.offdesk.ios": {
   "category": "developer",
-  "date": "2026-12-18",
-  "description": "Offdesk lets you code from your phone on a terminal left at home. It provides remote access to your terminal, allowing you to continue working or experimenting with code from anywhere. The app is developed by zalify and is categorized as a developer tool.",
-  "features": [],
+  "date": "2026-12-19",
+  "description": "Offdesk is a self-hosted remote terminal for tmux and AI coding agents. It provides one terminal shared by you and your agents. Agents can open, type into, and read terminals through the offdesk CLI, while you watch the same terminals from your phone and take the keyboard when needed. Access Claude Code, Codex, OpenCode, or any terminal program from a browser, iPhone, Android phone, or desktop app. Offdesk connects clients to persistent tmux sessions on your own macOS and Linux machines through one self-hosted Hub. Commands run on the remote machine; clients stream terminal input and output over WebSocket connections. The app installs as Offdesk; the command-line tools are named offdesk CLI\u2026",
+  "features": [
+   "Self-hosted",
+   "Persistent tmux sessions",
+   "WebSocket streaming",
+   "Multi-platform clients",
+   "AI agent support"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5d259705b913e90d6d49802ce3bedcc14da726652afaade2122a242e71f156a0",
-  "subtitle": "Vibe code from your phone on your home terminal",
+  "src_hash": "6bd8306d9bc90dfc278c7b280bc4cd64df4cb86c4081cfe5ff62367d3f41bf85",
+  "subtitle": "Self-hosted remote terminal for tmux and AI coding agents",
   "tags": [
-   "remote",
    "terminal",
-   "coding",
-   "mobile",
-   "ssh"
+   "tmux",
+   "remote",
+   "ai",
+   "self-hosted",
+   "developer"
   ]
  },
  "dev.playport.app": {
@@ -100652,23 +100652,17 @@
  },
  "me.rrmm.hongguo": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "GuoDuo is an open-source, free, unofficial Red Fruit short drama client. Built with native SwiftUI, it supports iPhone Duo foldable screens, iPad, and regular iPhone. The installation package is an unsigned IPA and requires your own certificate to sign. It is intended for personal learning and communication only.",
-  "features": [
-   "Open Source",
-   "Free",
-   "Native SwiftUI",
-   "Supports Foldable iPhone"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3c3f38b600a8cab060d5d85c678831d281b2634745120f57a0922b7c7cc33624",
-  "subtitle": "Open-source free Red Fruit short drama client",
+  "date": "2026-12-19",
+  "description": "\u679c\u591a\u662f\u4f7f\u7528 SwiftUI \u5f00\u53d1\u7684\u975e\u5b98\u65b9\u7ea2\u679c\u77ed\u5267\u5ba2\u6237\u7aef\uff0c\u9002\u914d iPhone \u548c iPad\uff0c\u652f\u6301\u7ad6\u6ed1\u8ffd\u5267\u3001\u5f39\u5e55\u548c\u6295\u5c4f\u3002",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "7389581c69543f2ac7e20321b164475d4f1d92ddc39553e956d51f3235b95b07",
+  "subtitle": "\u679c\u591a\u77ed\u5267\u5ba2\u6237\u7aef",
   "tags": [
-   "short drama",
-   "client",
-   "open source",
-   "swiftui",
-   "ipa"
+   "\u77ed\u5267",
+   "\u8ffd\u5267",
+   "\u5f39\u5e55",
+   "\u6295\u5c4f"
   ]
  },
  "me.soongyu.mugunghwautil": {
@@ -106177,25 +106171,22 @@
  },
  "tv.twitch": {
   "category": "entertainment",
-  "date": "2026-12-09",
-  "description": "Twitch++ (Twitch Fox) provides ad\u2011free viewing of live streams, the ability to download clips, and additional settings tweaks. It includes live video of games, real\u2011time chat, and the option to go live from the app. Content covers esports, art, music, cooking, and more from various streamers and partners.",
+  "date": "2026-12-19",
+  "description": "TwitchAdBlock is a modified version of the Twitch app that blocks ads. It is maintained by the TwitchAdBlock contributors and does not require additional plugins. Note that using a third-party modified package to log in carries risks to your account and privacy.",
   "features": [
-   "Ad\u2011Free",
-   "Download Clips",
-   "Tweak Settings",
-   "Live Chat",
-   "Go Live"
+   "Ad blocking",
+   "No extra plugins needed"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "29bd4b027d66816ce8e32a161013d15d70ccdf3abe01668e15163a347f0ee3b3",
-  "subtitle": "Ad\u2011free Twitch with clip downloads",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "a30d4e670d9ace2fb0b546656e8851348dc569ee3f4f7701081c749d5ae3aea4",
+  "subtitle": "Modified Twitch app with ad blocking",
   "tags": [
    "twitch",
+   "adblock",
+   "ads",
    "streaming",
-   "gaming",
-   "live",
-   "chat",
-   "clips"
+   "modified",
+   "privacy"
   ]
  },
  "tv.twitch.32.0.twitchcontrol.0.0.7.zerodeadbeef": {
