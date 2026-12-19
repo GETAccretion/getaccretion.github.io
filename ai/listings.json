@@ -3241,20 +3241,21 @@
  },
  "boomer.Smart-Video": {
   "category": "photo-video",
-  "date": "2026-10-15",
-  "description": "Enhance your talking videos with Captions. This version includes premium unlocked features. To activate the subscription status, press restore once and then close the application.",
+  "date": "2026-12-19",
+  "description": "Captions is a photo-video app for adding captions to images and videos. The app includes a subscription unlock feature.",
   "features": [
-   "Premium Unlocked"
+   "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "564e7b57e8dc475249588d0f562fcb31e00f0efd162134ade2dfc22787d5ed4e",
-  "subtitle": "Premium Unlocked for Talking Videos",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b5124c9a301ace973170707f5dc4699c100997fbd82e7b1b9ab173a10e05a719",
+  "subtitle": "Photo caption and editing tool",
   "tags": [
    "captions",
-   "videos",
-   "talking",
+   "photo",
+   "video",
    "editing",
-   "premium"
+   "subscription",
+   "unlocked"
   ]
  },
  "br.com.lucasliet.arrmate": {
@@ -55809,38 +55810,35 @@
   ]
  },
  "com.shrubhub.moes.a1757008016.a1044": {
-  "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Walli 2.0.21 Pro is a utility app from Moe's App Hub. This version is the Pro release, offering the full feature set without limitations.",
-  "features": [
-   "Unlocked Pro features"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "69fb30c3eedb75cb427ad143fdfa9f3fbc068e1bd15cbd2a3e99098bed0da62c",
-  "subtitle": "Pro version with unlocked features",
+  "category": "other",
+  "date": "2026-12-19",
+  "description": "Walli 2.0.22 Pro is an app developed by Moe's App Hub. Version 2.0.22 Pro.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d7dd4a995950a382ecaad13ef28fbe56fa27282aed5505d9aa057a22dbe40cd9",
+  "subtitle": "Walli 2.0.22 Pro by Moe's App Hub",
   "tags": [
    "walli",
+   "moe's app hub",
    "pro",
-   "utility",
-   "app",
-   "moe's app hub"
+   "version 2.0.22"
   ]
  },
  "com.shrubhub.moes.a1757008016.a1418": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "This app is a modified version of TikTok, version 47.7.0, with additional tweaks. The app includes a blog page with instructions for logging in, as the source states: 'If you dont know how to login read my blog page.' No further features are described.",
+  "date": "2026-12-19",
+  "description": "This is a modified TikTok app version 48.2.0 RX 2.1.1 provided by Moe's App Hub. For login assistance, refer to the developer's blog page.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f0194b5b8593a9ef97c8f54c184bc68ad5db37503e879f54e479347bb078bf40",
-  "subtitle": "TikTok with login guidance",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1bbffb2c043307132e466b4d020100594c517b53ede4640dcdc283df75f97707",
+  "subtitle": "TikTok mod version 48.2.0 RX 2.1.1",
   "tags": [
    "tiktok",
-   "social",
-   "video",
-   "login",
-   "modified",
-   "app"
+   "mod",
+   "rx",
+   "moes",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a1449": {
@@ -55861,18 +55859,19 @@
  },
  "com.shrubhub.moes.a1757008016.a1452": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Stremio 2.1.1 Beta 25 is a beta version of the Stremio media center app. This IPA file is provided by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Stremio 2.1.4 Beta 25 is an IPA file provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9853c6f15f987f507da5601b966c8a7f3fa2b6ede779bfcf91b8522e3affc61b",
-  "subtitle": "Beta 25 of Stremio 2.1.1",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6f508e70d178a34816afb681d2b8866b361a4f31fce00f99f069900662a779b0",
+  "subtitle": "Stremio 2.1.4 Beta 25 IPA",
   "tags": [
    "stremio",
    "beta",
-   "media",
-   "video",
-   "streaming"
+   "ipa",
+   "moe",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a1465": {
@@ -55938,50 +55937,54 @@
   ]
  },
  "com.shrubhub.moes.a1757008016.a1948": {
-  "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Snappier IPTV is an IPTV player app. It plays IPTV streams. The app is from Moe's App Hub.",
+  "category": "other",
+  "date": "2026-12-19",
+  "description": "Snappieriptv 5.7.4 Moe is an IPTV application from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ab0b1ac06505dec46e25b8149a778672cfec053d283cac96c1606ca809b92fc4",
-  "subtitle": "IPTV player",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9baee11e4b69b9653684a832ab9961c36d31233a9168cd3bdc13511077a74588",
+  "subtitle": "IPTV streaming app",
   "tags": [
    "iptv",
-   "player",
-   "streams"
+   "streaming",
+   "moe",
+   "app",
+   "hub",
+   "tv"
   ]
  },
  "com.shrubhub.moes.a1757008016.a2103": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram version 455.0.0 with IGFormat 2.7 from Moe's App Hub. This is the social media app for sharing photos and videos, following accounts, and viewing feeds. The source text does not provide further details about features or functionality.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of Instagram 459.1.0 including IGFormat 2.8, provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "34bd8e2f55fce0cb821ebc0f1697f3154f9892a284864c5105e2f16775074f54",
-  "subtitle": "Instagram 455.0.0 IGFormat 2.7",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "519bc6ba28b19d07e527bddfb5079926bc364e262584e86d3fe2b78df46718af",
+  "subtitle": "Instagram 459.1.0 with IGFormat 2.8",
   "tags": [
    "instagram",
+   "igformat",
+   "modified",
    "social",
-   "photo",
-   "video",
-   "app",
-   "version"
+   "moes",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1757008016.a2535": {
   "category": "other",
-  "date": "2026-12-17",
-  "description": "Narwhal 2026.8 Pro requires a certificate for pro features to work. This app is from Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Narwhal 2026.10 Pro requires a certificate for the Pro version to work, provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "52902a7333bf9f9b617b32b9abc8ff8c6bf56a874a1e0a6c22d93a70940d5cef",
-  "subtitle": "Narwhal 2026.8 Pro by Moe's App Hub",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "eceb5733e0b968ef8e5fe18a9d3977efd1bc91e4d2de43cc72f7722a53312718",
+  "subtitle": "Narwhal 2026.10 Pro \u2013 requires cert",
   "tags": [
    "narwhal",
-   "2026.8",
+   "2026.10",
    "pro",
    "certificate",
-   "moe's app hub"
+   "moe",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1757008016.a2543": {
@@ -56284,35 +56287,37 @@
   ]
  },
  "com.shrubhub.moes.a1757008016.a5783": {
-  "category": "utilities",
-  "date": "2026-12-18",
-  "description": "TOR Browser 4.0.16 Moe Pro from Moe's App Hub. This app provides a TOR browser experience. The source text does not include additional details about features or functionality.",
+  "category": "other",
+  "date": "2026-12-19",
+  "description": "Ornetbrowser 4.0.18 Moe Pro from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6b291dcb2bb6fe2a46e64e407377cf8350c8cace7b3a1ac5ee6369cca89faaaf",
-  "subtitle": "TOR Browser 4.0.16 Moe Pro",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c0eb9075dd2792b61865393b660c189fcfb5953d3dd1fd4fabee3f1455426521",
+  "subtitle": "Ornetbrowser 4.0.18 Moe Pro",
   "tags": [
-   "tor",
+   "ornetbrowser",
+   "moe",
+   "pro",
    "browser",
-   "privacy",
-   "security",
-   "proxy",
-   "anonymous"
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a5831": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 BH 1.2 from Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Instagram version 459.1.0 BH 1.2 provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "85b79092a97e5452e1043ca1aa52b8dae8615f45eaba97b217c3c56721bab6cd",
-  "subtitle": "Instagram 455.0.0 BH 1.2",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bf362967993b2c3b1bfe42a1831793613c89f4763fb0720fc01ce0b8265b92ae",
+  "subtitle": "Instagram 459.1.0 BH 1.2",
   "tags": [
    "instagram",
    "social",
+   "moe",
    "app",
-   "hub"
+   "hub",
+   "version"
   ]
  },
  "com.shrubhub.moes.a1757008016.a5851": {
@@ -56349,16 +56354,16 @@
  },
  "com.shrubhub.moes.a1757008016.a6127": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 Theta 5.0 is a version of the Instagram app provided by Moe's App Hub. The source text provides no further details about its features or functionality.",
+  "date": "2026-12-19",
+  "description": "Instagram 459.1.0 Theta 5.0 is a modified version of the Instagram app distributed by Moe's App Hub. This release corresponds to base version 459.1.0 with Theta 5.0 modifications.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "38605c3417df41a4731d48a69da59d5cec08275af6581f1bbcf4964db9e95607",
-  "subtitle": "Instagram 455.0.0 Theta 5.0",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "613fab0ff3cef8038eb65232f3f4549bc7ac744d4cc6749220d80e84bceccb95",
+  "subtitle": "Modified Instagram client v459.1.0 Theta 5.0",
   "tags": [
    "instagram",
+   "modified",
    "social",
-   "app",
    "theta",
    "moe"
   ]
@@ -56507,17 +56512,20 @@
  },
  "com.shrubhub.moes.a1757008016.a7562": {
   "category": "lifestyle",
-  "date": "2026-12-17",
-  "description": "Google News Adfree 5.115 is an iOS release entry for Google News, available on Moe's App Hub. The listing includes version, file size, icon, and install details.",
-  "features": [],
+  "date": "2026-12-19",
+  "description": "Google News Adfree 5.123 Mainstream legacy media from Moe's App Hub. The app provides a news reading experience without ads. It aggregates mainstream legacy media content.",
+  "features": [
+   "No Ads"
+  ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c62af45c0d7d2bac8486351d4ee952cc6734dfc7f88a3353a5d470f3b35ba3f3",
-  "subtitle": "Google News Adfree 5.115",
+  "src_hash": "c11fac79b9508fa1147e11fcf55b3a2ef68e1a2ff8c430c67739238ea7e14a36",
+  "subtitle": "Google News Adfree 5.123 Mainstream legacy media",
   "tags": [
-   "google",
    "news",
    "adfree",
-   "ios"
+   "mainstream",
+   "legacy",
+   "media"
   ]
  },
  "com.shrubhub.moes.a1757008016.a7718": {
@@ -56566,16 +56574,19 @@
  },
  "com.shrubhub.moes.a1757008016.a8023": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 AC 1.5 from Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Instagram 459.1.0 AC 1.5 is a modified version of the Instagram app, provided by Moe's App Hub. This version includes AC (likely a mod or tweak) version 1.5. The app functions as a social media platform for sharing photos and videos.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "14e4f6a7f8a6baa37801e64497b3a41ed822cf07bbd6f4ab5863d43b9aa10a73",
-  "subtitle": "Instagram 455.0.0 AC 1.5 from Moe's App Hub",
+  "src_hash": "5f826a5c2282f4974cd6d71ac42c28e48a366214ef917b28a644c9d65f79c4bb",
+  "subtitle": "Instagram 459.1.0 AC 1.5",
   "tags": [
    "instagram",
    "social",
-   "app"
+   "photo",
+   "video",
+   "mod",
+   "ac"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8038": {
@@ -56597,16 +56608,19 @@
  },
  "com.shrubhub.moes.a1757008016.a8129": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 NYX 1.7.2 Beta is a version of the Instagram app. It is provided by Moe's App Hub. This is a beta release.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of Instagram (version 459.1.0) with NYX 1.7.2 Beta, provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a79b5679ae42be36f621d3e3c110a12b7a8c4a29037fbb1a549aba2885cc8817",
-  "subtitle": "Instagram 455.0.0 NYX 1.7.2 Beta",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8a54e0528a189b3486ac6fbbd5eb753f53817d5f7ab1989e4f542668eade8ff4",
+  "subtitle": "Instagram NYX 1.7.2 Beta mod",
   "tags": [
    "instagram",
+   "nyx",
    "beta",
-   "social"
+   "mod",
+   "social",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8190": {
@@ -56641,20 +56655,13 @@
  },
  "com.shrubhub.moes.a1757008016.a8648": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram version 455.0.0, modified as Moe Rocket Cracked 4.3.3, from Moe's App Hub. This is a cracked version of the official Instagram app.",
+  "date": "2026-12-19",
+  "description": "Instagram 459.1.0 Moe Rocket Cracked 4.3.3 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "65977c9aa9008f0ceedb813d24a112b3ed69fc057b8894a4dfaffd443ebc716c",
-  "subtitle": "Instagram 455.0.0 Moe Rocket Cracked 4.3.3",
-  "tags": [
-   "instagram",
-   "cracked",
-   "social",
-   "photo",
-   "video",
-   "app"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "abff0df84c40776c064363c6e184d2abdd86538f6b0745b428181da40788ba90",
+  "subtitle": "Instagram Moe Rocket Cracked",
+  "tags": []
  },
  "com.shrubhub.moes.a1757008016.a8694": {
   "category": "other",
@@ -56675,36 +56682,23 @@
  },
  "com.shrubhub.moes.a1757008016.a8735": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 INK Plus 5.4 from Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Instagram version 459.1.0 INK Plus 5.5.2 is available from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "214a903ab65698b2e9cccdc4e7d88837a6515e6a55a37b63aa160a194ff4a58d",
-  "subtitle": "Instagram 455.0.0 INK Plus 5.4",
-  "tags": [
-   "instagram",
-   "social",
-   "photo",
-   "video",
-   "sharing"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "9b9a5656fa67d5022e33ec785260d2921b8ddec01313c016e5264f2794acd311",
+  "subtitle": "Instagram Update",
+  "tags": []
  },
  "com.shrubhub.moes.a1757008016.a8824": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Spotify 9.2.0 Moe Eevee Revived by jaydenjcp Pro is a version of the Spotify app. It is provided by Moe's App Hub. The app is labeled as Pro and Revived. The source text does not describe features or functionality beyond this version and naming.",
+  "date": "2026-12-19",
+  "description": "Spotify 9.2.10 Moe Eevee Revived by jaydenjcp Pro from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2b7b7ddec36342cad05b7c79ba8d10084a841173a18e7533618008d8d2cbdd2b",
-  "subtitle": "Spotify 9.2.0 Moe Eevee Revived by jaydenjcp Pro",
-  "tags": [
-   "spotify",
-   "music",
-   "streaming",
-   "pro",
-   "revived",
-   "app"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "01789f086c6d2ccc232639761b23dbc8815c7256b4708df1d1c07baa42aabbb3",
+  "subtitle": "Spotify 9.2.10 Moe Eevee",
+  "tags": []
  },
  "com.shrubhub.moes.a1757008016.a8847": {
   "category": "other",
@@ -56718,40 +56712,40 @@
  },
  "com.shrubhub.moes.a1757008016.a8973": {
   "category": "social",
-  "date": "2026-12-16",
-  "description": "Discord 353.0 Raincord 10.0 Moe from Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Discord 359.0 Raincord 10.0 Moe is a messaging app that allows users to communicate via text, voice, and video. It supports servers, channels, and direct messages. The app includes features such as voice calls, video calls, and screen sharing. It also provides push notifications for messages and mentions.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "b11dee7c3bacb808703a6f88b99b934f8561f7a2eeaa6f9a7ceebd01957fc40c",
-  "subtitle": "Discord 353.0 with Raincord 10.0",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "65fc6475fdef5576956c3633bcce2f109637030b4feb3cc0482a889fecedf256",
+  "subtitle": "Discord 359.0 Raincord 10.0 Moe",
   "tags": [
    "discord",
-   "raincord",
-   "moe",
-   "social",
-   "app",
-   "hub"
+   "messaging",
+   "chat",
+   "voice",
+   "video",
+   "social"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9180": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "This version of Instagram includes Moe Multi, a feature that lets you open additional options. To use Moe Multi, hold the Reels button or perform a three-finger gesture. A fresh install is recommended for proper functionality. Do not sign with ESign. The app is provided as-is from the developer, Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Instagram version 459.1.0 modified with Moe Multi 8.8 by Moe's App Hub. Do not sign with ESign. Access Moe Multi by holding the Reels button or using a three-finger gesture. A fresh install is recommended.",
   "features": [
-   "Moe Multi",
-   "Three-finger gesture",
-   "Hold Reels button"
+   "Moe Multi mod menu",
+   "Gesture activation",
+   "Fresh install recommended"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "44f633d043d28ee250a902232d9e613832ea07c21a2ddc03a3f75e6be60b31e8",
-  "subtitle": "Instagram with Moe Multi features",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "24ef8c40974846af637f187cec60175c6b1224e24b30064eb09420cde34e3d9f",
+  "subtitle": "Instagram with Moe Multi mod menu",
   "tags": [
    "instagram",
-   "social",
+   "mod",
+   "moe",
    "multi",
-   "gesture",
-   "reels",
-   "moe"
+   "tweak",
+   "sideload"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9382": {
@@ -56815,25 +56809,19 @@
  },
  "com.shrubhub.moes.a1757008016.a9788": {
   "category": "utilities",
-  "date": "2026-12-18",
-  "description": "PDF Expert 7.26.4 Moe Pro from Moe's App Hub. This version is the Pro edition, offering advanced PDF tools. The app allows you to view, edit, annotate, and manage PDF documents. It includes features for text editing, form filling, signing, and file organization. The Pro version unlocks additional capabilities for professional use.",
-  "features": [
-   "Pro version",
-   "PDF editing",
-   "Annotation tools",
-   "Form filling",
-   "File management"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "dd42e81a614b1c029020f00ce8c95384fefe06685783bb9ae19b0ff9a07b1e8d",
-  "subtitle": "PDF Expert 7.26.4 Moe Pro",
+  "date": "2026-12-19",
+  "description": "PDF Expert 7.26.5 Moe Pro is a utility application from Moe's App Hub for working with PDF documents.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9e0b1a2a673cbc2b3a6f6b8b7b38c45cf65ed45759679429df212fdb01d7b7d1",
+  "subtitle": "PDF editing and management utility",
   "tags": [
    "pdf",
-   "editor",
-   "annotate",
-   "forms",
-   "pro",
-   "utilities"
+   "expert",
+   "utility",
+   "document",
+   "editing",
+   "management"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9876": {
@@ -56871,19 +56859,13 @@
  },
  "com.shrubhub.moes.a1757017627.a3645": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTube version 21.45.4 with YTKillerPlus 6.8 stable mods. This version includes modifications from the YTKillerPlus project. The source text does not specify details of the mods or features.",
+  "date": "2026-12-19",
+  "description": "YouTube 21.50.4 YTKillerPlus 6.9.4 Stable with Mods from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0290accfaa3755bb26db48bfc6f44354d6fe5bd1b7f894cfde31d1f6cbd0c185",
-  "subtitle": "YouTube with YTKillerPlus mods",
-  "tags": [
-   "youtube",
-   "mods",
-   "ytkillerplus",
-   "video",
-   "stable"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "ce3ddb1da91ec3744ff2c43dd6826cfc6ba778644767008e18cb509b2c09b3c9",
+  "subtitle": "YouTube Mods for 21.50.4",
+  "tags": []
  },
  "com.shrubhub.moes.a1757017764.a8118": {
   "category": "photo-video",
@@ -56956,53 +56938,53 @@
  },
  "com.shrubhub.moes.a1757106556.a2478": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok is a social media app for creating and sharing short videos. This version includes a feature that provides instructions for logging in. For users who need help with the login process, additional guidance is available on the developer's blog page.",
-  "features": [
-   "Login instructions"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e3ec9d9bfba1fa3353d6337a5eeaaa9cd2d17c3e96510b4cfaa8b3565bbf38bf",
-  "subtitle": "Social video app with login help",
+  "date": "2026-12-19",
+  "description": "Modified TikTok app version 48.2.0 AC 2.1 by Moe's App Hub. For login instructions, refer to the developer's blog.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b3032a262887035492627ff564b8f256faac1ef7792b73d008f3ec4f40e9e79d",
+  "subtitle": "Modified TikTok v48.2.0 AC 2.1",
   "tags": [
    "tiktok",
-   "video",
+   "modified",
    "social",
-   "login",
-   "short videos"
+   "moe",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757106595.a2955": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 VibeTok 1.77 Moe is a social app for viewing and sharing videos. It includes a blog page that explains how to log in to the app.",
+  "date": "2026-12-19",
+  "description": "VibeTok 1.77 is a modified version of TikTok 48.2.0 distributed by Moe's App Hub. The provided documentation directs users to a blog page for login instructions. No additional features or changes are described in the source text.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cc509779f4f2a3b03dc170e0b0f80ab0a62494534c88961df513f39708015876",
-  "subtitle": "Social video app with login help",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0030b8a8a68aa0cf5608e81fd7d2d38cc4ff1e9f30c8788ac07860959de0019d",
+  "subtitle": "Modified TikTok client by Moe's App Hub",
   "tags": [
    "tiktok",
+   "modified",
    "vibetok",
    "social",
    "video",
-   "login",
-   "moe"
+   "mobiles"
   ]
  },
  "com.shrubhub.moes.a1757106632.a1625": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "This app is a version of TikTok with the identifier 47.7.0 LRD 3.5. It is provided by Moe's App Hub. The app includes a blog page with instructions on how to log in for users who are unfamiliar with the process.",
+  "date": "2026-12-19",
+  "description": "This app provides a modified version of TikTok. For login instructions, refer to the developer's blog.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a52393a9cea2074cd915a752915a2e90671e53e1f572187eedb66972ec071eb1",
-  "subtitle": "TikTok 47.7.0 LRD 3.5 Moe",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "44f0a842c1c42cd9b6a7eaf2180028e2f3ed25c04b72516c967cb36b4c90fb91",
+  "subtitle": "Modified TikTok client",
   "tags": [
    "tiktok",
+   "mod",
    "social",
    "video",
    "login",
-   "app"
+   "blog"
   ]
  },
  "com.shrubhub.moes.a1757106678.a9088": {
@@ -57041,18 +57023,19 @@
  },
  "com.shrubhub.moes.a1757106780.a5787": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok version 47.7.0 with Moe BHTTPP 1.9.3. For login instructions, refer to the developer's blog page.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of TikTok 48.2.0 distributed by Moe's App Hub. The package includes BHTTPP 1.9.3 modifications. For login instructions, refer to the developer's blog page.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f551d02705943c0aea4fdb833fe6a453120c72c3a17bc62dc046a89d18e10f4a",
-  "subtitle": "TikTok 47.7.0 with Moe BHTTPP 1.9.3",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1f2372d0ba15e0ebd8717814e7ff94cc2d637c8fcf42f95db4cd3071d2c0865a",
+  "subtitle": "Modified TikTok client by Moe's App Hub",
   "tags": [
    "tiktok",
+   "modified",
    "social",
    "video",
-   "login",
-   "moe"
+   "moe",
+   "bhttpp"
   ]
  },
  "com.shrubhub.moes.a1757227420.a8283": {
@@ -57109,17 +57092,16 @@
  },
  "com.shrubhub.moes.a1758406318.a6864": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "Hydra 4.5.0 Pro is a utility app developed by Moe's App Hub. The app provides functionality as described in its version 4.5.0 Pro release.",
+  "date": "2026-12-19",
+  "description": "Hydra 4.7.1 Pro is a utility app from Moe's App Hub. The app's features and functions are not detailed in the provided information.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b276bfd110f36c42803bcd3a08232a814d81d372776ed842c1345b535097af0a",
-  "subtitle": "Hydra 4.5.0 Pro from Moe's App Hub",
+  "src_hash": "dc4a72d93f339f61bfa58f919fe6e6ea85390e7720b1dc2fff8b73abe3a83bb2",
+  "subtitle": "Hydra 4.7.1 Pro by Moe's App Hub",
   "tags": [
    "hydra",
    "pro",
    "utility",
-   "moe's",
    "app"
   ]
  },
@@ -57219,35 +57201,36 @@
  },
  "com.shrubhub.moes.a1758657043.a8761": {
   "category": "other",
-  "date": "2026-12-18",
-  "description": "Wallcraft 3.42 Pro Moe is a wallpaper application that provides a collection of wallpapers. The app offers a user-friendly interface for browsing and setting wallpapers on your device.",
+  "date": "2026-12-19",
+  "description": "Wallcraft 3.44 Pro Moe is an application from Moe's App Hub. The source provides no further details about features or functionality.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cf567f593dc389583b55068449b7138162772fb1965794887eaa075fe720cb2d",
-  "subtitle": "Wallpaper app with curated collections",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d174efbf4d660999c66f7e416ab2eae55d6bb0565ec0fc0a46d67ba126eaa746",
+  "subtitle": "Wallcraft 3.44 Pro Moe by Moe's App Hub",
   "tags": [
-   "wallpaper",
-   "wallpapers",
-   "background",
-   "images",
-   "pro"
+   "wallcraft",
+   "moe",
+   "app",
+   "hub",
+   "pro",
+   "3.44"
   ]
  },
  "com.shrubhub.moes.a1758659552.a5935": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 SC 1.1.1 Moe is a version of the Instagram app provided by Moe's App Hub. This is a modified version of the original Instagram app. The listing does not include any additional details about features or changes from the original version.",
+  "date": "2026-12-19",
+  "description": "Instagram version 459.1.0 SC 1.1.1 Moe provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c0513f9fcdd59ef5aae434983729ab71ada1c6b40c1c65a4482bc58330c6ec6e",
-  "subtitle": "Instagram 455.0.0 SC 1.1.1 Moe",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a29dc03104b48caca37bc79dea1e4c773c311e6cc9d8a68f64e9cefb99fa68ca",
+  "subtitle": "Instagram 459.1.0 SC 1.1.1 Moe",
   "tags": [
    "instagram",
-   "social",
-   "modified",
+   "mod",
+   "moe",
    "app",
-   "version",
-   "moe"
+   "hub",
+   "social"
   ]
  },
  "com.shrubhub.moes.a1758660348.a6150": {
@@ -57826,40 +57809,29 @@
  },
  "com.shrubhub.moes.a1759246108.a8938": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "SoundCloud GO Unlocked 8.86.0 Pro provides access to SoundCloud's music streaming service. This version includes the GO subscription features unlocked, allowing you to listen to tracks offline and without ads. The app is from Moe's App Hub.",
-  "features": [
-   "Unlocked GO",
-   "Offline listening",
-   "No ads"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0dd245cbc06b12842ec0a6ef5b6a7d49a60dc892360c48ee96bdc4da5e746792",
-  "subtitle": "SoundCloud GO Unlocked Version 8.86.0",
-  "tags": [
-   "soundcloud",
-   "music",
-   "streaming",
-   "unlocked",
-   "offline",
-   "no ads"
-  ]
+  "date": "2026-12-19",
+  "description": "Soundcloud GO Unlocked 9.3.0 Pro VAXMG from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "1f379283fdaed8db5ff63d0be08cc235af2d31be8cc57d2b227fa6e7698dbce0",
+  "subtitle": "Soundcloud GO Unlocked",
+  "tags": []
  },
  "com.shrubhub.moes.a1759517260.a9974": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 SY 2.1 Moe is a social media app that allows users to view and share videos. The app includes a feature for login assistance, with guidance provided via a blog page for users who are unsure how to log in. The developer offers this version of the app.",
+  "date": "2026-12-19",
+  "description": "Version 48.2.0 SY 2.1 by Moe's App Hub. Provides a TikTok client. Includes a note directing users to a blog page for login instructions.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "37d1c7cfaeba6774bc8a1adb182b7c078027aac6df427085632f0964caed8579",
-  "subtitle": "Social video app with login guidance",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "da7c4394da1250c9f518227fd6eeb0d870ce7725a14ee63872392e37192a1707",
+  "subtitle": "TikTok client with login guide",
   "tags": [
-   "video",
-   "social",
-   "login",
    "tiktok",
-   "share",
-   "watch"
+   "client",
+   "login",
+   "guide",
+   "blog",
+   "social"
   ]
  },
  "com.shrubhub.moes.a1759517364.a7181": {
@@ -58268,21 +58240,22 @@
  },
  "com.shrubhub.moes.a1765813755.a4971": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "This app provides access to TikTok with Moe Multi, a feature that allows multiple accounts. Do not sign with ESign. To open Moe Multi, hold the Profile button or use a three-finger gesture. For login help, see the app's help section.",
+  "date": "2026-12-19",
+  "description": "Modified TikTok 48.2.0 build including MoeMulti 10.5. Access the multi-account manager by holding the Profile button or using a three-finger gesture. Login assistance available. Do not sign with ESign.",
   "features": [
-   "Multi-account support",
-   "Gesture control"
+   "Multi-account",
+   "Gesture access",
+   "Login help"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1256f6fe89e2ad46ce1cfc5ea3378caa7969c6cb02409adcdd3a0e17abd39d03",
-  "subtitle": "TikTok with Moe Multi for multi-account access",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1968a0c2efb62c80c528e31129dcf6bcf958ea1760a19790ee086dbcde4b0b98",
+  "subtitle": "TikTok with multi-account manager",
   "tags": [
    "tiktok",
    "multi-account",
-   "gesture",
-   "login",
-   "moe multi"
+   "social",
+   "manager",
+   "modified"
   ]
  },
  "com.shrubhub.moes.a1767045804.a9915": {
@@ -58323,38 +58296,30 @@
  },
  "com.shrubhub.moes.a1767395338.a6014": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 LRD 2.19 Cracked is a version of the Instagram app. It is distributed by Moe's App Hub. The source text does not provide further details about features or changes.",
+  "date": "2026-12-19",
+  "description": "Instagram version 459.1.0 with LRD 2.19, cracked release from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "dcebd428863847a8b2af62c323fc2619f95d0d167af769ab4a1f6ff855a71b4d",
-  "subtitle": "Instagram 455.0.0 LRD 2.19 Cracked",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d498300e31459b7be57816b6866e5b7346b89d842af5a4b05cebf9880eef1ab6",
+  "subtitle": "Instagram 459.1.0 LRD 2.19 Cracked",
   "tags": [
    "instagram",
    "social",
-   "media",
-   "cracked",
-   "lrd",
-   "version"
+   "photo",
+   "video",
+   "sharing",
+   "cracked"
   ]
  },
  "com.shrubhub.moes.a1767395377.a5704": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 DL 2.5 Cracked from Moe's App Hub. This version is a cracked release of Instagram, version 455.0.0 with DL 2.5.",
-  "features": [
-   "Cracked version"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a64d8f0c5073ab7d95a8d8e704f05533c8c6fb5ffe356be16ae72f9d132d75b3",
-  "subtitle": "Instagram 455.0.0 DL 2.5",
-  "tags": [
-   "instagram",
-   "cracked",
-   "social",
-   "photo",
-   "video"
-  ]
+  "date": "2026-12-19",
+  "description": "Instagram 459.1.0 DL 2.5 Cracked from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "1510d316ab0225e3a63deacd8936eb3a6c5043a96925db4a27ae0525729fc765",
+  "subtitle": "Instagram DL Cracked",
+  "tags": []
  },
  "com.shrubhub.moes.a1767418206.a7299": {
   "category": "photo-video",
@@ -58378,61 +58343,43 @@
  },
  "com.shrubhub.moes.a1767418254.a3524": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "Youtube 21.45.4 Moe LRD 1.13 Cracked is a modified version of the YouTube app, provided by Moe's App Hub. It includes the LRD 1.13 patch, which unlocks certain features. The app offers the standard YouTube video playback and browsing experience, with additional modifications for enhanced access. No further details are provided in the source text.",
-  "features": [
-   "Cracked",
-   "LRD 1.13 patch",
-   "Unlocked features"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b5da89cf63a8e07f0e9b66cbeb0399b43f0c49b8f6db692c19762fc980d904f4",
-  "subtitle": "YouTube client with unlocked features",
-  "tags": [
-   "youtube",
-   "video",
-   "player",
-   "cracked",
-   "mod",
-   "moe"
-  ]
+  "date": "2026-12-19",
+  "description": "Youtube 21.50.4 Moe LRD 1.13 Cracked from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "61c6c3bd122f7682b2fd4c5255a2755edbff095ef9a51396c531895d388ce3f1",
+  "subtitle": "Cracked YouTube Version",
+  "tags": []
  },
  "com.shrubhub.moes.a1767499111.a7435": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok is a social video platform where users can create, share, and watch short videos. This version includes a cracked login workaround, allowing access without standard login. For login instructions, refer to the developer's blog page. The app provides features for browsing, creating, and interacting with content.",
-  "features": [
-   "Cracked login",
-   "No ads"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8b7b687bf41fa6044d63e5b9f4d773d412827609447dec99b6070b62859c8bb6",
-  "subtitle": "Social video app with cracked login workaround",
+  "date": "2026-12-19",
+  "description": "If you dont know how to login read my blog page",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "96f162ab3e94c616dc11564edc2386a48a58ae51ae2187e3b9460929e1a3b172",
+  "subtitle": "TikTok 48.2.0 LRD 3.12 Cracked",
   "tags": [
    "tiktok",
-   "video",
-   "social",
-   "cracked",
    "login",
-   "short videos"
+   "blog"
   ]
  },
  "com.shrubhub.moes.a1767499171.a1026": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "This app provides access to TikTok version 47.7.0 with cracked features. It includes a login guide available on the developer's blog page. Note: This is not an official TikTok app.",
-  "features": [
-   "Cracked features"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ad831d34572598ed19fb187724ae8e26c5baae5f54a9b6b4f87b9378d73cdb4c",
-  "subtitle": "TikTok 47.7.0 with cracked features",
+  "date": "2026-12-19",
+  "description": "This is a cracked build of TikTok version 48.2.0 with DL 2.1.4, distributed by Moe's App Hub. It falls under the social category. For login guidance, refer to the developer's blog.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "eaa9090248ab91106cfdd5716b41a9fe3a6b9d1e60e9affeddead0b73924f405",
+  "subtitle": "TikTok 48.2.0 cracked version",
   "tags": [
    "tiktok",
-   "social",
-   "video",
    "cracked",
-   "login"
+   "social",
+   "moes",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1767639400.a9026": {
@@ -58472,34 +58419,35 @@
  },
  "com.shrubhub.moes.a1768239037.a2310": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok is a social media app for creating and watching short videos. This version is modified. Login instructions are available on the developer's blog page.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of TikTok 48.2.0 EOS 1.0 B10. The source notes that login instructions are available on the developer's blog page. No additional features or changes are described in the provided information.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "663f80b394bba056cf2829df57c4ec6af7d91c030052f09c1257c26f600da7a2",
-  "subtitle": "TikTok 47.7.0 EOS 1.0 B10 Cracked",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ace764ca0ad37edef876adc111cdbb5900a6da66e317ea86cd40bdf199358308",
+  "subtitle": "Modified TikTok version 48.2.0",
   "tags": [
    "tiktok",
-   "short videos",
    "social",
+   "video",
    "modified",
-   "cracked",
-   "login"
+   "login",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1768418940.a1946": {
-  "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Swiftgram Pro is a messaging app that offers an extra version with additional features. The app includes a settings menu where users can hold down the \"ask a question\" option.",
+  "category": "social",
+  "date": "2026-12-19",
+  "description": "Swiftgram Pro is a Telegram client based on the official Telegram API. The app includes a settings option labeled \"ask a question\" that responds to a long press gesture. Version 13.5 with TG Extra 1.7.7 modifications.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9a21a402595a2e59bd17a2a7e412e98743f0bc9580ab89b2fef465487fc0037f",
-  "subtitle": "Swiftgram Pro 13.0 TG Extra 1.7.7",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bc443130f3593fe293b9c3d56abc85408fb57b06883a98cd9d21c7fd0a3373ab",
+  "subtitle": "Telegram client with custom settings",
   "tags": [
-   "messaging",
-   "swiftgram",
    "telegram",
-   "extra",
+   "messaging",
+   "client",
+   "swiftgram",
+   "mod",
    "settings"
   ]
  },
@@ -58532,20 +58480,13 @@
  },
  "com.shrubhub.moes.a1769231115.a3988": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "Reddit 2026.45.1 MoesReddit 4.7.1 Moe is a modified version of the Reddit app. It includes a mod menu that can be opened by holding down with three fingers. The app is provided by Moe's App Hub.",
-  "features": [
-   "Mod menu"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "016d4addf7c4023a55adccb2dff3850681d927d58cd60c13dedb69bd470e8a9b",
-  "subtitle": "Reddit client with mod menu",
-  "tags": [
-   "reddit",
-   "mod",
-   "menu",
-   "client"
-  ]
+  "date": "2026-12-19",
+  "description": "Hold down with 3 fingers to open moemod menu.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "6fc42ffa1ecdb36cc37c42648f6023e22efe77b16f7cdac82f068d45df24ac47",
+  "subtitle": "Moe Reddit Mod",
+  "tags": []
  },
  "com.shrubhub.moes.a1769715272.a7026": {
   "category": "social",
@@ -58583,23 +58524,20 @@
   ]
  },
  "com.shrubhub.moes.a1770927442.a3128": {
-  "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "YouTube Music 9.45.2 Ultimate Enhanced 2.4.1 is a modified version of the YouTube Music app, offering an enhanced listening experience. It includes all standard YouTube Music features such as browsing songs, albums, and playlists, plus additional enhancements for a better user experience. This version comes with unlocked premium features and an ad-free environment for uninterrupted music playback.",
-  "features": [
-   "Ad-free",
-   "Unlocked",
-   "Enhanced"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a270fbce94e50aac7f729c32f00cc4ba6417614dfd412626e2eb5d62af674dde",
-  "subtitle": "Enhanced YouTube Music with extra features",
+  "category": "photo-video",
+  "date": "2026-12-19",
+  "description": "Youtube Music 9.50.2 Ultimate Enhanced 2.4.1 is a modified version of the YouTube Music application distributed by Moe's App Hub. This release carries version 9.50.2 with Ultimate Enhanced 2.4.1 modifications.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "138a9446a1fdded9f8a413ef96bf07c0e84e31fcad5b6dfb90ab800411a21ac0",
+  "subtitle": "Modified YouTube Music client from Moe's App Hub",
   "tags": [
-   "music",
+   "youtube music",
+   "modified",
+   "moe's app hub",
+   "music player",
    "streaming",
-   "audio",
-   "enhanced",
-   "ad-free"
+   "enhanced"
   ]
  },
  "com.shrubhub.moes.a1772057135.a2174": {
@@ -58700,18 +58638,19 @@
  },
  "com.shrubhub.moes.a1775438850.a6951": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 with TTKillerPlus 2.3.7. Includes instructions for login on the developer's blog page.",
+  "date": "2026-12-19",
+  "description": "Modified TikTok client version 48.2.0 with TTKillerPlus 2.6.1. Login guidance available on the developer's blog.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9cf6bf986279682ae133028d4609b33d1fe346e348bc191b1ec9a626a6b9854e",
-  "subtitle": "TikTok 47.7.0 with TTKillerPlus 2.3.7",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9e58f696cd616bafae2ae37b6bf54c52f9bd5d5d689c97f6fb4dcfe8e5f1ceca",
+  "subtitle": "Modified TikTok client with login guide",
   "tags": [
    "tiktok",
-   "social",
-   "video",
-   "app",
-   "tool"
+   "modified",
+   "client",
+   "login",
+   "blog",
+   "moes"
   ]
  },
  "com.shrubhub.moes.a1776406804.a3230": {
@@ -58749,123 +58688,104 @@
  },
  "com.shrubhub.moes.a1776873611.a4164": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Twitch 32.0 Tweach 2.4.1 from Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Twitch 32.5 Tweach 2.4.1 from Moe's App Hub.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "04506edd0be1bc8c19465b4ff526497fdedede7589a20a246a77418ebc387fcf",
-  "subtitle": "Twitch client version 32.0 with Tweach 2.4.1",
-  "tags": [
-   "twitch",
-   "client",
-   "moe",
-   "app",
-   "hub",
-   "entertainment"
-  ]
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "0e2eac38005ed4f67b4f0af6be4b93e895555ffdc0ae0c81c1ff6b387415c450",
+  "subtitle": "Twitch 32.5 Tweach 2.4.1",
+  "tags": []
  },
  "com.shrubhub.moes.a1776873777.a5494": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "This Twitch client includes a mod menu that lets you import an ad\u2011block configuration file from a provided link to enable ad blocking.",
+  "date": "2026-12-19",
+  "description": "Includes a mod menu for adblock; import the downloaded adblock file into the mods set to enable ad blocking.",
   "features": [
    "Mod Menu",
-   "Adblock Import"
+   "Adblock"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "c40a53194183d36ccfe1aefd2f3d9706f4bc099d5cff6ee62fda517df1fa0c5a",
-  "subtitle": "Twitch mod with adblock import",
+  "src_hash": "408cdb282b330e07f4c27647f7c3d79d99e264833cb189034d6941e7b53db9f5",
+  "subtitle": "Twitch control with mod menu adblock",
   "tags": [
    "twitch",
    "mod",
    "adblock",
-   "client",
-   "entertainment",
-   "moes"
+   "control",
+   "menu",
+   "entertainment"
   ]
  },
  "com.shrubhub.moes.a1776979936.a3686": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 Moe RyukGram 1.5.1 is a modified version of the Instagram app. It is developed by Moe's App Hub. The version number is 1.5.1. It includes changes to the original Instagram application.",
+  "date": "2026-12-19",
+  "description": "Instagram 459.1.0 Moe RyukGram 2.0 is a modified Instagram client provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "749f6f147284a24ca9743387f72c1b5824596b59b9e9cff25fee13a1ca6f6c3e",
-  "subtitle": "Instagram 455.0.0 Moe RyukGram 1.5.1",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a396c355e46c5d28f60348aade8e1e2ce9d2efc606ba6c9788c4ec4530a192c9",
+  "subtitle": "Instagram 459.1.0 Moe RyukGram 2.0",
   "tags": [
    "instagram",
    "mod",
+   "moe",
+   "ryukgram",
    "social",
-   "photo",
-   "video",
-   "sharing"
+   "client"
   ]
  },
  "com.shrubhub.moes.a1777317933.a3342": {
   "category": "other",
-  "date": "2026-12-18",
-  "description": "X 12.43 Moe BH 4.4 is an app developed by Moe's App Hub. The app is identified by the version number 12.43 and the build name Moe BH 4.4. No additional features or functionalities are described in the source text.",
+  "date": "2026-12-19",
+  "description": "X 12.53 Moe BH 4.4 is an app from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "316cb365d53d57a5c4512ddb4a134bb2e388085e6e9431dc26c5d2a29eede70a",
-  "subtitle": "X 12.43 Moe BH 4.4 by Moe's App Hub",
-  "tags": []
- },
- "com.shrubhub.moes.a1777317975.a1223": {
-  "category": "other",
-  "date": "2026-12-18",
-  "description": "X 12.43 Moe DL 2.1.6 is an app developed by Moe's App Hub. The version is 2.1.6 and it is labeled as 12.43. The source indicates it is cracked, but no additional details are provided about its functionality or features.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "46eadba9f4c14962b5b9e35591b1657ce9eeddf01d51ba831b5ca64326641e22",
-  "subtitle": "X 12.43 Moe DL 2.1.6",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4aedb205349a43553c72916da23d63e4a5deeb2c46908ace2846b5c44e4cc4ea",
+  "subtitle": "X 12.53 Moe BH 4.4 by Moe's App Hub",
   "tags": [
    "x",
    "moe",
-   "dl",
-   "cracked",
-   "version",
-   "app"
+   "bh",
+   "app",
+   "hub",
+   "moes"
   ]
+ },
+ "com.shrubhub.moes.a1777317975.a1223": {
+  "category": "other",
+  "date": "2026-12-19",
+  "description": "X 12.53 Moe DL 2.1.6 Cracked from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "b2e279853f4db565e43fe7ea8d9759873899171c44124fef33c9d9b7b0eb60ae",
+  "subtitle": "X 12.53 Moe DL 2.1.6 Cracked",
+  "tags": []
  },
  "com.shrubhub.moes.a1777318077.a9841": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "X 12.43 Moe Multi 8.7 is a Twitter-themed app that manages multiple accounts. Use a three-finger hold to open Moe Multi settings. Enable the 'Moes login fix' option in the Moe Multi menu. Do not sign with ESign.",
-  "features": [
-   "Login fix option",
-   "Three-finger gesture",
-   "Multi-account support"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "edcb2b28d7db1d194def99fff3e6211aa278a174ef153275bab735cd02f6b929",
-  "subtitle": "Twitter-themed multi-account manager with settings menu",
+  "date": "2026-12-19",
+  "description": "Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. Enable Moe's login fix in MoeMulti menu.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7ae12c0ad134965a130f6a13b8192e3a9e42ec70bdb325a268ba5f6b4a2659e2",
+  "subtitle": "Twitter themed Moe Multi with login fix",
   "tags": [
+   "moemulti",
    "twitter",
-   "multi-account",
+   "themed",
    "login",
    "fix",
-   "settings",
-   "moe"
+   "gesture"
   ]
  },
  "com.shrubhub.moes.a1778444395.a1634": {
   "category": "other",
-  "date": "2026-12-18",
-  "description": "Swiftgram Pro includes a feature to hold down and ask a question under the settings. The app includes SG Pro.",
-  "features": [
-   "Premium"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c17ea059956cfcc850bb0ff1a3f58b847fa0b224c4ae2bc9a56982f2911206db",
-  "subtitle": "Swiftgram Pro 13.0 with Premium features",
-  "tags": [
-   "swiftgram",
-   "pro",
-   "premium",
-   "settings",
-   "question"
-  ]
+  "date": "2026-12-19",
+  "description": "Hold down to ask a question under swiftgram settings yes includes SG Pro!",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "6f29ffe7bc6da190f9aea2e687d2c28e7997a4efb2f52087f86b6ab0b3e503ae",
+  "subtitle": "Swiftgram Pro",
+  "tags": []
  },
  "com.shrubhub.moes.a1779210558.a6136": {
   "category": "utilities",
@@ -58932,19 +58852,19 @@
  },
  "com.shrubhub.moes.a1781213117.a4442": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "SoundCloud 8.86.0 Nexa vaxmg B5 is an entertainment app developed by Moe's App Hub. The description in the source does not provide any additional details about features or functionality.",
+  "date": "2026-12-19",
+  "description": "SoundCloud version 9.3.0 Nexa vaxmg B5 provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7b9a4258b376fab573ff2dfbc731ccd66026359653a7880d41d8301aea946bf3",
-  "subtitle": "SoundCloud 8.86.0 Nexa vaxmg B5",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3c1eb691549b6cce658cc8bf5c98854793bb4da9bd0662a36c0c7fd30e27b8b8",
+  "subtitle": "SoundCloud 9.3.0 Nexa vaxmg B5 client",
   "tags": [
    "soundcloud",
    "music",
    "audio",
    "streaming",
-   "entertainment",
-   "app"
+   "nexa",
+   "mod"
   ]
  },
  "com.shrubhub.moes.a1783998851.a7340": {
@@ -58979,49 +58899,58 @@
  },
  "com.shrubhub.moes.a1783999915.a2195": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 Moe RuskTok 2.0 by Moe's App Hub. Login instructions are available on the developer's blog page.",
+  "date": "2026-12-19",
+  "description": "Version 48.2.0 of TikTok with Moe RuskTok 10.1.0. For login instructions, see the developer's blog.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1d1b32cbcf4732302ef73831c94057cc67ca2a66f8a2c9d3cb301cc62175ab13",
-  "subtitle": "TikTok 47.7.0 Moe RuskTok 2.0",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f6af07aac164e9f1e604a5105102b78cb12895bc5ee5263d4cfbd1ce1083c815",
+  "subtitle": "TikTok 48.2.0 Moe RuskTok 10.1.0",
   "tags": [
    "tiktok",
-   "social",
-   "video",
-   "app",
-   "moe"
+   "moe",
+   "rusktok",
+   "login",
+   "blog",
+   "social"
   ]
  },
  "com.shrubhub.moes.a1784080268.a9052": {
-  "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Moe Multi is a tool that provides access to its settings via a three-finger hold. It includes a Moe Multi menu with an option to enable Moe's login fix. The app should not be signed with ESign.",
+  "category": "social",
+  "date": "2026-12-19",
+  "description": "Modified version of X (formerly Twitter) version 12.53 with Moe Multi 8.8 functionality. Includes multi-account support and a login fix accessible through the Moe Multi menu. Open settings with a three-finger hold gesture. Not themed. Do not sign with ESign.",
   "features": [
-   "Three-finger hold to open sett",
-   "Moe Multi menu",
-   "Login fix option"
+   "Multi-Account",
+   "Login Fix",
+   "Three-Finger Gesture"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7570e978f61c97169c1176d4bf742165e357f96d3eeef55fc4fba9bdae36c512",
-  "subtitle": "Moe Multi settings and login fix tool",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6f50486eb91e3dbc969f1b6f2be41ff9a2919d765885cafb062f9531f675dd36",
+  "subtitle": "Modified X with multi-account support and login fix",
   "tags": [
-   "moe",
-   "multi",
-   "settings",
-   "login",
-   "fix"
+   "x",
+   "twitter",
+   "multi-account",
+   "modified",
+   "login-fix",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1784080465.a3855": {
   "category": "other",
-  "date": "2026-12-18",
-  "description": "X 12.43 Moe TwiGalaxy 1.14 is an app developed by Moe's App Hub. The source description provides no further details.",
+  "date": "2026-12-19",
+  "description": "X 12.53 Moe TwiGalaxy 1.14 is an app from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ed22d3b5d330b8cdbd8d100eaaa4033927e5cc86f6f26b76540421a77e755cd8",
-  "subtitle": "TwiGalaxy 1.14 by Moe's App Hub",
-  "tags": []
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "78ae0e3035b574c048d1e5b4647eb05823c2eb62560a197140c5e8ea3d5ffdad",
+  "subtitle": "Moe TwiGalaxy 1.14",
+  "tags": [
+   "moe",
+   "twigalaxy",
+   "app",
+   "hub",
+   "x",
+   "12.53"
+  ]
  },
  "com.shrubhub.moes.a1784171284.a4620": {
   "category": "other",
@@ -59039,18 +58968,19 @@
  },
  "com.shrubhub.moes.a1784208275.a1417": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "This app provides YouTube with additional Multi settings. To open the Multi settings, use the button under the YouTube settings, or hold anywhere within the app. Note: Do not sign with esign.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of YouTube (v21.50.4) that includes multi-account functionality. Access multi settings via the button under YouTube settings or by holding anywhere on the screen. No need to sign with esign.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e35fb3468b64798e27712ab020d70d35a3fdcfa604ebee49de49a7ad9024c4d6",
-  "subtitle": "YouTube with Multi Settings",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "748fd2c69957ff46f4ebded519896e49bcfbe3eb11af4af6b710954c7cee0a6d",
+  "subtitle": "Modified YouTube with multi-account support",
   "tags": [
    "youtube",
-   "multi",
-   "settings",
+   "modified",
+   "multi-account",
    "video",
-   "music"
+   "player",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1784255506.a1598": {
@@ -59071,39 +59001,30 @@
  },
  "com.shrubhub.moes.a1784308782.a8867": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTube 21.45.4 Moe YTPlus 6.0 is a paid version of the YouTube app. It is distributed by Moe's App Hub. The app includes YTPlus features, which are not detailed in the provided information. This listing is based solely on the source description.",
-  "features": [
-   "Paid version"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d26a71ba4bdd746cdf0d0d51f360e44a1f871b91211fa878caff88bcb1951954",
-  "subtitle": "Paid version of YouTube with YTPlus features",
+  "date": "2026-12-19",
+  "description": "YouTube version 21.50.4 with YTPlus 6.0.2 modifications. Paid release from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dbb49968ffc4bd65a003acb7f4a294484dedc04417d4df07915e6774368167e9",
+  "subtitle": "Modified YouTube client with YTPlus enhancements",
   "tags": [
    "youtube",
    "ytplus",
-   "paid",
    "video",
-   "app"
+   "player",
+   "modified",
+   "paid"
   ]
  },
  "com.shrubhub.moes.a1784605604.a5405": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "This app combines YouTube version 21.45.4 with DLTube version 2.16.3. The package is cracked. It is distributed by Moe's App Hub. No other details are provided.",
-  "features": [
-   "Cracked"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "27a4c30f5da71158cbf18900a194b4e1c0e74534df5c872036cbce362ebeebfc",
-  "subtitle": "YouTube 21.45.4 Moe DLTube 2.16.3 Cracked",
-  "tags": [
-   "youtube",
-   "dltube",
-   "cracked",
-   "video",
-   "download"
-  ]
+  "date": "2026-12-19",
+  "description": "YouTube 21.50.4 Moe DLTube 2.16.3 Cracked from Moe's App Hub.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "52174db9584f80a41385354ea9c081dd708ac30665237079f6777731d4744605",
+  "subtitle": "YouTube Cracked Version",
+  "tags": []
  },
  "com.shrubhub.moes.a1784605622.a5146": {
   "category": "photo-video",
@@ -59160,52 +59081,53 @@
  },
  "com.shrubhub.moes.a1784605684.a1911": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTube 21.45.4 Moe SY 2.0 is a modified version of the YouTube app from Moe's App Hub. This version includes the Moe SY 2.0 tweak. The app provides the standard YouTube video streaming experience. No additional features are described.",
+  "date": "2026-12-19",
+  "description": "YouTube version 21.50.4 with Moe SY 2.0 modifications from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cba2ebe73e7b10c3de373a45d9913c7301eb4dc03299156c95635cedfbb6fce8",
-  "subtitle": "YouTube client with Moe SY 2.0 tweaks",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "de4e71a1eb9637e32f7703e4c35d3450463fbf3b90e761785e09a06bb4fc4871",
+  "subtitle": "Modified YouTube client v21.50.4",
   "tags": [
    "youtube",
    "video",
-   "streaming",
    "modified",
    "moe",
-   "sy"
+   "client",
+   "streaming"
   ]
  },
  "com.shrubhub.moes.a1784605700.a7919": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTube 21.45.4 Moe YouMod 2.0 is a modded version of the YouTube app. It includes features from YouMod 2.0. This version is provided by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "YouTube 21.50.4 Moe YouMod 2.0 is a modified YouTube client from Moe's App Hub. Version 21.50.4 with YouMod 2.0 modifications.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f717101de7a49b579a53822df79e926287fffb86fa0671041e10a75fddd6e09c",
-  "subtitle": "YouTube 21.45.4 Moe YouMod 2.0",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b73b4af778269412bf341a945a8d3d253a0f7afbbda136537bacf7ee571a649f",
+  "subtitle": "Modified YouTube client by Moe's App Hub",
   "tags": [
    "youtube",
-   "video",
    "mod",
-   "youmod",
-   "streaming",
-   "app"
+   "video",
+   "moe",
+   "client",
+   "modified"
   ]
  },
  "com.shrubhub.moes.a1784605714.a2631": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTube 21.45.4 Moe YouPro 0.3 is a modified version of the YouTube app developed by Moe's App Hub. It provides access to YouTube content with additional features not present in the standard app.",
+  "date": "2026-12-19",
+  "description": "YouTube version 21.50.4 bundled with Moe YouPro 0.3 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "06b08b759938cf47c1c7c10b438aca62276d9b276fce6f9c33effed7daf10644",
-  "subtitle": "YouTube client with custom features",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1f4bf2a842f7aa414d3ca406422f1221d6db39946d0482c7d02ffdd0ae3aef8a",
+  "subtitle": "YouTube 21.50.4 with Moe YouPro 0.3",
   "tags": [
    "youtube",
+   "moe",
+   "youpro",
    "video",
-   "streaming",
-   "modified",
-   "custom"
+   "player",
+   "mod"
   ]
  },
  "com.shrubhub.moes.a1784605746.a8202": {
@@ -59243,184 +59165,191 @@
  },
  "com.shrubhub.moes.a1786032057.a8791": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTube version 21.45.4 with YTKACE version 1.1.7. This app provides the standard YouTube experience with additional features from the YTKACE tweak. It includes a cheat menu for customization. No ads are present. The app is not affiliated with Google or YouTube.",
-  "features": [
-   "No Ads",
-   "Cheat Menu"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6e00478fd6b556f690eb487cea54c8198c2904242a638ad28b41c61e58e22e3a",
-  "subtitle": "YouTube with YTKACE tweaks",
+  "date": "2026-12-19",
+  "description": "This is a YouTube client version 21.50.4 that includes YTKACE 1.2.2, provided by Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "89261f0416aef316a48d2931bfc20b8a95288fe1672495d900ccf2bce765dc13",
+  "subtitle": "YouTube client version 21.50.4 with YTKACE 1.2.2",
   "tags": [
    "youtube",
+   "client",
    "ytkace",
-   "tweak",
-   "mod",
-   "video",
-   "no ads"
+   "moe",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1786463103.a6992": {
   "category": "photo-video",
-  "date": "2026-12-17",
-  "description": "Infuse 8.5.1 Moe Plus 2.6 is a media player application. It plays video files. The app is developed by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Infuse 8.5.12 Moe Plus 2.6.1 is a video player application developed by Moe's App Hub. The app provides video playback functionality.",
   "features": [],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "bf97a929fc9bc194678bda28925e5594d33d159131ec08201169792b96ed56e7",
-  "subtitle": "Media player with video playback support",
+  "src_hash": "cdb014a5cd9487d700799ad93c442bc095197bf8bb09b0ae4e474c4e62725e6e",
+  "subtitle": "Video player app from Moe's App Hub",
   "tags": [
-   "media",
+   "video",
    "player",
-   "video"
+   "moe",
+   "app",
+   "infuse"
   ]
  },
  "com.shrubhub.moes.a1786468125.a1650": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 Moe Regram 7.0.1 is a modified version of the Instagram app. This version is provided by Moe's App Hub. The app offers additional features beyond the standard Instagram experience. It is designed for users who want enhanced functionality while using Instagram.",
+  "date": "2026-12-19",
+  "description": "This is a modified Instagram client version 459.1.0 that includes Moe Regram 7.4.1, provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3cf8b217a67e05fa9cdf7c402b1c46a3634e416a2db6631657a8f8aa008df746",
-  "subtitle": "Modified Instagram client with extra features",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1b22111aa23ed47959a50606d4bb8b0c369d4a009283f0dd716a0b9b0d01a560",
+  "subtitle": "Instagram client with Moe Regram 7.4.1",
   "tags": [
    "instagram",
-   "social",
-   "modified",
-   "regram",
+   "client",
    "moe",
+   "regram",
+   "social",
    "app"
   ]
  },
  "com.shrubhub.moes.a1787252583.a6546": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "This is a modified version of the Instagram app, version 455.0.0, with the Moe NYX 1.7.0 tweak applied. It is distributed by Moe's App Hub. The app provides the standard Instagram social media features, including sharing photos and videos, browsing feeds, and interacting with posts. The specific modifications or additional features of the Moe NYX tweak are not described in the source material.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of Instagram 459.1.0 packaged as Moe NYX 1.7.0 by Moe's App Hub. It provides the Instagram app with the NYX modifications.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b98b00e42a3585f243d9879547c63bb58ea3df7e0c7d1e3228288224d05afb98",
-  "subtitle": "Instagram 455.0.0 with Moe NYX 1.7.0",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f019fc3bf23ee5f8c816d3ccf653855e3019d704f97ea819a44d71c9ee39f1aa",
+  "subtitle": "Moe NYX mod for Instagram 459.1.0",
   "tags": [
    "instagram",
+   "moe",
+   "nyx",
+   "mod",
    "social",
-   "media",
-   "photos",
-   "videos",
-   "modified"
+   "app"
   ]
  },
  "com.shrubhub.moes.a1787341870.a1135": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 Moe InfiniTok 0.2 is a version of the TikTok app from Moe's App Hub. It includes the InfiniTok 0.2 feature. The app allows users to view and create short videos. This description is based solely on the source information provided.",
-  "features": [
-   "InfiniTok 0.2"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "188ac980546df9a440d3e35555440614c26300295104c1118c47117969d87fd4",
-  "subtitle": "TikTok 47.7.0 with InfiniTok 0.2",
+  "date": "2026-12-19",
+  "description": "This package provides TikTok version 48.2.0 with the InfiniTok 1.1.0 modification from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "edf44809dd3a37b0c33b3131a3ae94963d2efa0753d5e12b9ca9dd81e306c561",
+  "subtitle": "TikTok mod with InfiniTok 1.1.0",
   "tags": [
    "tiktok",
-   "video",
-   "short",
+   "infinitok",
+   "mod",
    "social",
-   "moe"
+   "video",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1788294021.a7853": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 Moe Sparkle 1.6.1 is a version of the Instagram app with additional modifications. It is developed by Moe's App Hub. The app allows users to share photos and videos, follow other users, and interact with posts through likes and comments. This version includes a feature called 'Moe Sparkle' which may alter the appearance or functionality. No further details are provided.",
+  "date": "2026-12-19",
+  "description": "Instagram version 459.1.0 with Moe Sparkle 1.7.0 modifications provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "19d7e64fc755aa386909155c00e8d6f7b0a8f76113b0a676ba8761662e57e934",
-  "subtitle": "Instagram 455.0.0 Moe Sparkle 1.6.1",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "056ce4384a35fa2978ab8d45c86f9b2f91929194a4dea55291a8cdd8a9bd7f41",
+  "subtitle": "Modified Instagram client by Moe's App Hub",
   "tags": [
    "instagram",
+   "moe",
+   "sparkle",
+   "mod",
    "social",
-   "photo",
-   "video",
-   "sharing",
-   "mod"
+   "app"
   ]
  },
  "com.shrubhub.moes.a1789339062.a3564": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 Moe ASJ 1.4 is a version of the TikTok app distributed by Moe's App Hub. The app provides access to TikTok's social video platform.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of TikTok 48.2.0 distributed by Moe's App Hub under the label Moe ASJ 1.4. The source text does not specify any additional features or changes beyond the version number and distributor name.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6680049b289214488a859255b286761ae4ccaee7e13123dc385bac8b72ccaa75",
-  "subtitle": "TikTok 47.7.0 Moe ASJ 1.4",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "fbf64134b89cd83637f8a88cca20ce4c41cc1952d40d68c07279b4ec9a6aa54c",
+  "subtitle": "Modified TikTok 48.2.0 by Moe's App Hub",
   "tags": [
    "tiktok",
    "social",
    "video",
+   "mod",
+   "moe",
    "app"
   ]
  },
  "com.shrubhub.moes.a1789344438.a9098": {
   "category": "social",
-  "date": "2026-12-18",
-  "description": "TikTok 47.7.0 Moe GTok 2.5 is a version of the TikTok app provided by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "This is a modified version of TikTok 48.2.0 called Moe GTok 2.7 provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "595b1581f7a914d85a8542bd118b1b8f4f1ce207d7451ba9e62e8f51a3c4cdec",
-  "subtitle": "Social video app from Moe's App Hub",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "43fd8b3c20fe26bb5517abde70f49011e61ca981792756ffa66b1587d416f671",
+  "subtitle": "TikTok 48.2.0 Moe GTok 2.7 mod",
   "tags": [
    "tiktok",
-   "video",
-   "social",
    "moe",
+   "gtok",
+   "mod",
+   "social",
    "app"
   ]
  },
  "com.shrubhub.moes.a1789619839.a5248": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "GooglePhotos 7.92.0 GotoHP Unlimited storage mod is a modified version of the Google Photos app that provides unlimited storage. It is developed by Moe's App Hub. The app allows users to store photos and videos without storage limits.",
+  "date": "2026-12-19",
+  "description": "Google Photos 8.4.0 is a modified version of the app from Moe's App Hub. This version includes unlimited storage for your photos and videos. The app allows you to back up, organize, and search your memories easily.",
   "features": [
-   "Unlimited storage"
+   "Unlimited storage",
+   "Photo and video backup",
+   "Search and organize"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1550d26ecf6da26946531187cb17dd9127ededbe18d8dc6ad6e074b0ec333844",
-  "subtitle": "Unlimited storage mod for Google Photos",
+  "src_hash": "83c346c866cc0fd24f2262835941f1e3021c1688cd708227dc935145348cdadc",
+  "subtitle": "Google Photos 8.4.0 with Unlimited Storage Mod",
   "tags": [
-   "google photos",
-   "storage",
-   "unlimited",
-   "mod",
    "photos",
-   "videos"
+   "backup",
+   "storage",
+   "gallery",
+   "unlimited"
   ]
  },
  "com.shrubhub.moes.a1789672464.a3215": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Spotify 9.2.0 Liquid Glass Edition Vitrine 1.0B16 is available for download from Moe's App Hub. This version is presented as a Liquid Glass Edition with a Vitrine build.",
+  "date": "2026-12-19",
+  "description": "This is Spotify version 9.2.10 labeled as Liquid Glass Edition Vitrine 1.0.0-beta.22 with Pixie download, distributed by Moe's App Hub. The package appears to be a modified version of the official Spotify application obtained from a third-party repository.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2184326e8a1b01ff91fc313c79bec41f1e6903f67733cc439f19b849211b2c62",
-  "subtitle": "Spotify 9.2.0 Liquid Glass Edition",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0b2d773b9514ec9bc048395bb3784c2ad722e88f7380b5666b5a9c4ac8f190ba",
+  "subtitle": "Modified Spotify client from third-party source",
   "tags": [
    "spotify",
    "music",
-   "edition",
-   "download"
+   "streaming",
+   "modified",
+   "third-party",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1790613010.a6710": {
   "category": "other",
-  "date": "2026-12-17",
-  "description": "nuvio 0.6.12 is an app developed by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "nuvio version 1.1.0 beta.9 is a full release from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6b5f7435311f3737a9c2d334e3cfed9c51243ba2a58e3d4c954a0d6ef457c54c",
-  "subtitle": "nuvio 0.6.12 from Moe's App Hub",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d42abda683bca8631856db8296d20f956cf8116ad98dff11162ece805b955621",
+  "subtitle": "nuvio 1.1.0 beta.9 full release",
   "tags": [
    "nuvio",
+   "beta",
+   "release",
+   "moe",
    "app",
-   "moe's app hub"
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1790796675.a2170": {
@@ -59441,38 +59370,36 @@
  },
  "com.shrubhub.moes.a1790798429.a4247": {
   "category": "social",
-  "date": "2026-12-16",
-  "description": "This is a modified version of Facebook 587.0.0, including Moe iQ 1.2 and Nexus modifications, provided by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Facebook 591.0.0 Moe iQ 1.2andNexus is a version of the Facebook app. It is developed by Moe's App Hub. This listing is based on the provided source information.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "48222bc76903ca13a63eb5695732ef19c41122cf6146d32ea53c97422be497ad",
-  "subtitle": "Custom Facebook build with Moe iQ 1.2 and Nexus",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "b31cdb32cb1b6fd55eb582d0c65f38fc686a5a5dd06fc72db9da228c8b3edcc3",
+  "subtitle": "Facebook 591.0.0 Moe iQ 1.2andNexus",
   "tags": [
    "facebook",
-   "mod",
-   "moe",
-   "iq",
-   "nexus",
-   "social"
+   "social",
+   "app",
+   "version"
   ]
  },
  "com.shrubhub.moes.a1791167942.a9698": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Twitch Unblock 1.7.1 is a Twitch ad\u2011blocking client developed by Moe's App Hub.",
+  "date": "2026-12-19",
+  "description": "Twitch Unblock is an ad blocking client for Twitch version 1.7.5. The app removes advertisements from Twitch streams and content.",
   "features": [
    "Ad Blocking"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "f94292e379a70c79729d9701266b5f6b5fe0bc958d91a1b8594fcc2668576faa",
-  "subtitle": "Ad\u2011free Twitch client",
+  "src_hash": "16fef423802619b70b874f22ed8e170a5cb2054ce596cd81fabaae894261c62a",
+  "subtitle": "Twitch ad blocker client",
   "tags": [
    "twitch",
    "adblock",
-   "client",
-   "moe",
-   "entertainment",
-   "unblock"
+   "streaming",
+   "ads",
+   "blocker",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1791483435.a4374": {
@@ -59554,19 +59481,19 @@
  },
  "com.shrubhub.moes.a1794431727.a7837": {
   "category": "utilities",
-  "date": "2026-12-18",
-  "description": "WQFilesMoe cache cleaner is a utility app that helps clean cache files on your device. Version 0.9.6 patched.",
-  "features": [
-   "Patched version"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "fdecb2ba52431f71d6feb0f6933ce71166cbd50ed0ac52f3804b1c3ed54a24d3",
-  "subtitle": "Cache cleaner utility",
+  "date": "2026-12-19",
+  "description": "WQFilesMoe cache cleaner version 0.9.75 patched, provided by Moe's App Hub. It removes cached files to free storage.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3d374a6d2ffebef28672fbf8b1edb574700e7d21851cb1e958f73d6383993a1b",
+  "subtitle": "Cache cleaner for files",
   "tags": [
    "cache",
    "cleaner",
-   "utility",
-   "files"
+   "files",
+   "moe",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1794431730.a9261": {
@@ -59604,19 +59531,18 @@
  },
  "com.shrubhub.moes.a1794432771.a1509": {
   "category": "other",
-  "date": "2026-12-17",
-  "description": "KickUnblock version 1.0 is an ad-free app from Moe's App Hub that provides unblocking functionality.",
+  "date": "2026-12-19",
+  "description": "KickUnblock version 1.0 build 10 from Moe's App Hub. Ad-free version for Kick platform access.",
   "features": [
-   "Ad-free",
-   "Version 1.0"
+   "No Ads"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "5668125482c27b02eca8b9b6b525685576c21ce75580b705b9327bca6764302c",
-  "subtitle": "KickUnblock ad-free unblocking tool",
+  "src_hash": "2dfd3a6af578f33ab22939fc82e422a7fb3531b1e9f4812e6070e73b68d84bf0",
+  "subtitle": "Ad-free Kick unblocking tool",
   "tags": [
    "kickunblock",
    "adfree",
-   "unblock",
+   "kick",
    "moe",
    "app",
    "hub"
@@ -59633,20 +59559,22 @@
   "tags": []
  },
  "com.shrubhub.moes.a1794687122.a7972": {
-  "category": "other",
-  "date": "2026-12-18",
-  "description": "This app is a version of X (Twitter) with a Moe NFB 7.3.1 build. It includes a Home tab where holding the Twitter logo at the top opens settings. The app is developed by @orionblur and sourced from GitHub.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "79bc3ec571d53d99bc1ae2dd28c5d0604a18d55ac9a3e8bf95ba09f4e8c58467",
-  "subtitle": "X 12.43 Moe NFB 7.3.1",
+  "category": "social",
+  "date": "2026-12-19",
+  "description": "X 12.53 Moe NFB 7.5.0 is a modified version of the X (formerly Twitter) app developed by orionblur. Access additional settings by holding the X logo on the Home tab. Based on X version 12.43. Source code available on GitHub under the NeoFree project.",
+  "features": [
+   "Custom Settings Access"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c2689005b557007e70784b2378b510fb3486b6c4a76dda977c10929c820613f4",
+  "subtitle": "Modified X client with custom settings access",
   "tags": [
    "x",
    "twitter",
-   "moe",
-   "nfb",
-   "settings",
-   "home"
+   "modified",
+   "social",
+   "client",
+   "opensource"
   ]
  },
  "com.siamsadik.LocalDevVPN": {
@@ -82739,22 +82667,16 @@
  },
  "io.github.dynnx.harbor": {
   "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "Harbor is a native app that plays movies, shows, anime, manga, sports and live TV from the Stremio addons you choose. It hosts no media and comes with no sources. It also works as a remote for Harbor on Apple TV. This is an unofficial port of the Harbor desktop app.",
-  "features": [
-   "Works as Apple TV remote",
-   "Native app"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "123f26832b427094d4ce226b8a9feb3c42601918637c1e97b58c3bf1da84037f",
-  "subtitle": "Stream media from your Stremio addons",
+  "date": "2026-12-19",
+  "description": "Pier hosts no media and comes with no sources. It also works as the remote for Pier on Apple TV. Pier is based on Harbor by HarborCommunity (MIT license). It is not the official Harbor.",
+  "features": [],
+  "model": "tokenlab:MiniCPM5-2B",
+  "src_hash": "c92200af8b9d272f41711a4eaf24b25d82ce4e77f38ff314b297a1b9dd9c31a7",
+  "subtitle": "Free Media Center",
   "tags": [
-   "stremio",
-   "movies",
-   "shows",
-   "anime",
-   "live tv",
-   "media player"
+   "media",
+   "tv",
+   "apps"
   ]
  },
  "io.github.emupc.EmuPC": {
