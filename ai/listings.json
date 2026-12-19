@@ -48462,19 +48462,19 @@
  },
  "com.owenselles.CloudNow2": {
   "category": "games",
-  "date": "2026-10-20",
-  "description": "CloudNow is a native cloud gaming app for Apple TV that runs GeForce NOW and Xbox Cloud Gaming as separate provider modes behind one tvOS interface. Each provider maintains its own account, catalog, settings, session, signaling, quality, and input behavior. This is an independent, unofficial client and is not affiliated with, endorsed by, or sponsored by NVIDIA or Microsoft. CloudNow is distributed through TestFlight, release IPA files, and source builds, and is not available from the App Store.",
+  "date": "2026-12-19",
+  "description": "CloudNow is a native cloud gaming app for Apple TV. GeForce NOW and Xbox Cloud Gaming run as separate provider modes behind one tvOS interface. Each provider keeps its own account, catalog, settings, session, signaling, quality, and input behavior. It is an independent, unofficial client, not affiliated with NVIDIA or Microsoft. CloudNow is distributed through TestFlight, release IPA files, and source builds. It is not available from the App Store. Option A: TestFlight. Join Beta to test selected pull-request changes before they are merged. Option B: Pre-built IPA: Download the latest CloudNow.ipa.",
   "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7efd9157fcb679969628b1606dd4e7523c192f5ca50a6d49195a223ec40b032c",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f4f4120081ef5f624bb64a99e3354df84045ddec73090eba57a2569791849183",
   "subtitle": "Native cloud gaming client for Apple TV",
   "tags": [
-   "cloud",
-   "gaming",
-   "appletv",
-   "geforce",
-   "xbox",
-   "client"
+   "cloud gaming",
+   "apple tv",
+   "geforce now",
+   "xbox cloud gaming",
+   "tvos",
+   "streaming"
   ]
  },
  "com.owlens.app": {
@@ -59739,23 +59739,22 @@
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
   "date": "2026-12-19",
-  "description": "LocalDevVPN is a local VPN that lets SideStore and StikJIT work on iOS without a Mac. This fork includes a /32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows installing and renewing apps through SideStore using a free Apple account. Works with the server anisette (jarvis.local:6969 / Tailscale :8449). No computer or USB cable needed after initial setup. Stable version: 1.1.6 (build 1, 2026-08-15). Created and maintained by SiamSadik under the NOASSERTION license. Source code available on GitHub.",
+  "description": "LocalDevVPN \u00e9 uma VPN local que permite instalar e renovar apps pelo SideStore no iOS sem precisar de Mac. Este fork inclui corre\u00e7\u00e3o de rota /32 para o bloqueio de sub-rede do iOS 26.4+. Funciona com anisette do servidor (jarvis.local:6969 / Tailscale :8449). N\u00e3o \u00e9 necess\u00e1rio computador nem cabo USB ap\u00f3s a instala\u00e7\u00e3o inicial. Vers\u00e3o est\u00e1vel: 1.1.6 (build 1, 2026-08-15). Criado e mantido por SiamSadik, sob a licen\u00e7a NOASSERTION.",
   "features": [
-   "No Mac required",
-   "Free Apple account",
-   "Server anisette support",
-   "Stable version 1.1.6"
+   "Corre\u00e7\u00e3o de rota /32",
+   "Sem necessidade de Mac",
+   "Funciona com SideStore e StikJ"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "81b64202508aa7815e40e7929af30a92b1710cc837bee38ae43e875578cd3d11",
-  "subtitle": "Local VPN for SideStore and StikJIT on iOS without a Mac.",
+  "src_hash": "981e7c1f4fa37c886618e3bb5e0fae30a88d3ff95cb1c36a4e116e909635f295",
+  "subtitle": "VPN local para SideStore e StikJIT no iOS",
   "tags": [
    "vpn",
    "sidestore",
    "stikjit",
    "ios",
    "local",
-   "developer"
+   "fork"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -106256,21 +106255,22 @@
  "tv.twitch": {
   "category": "entertainment",
   "date": "2026-12-19",
-  "description": "TwitchAdBlock is a modified version of the Twitch app that blocks ads. It is maintained by the TwitchAdBlock contributors and does not require additional plugins. Note that using a third-party modified package to log in carries risks to your account and privacy.",
+  "description": "TwitchPlusK is a modified version of the Twitch app for iOS that adds customization options. It includes customizable chat, extra emotes, and ad blocking. The app is developed by Knoks1111. A full changelog is available on the project's GitHub repository.",
   "features": [
-   "Ad blocking",
-   "No extra plugins needed"
+   "Customizable chat",
+   "Extra emotes",
+   "Ad blocking"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a30d4e670d9ace2fb0b546656e8851348dc569ee3f4f7701081c749d5ae3aea4",
-  "subtitle": "Modified Twitch app with ad blocking",
+  "src_hash": "82608e87d7742ffd36ab84564ad9e32be0b49581f4e2bf2026ecef3a25abf788",
+  "subtitle": "Customizable Twitch client with ad blocking and emotes",
   "tags": [
    "twitch",
-   "adblock",
-   "ads",
    "streaming",
-   "modified",
-   "privacy"
+   "chat",
+   "emotes",
+   "adblock",
+   "ios"
   ]
  },
  "tv.twitch.32.0.twitchcontrol.0.0.7.zerodeadbeef": {
