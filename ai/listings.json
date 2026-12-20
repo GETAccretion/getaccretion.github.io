@@ -1190,6 +1190,27 @@
    "comics"
   ]
  },
+ "app.alice.videos": {
+  "category": "entertainment",
+  "date": "2026-12-20",
+  "description": "A video player for Alice, made by the family: it only plays files stored on the device.\n\nHOW IT WORKS\n\u2022 Videos are added via the Files app: each folder inside 'Videos' becomes a channel, and the file name becomes the title.\n\u2022 The home screen shows channels; inside each one, a grid of large thumbnails.\n\u2022 The player is full-screen, with large glass buttons, and resumes from where you left off.\n\nKIDS MODE\nOn by default: Alice sees only Home and Recents. The Settings tab appears, but requires a daily passcode before opening settings.\n\nPRIVACY\nNothing leaves the device: no account, no internet, no analytics. The app only reads video files stored on the iPhone or iPad.\n\nRequires iOS 26 or iPadOS\u2026",
+  "features": [
+   "No Account",
+   "No Ads",
+   "Kids Mode",
+   "Resume Playback"
+  ],
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "25844d3420e218b14a6d3faa844edcc7d8b5f702bd0f5044aa5b8a5af2101043",
+  "subtitle": "Video player for Alice, made by family",
+  "tags": [
+   "video",
+   "player",
+   "offline",
+   "kids",
+   "family"
+  ]
+ },
  "app.altriayu.jellume": {
   "category": "entertainment",
   "date": "2026-12-17",
@@ -3372,26 +3393,26 @@
   ]
  },
  "build.robin.RedmiBuds": {
-  "category": "entertainment",
-  "date": "2026-11-04",
-  "description": "Redmi Buds Bar is a native macOS menu bar app designed for REDMI Buds 8 Pro earbuds. It is verified with Chinese-market pairs, product ID 0x50E3, on firmware 1.2.3.6 and 1.2.3.7. The app requires macOS 14 or later and includes support for Apple silicon and Intel processors. Manage your audio playback and listening modes directly from the menu bar with a Now Playing card, media controls, and adjustable noise cancellation settings.",
+  "category": "utilities",
+  "date": "2026-12-20",
+  "description": "Redmi Buds Bar is a small native macOS menu bar app for REDMI Buds 8 Pro and HUAWEI FreeBuds SE 4 ANC. Redmi support is verified with a Chinese-market pair, product ID 0x50E3, on firmware 1.2.3.6 and 1.2.3.7. Huawei support is verified with model BTFT0026, firmware 1.9.0.199. Requires macOS 14 or later. Public releases contain a universal app for Apple silicon and Intel. Install it in Applications, pair your earbuds, and open the app. The app automatically detects the connected supported model. If both models are connected, an Earbuds picker selects which pair to control. The app keeps its existing name, bundle identity, login settings and Redmi functionality. Shows left, right and case bat\u2026",
   "features": [
-   "Now Playing card",
-   "Media playback controls",
-   "Noise cancellation modes",
-   "ANC strength slider",
-   "Native menu bar interface"
+   "Battery levels for left, right",
+   "Charging indicators",
+   "Auto-detects supported models",
+   "Earbuds picker for dual connec",
+   "Universal app for Apple silico"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ac22a0697095b7a04d70aabb95bd3dac08d0baf46ac35210c0c3985468f1fe0c",
-  "subtitle": "Control Redmi Buds from your Mac menu bar",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "f2036a4f319b56d5a8bfad12e96ab237300c21d0c6ea1a51fffa4e7800d32cc4",
+  "subtitle": "Menu bar battery and controls for Redmi and Huawei earbuds",
   "tags": [
-   "redmi buds",
-   "macbar",
-   "audio",
-   "anc",
-   "menu bar",
-   "earbuds"
+   "redmi",
+   "huawei",
+   "earbuds",
+   "battery",
+   "macos",
+   "menu bar"
   ]
  },
  "bussimulator2015": {
@@ -16132,22 +16153,25 @@
  },
  "com.cosmonautical.jellify": {
   "category": "entertainment",
-  "date": "2026-10-28",
-  "description": "Jellify is a free and open source music player for the Jellyfin Media Server. Built with React Native, it showcases your music library artwork with a familiar user interface. The app provides algorithmic curation of your music driven by Jellyfin Instant Mix and Suggestions APIs. It is designed for live recordings and includes CarPlay support.",
+  "date": "2026-12-20",
+  "description": "Jellify is a free and open source music player for the Jellyfin Media Server, available for both iOS and Android. It showcases the artwork of your library with a user interface similar to major music apps. The app provides algorithmic curation of your music using Jellyfin's Instant Mix and Suggestions APIs. It supports CarPlay and Android Auto for convenient playback in the car.",
   "features": [
+   "Open source",
    "Free",
-   "Open Source",
-   "CarPlay Support"
+   "CarPlay support",
+   "Android Auto support",
+   "Instant Mix and Suggestions"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f8bca86651ac65604c8990b62fd39379c515a537d3516486141abe9bdf75e3f0",
-  "subtitle": "Music player for Jellyfin Media Server",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "782eb048a51f425f324dfba93cd3ff0fcbb628a79de6c0b363ffdb20db9c0f8c",
+  "subtitle": "Open-source music player for Jellyfin Media Server",
   "tags": [
-   "jellify",
-   "jellyfin",
    "music",
+   "jellyfin",
    "player",
-   "carplay"
+   "open-source",
+   "carplay",
+   "android-auto"
   ]
  },
  "com.courtois.PerfectIPTVn": {
@@ -59738,23 +59762,25 @@
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
-  "date": "2026-12-19",
-  "description": "LocalDevVPN \u00e9 uma VPN local que permite instalar e renovar apps pelo SideStore no iOS sem precisar de Mac. Este fork inclui corre\u00e7\u00e3o de rota /32 para o bloqueio de sub-rede do iOS 26.4+. Funciona com anisette do servidor (jarvis.local:6969 / Tailscale :8449). N\u00e3o \u00e9 necess\u00e1rio computador nem cabo USB ap\u00f3s a instala\u00e7\u00e3o inicial. Vers\u00e3o est\u00e1vel: 1.1.6 (build 1, 2026-08-15). Criado e mantido por SiamSadik, sob a licen\u00e7a NOASSERTION.",
+  "date": "2026-12-20",
+  "description": "LocalDevVPN is a local VPN that enables SideStore and StikJIT to work on iOS without a Mac. This fork includes a /32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows installing and renewing apps through SideStore using a free Apple account. It works with the anisette server (jarvis.local:6969 / Tailscale :8449). No computer or USB cable is needed after initial installation. This app is created and maintained by Siam Sadik under the NOASSERTION license. The source code and releases are available on GitHub. The current stable version is 1.1.6 (build 1, 2026-08-15).",
   "features": [
-   "Corre\u00e7\u00e3o de rota /32",
-   "Sem necessidade de Mac",
-   "Funciona com SideStore e StikJ"
+   "No Mac required",
+   "/32 route fix",
+   "Works with SideStore",
+   "Free Apple account",
+   "Open source"
   ],
   "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "981e7c1f4fa37c886618e3bb5e0fae30a88d3ff95cb1c36a4e116e909635f295",
-  "subtitle": "VPN local para SideStore e StikJIT no iOS",
+  "src_hash": "a41a8efaba93cc4e98240143c8ea4ab99f746e0144c96acd70c2ea302bfb63b7",
+  "subtitle": "Local VPN for SideStore and StikJIT on iOS",
   "tags": [
    "vpn",
    "sidestore",
    "stikjit",
    "ios",
-   "local",
-   "fork"
+   "network",
+   "utility"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -66749,25 +66775,25 @@
  },
  "com.tx3stn.atolla": {
   "category": "entertainment",
-  "date": "2026-12-16",
-  "description": "Atolla is a music player offering a seamless offline experience where search, scrobbling, playlist creation and editing, and mixes work without a connection. It supports synchronized multi-room audio playback and gapless playback. Integrations include Lidarr, Playback Reporting, and atolla-stats. The UI generates dynamic color palettes from album artwork, creates local waveforms for progress bars, and emphasizes artwork and artist logos. Features include playlist creation and editing, a home tab showing recently added, recently played, and various mixes, and an artist view displaying most played tracks.",
+  "date": "2026-12-20",
+  "description": "atolla is a music player that connects to your Jellyfin server. It offers a seamless offline experience, meaning everything that works online also works offline, including search, scrobbling, playlist creation and editing, and mixes. Features include synchronised multi-room audio playback, gapless playback, and integrations with Lidarr, Playback Reporting, and atolla-stats. The interface is image-focused, with dynamic colour palettes generated from album artwork, prominent artwork and artist logos, and local waveform generation for progress bars. The home tab shows recently added, recently played, and various mixes. The player displays colour palettes from album art, a track waveform progre\u2026",
   "features": [
-   "Offline Mode",
-   "Multi-Room Sync",
+   "Offline Experience",
+   "Multi-Room Audio",
    "Gapless Playback",
-   "Dynamic Colors",
-   "Waveform Progress"
+   "Integrations",
+   "Dynamic Color Palettes"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "dcb7fed09c6491753e1f4e5c7c0bed5ed2e3eb107f80ec5299c9adb2a8a238e0",
-  "subtitle": "Music player with offline sync and multi-room",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "1dc26b925795055a1b29d236f82f37ca9457db9b3a9ea01a8021e1e4271c8dba",
+  "subtitle": "A music player for Jellyfin",
   "tags": [
    "music",
    "player",
+   "jellyfin",
    "offline",
-   "multiroom",
    "gapless",
-   "artwork"
+   "multi-room"
   ]
  },
  "com.tylerhillsman.Stickies": {
@@ -106292,23 +106318,25 @@
  },
  "tv.twitch.twitch": {
   "category": "entertainment",
-  "date": "2026-11-27",
-  "description": "TwitchPlusK is a tweak for the official Twitch iOS app. It keeps the native app and adds a fully customizable chat, 7TV/BTTV/FFZ emotes, adblock, Channel Points Auto Claim, OLED mode and more. Available in ENGLISH and FRENCH from the Settings menu.\n\nChat and emotes:\n- Reveal deleted messages and view timeout durations or permanent ban labels.\n- Access 7TV, BTTV, and FFZ emotes through a dedicated emote picker.\n- Search emotes, manage favorites, and import favorites from PC.\n\nAd blocking:\n- Proxy - block stream ads through a default or custom proxy.\n- Local (VAFT) - block stream ads without a video proxy.\n- Proxy + Local (VAFT) - combine a stream relay with local ad blocking.\n- Use a separat\u2026",
+  "date": "2026-12-20",
+  "description": "TwitchPlusK is a tweak for the official Twitch iOS app. It keeps the native app and adds a fully customizable chat, 7TV/BTTV/FFZ emotes, adblock, Channel Points Auto Claim, OLED mode and more. Available in English and French from the Settings menu. Chat and emotes: reveal deleted messages and view timeout durations or permanent ban labels. Access 7TV, BTTV, and FFZ emotes directly in Twitch's emote picker. Search emotes, manage favorites, and import favorites from PC. Ad blocking: Proxy \u2014 block stream ads through a default or custom proxy. Local (VAFT) \u2014 block stream ads without a video proxy. Proxy + Local (VAFT) \u2014 combine a stream relay with local ad blocking. Use a separate emote proxy o\u2026",
   "features": [
-   "No Ads",
-   "Cheat Menu",
-   "Unlocked"
+   "Adblock",
+   "Channel Points Auto Claim",
+   "Customizable Chat",
+   "7TV/BTTV/FFZ Emotes",
+   "OLED Mode"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "3f04079beba649689fb6fb5db3b43a7c4f0e8e277d0518d98402b17ae757048d",
-  "subtitle": "Twitch Chat + Ad Blocking",
+  "model": "tokenlab:DeepSeek-V4-Flash",
+  "src_hash": "e2ef6e2fa1a06abeadd71aa71811dee66b070be2464cbcb4035efa627984c17a",
+  "subtitle": "Enhanced Twitch app with adblock, custom chat, and more",
   "tags": [
    "twitch",
-   "chat",
-   "emotes",
    "adblock",
-   "oled",
-   "customizable"
+   "emotes",
+   "chat",
+   "tweak",
+   "customization"
   ]
  },
  "tw.tyche.voicetube": {
