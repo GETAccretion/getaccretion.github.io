@@ -1433,25 +1433,23 @@
  },
  "app.cogwheel.conduit": {
   "category": "utilities",
-  "date": "2026-12-16",
-  "description": "Conduit is a native iOS client for Open WebUI, LibreChat, Ollama, OpenAI-compatible endpoints, and Hermes agents. It provides real-time responses and full conversation history from your server. Features include voice dictation and voice call mode, image and file attachments, notes, folders, model selection, and formatted responses. Requires your own server or compatible API; the app does not include AI by itself. This is an unofficial build of the open-source project by cogwheel0, licensed under GPL-3.0.",
+  "date": "2026-12-21",
+  "description": "Native iOS client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents. Chat with the AI on your own server. Features real-time responses and full conversation history from your server. Includes voice dictation and voice call mode with the AI. Send images and files in conversations, take notes, organize with folders, choose models, and view formatted responses. Requires your own server or a compatible API as the app does not include built-in AI.",
   "features": [
-   "Real-time responses",
-   "Voice dictation and calls",
-   "Image and file attachments",
-   "Notes and folders",
-   "Model selection"
+   "Open WebUI support",
+   "Ollama compatible",
+   "Voice call mode",
+   "File and image sharing"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6b314576e71c92b0d6f7f3ab6f6a73a6007fb9e121f9e9a29b962d42f099bdff",
-  "subtitle": "Chat with AI from your own server",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6babf81852d80c8ea78af54a0e35b9b55a9e18569d8dd3cfb3e97e6b65301976",
+  "subtitle": "Native client for Open WebUI, LibreChat, Ollama and API",
   "tags": [
    "ai",
    "chat",
-   "openwebui",
    "ollama",
    "client",
-   "opensource"
+   "utility"
   ]
  },
  "app.concat.editor": {
@@ -1915,22 +1913,22 @@
  },
  "app.local.iPadn": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "Search, download, and install apps you own on iPhone and iPad. This source is a Lite version released publicly by the developer. It links to the upstream project's official GitHub Release assets; you need to sign and install the IPA yourself.",
+  "date": "2026-12-21",
+  "description": "Busca, descarga e instala aplicaciones previamente adquiridas con tu Apple ID, incluyendo aquellas removidas de la App Store o versiones anteriores. Permite comparar precios internacionales y descargar betas de TestFlight para iPhone, iPad, Apple TV y Mac. Requiere iniciar sesi\u00f3n con tu cuenta de Apple y solo funciona con apps previamente vinculadas a tu historial de compras. Es un software de c\u00f3digo abierto bajo licencia GPL-2.0, gratuito y sin anuncios.",
   "features": [
-   "Lite version",
-   "Official release assets"
+   "Codigo abierto",
+   "Sin anuncios",
+   "Gratis"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "44cc3eea6632b57cbcbe11d020e05f5ff4530ea85b6ccb934f40c0d7d42f011a",
-  "subtitle": "Search, download, and install your apps on iPhone and iPad.",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2d9daf8a9a33902731943ca227673fc038ef4f8d4b75e1a55e849fe421ffe225",
+  "subtitle": "Recupera apps eliminadas y versiones antiguas",
   "tags": [
    "apps",
-   "install",
-   "download",
-   "search",
-   "ipa",
-   "lite"
+   "descargas",
+   "apple",
+   "historial",
+   "utilidades"
   ]
  },
  "app.local.swipewipe-cleanup": {
@@ -8704,6 +8702,29 @@
    "app"
   ]
  },
+ "com.ahmedrazak.zlibrary": {
+  "category": "entertainment",
+  "date": "2026-12-21",
+  "description": "A native SwiftUI client ported from the KOReader Z-Library plugin. Discover personalized recommendations and popular titles, and search books and scientific articles using language, format, and sort filters. View book details with descriptions, similar titles, ISBNs, and reader comments. Sync favorites, download history, and booklists to your account. Features smart mirror discovery, secure sign-in via email, password, or browser session, and an offline shelf with live download progress and atomic saves. Completed files open through the system share sheet. Requires iOS or iPadOS 17.0 or later and your own account.",
+  "features": [
+   "Personalized recommendations",
+   "Advanced search filters",
+   "Account sync",
+   "Smart mirror discovery",
+   "Offline shelf"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9428101d86a37090e1e271f48cdd801ae6b872b8d86f46bf39d29567eab1f0b0",
+  "subtitle": "Native iOS client for Z-Library",
+  "tags": [
+   "books",
+   "reader",
+   "search",
+   "library",
+   "articles",
+   "client"
+  ]
+ },
  "com.ahmetserdarkaradeniz.Goru": {
   "category": "photo-video",
   "date": "2026-11-02",
@@ -12518,19 +12539,24 @@
  },
  "com.bettermifitness.sync": {
   "category": "lifestyle",
-  "date": "2026-12-13",
-  "description": "Sync your Mi Fitness data to Health Connect (Android) or Apple Health (iOS): steps, heart rate, sleep, workouts, and more. On Android, install the app, grant Health Connect access, sign in with your Mi account, then sync. Requires Health Connect (or the built-in version on newer phones). On iOS, re-sign and install on your iPhone. You need a certificate with HealthKit enabled, since Apple Health sync is the core feature of the app. A free Apple ID cannot use HealthKit. With a paid Apple Developer account, enable HealthKit for the app ID in the Apple Developer portal, then sign and install the IPA with your own certificate using AltStore, SideStore, or Xcode. Signing lasts one year.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6ef9c41147d158e0ab10c61e41150aecc532b86c36ecbbd60ea29d177719b4bf",
-  "subtitle": "Sync Mi Fitness data to Health Connect or Apple Health",
+  "date": "2026-12-21",
+  "description": "Better Mi Fitness Sync syncs your Mi Fitness data from Xiaomi Mi Band, Mi Watch, and Redmi Watch to Health Connect on Android or Apple Health on iOS. Sync steps, heart rate, sleep, workouts, and more. On Android, open the app, grant Health Connect access, sign in with your Mi account, and sync. On iOS, re-sign and install on your iPhone using a certificate with HealthKit enabled, as Apple Health sync is the core feature and a free Apple ID cannot use HealthKit.",
+  "features": [
+   "Sync steps",
+   "Heart rate sync",
+   "Sleep tracking",
+   "Workout sync"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "49038e9c7b10835c3c04e830ffc2e293eb86c387db94d404a88e4e2aa0c2ff29",
+  "subtitle": "Sync Mi Fitness data to Apple Health and Health Connect",
   "tags": [
-   "mi fitness",
-   "health connect",
-   "apple health",
+   "fitness",
    "sync",
    "health",
-   "fitness"
+   "mi band",
+   "xiaomi",
+   "workouts"
   ]
  },
  "com.bgames.ageofrun": {
@@ -14244,6 +14270,22 @@
    "art",
    "ios",
    "game"
+  ]
+ },
+ "com.carcanvas.wq": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Replace CarPlay wallpapers with your own photos. The app includes original-cache backup and restore functionality. It requires iOS 16.0 to 27.3 RC, and later versions are not blocked.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ce625dea715ffd6bb3f4970c92cc2d82cd3c037c15b58ffb065851c899b4aeee",
+  "subtitle": "Replace CarPlay wallpapers with your own photos",
+  "tags": [
+   "carplay",
+   "wallpaper",
+   "photos",
+   "backup",
+   "restore"
   ]
  },
  "com.cardinalblue.PicCollage": {
@@ -16348,24 +16390,24 @@
  },
  "com.crispstrobe.crisperweaver": {
   "category": "utilities",
-  "date": "2026-10-19",
-  "description": "CrisperWeaver provides on-device speech recognition and text-to-speech without requiring cloud access or ffmpeg. Choose from over 40 model families within a single application. Transcribe audio files including WAV, MP3 and FLAC formats, or record live audio directly from your microphone. Process multiple files simultaneously using the batch queue and access past transcriptions in the history log. Import files via drag and drop or receive shared audio directly from the operating system share sheet.",
+  "date": "2026-12-21",
+  "description": "CrisperWeaver provides on-device speech recognition and text-to-speech with no cloud required and over 40 model families supported. Transcribe audio files including WAV, MP3, and FLAC directly on your device without needing ffmpeg. Batch-process multiple files by dropping them onto the window or batch queue to transcribe them serially into your history. Record from the microphone and transcribe live. Drag and drop files onto the transcription screen or batch queue, receive shared audio from the system share sheet on Android, iOS, and macOS, and dictate into other Android apps using the offline keyboard.",
   "features": [
-   "On-device processing",
+   "No cloud required",
+   "On-device transcription",
    "Batch processing",
-   "Live recording",
-   "Drag and drop support",
-   "Share sheet integration"
+   "Live microphone recording",
+   "Offline keyboard"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "4c850641e96f00370529f0ba6530cdd3b8defba1484335b8ffd90ad0e014f476",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e6a7e4fb0411a9205ffcc8980b3b5aae269ce4b136b76e53d36f1f88d9e9c858",
   "subtitle": "On-device speech recognition and text-to-speech",
   "tags": [
-   "transcription",
    "speech",
+   "transcription",
    "audio",
    "tts",
-   "recorder"
+   "offline"
   ]
  },
  "com.crossforward.WidgetSmith": {
@@ -19047,6 +19089,29 @@
    "companion"
   ]
  },
+ "com.dtl21.Recon-Bolt.widgets": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Full Recon Bolt Revived app for Valorant supporting iOS 16.0 and later. Includes 12 interactive Home and Lock Screen widgets with support for ALTAppGroups remapping on SideStore, AltStore, iloader, and TrollStore. Check your Daily Store and Night Market with local refresh notifications, track Match Stats, RR, MMR, Heat Maps, and Act Wrapped. Customize crosshairs using a database of over 12k options and manage live lobbies directly from your device.",
+  "features": [
+   "12 Interactive Widgets",
+   "Daily Store Tracker",
+   "Match Stats & MMR",
+   "Crosshair Database",
+   "Live Lobby Manager"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "302796b438729a48e9e8f726d1e85b24007da69c1f17caa988c535759f96cbd6",
+  "subtitle": "Companion app for Valorant with widgets and stats",
+  "tags": [
+   "valorant",
+   "widgets",
+   "stats",
+   "store",
+   "companion",
+   "crosshair"
+  ]
+ },
  "com.duanju.duanjuApp": {
   "category": "utilities",
   "date": "2026-11-12",
@@ -20119,25 +20184,25 @@
   ]
  },
  "com.elsterlee.NeoBili": {
-  "category": "utilities",
-  "date": "2026-11-21",
-  "description": "NeoBili is an unofficial, native third-party client for the Bilibili video and live-streaming community, developed independently for iPhone. Built with Swift 6, SwiftUI, UIKit, and MPVKit, it follows iOS conventions and Liquid Glass design instead of mirroring a cross-platform interface. The app collects no data and is free for personal and educational use only. It is not affiliated with, authorized, or endorsed by Bilibili and cannot be used commercially.",
+  "category": "entertainment",
+  "date": "2026-12-21",
+  "description": "NeoBili is an unofficial, native third-party client for Bilibili, built independently for iPhone using Swift 6, SwiftUI, and UIKit. It follows iOS design conventions with Liquid Glass styling and uses native AVPlayer playback instead of a cross-platform design. NeoBili collects no data. It is free for personal and educational use only, not for commercial purposes, and is not affiliated with or endorsed by Bilibili. Please read the disclaimer before use.",
   "features": [
-   "Native SwiftUI and UIKit",
-   "Powered by MPVKit",
-   "No data collection",
-   "Follows iOS design"
+   "Native SwiftUI",
+   "AVPlayer Playback",
+   "No Data Collection",
+   "Liquid Glass UI"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4a654ef645e8022dfe3444357c6f20bcde8e5dbf31977894388e12b14132aa29",
-  "subtitle": "A native third-party Bilibili client for iPhone",
+  "src_hash": "2320c035a37e1682c569c2683659d3e02e9366b0275124a384bba09672bd6bc6",
+  "subtitle": "A native, third-party Bilibili client for iPhone",
   "tags": [
    "bilibili",
    "client",
    "video",
    "streaming",
-   "native",
-   "swiftui"
+   "swiftui",
+   "native"
   ]
  },
  "com.elven.blade": {
@@ -28754,20 +28819,19 @@
   ]
  },
  "com.hammerandchisel.discord": {
-  "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "Unbound is a modified Discord client for iOS distributed by the maintainer. It uses the same bundle identifier as the official Discord app, which may trigger platform risk controls. The release includes the maintainer\u2019s public iOS loader. Upstream source code is available at https://github.com/marioparaschiv/unbound.",
+  "category": "social",
+  "date": "2026-12-21",
+  "description": "This is a decrypted Discord App Store build intended for sideloading. Please note that this source is unofficial and is not affiliated with Discord Inc in any way.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "19dca69f14421869557e39dd70f70ac5ee6e705a31c706e921eabbea4865868d",
-  "subtitle": "Modified Discord client for iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1e8ceb9d235a6a775337a6b14bb588f052b3c2985943375656997a65a41c1d48",
+  "subtitle": "Decrypted Discord build for sideloading",
   "tags": [
    "discord",
-   "modified",
-   "ios",
-   "loader",
-   "unbound",
-   "client"
+   "sideload",
+   "decrypted",
+   "chat",
+   "social"
   ]
  },
  "com.hammerandchisel.discord.344.1.rain.tweak.0.10.0.patched": {
@@ -29428,19 +29492,22 @@
  },
  "com.henge.app": {
   "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Henge lets you run macOS virtual environments on your iPhone or iPad. Note that it consumes significant system resources. The project is based on an upstream open-source project by Leviidev.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "69d78f613915e01765a1f11a88c8784e69e486046afbd8df7d840ddca92f9bc3",
-  "subtitle": "Run macOS virtual environments on iPhone or iPad",
+  "date": "2026-12-21",
+  "description": "Henge runs macOS on your iPhone and iPad using its own emulator, allowing you to download the official Apple image and install macOS directly on your device without needing a Mac. Install macOS Sonoma, Ventura, Sequoia and newer versions, use Safari, Discord and Mac apps inside your device, and share the clipboard and folders between macOS and your device. The screen functions as a Magic Trackpad 2 with macOS gestures, and supports external display output via USB-C on compatible iPhones and iPads. Requires iOS 17 or later, A14 or M1 chip or newer, JIT enabled, and about 43 GB of free space for full installation.",
+  "features": [
+   "External display output",
+   "Shared clipboard",
+   "Magic Trackpad support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "49655b906ff5ec69c3a7367d9933b6c68e4398a8e36dbf5014a1d5e9afd1779a",
+  "subtitle": "Run macOS on your iPhone and iPad with an emulator",
   "tags": [
    "macos",
-   "virtualization",
-   "iphone",
-   "ipad",
-   "utility",
-   "emulator"
+   "emulator",
+   "virtual",
+   "system",
+   "desktop"
   ]
  },
  "com.hentaipark.hentaiPark": {
@@ -30203,19 +30270,25 @@
  },
  "com.huami.gestultx": {
   "category": "utilities",
-  "date": "2026-12-04",
-  "description": "GestaltX is a MobileGestalt editor by huami. It lets you adjust region code, device presets, and backup configuration. The app supports 7 languages. It requires iOS 26.0 or later. Unsigned builds are sourced from upstream GitHub Releases. The project is open source under GPL-3.0.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "52157a3ef642bc4b9605d5310732ae96a197f913e91626c656413844d5fac335",
-  "subtitle": "MobileGestalt editor for iOS 26+",
+  "date": "2026-12-21",
+  "description": "GestaltX is an open source MobileGestalt editor for iPhone and iPad created by huamidev. It lets you edit MobileGestalt directly on your device to unlock hidden features. Features include device presets and region code settings, a CacheExtra field editor to search, add, edit, and delete keys, and verified backups and restoration. It also includes extras such as PosterBoard dot tendies wallpapers, app launch images, and system sounds. It is available in Spanish and several other languages. Requires iOS or iPadOS 27.0 to 27.3 beta 1 for on-device editing. Back up your data before making changes.",
+  "features": [
+   "Open source",
+   "Device presets",
+   "CacheExtra editor",
+   "Verified backups",
+   "Multilingual support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4db09d683d90f58f47902efbb60fbbf6067f048c758f38e94977e4db8720415e",
+  "subtitle": "MobileGestalt editor for iPhone and iPad",
   "tags": [
-   "gestalt",
-   "editor",
-   "ios",
    "mobilegestalt",
-   "region",
-   "config"
+   "editor",
+   "system",
+   "backup",
+   "tweaks",
+   "utilities"
   ]
  },
  "com.huami.wclab": {
@@ -37825,18 +37898,19 @@
  },
  "com.kdt.sparsebox": {
   "category": "utilities",
-  "date": "2026-11-06",
-  "description": "Sparsebox helps bypass the SideStore and AltStore three app limit. It enables the Action Button, Always on Display for iOS 18.0 and newer, Apple Intelligence, the Camera button for iOS 18.0 release candidate and newer, charge limits, the Dynamic Island, and Stage Manager.",
-  "features": [],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "84544ea37974256c73e83b4686b11ed17870c72daa520b4b2798c722e5ef1c38",
-  "subtitle": "Bypass app limits and enable device features",
+  "date": "2026-12-21",
+  "description": "SparseBox es una herramienta de la comunidad, de c\u00f3digo abierto, que aprovecha un truco de iOS para guardar datos de apps fuera de su carpeta normal. Permite desactivar una app y activar otra sin perder sus datos, parecido a los espacios de SideStore. Los datos quedan guardados aunque la app caduque o la reinstales. Inst\u00e1lala desde esta fuente con SideStore o LiveContainer. Usa un fallo de iOS, as\u00ed que una actualizaci\u00f3n de Apple puede dejar de hacerlo funcionar.",
+  "features": [
+   "Open Source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a614f70760e241d82f3623fc6e99da4a9a484a505eddf19fe9c9515bc38444b3",
+  "subtitle": "Open-source community tool to manage app data on iOS",
   "tags": [
-   "sidestore",
-   "altstore",
-   "dynamic island",
-   "stage manager",
-   "apple intelligence"
+   "utilities",
+   "backup",
+   "management",
+   "open source"
   ]
  },
  "com.keepquiet.stayroom": {
@@ -39116,20 +39190,20 @@
  },
  "com.lappir.keto": {
   "category": "lifestyle",
-  "date": "2026-10-28",
-  "description": "KetoDiet with subscription unlocked.",
+  "date": "2026-12-21",
+  "description": "Ketoapp provides access to all subscription features upon installation.",
   "features": [
    "Subscription Unlocked"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a47b0be01af02419494ffeb27ccce364351c87ddf66ea02f64c257cb826344c9",
-  "subtitle": "KetoDiet app",
+  "src_hash": "3bdd9a4fc8bf3417ff83b12d0dd1c5d660146e5fceb873f685a3a62bd2da5679",
+  "subtitle": "Ketoapp with subscription unlocked",
   "tags": [
-   "ketodiet",
+   "keto",
    "diet",
    "health",
    "nutrition",
-   "weight loss"
+   "weightloss"
   ]
  },
  "com.lasmit.World-Time": {
@@ -39983,6 +40057,27 @@
    "ipa"
   ]
  },
+ "com.libretro.RetroArch": {
+  "category": "games",
+  "date": "2026-12-21",
+  "description": "RetroArch is an open source retro emulation platform that combines dozens of emulation cores in a single app. It supports NES, SNES, Game Boy, Nintendo 64, PlayStation, Sega, arcade, and more. Features include shaders, rewind, achievements via RetroAchievements, and controller support. The IPA file includes all emulation cores and supports JIT. Users must provide their own games and BIOS files as no games are included.",
+  "features": [
+   "Multi-system emulation",
+   "Controller support",
+   "Rewind and shaders",
+   "RetroAchievements"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b3331a816282e969224d36ba0715c53cffa7fd62452f709bdfb2a97ba082d414",
+  "subtitle": "Open source multi-system retro emulator platform",
+  "tags": [
+   "emulator",
+   "retro",
+   "gaming",
+   "console",
+   "open source"
+  ]
+ },
  "com.libretro.RetroArchiOS11": {
   "category": "games",
   "date": "2026-11-04",
@@ -40194,6 +40289,29 @@
    "ttjb",
    "network",
    "proxy"
+  ]
+ },
+ "com.lilasgal.app": {
+  "category": "games",
+  "date": "2026-12-21",
+  "description": "AriaS is a native iOS visual novel player crafted with SwiftUI, Metal, and a zero-dependency Rust core. Collect your legally owned visual novels as album discs with Liquid Glass UI, adaptive 60Hz-to-15Hz Metal rendering, trilingual interface in Chinese, Japanese, and English, and Bluetooth controller support. Operates with no jailbreak, no JIT, zero tracking, and zero bundled copyrighted game files.",
+  "features": [
+   "No Jailbreak Required",
+   "No JIT",
+   "Zero Tracking",
+   "Bluetooth Controller Support",
+   "Trilingual Interface"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0cc2f78f4d3c4b0380dfb30abadce001f27cb3fb5fe4d9c82b953d87d242fe80",
+  "subtitle": "Native iOS visual novel player",
+  "tags": [
+   "visual novel",
+   "reader",
+   "metal",
+   "rust",
+   "game player",
+   "swiftui"
   ]
  },
  "com.lilbite.calorie.counter": {
@@ -40921,6 +41039,26 @@
    "unlocked"
   ]
  },
+ "com.loxis.app": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Loxis is a free, open-source iPhone companion for Wear OS watches. Receive notifications, supported message replies, calls, and music controls. Share files and clipboard contents, set reminders, find devices, and use Bluetooth internet. This is a public beta, tested by the developer on Galaxy Watch7. Install the watch app separately using the Loxis setup guide.",
+  "features": [
+   "Open-source",
+   "Free"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "20201cec68fcdb223a13a45be2c1ad56f287234b7a89849ae6940d3545b2205f",
+  "subtitle": "iPhone companion for Wear OS watches",
+  "tags": [
+   "wearos",
+   "companion",
+   "smartwatch",
+   "bluetooth",
+   "notifications",
+   "beta"
+  ]
+ },
  "com.lrdsnow.test": {
   "category": "other",
   "date": "2026-11-05",
@@ -41264,6 +41402,28 @@
    "ipa",
    "app",
    "ios"
+  ]
+ },
+ "com.lyricflow.app": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "LyricFlow is a YouTube Music client focused on synchronized lyrics display. It supports translation, an equalizer, vocal separation, and yearly replay. Because this is an unsigned IPA file, you must use SideStore or AltStore to sign and install it using your own Apple ID. Requires iOS 17.0 or later.",
+  "features": [
+   "Synchronized lyrics",
+   "Translation",
+   "Equalizer",
+   "Vocal separation",
+   "Yearly replay"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "df1b77e54d64bba4076d2e84a7c495c9e175e2f788dc73a4c4a7b1e505a3a093",
+  "subtitle": "YouTube Music client with synchronized lyrics",
+  "tags": [
+   "music",
+   "lyrics",
+   "streaming",
+   "audio",
+   "client"
   ]
  },
  "com.maartenrietdijk.raceday": {
@@ -42091,6 +42251,47 @@
    "selfhosted",
    "stack",
    "utilities"
+  ]
+ },
+ "com.mattia.tessydownloader.ios": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Download photos and videos with audio from Instagram, TikTok, X, YouTube, Facebook, Pinterest and other platforms directly to your camera roll. For posts with multiple photos, you can choose what to keep. The app works without a computer, featuring built-in yt-dlp and gallery-dl engines that can be updated from the settings menu.",
+  "features": [
+   "No PC required",
+   "Engine updates"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6ea2c02c2f72b65225e2f0b2f1d92149dab640ed0100cad5a87f45dcf094e9ea",
+  "subtitle": "Download media from social platforms",
+  "tags": [
+   "downloader",
+   "video",
+   "photos",
+   "social",
+   "media"
+  ]
+ },
+ "com.mattia.tessytv.ios": {
+  "category": "entertainment",
+  "date": "2026-12-21",
+  "description": "TessyTV plays your IPTV list using M3U links. Watch live channels with logos and TV guide, movies and series. Download content for offline viewing and use the built-in player with liquid glass controls. TessyTV does not provide any channels or content and only plays lists entered by the user.",
+  "features": [
+   "Live channels",
+   "TV guide",
+   "Offline viewing",
+   "Liquid glass controls"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "be7feb4e95c6a199e26bc14cfba86f5f0652ef50d71b87dde11aa531bcd9878f",
+  "subtitle": "IPTV player for live channels, movies and series",
+  "tags": [
+   "iptv",
+   "player",
+   "m3u",
+   "channels",
+   "movies",
+   "series"
   ]
  },
  "com.maxgames.stickwar3": {
@@ -44739,48 +44940,42 @@
   ]
  },
  "com.mxfia19.TwitchUnblock": {
-  "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "TwitchUnblock lets you watch any live stream or VOD on Twitch at full quality without a subscription. The app removes recognized ad segments before playback; during ad breaks the stream continues via an alternative source or a 360p preview. Subscribers or Turbo users see no ads through their accounts. It works on iPhone, iPad, and Apple TV, requires no setup beyond optional Twitch sign\u2011in, and is an open\u2011source project built with AI assistance.",
-  "features": [
-   "No Subscription",
-   "Fewer Ads",
-   "Open Source",
-   "AI Built"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "26f8d1570d9d1622805b7187b7cc79ddb7b329eada18f987f994fb275228421b",
-  "subtitle": "Watch Twitch free, full quality",
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "FastSign is operated by CertFish to provide a way to sideload apps easily. No additional tweak information has been supplied by the source.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8ef2a11cfe533b7617e44685ee9028b9279976b1995fd556e6409d5c904e5c2d",
+  "subtitle": "Sideloading tool for iOS apps",
   "tags": [
-   "twitch",
-   "streaming",
-   "adblock",
-   "opensource",
-   "appletv",
-   "free"
+   "sideload",
+   "certfish",
+   "fastsign",
+   "utilities",
+   "apps"
   ]
  },
  "com.mxfia19.TwitchUnblock.test": {
   "category": "entertainment",
-  "date": "2026-11-30",
-  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. It is an open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. It was built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges; bug reports on Discord help a lot.\n\nWatching: No subscription needed: every live and every VOD, at full quality. Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account. Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
+  "date": "2026-12-21",
+  "description": "Watch Twitch without a subscription, at full quality, and with the real chat. This is an open-source app for iPhone, iPad, and Apple TV. There is nothing to set up: install it, sign in with Twitch if you want, and watch. The project is built with AI coding assistants, prompted, reviewed, and tested by a human. You can watch every live and every VOD at full quality without a subscription. It features fewer ads, where recognized ad segments are cut before playback, and during ad breaks the live continues on your other source or in 360p through the Twitch preview stream. Subscribed users or Turbo members experience no ads at all through their account.",
   "features": [
-   "Open-source",
-   "No subscription needed",
-   "Full quality",
-   "Real chat",
-   "Fewer ads"
+   "No Subscription Needed",
+   "Open Source",
+   "Full Quality",
+   "Real Chat",
+   "Fewer Ads"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e12c378d7485870361aaf687e14e135dddf0ee74fed2f53c7c33017db61552e5",
-  "subtitle": "Watch Twitch without a subscription, at full quality, with\u2026",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "dfa4477ca3dd694e8ad9c892f806daf1e7776f528ae756fcf85b2c8b2cc120c0",
+  "subtitle": "Watch Twitch without subscriptions and at full quality",
   "tags": [
    "twitch",
    "streaming",
+   "video",
    "live",
    "vod",
-   "chat",
-   "ad-free"
+   "chat"
   ]
  },
  "com.mxfia19.TwitchUnblockTV": {
@@ -47292,6 +47487,26 @@
    "ios",
    "version",
    "update"
+  ]
+ },
+ "com.oatmealdome.dolphinios-njb": {
+  "category": "games",
+  "date": "2026-12-21",
+  "description": "DolphiniOS is an open-source and free public beta emulator for Nintendo GameCube and Wii consoles, developed by OatmealDome. It features controller support and save states. For full speed, JIT must be enabled using StikDebug; without JIT, performance runs at about half speed. Users must provide their own game ROMs by importing copies into the app, as no games are included.",
+  "features": [
+   "Open Source",
+   "Controller Support",
+   "Save States"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1ffbbf3fbd6524e6ebdd222b1829fd6d61cc3d9cb55071168afe59086a158e80",
+  "subtitle": "GameCube and Wii emulator for iPhone and iPad",
+  "tags": [
+   "emulator",
+   "gamecube",
+   "wii",
+   "games",
+   "retro"
   ]
  },
  "com.objcmsgsend.Climax": {
@@ -52274,21 +52489,20 @@
  },
  "com.readdle.Scanner": {
   "category": "utilities",
-  "date": "2026-11-05",
-  "description": "ScannerPro is a modified version of the document scanning application with Pro features injected. This utility app provides document scanning capabilities with premium functionality included.",
+  "date": "2026-12-21",
+  "description": "ScannerPro is a utility application for scanning documents and text. This version comes with subscription features unlocked for immediate use.",
   "features": [
-   "Pro Features Unlocked"
+   "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "761414e47cdecda9d025a07b9acdcac0af2f164424b1beb643e73914a39147ea",
-  "subtitle": "Modified scanner with Pro features",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7d541f234ea28e9ee43bbcabeed3489539bf3582f15efcf645319009d104baf0",
+  "subtitle": "Document and text scanning utility",
   "tags": [
    "scanner",
-   "document",
    "pdf",
+   "document",
    "utility",
-   "modified",
-   "pro"
+   "tools"
   ]
  },
  "com.readdle.smartemail": {
@@ -53087,6 +53301,28 @@
    "iap",
    "modified",
    "ipa"
+  ]
+ },
+ "com.releaseradar.ios": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Radar is a native SwiftUI app that watches GitHub repositories, sends a notification when a new release ships, and downloads IPA assets right inside the app so you can sideload them with AltStore, SideStore, or TrollStore. IPA assets are highlighted and sorted first. In-app downloads continue in the background. Receive new-release notifications, with each release announced only once. Use an optional GitHub token stored in Keychain for higher API limits and private repositories. There are no accounts and no telemetry, and all data stays on your device. Requires iOS 17.0 or later.",
+  "features": [
+   "No Accounts",
+   "No Telemetry",
+   "Background Downloads",
+   "Keychain Support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1d5705e481195e2f9ea74b574a7cb532e1f22b6f67a7ec34d94ae93dab9fa136",
+  "subtitle": "Track GitHub releases and download IPAs",
+  "tags": [
+   "github",
+   "releases",
+   "ipa",
+   "sideload",
+   "tracker",
+   "notifications"
   ]
  },
  "com.relentlessco.zesty": {
@@ -57327,19 +57563,17 @@
  },
  "com.shrubhub.moes.a1758659552.a5935": {
   "category": "social",
-  "date": "2026-12-17",
-  "description": "Instagram 455.0.0 SC 1.1.1 Moe is a version of the Instagram app provided by Moe's App Hub. This is a modified version of the original Instagram app. The listing does not include any additional details about features or changes from the original version.",
+  "date": "2026-12-21",
+  "description": "Instagram 459.1.0 SC 1.1.1 Moe from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c0513f9fcdd59ef5aae434983729ab71ada1c6b40c1c65a4482bc58330c6ec6e",
-  "subtitle": "Instagram 455.0.0 SC 1.1.1 Moe",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a29dc03104b48caca37bc79dea1e4c773c311e6cc9d8a68f64e9cefb99fa68ca",
+  "subtitle": "Instagram 459.1.0 SC 1.1.1 Moe",
   "tags": [
    "instagram",
    "social",
-   "modified",
-   "app",
-   "version",
-   "moe"
+   "moe",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1758660348.a6150": {
@@ -59762,25 +59996,21 @@
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
-  "date": "2026-12-20",
-  "description": "LocalDevVPN is a local VPN that enables SideStore and StikJIT to work on iOS without a Mac. This fork includes a /32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows installing and renewing apps through SideStore using a free Apple account. It works with the anisette server (jarvis.local:6969 / Tailscale :8449). No computer or USB cable is needed after initial installation. This app is created and maintained by Siam Sadik under the NOASSERTION license. The source code and releases are available on GitHub. The current stable version is 1.1.6 (build 1, 2026-08-15).",
+  "date": "2026-12-21",
+  "description": "LocalDevVPN is a local VPN that enables SideStore to function on iOS without requiring a Mac. This fork includes the 32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows you to install and renew apps using SideStore with a free Apple account. It works alongside an anisette server configured in SideStore. No computer or USB cable is needed after the initial setup. This is an open source app created and maintained by SiamSadik.",
   "features": [
-   "No Mac required",
-   "/32 route fix",
-   "Works with SideStore",
-   "Free Apple account",
-   "Open source"
+   "Open Source",
+   "No Computer Needed"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a41a8efaba93cc4e98240143c8ea4ab99f746e0144c96acd70c2ea302bfb63b7",
-  "subtitle": "Local VPN for SideStore and StikJIT on iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e2d76de8589a553d1901691ed7823fcee0227f7f0cf25cb0b425d5c317163682",
+  "subtitle": "Local VPN for SideStore on iOS",
   "tags": [
    "vpn",
    "sidestore",
-   "stikjit",
-   "ios",
+   "developer",
    "network",
-   "utility"
+   "utilities"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -59823,6 +60053,22 @@
    "phone",
    "health",
    "motion"
+  ]
+ },
+ "com.sifr.sortshot": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Find the events, recipes, places and to-dos buried in your screenshots and put them where they belong. First 50 sorted free.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "da4df0d9bc3de8b9cd64320627de9e3003f178cd7bed151c1d6051cd715f47f8",
+  "subtitle": "Organize and sort information in your screenshots",
+  "tags": [
+   "screenshots",
+   "organize",
+   "utilities",
+   "photos",
+   "search"
   ]
  },
  "com.signforge.mobile": {
@@ -60618,6 +60864,27 @@
    "fitness",
    "workout",
    "soccer"
+  ]
+ },
+ "com.sociart.fpsync": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "iOS client for 3uFPSync providing wireless or paired file pairing, built-in packet-tunnel loopback, 3u AirFair authorization synchronization, and 3u/c1f2 encrypted IPA installation. Features involve local network, Network Extension, local source credentials in keychain, and user-imported pairing files and IPAs. Wireless self-pairing capabilities depend on iOS 27 according to upstream instructions, and the minimum system version for the installation package is determined by the metadata within the package.",
+  "features": [
+   "Wireless and paired file pairi",
+   "Built-in packet-tunnel loopbac",
+   "AirFair authorization sync",
+   "Encrypted IPA installation"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "895d4553abea9c917553247a11772fa95ca453289cb824eeae04f99e3a3ad963",
+  "subtitle": "3uFPSync client for iOS",
+  "tags": [
+   "3ufpsync",
+   "client",
+   "utilities",
+   "ipa",
+   "network"
   ]
  },
  "com.softify.softify": {
@@ -63176,19 +63443,20 @@
   ]
  },
  "com.stossy11.MeloNX": {
-  "category": "utilities",
-  "date": "2026-11-19",
-  "description": "An open-source Nintendo Switch emulator for iPhone and iPad. No jailbreak required.",
+  "category": "games",
+  "date": "2026-12-21",
+  "description": "MeloNX is an open-source Nintendo Switch emulator for iOS based on Ryujinx. It allows you to run Nintendo Switch games on your iPhone or iPad and remains in active development. Installation requires SideStore or LiveContainer, mandatory JIT activation using StikDebug, and the increased memory limit permission. Without JIT, the app will not start. Recommended hardware includes iPhone 15 Pro or newer, or iPad Pro M1 or newer, as devices with less RAM may experience crashes. Users must provide their own keys, firmware, and game files extracted from their own console, as no games or Nintendo files are included. Performance varies by game.",
   "features": [
-   "Open-source",
-   "No jailbreak required"
+   "Open Source",
+   "Active Development"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "cf6ded1b96c308f224a6aa919b48fae08be7b280a8edff2ac29986dcf2586388",
-  "subtitle": "Nintendo Switch emulator for iPhone and iPad",
+  "src_hash": "af6730b90b3629919c4812b82edb2fff5066982f86a094742b6eeafe5b35d8e8",
+  "subtitle": "Nintendo Switch emulator for iOS",
   "tags": [
    "emulator",
    "switch",
+   "nintendo",
    "gaming",
    "console"
   ]
@@ -64573,6 +64841,23 @@
    "builder",
    "game",
    "mod"
+  ]
+ },
+ "com.tapstub.app": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "TapStub logs your tap-to-pay purchases and sorts them into business and personal categories for tax time. This is test build 30, released on 20 Dec 2026.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "861d87d9f052ad8bc5818ca68c756cfda1b6a41aa3fb287b47ffa45bdf0238f7",
+  "subtitle": "Log and sort tap-to-pay purchases for taxes",
+  "tags": [
+   "tap to pay",
+   "purchases",
+   "business",
+   "personal",
+   "taxes",
+   "log"
   ]
  },
  "com.tareq.chromasmith": {
@@ -66775,25 +67060,25 @@
  },
  "com.tx3stn.atolla": {
   "category": "entertainment",
-  "date": "2026-12-20",
-  "description": "atolla is a music player that connects to your Jellyfin server. It offers a seamless offline experience, meaning everything that works online also works offline, including search, scrobbling, playlist creation and editing, and mixes. Features include synchronised multi-room audio playback, gapless playback, and integrations with Lidarr, Playback Reporting, and atolla-stats. The interface is image-focused, with dynamic colour palettes generated from album artwork, prominent artwork and artist logos, and local waveform generation for progress bars. The home tab shows recently added, recently played, and various mixes. The player displays colour palettes from album art, a track waveform progre\u2026",
+  "date": "2026-12-21",
+  "description": "Atolla is an entertainment app featuring a home tab, artist view, players tab, search, and settings. It provides a seamless offline experience where online features like search, scrobbling, playlist management, and mixes also work offline. Enjoy synchronized multi-room audio playback, gapless playback, lyrics search, and local waveform generation. The image-focused interface highlights artist logos and generates dynamic color palettes from album artwork. It also includes integrations with AudioMuse AI, Lidarr, atolla-stats, and Playback Reporting, along with built-in support for feature requests and bug reports.",
   "features": [
-   "Offline Experience",
-   "Multi-Room Audio",
-   "Gapless Playback",
-   "Integrations",
-   "Dynamic Color Palettes"
+   "Seamless offline experience",
+   "Synchronised multi room audio",
+   "Gapless playback",
+   "Lyrics search",
+   "Dynamic colour palettes"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1dc26b925795055a1b29d236f82f37ca9457db9b3a9ea01a8021e1e4271c8dba",
-  "subtitle": "A music player for Jellyfin",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6e65761bbef9e296a3a55b9f410e376e232864b8a37b2164af36583cc6e35e43",
+  "subtitle": "Seamless offline music streaming and multi-room audio",
   "tags": [
    "music",
-   "player",
-   "jellyfin",
    "offline",
-   "gapless",
-   "multi-room"
+   "audio",
+   "player",
+   "playlist",
+   "streaming"
   ]
  },
  "com.tylerhillsman.Stickies": {
@@ -76308,6 +76593,27 @@
    "tools"
   ]
  },
+ "com.zeusjt.jtfiles": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "JT Files lets you share files over your local WiFi network without cables or internet access. Add files inside the application, start the server, and open the displayed address on your computer to download them. Both your iPhone and computer must be connected to the same WiFi network, and iOS will request local network permission upon first use. Install this application using SideStore or LiveContainer.",
+  "features": [
+   "Local WiFi sharing",
+   "No cables required",
+   "No internet needed"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bd11db3628cc8192b7c926ca7a9133490606e8fb8fb797c1bb8d48f1ba5a5684",
+  "subtitle": "Share files over local WiFi without cables or internet",
+  "tags": [
+   "files",
+   "wifi",
+   "share",
+   "local",
+   "transfer",
+   "network"
+  ]
+ },
  "com.zhangfuhao.wqtoolkit": {
   "category": "developer",
   "date": "2026-11-13",
@@ -76408,6 +76714,27 @@
    "tweak",
    "social",
    "stability",
+   "utilities"
+  ]
+ },
+ "com.zhosix.glass": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "Enable liquid glass interfaces on non-iPhone Duo flat iPhones for WeChat, QQ, X, Weibo, Taobao, Xiaohongshu, Bilibili, Dianping, and TikTok via the data layer. Modifies only local app experimental and grayscale configurations without injection, resigning, or jailbreaking. Requires iOS 26 or a newer version.",
+  "features": [
+   "No Injection",
+   "No Resigning",
+   "No Jailbreak",
+   "Local Configuration"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9a6ce95fcf205972bdba67635da01e97a23fb2c626bdc572a106aa49bdb59857",
+  "subtitle": "Enable liquid glass interface for popular apps",
+  "tags": [
+   "interface",
+   "tweaks",
+   "config",
+   "social",
    "utilities"
   ]
  },
@@ -79281,25 +79608,25 @@
  },
  "cz.kolbi.wqfiles": {
   "category": "utilities",
-  "date": "2026-11-15",
-  "description": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
+  "date": "2026-12-21",
+  "description": "Explore internal app data, app groups, extensions and system containers with real app names and icons. Edit plist files and use the hex viewer and editor with automatic backups. Select, move files between apps, compress and extract ZIP archives, and import files or folders. Enjoy syntax highlighting, SQLite database viewing and media playback. Backup, restore and delete app data, and share backups via AirDrop. Clean cache to free up space and use Shortcuts actions for files, cleaning and backups on iOS 16 and later. Compatible with iOS 15 through 27, without jailbreak.",
   "features": [
-   "No Jailbreak Required",
-   "File Browser",
+   "No Jailbreak",
    "Cache Cleaner",
-   "Database Editor",
-   "Backup and Restore"
+   "Plist Editor",
+   "SQLite Viewer",
+   "Shortcuts Support"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b4f9499080aeb9721760b6f11ba60d78c4a4590752c67d0865fc0a556342ab1f",
-  "subtitle": "File browser and app data manager for iOS",
+  "src_hash": "66a736dc4af5cfdf7032fbacfe075214cf30bb82ef0182edfe9ae3cd4bfcb812",
+  "subtitle": "File explorer, app data manager and cache cleaner",
   "tags": [
    "files",
    "manager",
-   "sandbox",
-   "database",
    "cleaner",
-   "backup"
+   "explorer",
+   "utility",
+   "storage"
   ]
  },
  "dance.fitness.app": {
@@ -80443,25 +80770,25 @@
  },
  "dev.seedseeker.ios": {
   "category": "other",
-  "date": "2026-12-12",
-  "description": "Seed Seeker is an extremely fast seed finder for Shattered Pixel Dungeon, written in Rust. It offers native apps for Android, iOS, Linux, macOS, and Windows, and a web app for in-browser searches. The tool is 4.7 to 25.4 times faster than Java seed finders on benchmark queries. It supports rich queries for melee and thrown weapons, armor, wands, and rings. Users can share searches via short links, scout daily runs for any date, and explore interactive maps with fullscreen floors, the Imp Vault, secrets, and the Rat King. The app uses Material 3, GTK 4 and libadwaita, SwiftUI, and WinUI 3 for native interfaces.",
+  "date": "2026-12-21",
+  "description": "Seed Seeker is an extremely fast seed finder for Shattered Pixel Dungeon, written in Rust. It delivers significantly faster performance than Java seed finders on benchmark queries. Create rich queries with multiple requirements across melee and thrown weapons, armor, wands, and rings. Share your searches easily using short links. Scout today's UTC daily run, or choose any past or future date. Explore interactive fullscreen floors and the Imp Vault, reveal secrets, and find the Rat King.",
   "features": [
-   "4.7\u201325.4\u00d7 faster than Java see",
-   "Rich queries for weapons, armo",
-   "Share search via short links",
-   "Daily scouting for any date",
-   "Interactive maps with secrets "
+   "Fast performance",
+   "Rich queries",
+   "Share links",
+   "Daily scouting",
+   "Interactive maps"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e34346fc80139d5705c815f3d4a15950653bcd7574328fe6f5e3059d64cf724d",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ed83dfc6f5f912527d1110f188fcabfebf41b419255c23bd373bf214d0b3f2c3",
   "subtitle": "Fast seed finder for Shattered Pixel Dungeon",
   "tags": [
-   "shattered-pixel-dungeon",
-   "seed-finder",
-   "rust",
-   "daily-run",
-   "maps",
-   "search"
+   "seed",
+   "finder",
+   "shattered",
+   "pixel",
+   "dungeon",
+   "rust"
   ]
  },
  "dev.sparkison.tv": {
@@ -82976,6 +83303,73 @@
    "apps"
   ]
  },
+ "io.github.jatsrahul.oss.aiengine": {
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "AI Engine enables artificial intelligence for all Open Source App Store applications using one model per device. It automatically uses Apple Intelligence if available, or lets you install a standard offline model of about 250 megabytes. All processing remains on your device with no account, server or API key required. Model updates are downloaded, checked and tested before switching, keeping the previous version if any check fails. You can also choose to update automatically over Wi-Fi.",
+  "features": [
+   "Fully offline",
+   "No account needed",
+   "No server required",
+   "No API key needed",
+   "Open source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3f3894475d8c6a5c57abae84a9129310ae3d30259c6bfaef051d87517fbffc3e",
+  "subtitle": "Bring offline AI to your apps",
+  "tags": [
+   "ai",
+   "offline",
+   "utilities",
+   "open source",
+   "model"
+  ]
+ },
+ "io.github.jatsrahul.oss.fuel": {
+  "category": "lifestyle",
+  "date": "2026-12-21",
+  "description": "Track food, macros, water, weight, sleep, workouts, supplements, cigarettes, caffeine and custom items simply by chatting or scanning packaged-food nutrition labels. Every change is shown first and can be undone. Fuel remembers your usual foods, calculates daily calorie and protein targets, and displays colourful charts, streaks and a month calendar. Chat uses the free AI Engine app, Apple Intelligence or an on-device model, while quick commands and label scanning work without AI. All data is stored only on your iPhone with no account or server required. Export your data as JSON or CSV at any time.",
+  "features": [
+   "No Account Required",
+   "On-Device Storage",
+   "Label Scanning",
+   "JSON and CSV Export"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2880ccbf49b03f84863b5951b03aa8dc3c403518df0e549d5a6fb65f513646d6",
+  "subtitle": "Chat-first daily tracker for food, habits and health",
+  "tags": [
+   "tracker",
+   "food",
+   "health",
+   "macros",
+   "chat",
+   "privacy"
+  ]
+ },
+ "io.github.jatsrahul.oss.gym": {
+  "category": "lifestyle",
+  "date": "2026-12-21",
+  "description": "A free, ad-free gym and workout tracker. Plan routines, log sets with a rest timer, view progress charts and personal records, and track body weight. All data is stored locally on your iPhone with no account or server required. Use the built-in assistant to log sets, manage workouts, create routines and view charts using Apple Intelligence or the store AI Engine app, with confirmation and undo for all changes. Export data anytime as JSON or CSV, and import from Strong, Hevy, FitNotes and Apple Health.",
+  "features": [
+   "No Ads",
+   "Local Storage",
+   "Rest Timer",
+   "Data Export",
+   "Data Import"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2959d19d29c114a9e95cab34cdd6e7570c6749501fd74b23d5632f6ccdd946be",
+  "subtitle": "Track workouts, log sets and monitor progress privately",
+  "tags": [
+   "gym",
+   "workout",
+   "fitness",
+   "tracker",
+   "routine",
+   "health"
+  ]
+ },
  "io.github.johnny901901901.applesauce": {
   "category": "games",
   "date": "2026-11-24",
@@ -83145,24 +83539,22 @@
  },
  "io.github.nikitasud.latentjam.kmp": {
   "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "LatentJam is an open-source music player that prioritizes privacy. It requires no account, includes no analytics, and displays no ads. On Android, the app does not request internet permission. The app is currently available for sideloading on iPhone and Android, but not on the App Store or Google Play. To help it get onto Google Play, Google requires at least 12 people to join a closed test for 14 consecutive days. Joining takes about a minute: join the testers group, tap 'Become a tester' on the test page, and install.",
+  "date": "2026-12-21",
+  "description": "Participate in the closed test to help LatentJam get onto Google Play. Google requires at least 12 people in a closed test for 14 days in a row before the app can go public. Joining takes a minute: join the testers group, then tap Become a tester on the test page and install. The app features no account requirements, no analytics, no ads, and no internet permission on Android.",
   "features": [
    "No Ads",
    "No Account",
-   "No Analytics",
-   "No Internet Permission"
+   "No Analytics"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "145c917f58ad52143c8df8662e2660649b952e541638778b8dc5811e9c679881",
-  "subtitle": "Open-source music player with privacy focus",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "29af85a1f3a7447f601943531e759507867b2c81d8bda5e53fc6cce20a4d01e4",
+  "subtitle": "Help test and publish LatentJam on Google Play",
   "tags": [
-   "music",
-   "player",
-   "privacy",
-   "open-source",
-   "sideload",
-   "test"
+   "latentjam",
+   "tester",
+   "closed test",
+   "google play",
+   "entertainment"
   ]
  },
  "io.github.normalllll.freepiv": {
@@ -83357,24 +83749,18 @@
  },
  "io.github.saschb2b.cyberworldendless": {
   "category": "games",
-  "date": "2026-11-21",
-  "description": "Play runs using your own unmodified Mega Man Battle Network 6 ROM. Optional support is available for Battle Network 5 and Battle Network 4 to include their areas, viruses, and tournaments, and to enable online features like NetBattles, trades, and the DeepNet. Capcom data is not included, and a ROM is required to play. Access the player guide, project page, discussions, host a Net Square, and view developer links.",
-  "features": [
-   "Requires own ROM",
-   "Optional BN5 and BN4 support",
-   "Online NetBattles",
-   "Trading",
-   "Host a Net Square"
-  ],
+  "date": "2026-12-21",
+  "description": "Host a Net Square and access the player's guide, project page, and discussions. You must bring three unmodified US ROMs from your own cartridges: Battle Network 6: Cybeast Gregar GBA, Battle Network 5: Double Team DS NDS, and either the Red Sun or Blue Moon edition of Battle Network 4 GBA. No downloads or game data are included with the page, and the application checks for your required ROM files.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "3d44de2e7f20200858c5616f614c50e7c16297491f5c958892ec7c6aaa63bc84",
-  "subtitle": "Fan-made battle network game and guide",
+  "src_hash": "6cf55a323c976d65e6311553f2682ff5bd934323d7766f2f646ca54cd802351e",
+  "subtitle": "Host a Net Square using your own ROMs",
   "tags": [
-   "cyberworld",
-   "battlenetwork",
-   "netbattle",
-   "rom",
-   "strategy"
+   "net square",
+   "battle network",
+   "rom host",
+   "multiplayer",
+   "retro"
   ]
  },
  "io.github.scripta": {
@@ -103700,20 +104086,25 @@
   ]
  },
  "org.ppsspp.ppsspp-free": {
-  "category": "other",
-  "date": "2026-11-13",
-  "description": "PPSSPP is a PSP emulator for iOS written in C++.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e89b351c928cfdc86f118d2b6117029de81a027881da568413c77eeff289d00d",
-  "subtitle": "PSP emulator for iOS written in C++",
+  "category": "games",
+  "date": "2026-12-21",
+  "description": "Play PSP games in HD with fast save and on-screen or Bluetooth controls. This open-source emulator delivers improved performance in demanding games using JIT. Import your own game copies, as games are not included with the app.",
+  "features": [
+   "HD resolution",
+   "Fast save",
+   "Bluetooth controls",
+   "JIT support",
+   "Open source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "21eaef0928ece921e473fcaeef2441acd9a39cbb3dbb694a8cd3821dcf88800b",
+  "subtitle": "The well-known PSP emulator for iOS",
   "tags": [
    "psp",
    "emulator",
-   "ios",
-   "cpp",
-   "henrik",
-   "rydgard"
+   "gaming",
+   "retro",
+   "console"
   ]
  },
  "org.ppsspp.ppsspp-gold": {
@@ -105744,19 +106135,24 @@
  },
  "stream.yattee.app": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "Yattee is a privacy-focused YouTube player for iOS. It supports Invidious and Piped. This is a 2.0.0 beta, not a stable release. It requires iOS 18 or later and may contain bugs.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6dda22fa5d177cdb470a6dbdaa8e59e96be3c20ab641db39467af8cc6e341c49",
-  "subtitle": "Privacy-focused YouTube player for iOS",
+  "date": "2026-12-21",
+  "description": "Yattee is an open source video player for iPhone, iPad, Apple TV and Mac with a focus on privacy. Watch videos from YouTube and other platforms through public instances or your own server without a Google account and without tracking. Features include picture-in-picture, background audio, SponsorBlock to skip sponsorships, playback queue and history. It is a legal open source app and not YouTube Premium. Availability depends on public instances; if one fails, you can switch to another in the settings.",
+  "features": [
+   "Open Source",
+   "No Google Account Needed",
+   "Privacy Focused",
+   "SponsorBlock",
+   "Background Audio"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9b346212ebe6521932aa73245a6fde9dca7c8b0f8bf7b81a6d9ac016c8b4fdb8",
+  "subtitle": "Privacy-focused open source video player",
   "tags": [
-   "youtube",
+   "video",
    "player",
    "privacy",
-   "invidious",
-   "piped",
-   "ios"
+   "streaming",
+   "opensource"
   ]
  },
  "studio.gameberry.idlehunter": {
@@ -106863,19 +107259,20 @@
   ]
  },
  "videoeditor.app": {
-  "category": "photo-video",
-  "date": "2026-11-09",
-  "description": "VideoStudio is a video editing application. This version has subscription features unlocked, providing access to premium editing tools and content without a recurring payment.",
+  "category": "utilities",
+  "date": "2026-12-21",
+  "description": "VideoEditor is a video editing application. This version comes with the subscription unlocked, giving you access to all features and content included in the subscription package without requiring a separate purchase or active paid plan.",
   "features": [
    "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "894fc3ccc1b38e9ec5beadc560eddbddfba439dfa41b04b1ead55e64b2d95d34",
-  "subtitle": "Video editing with subscription features unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e7ad78c6b079285fd03a9afae9b34f6236773c7fb4f015f70942ad5f0a3f4251",
+  "subtitle": "Edit videos with subscription unlocked",
   "tags": [
-   "video editing",
-   "unlocked",
-   "premium features"
+   "video",
+   "editor",
+   "editing",
+   "unlocked"
   ]
  },
  "vintage.photo.editor.retro.aesthetic.effect": {
