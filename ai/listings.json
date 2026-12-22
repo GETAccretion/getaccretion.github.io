@@ -25239,20 +25239,23 @@
  "com.google.ios.youtube": {
   "category": "entertainment",
   "date": "2026-12-22",
-  "description": "YouProEXTRA is a YouTube IPA builder packed with customizable tweaks. Also known as Youtubemaxxing, this application provides direct links to official GitHub release assets and requires manual signing and installation.",
+  "description": "YouProEXTRA is a modified YouTube client for iOS that enhances your viewing experience. Enjoy uninterrupted videos with built-in ad blocking and background playback support. Save videos for offline viewing and use picture-in-picture mode. The app also includes iSponsorBlock integration to automatically skip sponsor segments, along with a wide variety of customizable tweaks to tailor the interface and functionality to your preferences.",
   "features": [
-   "Customizable tweaks",
-   "IPA builder"
+   "No Ads",
+   "Background Playback",
+   "Downloads",
+   "PiP",
+   "Customizable Tweaks"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6c65e8620a328b33823ffe11ae55a95d6468591349a7c07d4a371e9ea9079f07",
-  "subtitle": "YouTube IPA builder with customizable tweaks",
+  "src_hash": "f7f68b1a1ae2c38913da23aa8ba64f6d2b4ed418032a042dc1f3345d6ce58d0a",
+  "subtitle": "YouTube mod with ad blocking and playback tweaks",
   "tags": [
    "youtube",
-   "ipa",
-   "builder",
-   "tweaks",
-   "entertainment"
+   "mod",
+   "video",
+   "playback",
+   "utilities"
   ]
  },
  "com.google.ios.youtube.asjtube.1.4.0": {
@@ -30288,24 +30291,18 @@
  },
  "com.huami.gestultx": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "GestaltX is an open source MobileGestalt editor for iPhone and iPad created by huamidev. It lets you edit MobileGestalt directly on your device to unlock hidden features. Features include device presets and region code settings, a CacheExtra field editor to search, add, edit, and delete keys, and verified backups and restoration. It also includes extras such as PosterBoard dot tendies wallpapers, app launch images, and system sounds. It is available in Spanish and several other languages. Requires iOS or iPadOS 27.0 to 27.3 beta 1 for on-device editing. Back up your data before making changes.",
-  "features": [
-   "Open source",
-   "Device presets",
-   "CacheExtra editor",
-   "Verified backups",
-   "Multilingual support"
-  ],
+  "date": "2026-12-22",
+  "description": "GestaltX is a MobileGestalt editor that allows users to adjust region codes, device presets, and backup configurations. The app supports 7 languages and requires iOS 26.0 or later. Unsigned installation packages are sourced from upstream releases. The source code is licensed under GPL-3.0.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4db09d683d90f58f47902efbb60fbbf6067f048c758f38e94977e4db8720415e",
-  "subtitle": "MobileGestalt editor for iPhone and iPad",
+  "src_hash": "52157a3ef642bc4b9605d5310732ae96a197f913e91626c656413844d5fac335",
+  "subtitle": "MobileGestalt editor for iOS devices",
   "tags": [
    "mobilegestalt",
    "editor",
-   "system",
+   "region code",
    "backup",
-   "tweaks",
+   "configuration",
    "utilities"
   ]
  },
@@ -41061,17 +41058,18 @@
  "com.loxis.app": {
   "category": "utilities",
   "date": "2026-12-22",
-  "description": "Use your Wear OS watch with iPhone for notifications, calls, music, two-way Find, manual clipboard transfers, L Drop and Bluetooth internet. The standard IPA includes the battery widget. Install the watch app separately with Loxis-Watch.zip on Windows, macOS or Linux.",
+  "description": "Use your Wear OS watch with iPhone for notifications, calls, music, two-way Find, L Drop and Bluetooth internet. On supported devices, Apple\u2019s built-in Batteries widget shows your watch\u2019s charge on iPhone. Loxis includes the watch battery Live Activity, L Drive in Files and Send to L Drop in the Share Sheet. Install the watch app separately with Loxis-Watch.zip.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8502c2060bb131335b8c5743cdbe3e9785797ae72c82639ad382a6e317dd7722",
+  "src_hash": "9ab07756a38c8aaa5ce1a359ac16762adcb7f3ec6d6634d425a84b44a8049c9e",
   "subtitle": "Connect your Wear OS watch with your iPhone",
   "tags": [
    "wear os",
    "iphone",
-   "bluetooth",
+   "smartwatch",
    "notifications",
-   "smartwatch"
+   "bluetooth",
+   "companion"
   ]
  },
  "com.lrdsnow.test": {
@@ -58920,18 +58918,19 @@
  },
  "com.shrubhub.moes.a1770927442.a3128": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube Music 9.50.2 Ultimate Enhanced 2.4.1 is a version of the YouTube Music app from Moe's App Hub. It is based on version 9.50.2. The app is labeled as Ultimate Enhanced 2.4.1. No further details are provided in the source text.",
+  "date": "2026-12-22",
+  "description": "YouTube Music version 9.51.1 Ultimate Enhanced 2.4.1 provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "138a9446a1fdded9f8a413ef96bf07c0e84e31fcad5b6dfb90ab800411a21ac0",
-  "subtitle": "YouTube Music 9.50.2 Ultimate Enhanced 2.4.1",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8319d78120f9dc152081231697af93e9dd474e523198a15579e415498a11c822",
+  "subtitle": "YouTube Music 9.51.1 Ultimate Enhanced 2.4.1",
   "tags": [
-   "youtube music",
+   "youtube",
    "music",
-   "app",
    "enhanced",
-   "ultimate"
+   "moe",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1772057135.a2174": {
@@ -59376,21 +59375,17 @@
  },
  "com.shrubhub.moes.a1784208275.a1417": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "This app provides YouTube with multi settings. To open the multi settings, use the button under the YouTube settings or hold anywhere within the app. Avoid signing with esign.",
-  "features": [
-   "Multi settings",
-   "No sign required"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "748fd2c69957ff46f4ebded519896e49bcfbe3eb11af4af6b710954c7cee0a6d",
-  "subtitle": "YouTube with multi settings",
+  "date": "2026-12-22",
+  "description": "YouTube client app developed by Moe's App Hub. Do not sign with esign. To open multi settings, use the button under the youtube settings or hold anywhere within the app.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0d49588f4df03f42d67ade9119778a3752043f6f55e2b29f0b824bc199e907ce",
+  "subtitle": "YouTube client with multi settings",
   "tags": [
    "youtube",
    "video",
-   "settings",
-   "multi",
-   "app"
+   "client",
+   "streaming"
   ]
  },
  "com.shrubhub.moes.a1784255506.a1598": {
@@ -59411,20 +59406,19 @@
  },
  "com.shrubhub.moes.a1784308782.a8867": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "Youtube 21.50.4 Moe YTPlus 6.0.2 Paid from Moe's App Hub.",
-  "features": [
-   "Paid"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "dbb49968ffc4bd65a003acb7f4a294484dedc04417d4df07915e6774368167e9",
-  "subtitle": "Youtube 21.50.4 Moe YTPlus 6.0.2 Paid",
+  "date": "2026-12-22",
+  "description": "YouTube 21.51.1 Moe YTPlus 6.0.2 Paid from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "3890a2119e58e8792b91be0c01d21a13d7d478abe6d64d46550cb218baf0f3f0",
+  "subtitle": "YouTube client with YTPlus enhancements",
   "tags": [
    "youtube",
-   "video",
-   "paid",
    "moe",
-   "ytplus"
+   "ytplus",
+   "paid",
+   "video",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1784605604.a5405": {
@@ -59499,18 +59493,19 @@
  },
  "com.shrubhub.moes.a1784605684.a1911": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube 21.50.4 Moe SY 2.0 is an app from Moe's App Hub. The app is a version of YouTube with the identifier Moe SY 2.0. No additional features or details are provided in the source material.",
+  "date": "2026-12-22",
+  "description": "YouTube 21.51.1 Moe SY 2.0 is an application provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "de4e71a1eb9637e32f7703e4c35d3450463fbf3b90e761785e09a06bb4fc4871",
-  "subtitle": "YouTube 21.50.4 Moe SY 2.0",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ba89b2e8c868857c7a801bc0bc209c909fea7f571c3a6ef29f55d3d7526e3c78",
+  "subtitle": "YouTube client from Moe's App Hub",
   "tags": [
    "youtube",
    "moe",
-   "sy",
    "app",
-   "video"
+   "hub",
+   "video",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1784605700.a7919": {
@@ -59981,18 +59976,33 @@
    "nfb"
   ]
  },
+ "com.shrubhub.moes.a1797276710.a2614": {
+  "category": "other",
+  "date": "2026-12-22",
+  "description": "Facet 0.2.6 Moe is an application developed by Moe's App Hub.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "69d96468545c8fb830266ba23a90e191d7af12eb9195d6911c103700114573ea",
+  "subtitle": "Facet 0.2.6 Moe application",
+  "tags": [
+   "facet",
+   "moe",
+   "app"
+  ]
+ },
  "com.shrubhub.moes.a1797279373.a8097": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Discord 359.0 Moe Unbound 1.13.2 from Moe's App Hub. The app is a version of Discord, a communication platform. The source provides no additional details about features or functionality.",
+  "date": "2026-12-22",
+  "description": "Discord 359.1 Moe Unbound 1.13.2 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "976269b51ad57a163dbc37ce3a9fdb86e4cc461b74a934e12d75ca25c850b459",
-  "subtitle": "Discord 359.0 Moe Unbound 1.13.2",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7614e09539d7b91885eaf6be74d828eaa506e739fa4f62d4428c6cb8639cf6d1",
+  "subtitle": "Discord 359.1 Moe Unbound 1.13.2",
   "tags": [
    "discord",
+   "moe",
+   "unbound",
    "chat",
-   "communication",
    "social"
   ]
  },
@@ -60014,22 +60024,20 @@
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
   "date": "2026-12-22",
-  "description": "LocalDevVPN is a local VPN designed to make SideStore work on iOS without requiring a Mac. This fork includes the /32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows you to install and renew apps using SideStore with a free Apple account. It works alongside an anisette server configured in SideStore. No computer or USB cable is required after the initial installation. This application is created and maintained by SiamSadik and distributed via sideloading.",
+  "description": "LocalDevVPN is a local VPN designed to make SideStore work on iOS without requiring a Mac or a USB cable after initial setup. This fork includes the /32 peer route fix for iOS 26.4+ lockdown subnet checks. It allows you to install and renew apps via SideStore using a free Apple ID and works alongside an anisette server configured within SideStore. Created and maintained by SiamSadik under the NOASSERTION license, this open source tool is distributed via sideloading methods such as SideStore, AltStore, or iloader.",
   "features": [
-   "Local VPN",
-   "Peer route fix",
-   "SideStore support",
-   "No computer required"
+   "Open Source",
+   "No Computer Needed"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9523e7aa03b409ce675d19b341b3abfe044a9b5e70b4397e21f44842e4ab5fea",
-  "subtitle": "Local VPN for SideStore on iOS",
+  "src_hash": "43d1350c2bcaf51497eb02fd1269c32a8d6eb6423812866a5885809a546532f3",
+  "subtitle": "Local VPN for SideStore without a computer",
   "tags": [
    "vpn",
    "sidestore",
-   "ios",
-   "developer",
-   "network"
+   "development",
+   "network",
+   "ios"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -83206,22 +83214,17 @@
  "io.github.emupc.EmuPC": {
   "category": "games",
   "date": "2026-12-22",
-  "description": "Run real Windows games on your iOS devices. Sign in to Steam, GOG, Epic, EA or itch.io, download games you own, and play using a controller, touch controls, or keyboard and mouse. Access all your stores in one library with will-it-run estimates for every game. Supports Steam achievements, DLC, Workshop, Cloud saves, friends and invites. Features auto-fit memory management, one-tap touch controls built from key bindings, instant replay, second phone trackpad support, and TV output. Requires JIT via StikDebug or the built-in helper. Free and open source under GPL-3.0.",
-  "features": [
-   "Open Source",
-   "Controller Support",
-   "Cloud Saves",
-   "Instant Replay"
-  ],
+  "description": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse. JIT is required.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "bc5f1a8552fd10f38cdc59c4223610ec76aae03d3523c793b9c72186b6ae43d0",
-  "subtitle": "Play real Windows games on iPhone and iPad",
+  "src_hash": "7f0edd1d23045a9bc58386b699b0cf0d8af30f681e051147a2f62a16be01114d",
+  "subtitle": "Run PC games on iPhone and iPad",
   "tags": [
    "windows",
    "games",
-   "steam",
    "emulator",
-   "pc"
+   "pc",
+   "steam"
   ]
  },
  "io.github.friesi23.mhabit": {
