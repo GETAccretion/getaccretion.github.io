@@ -1192,23 +1192,23 @@
  },
  "app.alice.videos": {
   "category": "entertainment",
-  "date": "2026-12-20",
-  "description": "A video player for Alice, made by the family: it only plays files stored on the device.\n\nHOW IT WORKS\n\u2022 Videos are added via the Files app: each folder inside 'Videos' becomes a channel, and the file name becomes the title.\n\u2022 The home screen shows channels; inside each one, a grid of large thumbnails.\n\u2022 The player is full-screen, with large glass buttons, and resumes from where you left off.\n\nKIDS MODE\nOn by default: Alice sees only Home and Recents. The Settings tab appears, but requires a daily passcode before opening settings.\n\nPRIVACY\nNothing leaves the device: no account, no internet, no analytics. The app only reads video files stored on the iPhone or iPad.\n\nRequires iOS 26 or iPadOS\u2026",
+  "date": "2026-12-22",
+  "description": "Um player de v\u00eddeo para a Alice, feito pela fam\u00edlia: s\u00f3 toca os arquivos que est\u00e3o no pr\u00f3prio aparelho. Os v\u00eddeos entram pelo app Arquivos: cada pasta dentro de V\u00eddeos \u00e9 um canal e o nome do arquivo vira o t\u00edtulo. A tela inicial mostra os v\u00eddeos em cart\u00f5es grandes, com bot\u00f5es no alto para escolher o canal, e tem busca por nome. O player \u00e9 em tela cheia, retoma do ponto onde parou e os v\u00eddeos trocados no servidor saem tamb\u00e9m do aparelho. Modo Crian\u00e7a ligado por padr\u00e3o. Nada sai do aparelho: sem conta, sem internet, sem analytics. Requer iOS 26 ou iPadOS 26.",
   "features": [
-   "No Account",
-   "No Ads",
-   "Kids Mode",
-   "Resume Playback"
+   "Modo Crian\u00e7a",
+   "Sem internet",
+   "Sem analytics",
+   "Busca por nome"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "25844d3420e218b14a6d3faa844edcc7d8b5f702bd0f5044aa5b8a5af2101043",
-  "subtitle": "Video player for Alice, made by family",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f8f21da6303bc7f80b2b9ff8726f8c91b1decbe7fd8a52cd3abf07e8f453b7d1",
+  "subtitle": "Um player de v\u00eddeo para a Alice, feito pela fam\u00edlia",
   "tags": [
    "video",
    "player",
-   "offline",
-   "kids",
-   "family"
+   "crianca",
+   "familia",
+   "offline"
   ]
  },
  "app.altriayu.jellume": {
@@ -25237,21 +25237,22 @@
   ]
  },
  "com.google.ios.youtube": {
-  "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "YouTubeOLED is a video player application that comes with Premium features injected. The app allows users to watch videos without interruptions. It is provided by an unknown developer and is categorized under photo and video. The app is designed for video playback and includes the premium experience directly within the app.",
+  "category": "entertainment",
+  "date": "2026-12-22",
+  "description": "YouProEXTRA is a YouTube IPA builder packed with customizable tweaks. Also known as Youtubemaxxing, this application provides direct links to official GitHub release assets and requires manual signing and installation.",
   "features": [
-   "Premium Injected"
+   "Customizable tweaks",
+   "IPA builder"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "32741aa72afb11ba3ef772942c7ef5b7982d37ff4039c6e1073d8ec2ee8229aa",
-  "subtitle": "Video player with Premium injected",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6c65e8620a328b33823ffe11ae55a95d6468591349a7c07d4a371e9ea9079f07",
+  "subtitle": "YouTube IPA builder with customizable tweaks",
   "tags": [
    "youtube",
-   "video",
-   "player",
-   "premium",
-   "streaming"
+   "ipa",
+   "builder",
+   "tweaks",
+   "entertainment"
   ]
  },
  "com.google.ios.youtube.asjtube.1.4.0": {
@@ -42207,22 +42208,25 @@
  },
  "com.matthewfecher.SwiftRadio": {
   "category": "entertainment",
-  "date": "2026-11-06",
-  "description": "Swift Radio is an open-source iOS radio application built with SwiftUI. The project serves as a foundation used by over 80 apps on the App Store. An Android version is also available as Swift Radio Android.",
+  "date": "2026-12-22",
+  "description": "Swift Radio is an open-source SwiftUI starter app for internet radio. Fork it, add your stations to stations.json and customize the artwork, colors and controls for your app. Stream live radio with background audio playback, seek and track progress in audio files with a known duration, and use Apple CarPlay support. View album art and track metadata from streams and the iTunes API, and use lock screen and Control Center integration. Load multiple stations from a local or remote JSON file, use pull to refresh and an optional search bar, utilize localization-ready Xcode String Catalog, and include an about screen with email, sharing, and external links.",
   "features": [
-   "Open Source",
-   "SwiftUI"
+   "Background audio",
+   "Apple CarPlay",
+   "Metadata support",
+   "JSON stations",
+   "Localization ready"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "01d05295320e0729c2a6d5ec0da66f51f9114e686e224011f092c05140fff755",
-  "subtitle": "Open-source radio app with SwiftUI",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ebe3c32dafd717f42fed44ca0b799e577f6dcb47a6eacc8e9a8fe3453d74d74b",
+  "subtitle": "Open-source SwiftUI starter app for internet radio",
   "tags": [
    "radio",
-   "open-source",
    "swiftui",
    "streaming",
+   "music",
    "audio",
-   "player"
+   "open source"
   ]
  },
  "com.matthw.1.seekarr": {
@@ -58816,18 +58820,21 @@
  },
  "com.shrubhub.moes.a1768418940.a1946": {
   "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Swiftgram Pro is a messaging app that offers an extra version with additional features. The app includes a settings menu where users can hold down the \"ask a question\" option.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9a21a402595a2e59bd17a2a7e412e98743f0bc9580ab89b2fef465487fc0037f",
-  "subtitle": "Swiftgram Pro 13.0 TG Extra 1.7.7",
+  "date": "2026-12-22",
+  "description": "Swiftgram Pro is a modified Telegram client application. Access the ask a question option by holding it down under the settings menu.",
+  "features": [
+   "Cracked Latest",
+   "Extra Features"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bc443130f3593fe293b9c3d56abc85408fb57b06883a98cd9d21c7fd0a3373ab",
+  "subtitle": "Telegram client with extra features",
   "tags": [
-   "messaging",
-   "swiftgram",
    "telegram",
-   "extra",
-   "settings"
+   "swiftgram",
+   "chat",
+   "messaging",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1768431327.a4203": {
@@ -59879,16 +59886,19 @@
  },
  "com.shrubhub.moes.a1794431727.a7837": {
   "category": "utilities",
-  "date": "2026-12-19",
-  "description": "WQFilesMoe is a cache cleaner utility for managing and clearing cached files on your device.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3d374a6d2ffebef28672fbf8b1edb574700e7d21851cb1e958f73d6383993a1b",
-  "subtitle": "Cache cleaner utility",
+  "date": "2026-12-22",
+  "description": "WQFilesMoe cache cleaner version 0.9.80 patched from Moe's App Hub.",
+  "features": [
+   "Patched version"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b3bacfd906f02dbf4d587e839c01e6d96da4bfc9b971e1a067aa827c325e6d3b",
+  "subtitle": "Cache cleaner utility by Moe's App Hub",
   "tags": [
    "cache",
    "cleaner",
-   "utility"
+   "utility",
+   "files"
   ]
  },
  "com.shrubhub.moes.a1794431730.a9261": {
@@ -64853,20 +64863,20 @@
   ]
  },
  "com.tapstub.app": {
-  "category": "utilities",
-  "date": "2026-12-21",
-  "description": "TapStub logs your tap-to-pay purchases and sorts them into business and personal categories for tax time. This is test build 30, released on 20 Dec 2026.",
+  "category": "other",
+  "date": "2026-12-22",
+  "description": "TapStub logs your tap-to-pay purchases and sorts them into business and personal categories for tax time. This is test build 31, released on December 21, 2026.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "861d87d9f052ad8bc5818ca68c756cfda1b6a41aa3fb287b47ffa45bdf0238f7",
+  "src_hash": "732957d870405d44e776f43ee30abd7216a06115ec847badbaf4ee1f8c84a3b9",
   "subtitle": "Log and sort tap-to-pay purchases for taxes",
   "tags": [
    "tap to pay",
    "purchases",
+   "taxes",
    "business",
    "personal",
-   "taxes",
-   "log"
+   "tracker"
   ]
  },
  "com.tareq.chromasmith": {
@@ -75401,24 +75411,17 @@
  },
  "com.wrngwrld.Chanyan": {
   "category": "social",
-  "date": "2026-11-12",
-  "description": "Browse all boards in one place with your favorites first and a unified thread feed. View threads in a grid or a list sorted by bump order, newest, oldest, replies, or images. Search specific boards or the entire platform, hide threads using keywords or regex, and open threads directly from links. Read threads with nested replies organized under parent posts and folded away with a tap, or switch to a flat chronological list. Hold any post to hide it or filter out specific posters by ID, name, tripcode, or country. Filter replies using keywords and tap a poster ID to view all their posts within a thread.",
-  "features": [
-   "Grid or list view",
-   "Keyword and regex filters",
-   "Nested replies",
-   "Poster filtering",
-   "Universal search"
-  ],
+  "date": "2026-12-22",
+  "description": "Browse all boards in one place with your favorites first and a feed of threads from all boards. View threads in a grid or a list, and sort them by bump order, newest, oldest, replies, or images. Search your favorite boards or all of 4chan. Hide threads by keyword or regex, highlight threads to see them first, and open threads by pasting a 4chan link. Read threads with replies nested under the post they answer and fold them away with a tap, or view them as a flat list in the order they were posted.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "cdd4864e75c2e7f30f4c545a4335b07300f0e53e06539007c81295a0075ce3f3",
-  "subtitle": "Browse and read your favorite image boards",
+  "src_hash": "7551821c8e996487cc8bcd8d6d9304d2d1a7b7c4966ef687b7656a547f2d8993",
+  "subtitle": "Browse and read your favorite boards",
   "tags": [
-   "browsing",
+   "browser",
    "boards",
    "threads",
-   "reader",
-   "social",
+   "feed",
    "forum"
   ]
  },
@@ -83628,25 +83631,22 @@
  },
  "io.github.possiblypengu.readileaf": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "ReadiLeaf is an e-reader and audiobook player for iOS, linked to BookMaster. All books, covers, positions, and the library are stored on the device. The app is built with native SwiftUI (iOS 17+) using the Readium toolkit. The Xcode project is available at the top of the repository.",
+  "date": "2026-12-22",
+  "description": "Vivarium is a native e-reader and audiobook player for iOS linked to BookMaster. Everything runs directly on the device, keeping your books, covers, reading positions, and library within the application. Built using SwiftUI and the Readium toolkit, this app requires iOS 17 or later.",
   "features": [
-   "Offline library",
+   "E-reader",
    "Audiobook player",
-   "Native SwiftUI",
-   "Readium toolkit",
-   "iOS 17+"
+   "Device storage"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b3239675544c866ebffadf0a7470f87ba84faced5feb65d9627e5c3cdac08c7a",
-  "subtitle": "Offline e-reader and audiobook player for iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "011c203eb8a7210abdaf96a19c4dafb86274546ac985048ab8e79da69d8afe4e",
+  "subtitle": "E-reader and audiobook player for iOS",
   "tags": [
-   "ereader",
-   "audiobook",
    "reader",
-   "offline",
-   "bookmaster",
-   "ios"
+   "audiobook",
+   "books",
+   "library",
+   "swiftui"
   ]
  },
  "io.github.reefbarman.iplay5": {
