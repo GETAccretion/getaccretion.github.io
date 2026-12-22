@@ -1433,23 +1433,23 @@
  },
  "app.cogwheel.conduit": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "Native iOS client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents. Chat with the AI on your own server. Features real-time responses and full conversation history from your server. Includes voice dictation and voice call mode with the AI. Send images and files in conversations, take notes, organize with folders, choose models, and view formatted responses. Requires your own server or a compatible API as the app does not include built-in AI.",
+  "date": "2026-12-22",
+  "description": "Connect to your own AI server including Open WebUI, LibreChat, Ollama, Hermes agents, or any OpenAI-compatible API. Get real-time responses and full chat history from your server. Features include voice dictation and voice call mode with the AI, image and file support in conversations, notes, folders, model selection, and formatted responses. Please note that this app requires your own server or a compatible API and does not include built-in AI.",
   "features": [
-   "Open WebUI support",
-   "Ollama compatible",
-   "Voice call mode",
-   "File and image sharing"
+   "Real-time responses",
+   "Voice chat mode",
+   "File and image support",
+   "Model selection"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6babf81852d80c8ea78af54a0e35b9b55a9e18569d8dd3cfb3e97e6b65301976",
-  "subtitle": "Native client for Open WebUI, LibreChat, Ollama and API",
+  "src_hash": "4a200a939569067617c61e1e9b85ae3d76c2aa3f3c1818834f0ef558eb758ded",
+  "subtitle": "Native client for Open WebUI, LibreChat and Ollama",
   "tags": [
    "ai",
    "chat",
    "ollama",
    "client",
-   "utility"
+   "server"
   ]
  },
  "app.concat.editor": {
@@ -21165,6 +21165,23 @@
    "gaming"
   ]
  },
+ "com.example.dongmangongheguo": {
+  "category": "entertainment",
+  "date": "2026-12-22",
+  "description": "This entry links to an IPA provided by Shuheng Cloud Drive. The package displays the name Guoguo; the developer and official distribution source are unverified, and no on-device installation test has been performed.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f5d6dfd57a64c4554359bae5646b03242578e10b297a633b7ec98a8e7085b90e",
+  "subtitle": "Anime app (unverified IPA)",
+  "tags": [
+   "anime",
+   "guoguo",
+   "ipa",
+   "unverified",
+   "cloud",
+   "drive"
+  ]
+ },
  "com.example.kazumi": {
   "category": "entertainment",
   "date": "2026-12-14",
@@ -39190,20 +39207,21 @@
  },
  "com.lappir.keto": {
   "category": "lifestyle",
-  "date": "2026-12-21",
-  "description": "Ketoapp provides access to all subscription features upon installation.",
+  "date": "2026-12-22",
+  "description": "Access your keto diet plan and track your nutrition with KetoDiet. This application comes with the subscription unlocked, giving you full access to all features.",
   "features": [
    "Subscription Unlocked"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "3bdd9a4fc8bf3417ff83b12d0dd1c5d660146e5fceb873f685a3a62bd2da5679",
-  "subtitle": "Ketoapp with subscription unlocked",
+  "src_hash": "a47b0be01af02419494ffeb27ccce364351c87ddf66ea02f64c257cb826344c9",
+  "subtitle": "Manage your keto diet and track your nutrition",
   "tags": [
+   "ketodiet",
    "keto",
    "diet",
-   "health",
    "nutrition",
-   "weightloss"
+   "health",
+   "tracker"
   ]
  },
  "com.lasmit.World-Time": {
@@ -41041,22 +41059,18 @@
  },
  "com.loxis.app": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "Loxis is a free, open-source iPhone companion for Wear OS watches. Receive notifications, supported message replies, calls, and music controls. Share files and clipboard contents, set reminders, find devices, and use Bluetooth internet. This is a public beta, tested by the developer on Galaxy Watch7. Install the watch app separately using the Loxis setup guide.",
-  "features": [
-   "Open-source",
-   "Free"
-  ],
+  "date": "2026-12-22",
+  "description": "Use your Wear OS watch with iPhone for notifications, calls, music, two-way Find, manual clipboard transfers, L Drop and Bluetooth internet. The standard IPA includes the battery widget. Install the watch app separately with Loxis-Watch.zip on Windows, macOS or Linux.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "20201cec68fcdb223a13a45be2c1ad56f287234b7a89849ae6940d3545b2205f",
-  "subtitle": "iPhone companion for Wear OS watches",
+  "src_hash": "8502c2060bb131335b8c5743cdbe3e9785797ae72c82639ad382a6e317dd7722",
+  "subtitle": "Connect your Wear OS watch with your iPhone",
   "tags": [
-   "wearos",
-   "companion",
-   "smartwatch",
+   "wear os",
+   "iphone",
    "bluetooth",
    "notifications",
-   "beta"
+   "smartwatch"
   ]
  },
  "com.lrdsnow.test": {
@@ -51306,25 +51320,25 @@
  },
  "com.porksphere.comical": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Comical is a comic reader with paged and long-strip readers. Organize your library with collections and groups. Get notified about new chapters via the new-chapter feed. Track your progress with AniList and MyAnimeList. Sync between your phones and computer. Install on iOS via SideStore or AltStore, on Android directly, on Windows and Linux with installers (not code-signed; SmartScreen will warn), or run the web frontend and backend as Docker containers. A demo with sample data is available.",
+  "date": "2026-12-22",
+  "description": "Comical is a reader and tracker for your manga and comics. It features both paged and long-strip reading modes, along with a library system to organize your collections and groups. Stay up to date with a new-chapter feed and push notifications. Track your reading progress with AniList and MyAnimeList integration. Sync your reading data between your phones and computer. You can also self-host the frontend and backend using Docker containers.",
   "features": [
    "Paged and long-strip readers",
-   "Library, collections and group",
-   "New-chapter feed with notifica",
+   "Library and collections",
+   "Chapter feed and notifications",
    "AniList and MyAnimeList tracki",
-   "Sync between devices"
+   "Cross-device sync"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "bd934e61aa6a786a78741ab22e9851a788bea82bdee61094dae42e6ca211d36d",
-  "subtitle": "Read comics with paged or long-strip readers.",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1f63d55555e66edf1227f6ef9efeaf6be34122e436f816de1b615325c32f4c03",
+  "subtitle": "Read and track your manga and comic collection",
   "tags": [
+   "manga",
    "comics",
    "reader",
-   "manga",
-   "tracking",
-   "sync",
-   "notifications"
+   "tracker",
+   "library",
+   "sync"
   ]
  },
  "com.powen.ModMyIPA": {
@@ -52489,20 +52503,18 @@
  },
  "com.readdle.Scanner": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "ScannerPro is a utility application for scanning documents and text. This version comes with subscription features unlocked for immediate use.",
+  "date": "2026-12-22",
+  "description": "ScannerPro is a utility app that includes Pro features.",
   "features": [
-   "Subscription Unlocked"
+   "Pro Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7d541f234ea28e9ee43bbcabeed3489539bf3582f15efcf645319009d104baf0",
-  "subtitle": "Document and text scanning utility",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "761414e47cdecda9d025a07b9acdcac0af2f164424b1beb643e73914a39147ea",
+  "subtitle": "ScannerPro \u2013 Pro features unlocked",
   "tags": [
    "scanner",
-   "pdf",
-   "document",
-   "utility",
-   "tools"
+   "pro",
+   "utility"
   ]
  },
  "com.readdle.smartemail": {
@@ -56814,20 +56826,20 @@
   ]
  },
  "com.shrubhub.moes.a1757008016.a7340": {
-  "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Webssh 33.2 Pro is an SSH client that allows you to establish secure shell connections to remote servers. The app is designed for users who need to manage servers via SSH. It provides a web-based interface for initiating and handling SSH sessions. The app is developed by Moe's App Hub.",
+  "category": "other",
+  "date": "2026-12-22",
+  "description": "Webssh 34.1 Pro from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b5e183c9b9313e2c4fc10a9861ebb8144fcf5caeecf2ed507101bafd673503ba",
-  "subtitle": "SSH client for web sessions",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f72c3140dac4f6ee45ed47b5384b4069e33c584aa3913bec4ba412473e9cda4e",
+  "subtitle": "Webssh 34.1 Pro by Moe's App Hub",
   "tags": [
+   "webssh",
    "ssh",
    "client",
-   "web",
-   "remote",
-   "server",
-   "shell"
+   "moes",
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a7562": {
@@ -57053,22 +57065,18 @@
  },
  "com.shrubhub.moes.a1757008016.a8973": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Discord 359.0 Raincord 10.0 Moe is a modified version of the Discord app, based on version 359.0, featuring the Raincord 10.0 Moe theme. It provides a customized user interface for Discord. This version includes the Raincord theme for visual changes.",
-  "features": [
-   "Custom theme",
-   "Modified version"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "65fc6475fdef5576956c3633bcce2f109637030b4feb3cc0482a889fecedf256",
-  "subtitle": "Discord client mod with custom themes",
+  "date": "2026-12-22",
+  "description": "Discord 359.1 Raincord 10.0 Moe is a social application developed by Moe's App Hub.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "046d2fe96d0525a244b67af0bf2053bc24280f22a907f45e571a32623794adc4",
+  "subtitle": "Discord 359.1 Raincord 10.0 Moe",
   "tags": [
    "discord",
    "raincord",
-   "theme",
-   "mod",
-   "chat",
-   "social"
+   "moe",
+   "social",
+   "communication"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9180": {
@@ -57547,18 +57555,19 @@
  },
  "com.shrubhub.moes.a1758657043.a8761": {
   "category": "other",
-  "date": "2026-12-18",
-  "description": "Wallcraft 3.42 Pro Moe is a wallpaper application that provides a collection of wallpapers. The app offers a user-friendly interface for browsing and setting wallpapers on your device.",
+  "date": "2026-12-22",
+  "description": "Wallcraft 3.44 Pro Moe is an app from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cf567f593dc389583b55068449b7138162772fb1965794887eaa075fe720cb2d",
-  "subtitle": "Wallpaper app with curated collections",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d174efbf4d660999c66f7e416ab2eae55d6bb0565ec0fc0a46d67ba126eaa746",
+  "subtitle": "Wallcraft 3.44 Pro Moe - Wallpaper App",
   "tags": [
+   "wallcraft",
+   "pro",
+   "moe",
+   "app",
    "wallpaper",
-   "wallpapers",
-   "background",
-   "images",
-   "pro"
+   "customization"
   ]
  },
  "com.shrubhub.moes.a1758659552.a5935": {
@@ -58704,23 +58713,21 @@
  },
  "com.shrubhub.moes.a1767418254.a3524": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube 21.50.4 Moe LRD 1.13 Cracked is a modified version of the YouTube app. It includes a 'Moe LRD' (likely a tweak or mod) and is labeled as 'Cracked', indicating that premium features are unlocked. The app provides the standard YouTube experience with additional modifications from the developer Moe's App Hub.",
+  "date": "2026-12-22",
+  "description": "This is a cracked version of YouTube 21.51.1 featuring Moe LRD 1.13, distributed via Moe's App Hub.",
   "features": [
-   "Unlocked Premium Features",
-   "Modded Version",
-   "Third-Party Client"
+   "Cracked"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "61c6c3bd122f7682b2fd4c5255a2755edbff095ef9a51396c531895d388ce3f1",
-  "subtitle": "YouTube Client with Unlocked Features",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9e45708a5615a892efa80265424385f4b2ad51c3de19c10b0b804423e7bf220d",
+  "subtitle": "YouTube 21.51.1 Moe LRD 1.13 Cracked",
   "tags": [
    "youtube",
+   "cracked",
+   "moe",
+   "lrd",
    "video",
-   "streaming",
-   "mod",
-   "unlocked",
-   "cracked"
+   "player"
   ]
  },
  "com.shrubhub.moes.a1767499111.a7435": {
@@ -59415,18 +59422,19 @@
  },
  "com.shrubhub.moes.a1784605604.a5405": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "This app is a modified version of YouTube version 21.50.4 and DLTube version 2.16.3, provided by Moe's App Hub. It combines features of both apps. Specific modifications are not detailed in the source.",
+  "date": "2026-12-22",
+  "description": "YouTube version 21.51.1 combined with DLTube version 2.16.3, provided by Moe's App Hub. Categorized as photo-video.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "52174db9584f80a41385354ea9c081dd708ac30665237079f6777731d4744605",
-  "subtitle": "YouTube 21.50.4 Moe DLTube 2.16.3 Cracked",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d37c9e79b3cb6a2e3cb4c2218b5acf5999b7b5cbacaa637f10a238b0f15181b2",
+  "subtitle": "YouTube 21.51.1 with DLTube 2.16.3",
   "tags": [
    "youtube",
    "dltube",
+   "moe",
    "cracked",
-   "modified",
-   "video"
+   "video",
+   "downloader"
   ]
  },
  "com.shrubhub.moes.a1784605622.a5146": {
@@ -59500,22 +59508,19 @@
  },
  "com.shrubhub.moes.a1784605700.a7919": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube 21.50.4 Moe YouMod 2.0 is a modified version of the YouTube app. It offers an ad-free viewing experience and a cheat menu for additional features. This version is provided by Moe's App Hub.",
-  "features": [
-   "No Ads",
-   "Cheat Menu"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "b73b4af778269412bf341a945a8d3d253a0f7afbbda136537bacf7ee571a649f",
-  "subtitle": "YouTube 21.50.4 Moe YouMod 2.0",
+  "date": "2026-12-22",
+  "description": "YouTube version 21.51.1 modified with Moe YouMod 2.0 from Moe's App Hub. This is a customized YouTube application package.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "16db21309aa74d17147efdc76728c6a09a615bab50ef204bc59fffd0ce280c68",
+  "subtitle": "Modified YouTube client with YouMod 2.0",
   "tags": [
    "youtube",
    "mod",
    "video",
-   "adfree",
-   "cheat",
-   "moe"
+   "streaming",
+   "custom",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1784605714.a2631": {
@@ -59569,35 +59574,35 @@
  },
  "com.shrubhub.moes.a1786032057.a8791": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube 21.50.4 with YTKACE 1.2.2 modifications from Moe's App Hub.",
+  "date": "2026-12-22",
+  "description": "This is a modified YouTube client version 21.51.1 including YTKACE 1.2.2, provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "89261f0416aef316a48d2931bfc20b8a95288fe1672495d900ccf2bce765dc13",
-  "subtitle": "YouTube client with YTKACE tweaks",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "6b9902659c36c17f867d8d433e4dabb12ade9992fe502f4bc13b3a5580b3987e",
+  "subtitle": "YouTube 21.51.1 with YTKACE 1.2.2",
   "tags": [
    "youtube",
    "ytkace",
-   "tweaks",
-   "mod",
+   "moe",
    "video",
-   "client"
+   "client",
+   "mod"
   ]
  },
  "com.shrubhub.moes.a1786463103.a6992": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "Infuse 8.5.12 Moe Plus 2.6.1 is a media player application developed by Moe's App Hub. The app allows users to play video and audio files. The version number indicates a specific release. No other features or details are provided in the source text.",
+  "date": "2026-12-22",
+  "description": "Infuse 8.5.13 Moe Plus 2.6.1 available from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cdb014a5cd9487d700799ad93c442bc095197bf8bb09b0ae4e474c4e62725e6e",
-  "subtitle": "Infuse 8.5.12 Moe Plus 2.6.1 by Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "37cb64d83869a924ca890fac0072cbcd8bcaa84db81fabb5826d25b3370c3591",
+  "subtitle": "Infuse 8.5.13 Moe Plus 2.6.1",
   "tags": [
    "infuse",
-   "media",
-   "player",
+   "moe",
+   "plus",
    "video",
-   "audio"
+   "media"
   ]
  },
  "com.shrubhub.moes.a1786468125.a1650": {
@@ -59734,16 +59739,18 @@
  },
  "com.shrubhub.moes.a1790613010.a6710": {
   "category": "other",
-  "date": "2026-12-19",
-  "description": "nuvio 1.1.0 beta.9 full release from Moe's App Hub.",
+  "date": "2026-12-22",
+  "description": "nuvio version 1.1.0 beta.10 developed by Moe's App Hub. No additional details about functionality or features are provided in the source information.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d42abda683bca8631856db8296d20f956cf8116ad98dff11162ece805b955621",
-  "subtitle": "Full release of nuvio 1.1.0 beta.9",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "07dd56d057dd28b639674ed86d5f0d1cf14a2b763b1a354480fb6f1ecedecf07",
+  "subtitle": "Beta release from Moe's App Hub",
   "tags": [
    "nuvio",
-   "release",
-   "beta"
+   "beta",
+   "moes-app-hub",
+   "ios",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1790796675.a2170": {
@@ -59996,21 +60003,23 @@
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "LocalDevVPN is a local VPN that enables SideStore to function on iOS without requiring a Mac. This fork includes the 32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows you to install and renew apps using SideStore with a free Apple account. It works alongside an anisette server configured in SideStore. No computer or USB cable is needed after the initial setup. This is an open source app created and maintained by SiamSadik.",
+  "date": "2026-12-22",
+  "description": "LocalDevVPN is a local VPN designed to make SideStore work on iOS without requiring a Mac. This fork includes the /32 peer route fix for the iOS 26.4+ lockdown subnet check. It allows you to install and renew apps using SideStore with a free Apple account. It works alongside an anisette server configured in SideStore. No computer or USB cable is required after the initial installation. This application is created and maintained by SiamSadik and distributed via sideloading.",
   "features": [
-   "Open Source",
-   "No Computer Needed"
+   "Local VPN",
+   "Peer route fix",
+   "SideStore support",
+   "No computer required"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e2d76de8589a553d1901691ed7823fcee0227f7f0cf25cb0b425d5c317163682",
+  "src_hash": "9523e7aa03b409ce675d19b341b3abfe044a9b5e70b4397e21f44842e4ab5fea",
   "subtitle": "Local VPN for SideStore on iOS",
   "tags": [
    "vpn",
    "sidestore",
+   "ios",
    "developer",
-   "network",
-   "utilities"
+   "network"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -63443,16 +63452,16 @@
   ]
  },
  "com.stossy11.MeloNX": {
-  "category": "games",
-  "date": "2026-12-21",
-  "description": "MeloNX is an open-source Nintendo Switch emulator for iOS based on Ryujinx. It allows you to run Nintendo Switch games on your iPhone or iPad and remains in active development. Installation requires SideStore or LiveContainer, mandatory JIT activation using StikDebug, and the increased memory limit permission. Without JIT, the app will not start. Recommended hardware includes iPhone 15 Pro or newer, or iPad Pro M1 or newer, as devices with less RAM may experience crashes. Users must provide their own keys, firmware, and game files extracted from their own console, as no games or Nintendo files are included. Performance varies by game.",
+  "category": "utilities",
+  "date": "2026-12-22",
+  "description": "MeloNX is an open-source Nintendo Switch emulator designed for iPhone and iPad. You can run the emulator on your iOS device without requiring a jailbreak.",
   "features": [
-   "Open Source",
-   "Active Development"
+   "Open-source",
+   "No jailbreak required"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "af6730b90b3629919c4812b82edb2fff5066982f86a094742b6eeafe5b35d8e8",
-  "subtitle": "Nintendo Switch emulator for iOS",
+  "src_hash": "55621e51979d3689277d257e16f53daafa9315177eeba75103f11f451bd0d302",
+  "subtitle": "Nintendo Switch emulator for iPhone and iPad",
   "tags": [
    "emulator",
    "switch",
@@ -65234,26 +65243,24 @@
   ]
  },
  "com.thebcd69.bcd": {
-  "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "BCD is a fast, controller-friendly launcher that integrates Steam, GOG, and Epic Games. It is an upstream project from GitHub, and the IPA is directly linked to the official GitHub Release assets. Users need to sign and install the app themselves.",
+  "category": "games",
+  "date": "2026-12-22",
+  "description": "A fast, controller-friendly launcher that runs Windows games on iOS and iPadOS with Steam and GOG built in. It is powered by Wine, FEX and Metal via DXMT.",
   "features": [
-   "Controller-friendly",
-   "Steam built-in",
-   "GOG built-in",
-   "Epic Games built-in",
-   "Fast"
+   "Controller friendly",
+   "Steam built in",
+   "GOG built in"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0ead8fa8a4fde7b9c167bbacf1339ccb27df596cf3b2d787781969ae9c05be04",
-  "subtitle": "Controller-friendly game launcher for Steam, GOG, Epic",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "508f083751382705843e0ab6b8a2a2aca5203ee43783aa9c282ad0c5e00e0a84",
+  "subtitle": "Run Windows games on iOS and iPadOS",
   "tags": [
    "launcher",
+   "windows",
    "games",
    "steam",
    "gog",
-   "epic",
-   "controller"
+   "emulator"
   ]
  },
  "com.theblackholecompany.ImageCompressor1": {
@@ -80599,16 +80606,16 @@
   ]
  },
  "dev.naveed-gung.monolith": {
-  "category": "games",
-  "date": "2026-11-11",
-  "description": "Monolith is a personal music player for iOS. Bring your own music, keep a local collection, and listen with the screen locked. Playback follows the displayed song order, and completed activity fades after five seconds. This app features a distinct visual identity for local music management without automatic cross-device synchronization.",
+  "category": "entertainment",
+  "date": "2026-12-22",
+  "description": "Monolith is a personal music player designed for your local collection. Bring your own music files and listen to your tracks even with the screen locked. Please note that Monolith is available for Android devices. Existing iOS installations will continue to function, but iOS builds and updates have been discontinued.",
   "features": [
    "Local collection",
    "Screen locked playback"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9248339f4cf072fec0add16f18e19c9e5725afc4e43f7f64e990756f8326d652",
-  "subtitle": "A personal local music player for iOS",
+  "src_hash": "17e862a48c1eea846235fcc716e01ec80307ef0d5c9fd07f6cde11b657135aef",
+  "subtitle": "A personal music player for local collections",
   "tags": [
    "music",
    "player",
@@ -83195,24 +83202,23 @@
  },
  "io.github.emupc.EmuPC": {
   "category": "games",
-  "date": "2026-12-12",
-  "description": "Run Windows games from Steam, GOG, Epic, EA, itch.io, or Amazon Games on iPhone and iPad through FEX-Emu, Wine, and Metal. Play with a controller, touch controls, or keyboard and mouse. JIT is required.",
+  "date": "2026-12-22",
+  "description": "Run real Windows games on your iOS devices. Sign in to Steam, GOG, Epic, EA or itch.io, download games you own, and play using a controller, touch controls, or keyboard and mouse. Access all your stores in one library with will-it-run estimates for every game. Supports Steam achievements, DLC, Workshop, Cloud saves, friends and invites. Features auto-fit memory management, one-tap touch controls built from key bindings, instant replay, second phone trackpad support, and TV output. Requires JIT via StikDebug or the built-in helper. Free and open source under GPL-3.0.",
   "features": [
-   "Controller support",
-   "Touch controls",
-   "Keyboard and mouse support",
-   "Multiple game store support"
+   "Open Source",
+   "Controller Support",
+   "Cloud Saves",
+   "Instant Replay"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7f0edd1d23045a9bc58386b699b0cf0d8af30f681e051147a2f62a16be01114d",
-  "subtitle": "Play Windows PC games on iPhone and iPad",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bc5f1a8552fd10f38cdc59c4223610ec76aae03d3523c793b9c72186b6ae43d0",
+  "subtitle": "Play real Windows games on iPhone and iPad",
   "tags": [
    "windows",
+   "games",
+   "steam",
    "emulator",
-   "pc-games",
-   "wine",
-   "metal",
-   "fex-emu"
+   "pc"
   ]
  },
  "io.github.friesi23.mhabit": {
@@ -107259,19 +107265,19 @@
   ]
  },
  "videoeditor.app": {
-  "category": "utilities",
-  "date": "2026-12-21",
-  "description": "VideoEditor is a video editing application. This version comes with the subscription unlocked, giving you access to all features and content included in the subscription package without requiring a separate purchase or active paid plan.",
+  "category": "other",
+  "date": "2026-12-22",
+  "description": "VideoStudio has subscription features unlocked.",
   "features": [
    "Subscription Unlocked"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e7ad78c6b079285fd03a9afae9b34f6236773c7fb4f015f70942ad5f0a3f4251",
-  "subtitle": "Edit videos with subscription unlocked",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "894fc3ccc1b38e9ec5beadc560eddbddfba439dfa41b04b1ead55e64b2d95d34",
+  "subtitle": "Video editing with subscription unlocked",
   "tags": [
    "video",
-   "editor",
-   "editing",
+   "studio",
+   "subscription",
    "unlocked"
   ]
  },
