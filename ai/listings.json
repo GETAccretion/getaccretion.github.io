@@ -1816,25 +1816,19 @@
  },
  "app.jarvis.central": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "O Jarvis Home \u00e9 a central de controle do servidor de casa no iPhone e no iPad: tudo o que acontece na casa e na m\u00e1quina, num s\u00f3 lugar.\n\nO QUE ELE MOSTRA\n\u2022 Estado: diagn\u00f3stico completo com dezenas de checagens (servi\u00e7os, containers, acessos, seguran\u00e7a, Home Assistant, IA) e avisos com a sugest\u00e3o de corre\u00e7\u00e3o.\n\u2022 Desempenho: CPU, mem\u00f3ria, GPU, temperatura, disco, rede e mais, com hist\u00f3rico de at\u00e9 24 horas.\n\u2022 Registro: o que mudou nos \u00faltimos 14 dias (rein\u00edcios, quedas, corre\u00e7\u00f5es autom\u00e1ticas) e os programas que mais consomem agora.\n\u2022 Acessos: atalhos para o Home Assistant, o chat da IA (Conduit), o agente de programa\u00e7\u00e3o (OpenCode), o painel da IA na nuvem, o terminal SSH (Termius) e a VPN (Tails\u2026",
-  "features": [
-   "Diagn\u00f3stico completo",
-   "Hist\u00f3rico de 24 horas",
-   "Atalhos para apps",
-   "A\u00e7\u00f5es com um toque",
-   "Face ID"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5fdf551010c3e71b6cf05ffa0aba1ec67c4265339621b5e8a3560a813261458f",
+  "date": "2026-12-23",
+  "description": "O Jarvis Home \u00e9 a central de controle do servidor de casa no iPhone e no iPad para monitorar tudo o que acontece na casa e na m\u00e1quina em um s\u00f3 lugar. Ele mostra estado com diagn\u00f3stico completo e avisos com sugest\u00e3o de corre\u00e7\u00e3o, desempenho de CPU, mem\u00f3ria, temperatura, disco e rede com hist\u00f3rico de at\u00e9 24 horas, e registro do que mudou nos \u00faltimos 14 dias. Oferece atalhos para Home Assistant, OpenCode, painel de IA, terminal SSH e VPN, al\u00e9m de a\u00e7\u00f5es para reiniciar servi\u00e7os com um toque. Inclui controles para port\u00e3o com Face ID e seguran\u00e7a baseada em identidade de VPN sem senhas armazenadas.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b8cfbec294b567cd74940d9c4f82bf6b7a25b4cf5286c1d2cc441aba6c14fff6",
   "subtitle": "Central de controle do servidor de casa no iPhone e iPad",
   "tags": [
    "servidor",
+   "casa",
    "monitoramento",
-   "home assistant",
    "vpn",
-   "diagn\u00f3stico",
-   "desempenho"
+   "home assistant",
+   "utilitarios"
   ]
  },
  "app.kmoney.soothe": {
@@ -20304,25 +20298,19 @@
  },
  "com.emp0ry.mirushin": {
   "category": "entertainment",
-  "date": "2026-12-19",
-  "description": "MiruShin is a cross-platform media player, manga reader, and personal library. It supports AniList tracking, addons, and a Watch with Friends feature. The app allows you to organize and access your media and manga in one place.",
-  "features": [
-   "Cross-platform",
-   "Manga reader",
-   "Personal library",
-   "AniList tracking",
-   "Addons"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "4c2c836a02df142b91a60e4c9c9a3244e4e1b6b3bb04833aa6bafd84fe25ac1e",
-  "subtitle": "Cross-platform media player, manga reader, and library with\u2026",
+  "date": "2026-12-23",
+  "description": "MiruShin is an independent application for browsing anime, manga, and movies. Get started by choosing your language and catalog, or browse as a guest. You can sign in to AniList, MyAnimeList, or Shikimori, or import a data file. MiruShin does not include video or manga content by default; you can add sources by pasting a manifest address from trusted authors, including Stremio addons. Easily switch between AniList and TMDB from the main menu.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "91967358d32507c901b7a326eac083f2b00f4f8a94e4729758c9b178db1e128a",
+  "subtitle": "Stream anime, manga, and movies in one app",
   "tags": [
-   "media player",
-   "manga reader",
-   "library",
+   "anime",
+   "manga",
+   "movies",
+   "streaming",
    "anilist",
-   "addons",
-   "watch together"
+   "stremio"
   ]
  },
  "com.emrecanacer.AILanguage": {
@@ -43476,6 +43464,23 @@
    "game"
   ]
  },
+ "com.mirazbakis.Odysseus": {
+  "category": "utilities",
+  "date": "2026-12-23",
+  "description": "Odysseus combines every app from your sources into one catalog, signs apps on your iPhone with your own certificate or your Apple ID, and installs them. Based on Feather and FreeSign under the GPL-3.0 license, these are nightly builds.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "917f512d5793e284ba4a4d825d1fa71e6e0f1b127e75df700bc01a5e3c7f97b8",
+  "subtitle": "Catalog, sign, and install apps on your iPhone",
+  "tags": [
+   "installer",
+   "signing",
+   "catalog",
+   "developer",
+   "certificate",
+   "apps"
+  ]
+ },
  "com.mirazbakis.altload": {
   "category": "developer",
   "date": "2026-10-19",
@@ -43495,6 +43500,28 @@
    "sideload",
    "apple id",
    "installer"
+  ]
+ },
+ "com.mirazbakis.icontain": {
+  "category": "developer",
+  "date": "2026-12-23",
+  "description": "iContain runs apps inside itself, without installing them, including builds made for the iOS Simulator. Every app in it shares iContain's one App ID, so a free Apple ID's limits don't apply to them. Try an app as another iPhone or iPad, simulate its location, and give it more memory.",
+  "features": [
+   "Run apps without installing",
+   "Share one App ID",
+   "Bypass free Apple ID limits",
+   "Simulate device types",
+   "Simulate location and memory"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f5336460b1a8dc70484b2b191f043b4ee6f0903379bbf4ba29e9eed08968266b",
+  "subtitle": "Run iOS apps without installing them",
+  "tags": [
+   "icontain",
+   "simulator",
+   "developer",
+   "ios",
+   "apps"
   ]
  },
  "com.miyagames.happycitizen.ios": {
@@ -55053,26 +55080,26 @@
   ]
  },
  "com.sanobld.laststats": {
-  "category": "other",
-  "date": "2026-12-14",
-  "description": "LastStats is a free app that reads your Last.fm history and turns it into stats, rankings, recaps, and animated artist pages. It is built with Kotlin and Compose Multiplatform, using a single code base for Android, Windows, macOS, Linux, and iPhone.\n\nFeatures include a dashboard showing now playing, recent tracks, friends activity, and a calendar of recent weeks. Artist, album, and track pages provide your stats, global stats, tags, popular tracks, translated biographies, lyrics, animated posters, and a 3D flip cover. The Look back section offers charts, a multi-year heatmap, rankings, day-by-day history, and daily, weekly, monthly, and yearly recaps that you can share as images. Favorites\u2026",
+  "category": "utilities",
+  "date": "2026-12-23",
+  "description": "LastStats shows what you really listen to by reading your Last.fm history and turning it into stats, rankings, recaps and animated artist pages. View your dashboard with now playing, recent tracks, friends activity and a calendar of recent weeks. Explore artist, album and track pages featuring your stats, global stats, tags, popular tracks, translated biographies, lyrics, animated posters and a 3D flip cover. Look back using charts, multi-year heatmaps, rankings, day-by-day history, and daily, weekly, monthly and yearly recaps shareable as images. Manage your favorites with love tracks, artists and albums using folders and filters.",
   "features": [
-   "Free",
-   "Cross-platform",
    "Dashboard",
-   "Artist pages",
-   "Shareable recaps"
+   "Animated artist pages",
+   "Recaps",
+   "Charts",
+   "Favorites"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c453f4e6935df1cc7a06bbb4bcf48460aa3ca97fe76c06524025956e0b1cdca9",
-  "subtitle": "Your Last.fm listening stats, recaps, and artist pages",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e8e731397cafb3ca39c8d09258ffd30fb2e8c2fbbe012120ac084b2cf8f01a5a",
+  "subtitle": "Your Last.fm stats, rankings, recaps and animated pages",
   "tags": [
-   "last.fm",
    "music",
    "stats",
-   "recaps",
-   "listening",
-   "history"
+   "lastfm",
+   "history",
+   "charts",
+   "recaps"
   ]
  },
  "com.saturdaytechnologies.Pause-Camera": {
@@ -56163,18 +56190,19 @@
  },
  "com.shrubhub.moes.a1757008016.a1418": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "This app is a modified version of TikTok. It includes a login method that requires reading the developer's blog page for instructions. No other features are specified.",
+  "date": "2026-12-23",
+  "description": "This is a modified version of TikTok (version 48.3.0) with RX 2.1.1 modifications. The developer notes that login instructions are available on their blog page.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1bbffb2c043307132e466b4d020100594c517b53ede4640dcdc283df75f97707",
-  "subtitle": "TikTok 48.2.0 RX 2.1.1",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "058c8b7289902610f4f19615e1201ac0642c65aa4c864840a8605ee7ff7f0f73",
+  "subtitle": "Modified TikTok v48.3.0 with RX 2.1.1",
   "tags": [
    "tiktok",
-   "modified",
-   "login",
+   "mod",
    "rx",
-   "app"
+   "social",
+   "video",
+   "media"
   ]
  },
  "com.shrubhub.moes.a1757008016.a1449": {
@@ -56297,17 +56325,17 @@
  },
  "com.shrubhub.moes.a1757008016.a2103": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "This app provides Instagram version 459.1.0 with IGFormat 2.8, developed by Moe's App Hub. It is a social media application.",
+  "date": "2026-12-23",
+  "description": "Instagram 460.0.0 IGFormat 2.8 provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "519bc6ba28b19d07e527bddfb5079926bc364e262584e86d3fe2b78df46718af",
-  "subtitle": "Instagram 459.1.0 IGFormat 2.8 from Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e9e60af6aa49686a6e3b57ed8b936d11f4430ef24881fe77f5d31217df4446d0",
+  "subtitle": "Instagram 460.0.0 IGFormat 2.8",
   "tags": [
    "instagram",
    "social",
-   "media",
-   "app"
+   "igformat",
+   "media"
   ]
  },
  "com.shrubhub.moes.a1757008016.a2535": {
@@ -56910,19 +56938,16 @@
  },
  "com.shrubhub.moes.a1757008016.a8023": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 AC 1.5 is a modified version of the Instagram app, offering additional controls beyond the standard version. This version includes features such as AC (Advanced Controls) and is designed for users who want more customization options. Please note that this is a third-party modification and may not be officially supported by Instagram.",
+  "date": "2026-12-23",
+  "description": "Instagram version 460.0.0 AC 1.5.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5f826a5c2282f4974cd6d71ac42c28e48a366214ef917b28a644c9d65f79c4bb",
-  "subtitle": "Instagram with Advanced Controls",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8c3731b669f889800a67957549c4477d28b8ed2e0592c170022525d878ff3086",
+  "subtitle": "Instagram 460.0.0 AC 1.5",
   "tags": [
    "instagram",
-   "modified",
-   "ac",
-   "controls",
    "social",
-   "app"
+   "media"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8038": {
@@ -56990,19 +57015,18 @@
  },
  "com.shrubhub.moes.a1757008016.a8648": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram version 459.1.0, released as Moe Rocket Cracked 4.3.3 by Moe's App Hub. This is a modified version of the original Instagram app.",
+  "date": "2026-12-23",
+  "description": "Instagram 460.0.0 Moe Rocket Cracked 4.3.3 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "abff0df84c40776c064363c6e184d2abdd86538f6b0745b428181da40788ba90",
-  "subtitle": "Instagram 459.1.0 Moe Rocket Cracked 4.3.3",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "790ed1335a8d41dd8a0458d25eea11707152ad604a8619360738e9ae71873789",
+  "subtitle": "Instagram 460.0.0 Moe Rocket Cracked 4.3.3",
   "tags": [
    "instagram",
    "social",
-   "modified",
-   "cracked",
    "moe rocket",
-   "app hub"
+   "cracked",
+   "app"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8694": {
@@ -57083,23 +57107,16 @@
  },
  "com.shrubhub.moes.a1757008016.a9180": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram with Moe Multi allows you to open a multi-tool panel by holding the Reels button or using a three-finger gesture. For best results, perform a fresh install. Do not sign with ESign.",
-  "features": [
-   "Multi-account support",
-   "Gesture-based panel",
-   "Fresh install recommended"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "24ef8c40974846af637f187cec60175c6b1224e24b30064eb09420cde34e3d9f",
-  "subtitle": "Instagram with Moe Multi for multi-account",
+  "date": "2026-12-23",
+  "description": "Instagram 460.0.0 Moe Multi 8.8 is a modified social media application. Do not sign with ESign. Hold the Reels button or use a three-finger gesture to open Moe Multi. A fresh install is recommended.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ae9e5a14ef0394e52328160c659ab32e41dd18d74281644f2db95c67fb16a114",
+  "subtitle": "Modified Instagram client with multi gesture controls",
   "tags": [
    "instagram",
-   "multi",
-   "account",
-   "gesture",
-   "panel",
-   "social"
+   "social",
+   "moe multi"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9382": {
@@ -57378,18 +57395,19 @@
  },
  "com.shrubhub.moes.a1757106780.a5787": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "This is a modified version of TikTok. The app provides access to TikTok features. The developer's blog page includes instructions for logging in.",
+  "date": "2026-12-23",
+  "description": "Version 48.3.0 of TikTok with BHTTPP 1.9.3 from Moe's App Hub. Login instructions are available on the developer's blog.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1f2372d0ba15e0ebd8717814e7ff94cc2d637c8fcf42f95db4cd3071d2c0865a",
-  "subtitle": "TikTok mod with login help",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "069ca9246ec9c8b31aaa9034900eb91f05490be38d2ef41756da033230ba7a67",
+  "subtitle": "TikTok mod by Moe's App Hub",
   "tags": [
    "tiktok",
+   "moe",
+   "bhttpp",
    "social",
-   "video",
-   "login",
-   "mod"
+   "app",
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1757227420.a8283": {
@@ -58662,34 +58680,31 @@
  },
  "com.shrubhub.moes.a1767395338.a6014": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 LRD 2.19 Cracked from Moe's App Hub.",
+  "date": "2026-12-23",
+  "description": "Instagram 460.0.0 LRD 2.19 Cracked.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d498300e31459b7be57816b6866e5b7346b89d842af5a4b05cebf9880eef1ab6",
-  "subtitle": "Instagram 459.1.0 LRD 2.19 Cracked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "65f3b7147923235d5e9557ad1078e8133d8f705b1926c7a5fd3c11b652d4c48c",
+  "subtitle": "Instagram 460.0.0 LRD 2.19 Cracked",
   "tags": [
    "instagram",
+   "social",
    "cracked",
-   "lrd",
-   "2.19",
-   "459.1.0"
+   "media",
+   "network"
   ]
  },
  "com.shrubhub.moes.a1767395377.a5704": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 DL 2.5 Cracked from Moe's App Hub.",
+  "date": "2026-12-23",
+  "description": "Instagram 460.0.0 DL 2.5 Cracked.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1510d316ab0225e3a63deacd8936eb3a6c5043a96925db4a27ae0525729fc765",
-  "subtitle": "Instagram 459.1.0 with DL 2.5",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "73719081806a237d48e046f2379548148261a6b42f87fe3af0c757d7f34a2862",
+  "subtitle": "Instagram 460.0.0 DL 2.5 Cracked",
   "tags": [
    "instagram",
    "social",
-   "photo",
-   "video",
-   "download",
    "cracked"
   ]
  },
@@ -59675,18 +59690,19 @@
  },
  "com.shrubhub.moes.a1789339062.a3564": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok 48.2.0 Moe ASJ 1.4 is a version of the TikTok app released by Moe's App Hub. It includes features as described by the developer. No additional details are provided.",
+  "date": "2026-12-23",
+  "description": "TikTok 48.3.0 Moe ASJ 1.4 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "fbf64134b89cd83637f8a88cca20ce4c41cc1952d40d68c07279b4ec9a6aa54c",
-  "subtitle": "TikTok 48.2.0 Moe ASJ 1.4",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "bb8c2579614c9ecbbb1b572160573e297ba37e08227612d21d8ced59e44f23f8",
+  "subtitle": "TikTok 48.3.0 Moe ASJ 1.4",
   "tags": [
    "tiktok",
    "social",
    "video",
+   "moe",
    "app",
-   "moe"
+   "hub"
   ]
  },
  "com.shrubhub.moes.a1789344438.a9098": {
@@ -83963,14 +83979,21 @@
   ]
  },
  "io.github.vrcmteam.vrcm": {
-  "category": "developer",
-  "date": "2026-11-27",
-  "description": "VRCM is a cross-platform VRChat companion focused on social connection and convenience. Explore your social circles, remember time spent together, and move smoothly from shared links to worlds, interactions, and real-world meetups. Get pinged when any of your tweaks update.",
+  "category": "social",
+  "date": "2026-12-23",
+  "description": "VRCM is a cross-platform VRChat companion focused on social connection and convenience. Explore your social circles, remember time spent together, and move smoothly from shared links to worlds, interactions, and real-world meetups.",
   "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "a3e1a6a98f32075ed47004d4c13e79a12dd6bc8896692516fcc2226178ed89d2",
-  "subtitle": "VRChat Companion",
-  "tags": []
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dea2eaf9f268964de60907c7b24e51f9a1330cc447ce1922fb7d0a86edd4b5f5",
+  "subtitle": "VRChat companion for social connections",
+  "tags": [
+   "vrchat",
+   "companion",
+   "social",
+   "crossplatform",
+   "meetups",
+   "links"
+  ]
  },
  "io.github.warpscout-x.app": {
   "category": "utilities",
