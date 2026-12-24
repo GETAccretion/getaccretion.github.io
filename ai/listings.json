@@ -24507,24 +24507,25 @@
  },
  "com.gigaionllc.airclone": {
   "category": "utilities",
-  "date": "2026-12-06",
-  "description": "Airclone 1.0 is the first stable release, following over 70 beta releases across Windows, macOS, Linux, Android, and iOS. It is distributed through multiple stores using one automated release process. From version 1.0 onward, versioning follows semantic versioning: patch releases fix issues, minor releases add features, and major releases change saved remotes, tasks, or settings, with changes documented. Users are encouraged to report issues. The app includes a diagnostics feature under Settings, which generates a problem report that includes version, platform, and package, with secrets stripped. Security issues should be reported via the vulnerability reporting option in the Security tab,\u2026",
+  "date": "2026-12-24",
+  "description": "Airclone is a free and open source application that connects your device directly to your cloud storage without routing files through third-party servers. Powered by rclone beneath the interface, Airclone removes the need to use command-line instructions. Upon opening the app for the first time, you can choose your preferred interface style, including a Windows Style layout that features top tabs, standard navigation buttons, and a sidebar for your folders and clouds. You can change your chosen style at any time in the settings.",
   "features": [
-   "Stable release",
-   "Cross-platform",
-   "Diagnostics report",
-   "Security vulnerability reporti"
+   "Free and open source",
+   "Direct cloud transfers",
+   "No account required",
+   "Customizable interface styles",
+   "Powered by rclone"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ae2967bad14ea7652f40c60cb5211b9a337d29e2fccaef85742f91a367198451",
-  "subtitle": "Stable remote management tool for multiple platforms",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8a76df58db1bae6c3b4d269261233ff028bf7f5d24f16441fba3e8eeddaf6a13",
+  "subtitle": "Easy graphical file manager for cloud storage",
   "tags": [
-   "remote",
-   "management",
-   "diagnostics",
-   "security",
-   "stable",
-   "cross-platform"
+   "cloud",
+   "storage",
+   "file manager",
+   "rclone",
+   "open source",
+   "utility"
   ]
  },
  "com.gigamow.Wheelz": {
@@ -103522,22 +103523,23 @@
  },
  "org.floeagent.ios": {
   "category": "other",
-  "date": "2026-12-16",
-  "description": "Floe Agent allows iPad to build and preview websites. Use App Store, TestFlight, or GitHub releases. Self-sign using Feather or AltStore. Copy source URL if needed.",
+  "date": "2026-12-24",
+  "description": "Start with a to-do and add it to a project checklist that Proactive Assistant follows. Review proposed steps and check results in the activity section. Choose a new task from the plan, check the project and request, then send. Floe is an open-source AI workspace. Connect your own model, attach a workshop brief, and ask it to build a website with a schedule and list of things to bring. Preview the page, change the start time in the HTML, and refresh to see the result.",
   "features": [
-   "Self-signing",
-   "Feather",
-   "AltStore",
-   "Source URL"
+   "Open-source",
+   "Connect your own model",
+   "Proactive Assistant",
+   "Project checklist"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "d726a0baa879e746d3134d49fd86e1938ca2cef4964abf8c326ff0c0d636233b",
-  "subtitle": "Floe Agent Tool",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cf1b9b7c63ce2fde91b6821bcc386130bbac664fd0265e7437b994648893a98e",
+  "subtitle": "Open-source AI workspace for your projects",
   "tags": [
-   "floe",
-   "websites",
-   "ios",
-   "testing"
+   "ai",
+   "workspace",
+   "assistant",
+   "developer",
+   "project"
   ]
  },
  "org.floeagent.iosbridge": {
