@@ -1176,18 +1176,23 @@
   ]
  },
  "app.aidoku.Aidoku": {
-  "category": "utilities",
-  "date": "2026-10-18",
-  "description": "Aidoku is a manga reader application developed by OwO Source.",
-  "features": [],
+  "category": "entertainment",
+  "date": "2026-12-24",
+  "description": "Aidoku is a free and open source manga reading application designed for iOS and iPadOS devices. Read your favorite manga directly on your Apple devices with this dedicated reading tool.",
+  "features": [
+   "Free",
+   "Open source",
+   "Manga reader"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "3580b98422c51970783b7ef0a9c2dd248408e0e1f12fec7a516a3f015ff4fdc0",
-  "subtitle": "An app for reading manga",
+  "src_hash": "182f3ce8de7a37a413b4abb8f31751de306feb33c328f9686f037c52f5757ce1",
+  "subtitle": "Open source manga reader for iOS and iPadOS",
   "tags": [
    "manga",
    "reader",
-   "aidoku",
-   "comics"
+   "comics",
+   "books",
+   "opensource"
   ]
  },
  "app.alice.videos": {
@@ -13536,26 +13541,20 @@
   ]
  },
  "com.brewlog.app": {
-  "category": "lifestyle",
-  "date": "2026-11-07",
-  "description": "BrewLog guides you through a one-question-per-screen setup: choose brewer (pour-over or espresso machines like Cafelat Robot, Flair 58, Decent DE1, La Marzocco, Gaggia), connect supported espresso machines (GaggiMate, Decent DE1, La Marzocco), select filter papers, grinder setting, beans, and scale. The Gear tab separates espresso machines from pour-over brewers. Every step can be skipped; \"Skip, just use the scale\" jumps to Quick weigh. Rerun the assistant anytime from Gear \u2192 Setup assistant. A reminder card appears on the Brew tab if setup was skipped.",
-  "features": [
-   "Setup Assistant",
-   "Gear Management",
-   "Scale Integration",
-   "Quick Weigh",
-   "Reminder Card"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d37f5dac6afa240bfd7389930933138481fb34289f5dcd66d498ded6d0725046",
-  "subtitle": "Coffee brewing log with setup assistant",
+  "category": "utilities",
+  "date": "2026-12-24",
+  "description": "BrewCurve is a pour-over and espresso companion that guides your brew, records it, and tells you what to change next time. It reads BOOKOO Themis Mini and Timemore Black Mirror Dot scales, the BOOKOO Espresso Monitor, and connects to Decent DE1, La Marzocco and GaggiMate machines. Manual machines work with just a scale. Weigh your beans first and the recipe scales to what you weighed. The timer starts with your first pour. Sounds, spoken prompts and start lights announce pour-over steps. A live graph shows weight and flow against the recipe, and an animation shows how to pour. Quick weigh provides a scale and timer without saving.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "be81275bec673cca45d0e62d27d45757b0344a7d828f154b9a9efe218341b345",
+  "subtitle": "Pour-over and espresso companion app",
   "tags": [
    "coffee",
-   "brewing",
    "espresso",
-   "pour-over",
+   "pour over",
    "scale",
-   "log"
+   "timer",
+   "brewing"
   ]
  },
  "com.bridgetech.WhiteNoise": {
@@ -30262,19 +30261,22 @@
  },
  "com.huami.facet": {
   "category": "utilities",
-  "date": "2026-12-16",
-  "description": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call\u2011recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d37668c32b86a93c6744067ee8653754d85acc72a0df7bef9efbf62e29afb51f",
-  "subtitle": "Customize Wallet cards, icons, status bar, and more",
+  "date": "2026-12-24",
+  "description": "Facet es una herramienta de personalizaci\u00f3n profunda para iPhone y iPad, de c\u00f3digo abierto bajo licencia GPL-3.0 y gratuita. Desbloquea ajustes ocultos del sistema sin necesidad de jailbreak. Permite configurar funciones avanzadas de la c\u00e1mara como Smart Framing, audio cinematogr\u00e1fico, TrueVideo y video dual. Modifica la interfaz con efectos Liquid Glass, iconos personalizados, barra de estado avanzada, fondos de CarPlay y temas del teclado. Activa AirDrop permanente, empareja Apple Watch entre versiones incompatibles y elimina el l\u00edmite de pesta\u00f1as en Safari. Incluye respaldos autom\u00e1ticos y restauraci\u00f3n con un toque. Requiere iOS 26.0 a 27.4 beta o TrollStore.",
+  "features": [
+   "Codigo abierto",
+   "Sin jailbreak",
+   "Respaldos automaticos"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e22a5b49251f84acd60cf00befa45e28675ef5ca2421dcbf383184aa0de04044",
+  "subtitle": "Herramienta de personalizaci\u00f3n profunda para iPhone y iPad",
   "tags": [
-   "customization",
-   "wallet",
-   "icons",
-   "statusbar",
-   "shortcuts",
-   "controlcenter"
+   "personalizacion",
+   "sistema",
+   "ajustes",
+   "camara",
+   "herramientas"
   ]
  },
  "com.huami.gestultx": {
@@ -37219,6 +37221,29 @@
    "console"
   ]
  },
+ "com.joemattiello.iFly": {
+  "category": "games",
+  "date": "2026-12-24",
+  "description": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV. This is an early build of iFly optimized for iOS and tvOS devices. Enjoy full emulation with support for MFi, PlayStation, and Xbox controllers. Manage your game library easily while utilizing save states and real-time saves. Enhance your gameplay with high-resolution rendering, fast-forward, slow motion, and customizable on-screen controls.",
+  "features": [
+   "Full emulation",
+   "Controller support",
+   "Save states",
+   "High-resolution rendering",
+   "Customizable controls"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7956ebcfcbb996bc32e04ccbb340a068b1c3d963e61ba687ea595555e76e7db2",
+  "subtitle": "Play classic Sega Dreamcast games on iOS and Apple TV",
+  "tags": [
+   "emulator",
+   "dreamcast",
+   "sega",
+   "retro",
+   "gaming",
+   "console"
+  ]
+ },
  "com.joetr.phoebe": {
   "category": "entertainment",
   "date": "2026-11-03",
@@ -38482,25 +38507,25 @@
  },
  "com.knightabdo.knightmusic": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Orfeo is an open-source app for iOS and iPadOS 26 with two parts. The music side is a native SwiftUI client for Navidrome and other OpenSubsonic servers. It has an offline-first library, beat-matched AutoMix transitions, YouTube Music integration, animated Apple Music artwork on the lock screen, song recognition, an AI music assistant, widgets, and Siri support. The movie side, Streamora, is a personal movie and TV app with a native VLC player and Google Drive sync. Shake the phone to switch between the two sides. Each side keeps its state while you use the other, and both share one lock screen. The app uses one App ID and one SideStore slot.",
+  "date": "2026-12-24",
+  "description": "Orfeo is an open-source iOS and iPadOS app that combines a music client and a personal video app. The music side is a native SwiftUI client for Navidrome and other OpenSubsonic servers, featuring an offline-first library, beat-matched AutoMix transitions, YouTube Music integration, animated artwork, song recognition, an AI music assistant, widgets, and Siri support. Streamora is the personal movie and TV app side, featuring a native VLC player and Google Drive sync. Shake the device to switch between both halves while each maintains its exact state, and both share a single lock screen taking only one SideStore slot.",
   "features": [
-   "Open Source",
-   "Offline Library",
-   "AutoMix",
-   "Google Drive Sync",
-   "AI Assistant"
+   "Open-source",
+   "Offline-first music library",
+   "Navidrome and OpenSubsonic sup",
+   "Native VLC player",
+   "Google Drive sync"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "47c7c55bc33ebd28aa0c32ff665307824f2ebf6534f4b879a4fd96503a3e689e",
-  "subtitle": "Music and movies in one app",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0b74ab32115ce2c0cd61dfaf1bdda1953b5dfe39e35ac1903486c52c6ebe6f36",
+  "subtitle": "Open-source music and video player for iOS and iPadOS",
   "tags": [
    "music",
-   "movies",
+   "player",
+   "streaming",
+   "video",
    "navidrome",
-   "opensubsonic",
-   "vlc",
-   "streamora"
+   "opensource"
   ]
  },
  "com.knights.commandoshooting": {
@@ -44410,19 +44435,23 @@
  },
  "com.mori.downloader": {
   "category": "utilities",
-  "date": "2026-11-10",
-  "description": "Mori is a utility application. The provided description states: \"Injected with Nothing.\" No additional features or functionality details are available from the source.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "379afbef5d6b8efdcd074520770140e6d7b962ca73d1c4ce6ae863b160b413ff",
-  "subtitle": "Utility app with minimal description",
+  "date": "2026-12-24",
+  "description": "Save videos, photos, and audio from 18 platforms with built-in media tools. No watermarks, accounts, or tracking by Mori. Some platforms are processed by third-party download services, listed in PRIVACY.md.\n\nDownload media in three steps:\n\n- Copy a video, photo, or music link from any supported app.\n- Open Mori. The app reads the clipboard automatically, or tap the Paste button and then Analyze.\n\nFor installation steps and troubleshooting, read the User Guide.",
+  "features": [
+   "No Watermarks",
+   "No Accounts",
+   "No Tracking"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "80fdcb5ca7f47a289211fd1e738b5c289fd92062badb363a443e0a3d8de43968",
+  "subtitle": "Save media from 18 platforms without watermarks",
   "tags": [
-   "utility",
-   "mori",
-   "minimal",
-   "injected",
-   "nothing",
-   "tool"
+   "download",
+   "media",
+   "video",
+   "photo",
+   "audio",
+   "tools"
   ]
  },
  "com.morpholioapps.trace": {
@@ -45023,25 +45052,24 @@
  },
  "com.mxfia19.TwitchUnblockTV": {
   "category": "entertainment",
-  "date": "2026-12-07",
-  "description": "TwitchUnblock lets you watch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. Vibe-coded project: built with AI coding assistants, prompted, reviewed and tested by a human. Expect rough edges: bug reports on Discord help a lot. No subscription needed: every live and every VOD, at full quality. Fewer ads: the ad segments it recognizes are cut before playback. Subscribed or on Turbo? No ads at all, through your account. Live sources in your order: the Bulgaria relay (test), official Twitch, or your own source or proxy.",
+  "date": "2026-12-24",
+  "description": "Watch Twitch without a subscription, at full quality, with the real chat. An open-source app for iPhone, iPad and Apple TV. Nothing to set up: install it, sign in with Twitch if you want, and watch. Built with AI coding assistants, prompted, reviewed and tested by a human. Stream every live and every VOD at full quality without a subscription. Fewer ads: recognized ad segments are cut before playback, and during ad breaks the live continues on your other source or in 360p through the preview stream. Subscribed or on Turbo users get no ads at all through their account.",
   "features": [
-   "No Subscription",
+   "No Subscription Needed",
    "Full Quality",
    "Real Chat",
-   "Fewer Ads",
    "Open Source"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "16a4db2609d63515e8604db5604e629463ad56238d1409d45fb975d5fb792641",
-  "subtitle": "Watch Twitch live and VODs without a subscription.",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "26f8d1570d9d1622805b7187b7cc79ddb7b329eada18f987f994fb275228421b",
+  "subtitle": "Watch Twitch without a subscription at full quality",
   "tags": [
    "twitch",
    "streaming",
+   "video",
    "vod",
    "live",
-   "ads",
-   "apple"
+   "open source"
   ]
  },
  "com.mxfia19.twitchunblock": {
@@ -46006,25 +46034,20 @@
   ]
  },
  "com.neogamelab.neostation": {
-  "category": "games",
-  "date": "2026-12-14",
-  "description": "RewindBox is a personal game library for iPhone and iPad. Browse your collection by console, open manuals, and pick up saved games, all in one app. It is an independent fork of NeoStation, maintained. Organize games by console and browse covers, screenshots, and PDF manuals. Choose touch layouts for portrait and landscape, or connect a controller. Keep settings for individual games and use RetroAchievements where supported. Read your own books and comics in EPUB, PDF, CBZ, or TXT format. The systems list describes the development version. Emulators enhanced by RewindBox are marked with a plus; these names are local to RewindBox, while original projects retain their own names, credits, and l\u2026",
-  "features": [
-   "Organize by console",
-   "Touch layouts or controller",
-   "RetroAchievements support",
-   "Read EPUB, PDF, CBZ, TXT"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a9ef778c166bf5d21ba01dad980229a27a912e2b0e84c3cf662e50993ca4a382",
-  "subtitle": "Personal game library for iPhone and iPad",
+  "category": "entertainment",
+  "date": "2026-12-24",
+  "description": "Download version 0.0.11, build 721. This is a SideStore and AltStore source that provides IPA direct links to the official GitHub releases of the upstream project. Installation requires you to sign the app yourself. Credits and licenses are included in the source.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0f8d97d16283cfb97642032dcd44ea3bc24cf8e89759080dc24a32cd4d7bd3dc",
+  "subtitle": "IPA source for SideStore and AltStore",
   "tags": [
-   "games",
-   "emulator",
-   "library",
-   "retro",
-   "ios",
-   "ipados"
+   "sidestore",
+   "altstore",
+   "ipa",
+   "source",
+   "github",
+   "developer"
   ]
  },
  "com.neonplay.casualgolfclubtycoon": {
@@ -56172,19 +56195,18 @@
   ]
  },
  "com.shrubhub.moes.a1757008016.a1044": {
-  "category": "utilities",
-  "date": "2026-12-19",
-  "description": "Walli 2.0.22 Pro is a utility application developed by Moe's App Hub. This is the Pro version of the Walli app.",
-  "features": [
-   "Pro version"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d7dd4a995950a382ecaad13ef28fbe56fa27282aed5505d9aa057a22dbe40cd9",
-  "subtitle": "Pro version of Walli app",
+  "category": "lifestyle",
+  "date": "2026-12-24",
+  "description": "Walli 2.0.23 Pro is a wallpaper application developed by Moe's App Hub. Access and use this version for your device background needs.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e15ead4e79f93f735e302bf1b489571ce5e7e7682e327e1da916bd46f56fbca6",
+  "subtitle": "Walli wallpaper application",
   "tags": [
    "walli",
+   "wallpaper",
+   "backgrounds",
    "pro",
-   "utility",
    "app"
   ]
  },
@@ -56670,16 +56692,18 @@
  },
  "com.shrubhub.moes.a1757008016.a5831": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 BH 1.2 is a version of the Instagram app from Moe's App Hub. This source does not provide additional details about the app's features or changes.",
+  "date": "2026-12-24",
+  "description": "Instagram version 460.0.0 BH 1.2 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "bf362967993b2c3b1bfe42a1831793613c89f4763fb0720fc01ce0b8265b92ae",
-  "subtitle": "Instagram 459.1.0 BH 1.2 from Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7ae57d7945ef26eec9b1888eaf1e7cdbda671ec6d2a8a2b2c0fb74a9dbe3d8d6",
+  "subtitle": "Instagram 460.0.0 BH 1.2",
   "tags": [
    "instagram",
    "social",
-   "app"
+   "media",
+   "photo",
+   "video"
   ]
  },
  "com.shrubhub.moes.a1757008016.a5851": {
@@ -56716,18 +56740,17 @@
  },
  "com.shrubhub.moes.a1757008016.a6127": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 Theta 5.0 is a version of the Instagram app developed by Moe's App Hub. This is a specific release identified as Theta 5.0.",
+  "date": "2026-12-24",
+  "description": "Instagram 460.0.0 Theta 5.0 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "613fab0ff3cef8038eb65232f3f4549bc7ac744d4cc6749220d80e84bceccb95",
-  "subtitle": "Instagram 459.1.0 Theta 5.0 from Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "027bee19b275b44b46a03edcade1f099dac2801ea2516db0b5b0ebb76dbb33b8",
+  "subtitle": "Instagram 460.0.0 Theta 5.0",
   "tags": [
    "instagram",
-   "app",
    "social",
-   "version",
-   "theta"
+   "theta",
+   "moes app hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a6318": {
@@ -57180,18 +57203,17 @@
  },
  "com.shrubhub.moes.a1757008016.a9788": {
   "category": "utilities",
-  "date": "2026-12-19",
-  "description": "PDF Expert 7.26.5 Moe Pro is a utility app for working with PDF files. It provides tools for viewing, editing, and managing PDF documents.",
+  "date": "2026-12-24",
+  "description": "PDF Expert 7.26.6 Moe Pro from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9e0b1a2a673cbc2b3a6f6b8b7b38c45cf65ed45759679429df212fdb01d7b7d1",
-  "subtitle": "PDF Expert 7.26.5 Moe Pro",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e1a4cfdfa781c1dd46e062294c0ff837f01d3c559fe3e7ad422de58de7ad220a",
+  "subtitle": "PDF utility application",
   "tags": [
    "pdf",
-   "editor",
-   "viewer",
-   "documents",
-   "utility"
+   "expert",
+   "utilities",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1757008016.a9876": {
@@ -57229,18 +57251,17 @@
  },
  "com.shrubhub.moes.a1757017627.a3645": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube 21.50.4 with YTKillerPlus 6.9.4 Stable, including mods and tweaks. This version is provided by Moe's App Hub. It is a modified version of the YouTube app.",
+  "date": "2026-12-24",
+  "description": "YouTube 21.51.1 YTKillerPlus 6.9.4 Stable with Mods, developed by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ce3ddb1da91ec3744ff2c43dd6826cfc6ba778644767008e18cb509b2c09b3c9",
-  "subtitle": "YouTube with Mods and Tweaks",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0ae52d28983658bd89d4fd99831fc1d1a805506587d28f89de40cba2b5284e7c",
+  "subtitle": "YouTube with YTKillerPlus mods",
   "tags": [
    "youtube",
-   "mod",
-   "tweaks",
-   "video",
-   "app"
+   "ytkillerplus",
+   "mods",
+   "video"
   ]
  },
  "com.shrubhub.moes.a1757017764.a8118": {
@@ -57345,17 +57366,18 @@
  },
  "com.shrubhub.moes.a1757106632.a1625": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Tiktok 48.2.0 LRD 3.5 Moe is a social media app for sharing and watching short videos. The app requires login to use, and the developer provides instructions on their blog for logging in. No additional features are described.",
+  "date": "2026-12-24",
+  "description": "If you do not know how to login read the blog page.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "44f0a842c1c42cd9b6a7eaf2180028e2f3ed25c04b72516c967cb36b4c90fb91",
-  "subtitle": "Social app for sharing videos",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b0e7d49f4fa254dab369ca65ed89ff83758e41ed4a24c73ef033c045c6473231",
+  "subtitle": "Social media application",
   "tags": [
    "social",
-   "videos",
-   "sharing",
-   "login"
+   "video",
+   "media",
+   "chat",
+   "share"
   ]
  },
  "com.shrubhub.moes.a1757106678.a9088": {
@@ -58621,23 +58643,22 @@
  },
  "com.shrubhub.moes.a1765813755.a4971": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "This app is a modified version of TikTok 48.2.0, packaged with MoeMulti 10.5. It provides access to a multi-instance feature. To open Moe Multi, hold the Profile button or use a three-finger gesture. Do not sign the app with ESign. For login assistance, refer to the in-app help.",
+  "date": "2026-12-24",
+  "description": "Access the social platform with integrated Moe Multi functionality. Control options using a three-finger gesture or by holding the Profile button. Important setup instructions include avoiding signing with ESign. Consult login assistance resources if you encounter account access issues.",
   "features": [
-   "Multi-instance support",
-   "Profile button shortcut",
-   "Three-finger gesture shortcut"
+   "Moe Multi integration",
+   "Three-finger gesture support",
+   "Profile button controls"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1968a0c2efb62c80c528e31129dcf6bcf958ea1760a19790ee086dbcde4b0b98",
-  "subtitle": "MoeMulti 10.5 for TikTok 48.2.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "fe51723dbeb044d0086c4e98e21291f43766435b7a05003890553d75d50d8834",
+  "subtitle": "Social media experience with Moe Multi features",
   "tags": [
-   "tiktok",
-   "multi-instance",
-   "modified",
-   "moemulti",
    "social",
-   "video"
+   "video",
+   "media",
+   "sharing",
+   "community"
   ]
  },
  "com.shrubhub.moes.a1767045804.a9915": {
@@ -58747,35 +58768,33 @@
  },
  "com.shrubhub.moes.a1767499111.a7435": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "This app is a modified version of TikTok. The developer does not provide any description of its features or functionality. No additional information is available from the source text.",
+  "date": "2026-12-24",
+  "description": "If you dont know how to login read my blog page",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "96f162ab3e94c616dc11564edc2386a48a58ae51ae2187e3b9460929e1a3b172",
-  "subtitle": "TikTok 48.2.0 with LRD 3.12 Cracked",
-  "tags": [
-   "tiktok",
-   "modified",
-   "cracked",
-   "lrd",
-   "login",
-   "app"
-  ]
- },
- "com.shrubhub.moes.a1767499171.a1026": {
-  "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok 48.2.0 DL 2.1.4 Cracked. If you don't know how to log in, read the developer's blog page.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "eaa9090248ab91106cfdd5716b41a9fe3a6b9d1e60e9affeddead0b73924f405",
-  "subtitle": "TikTok 48.2.0 DL 2.1.4 Cracked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5fd88f849e6e0aaf47f9651bcbf8cec86b68367e964634645643fddc02a22eea",
+  "subtitle": "TikTok 48.3.0 LRD 3.12 Cracked",
   "tags": [
    "tiktok",
    "social",
    "video",
    "cracked",
-   "login"
+   "lrd"
+  ]
+ },
+ "com.shrubhub.moes.a1767499171.a1026": {
+  "category": "social",
+  "date": "2026-12-24",
+  "description": "If you do not know how to login read the blog page.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1a8f4f3845fea199e8127ab3a29aecb3d7c3d3063a5561015ec328e718f8f22e",
+  "subtitle": "TikTok client version 48.3.0",
+  "tags": [
+   "tiktok",
+   "social",
+   "video",
+   "streaming"
   ]
  },
  "com.shrubhub.moes.a1767639400.a9026": {
@@ -58815,18 +58834,18 @@
  },
  "com.shrubhub.moes.a1768239037.a2310": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok 48.2.0 EOS 1.0 B10 Cracked is a version of the TikTok app. The developer provides a blog page with instructions for logging in, as the login process may not be straightforward.",
+  "date": "2026-12-24",
+  "description": "If you do not know how to login read the blog page.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ace764ca0ad37edef876adc111cdbb5900a6da66e317ea86cd40bdf199358308",
-  "subtitle": "Social video app with login guide",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "43c7786b6e39ae39609ecc7dfcf1dfb6d0eb144d619f8f15bb37b9884955b915",
+  "subtitle": "Social network application",
   "tags": [
-   "tiktok",
-   "video",
    "social",
-   "login",
-   "cracked"
+   "video",
+   "sharing",
+   "network",
+   "media"
   ]
  },
  "com.shrubhub.moes.a1768418940.a1946": {
@@ -58877,21 +58896,20 @@
  },
  "com.shrubhub.moes.a1769231115.a3988": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Reddit mod that lets you open a menu by holding down with 3 fingers. This menu provides additional options within the app.",
+  "date": "2026-12-24",
+  "description": "Reddit 2026.50.0 MoesReddit 4.10.6 beta Moe is a social app that provides access to Reddit. Hold down with three fingers to open the moemod menu.",
   "features": [
-   "3-Finger Gesture Menu"
+   "Moemod menu"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6fc42ffa1ecdb36cc37c42648f6023e22efe77b16f7cdac82f068d45df24ac47",
-  "subtitle": "Reddit mod with 3-finger gesture menu",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "07441f7c06bc2e179636205fa0928fcd7be4653b6060e6a95ef75eba71fadc14",
+  "subtitle": "Reddit client with MoesReddit mod menu",
   "tags": [
    "reddit",
-   "mod",
-   "gesture",
-   "menu",
    "social",
-   "app"
+   "beta",
+   "mod",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1769715272.a7026": {
@@ -59044,18 +59062,17 @@
  },
  "com.shrubhub.moes.a1775438850.a6951": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok app. Login assistance is available on the developer's blog page.",
+  "date": "2026-12-24",
+  "description": "If you do not know how to login read the blog page for instructions.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9e58f696cd616bafae2ae37b6bf54c52f9bd5d5d689c97f6fb4dcfe8e5f1ceca",
-  "subtitle": "Social media app with login help",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "fd35e76957c4709e886c4514b7d6b25fb3244d0b1e7aec67606df4c73679c63d",
+  "subtitle": "TikTok client with TTKillerPlus integration",
   "tags": [
    "tiktok",
    "social",
-   "login",
-   "media",
-   "app"
+   "video",
+   "streaming"
   ]
  },
  "com.shrubhub.moes.a1776406804.a3230": {
@@ -59129,35 +59146,31 @@
  },
  "com.shrubhub.moes.a1776979936.a3686": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 Moe RyukGram 2.0 from Moe's App Hub. This is a version of the Instagram app. The source text provides no additional details about features or functionality.",
+  "date": "2026-12-24",
+  "description": "Instagram 460.0.0 Moe RyukGram 2.1.0 developed by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "a396c355e46c5d28f60348aade8e1e2ce9d2efc606ba6c9788c4ec4530a192c9",
-  "subtitle": "Instagram 459.1.0 Moe RyukGram 2.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ab0b752134fcf3eda24ca4a5375985f6b92505608a37b8c81a3d854155cea45a",
+  "subtitle": "Instagram client by Moe's App Hub",
   "tags": [
    "instagram",
    "social",
-   "app",
-   "moe",
-   "ryukgram"
+   "ryukgram",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1777317933.a3342": {
   "category": "other",
-  "date": "2026-12-19",
-  "description": "X 12.53 Moe BH 4.4 is an app developed by Moe's App Hub. No additional features or details are provided in the source text.",
+  "date": "2026-12-24",
+  "description": "X 12.54.1 Moe BH 4.4 is an application provided by Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "4aedb205349a43553c72916da23d63e4a5deeb2c46908ace2846b5c44e4cc4ea",
-  "subtitle": "X 12.53 Moe BH 4.4 from Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4933c658a9e6a29c8502711807d2a957f12f7b9e1d714d379d0adee44a5a0ae2",
+  "subtitle": "X 12.54.1 Moe BH 4.4 from Moe's App Hub",
   "tags": [
    "x",
-   "12",
-   "53",
    "moe",
-   "bh",
-   "4"
+   "utility"
   ]
  },
  "com.shrubhub.moes.a1777317975.a1223": {
@@ -59178,18 +59191,20 @@
  },
  "com.shrubhub.moes.a1777318077.a9841": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "X 12.53 Moe Multi is a Twitter-themed app that allows managing multiple accounts. Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. Enable Moe's login fix in the Moe Multi menu.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7ae12c0ad134965a130f6a13b8192e3a9e42ec70bdb325a268ba5f6b4a2659e2",
-  "subtitle": "Twitter-themed multi-account client with custom settings",
+  "date": "2026-12-24",
+  "description": "Twitter themed app. Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. Enable moes login fix in moemulti menu.",
+  "features": [
+   "Twitter themed",
+   "Moe Multi settings"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8614baea19f9845a907def6e565c29c0042fe1e2fb1457af805c32148001f49a",
+  "subtitle": "Twitter themed app with Moe Multi settings",
   "tags": [
    "twitter",
-   "multi",
-   "account",
-   "client",
-   "settings"
+   "moe multi",
+   "social",
+   "theme"
   ]
  },
  "com.shrubhub.moes.a1778444395.a1634": {
@@ -59337,40 +59352,34 @@
   ]
  },
  "com.shrubhub.moes.a1784080268.a9052": {
-  "category": "utilities",
-  "date": "2026-12-19",
-  "description": "X 12.53 Moe Multi 8.8 Not Themed is a utility app that provides access to Moe Multi settings. Use a three-finger hold to open the Moe Multi settings menu. The app includes a login fix feature that can be enabled from the Moe Multi menu. Note: Do not sign with ESign.",
-  "features": [
-   "Three-finger hold to open sett",
-   "Login fix option"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6f50486eb91e3dbc969f1b6f2be41ff9a2919d765885cafb062f9531f675dd36",
-  "subtitle": "Moe Multi settings and login fix tool",
+  "category": "other",
+  "date": "2026-12-24",
+  "description": "Custom version 12.54.1 by Moe's App Hub. Do not sign this application with ESign. Use a three-finger hold gesture to open the Moe Multi settings menu. Make sure to enable the Moe's login fix directly inside the Moe Multi menu.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a9b384987acea69a58bcb3d9a56506797a9a08aace6c85dd3c2f982fbe460388",
+  "subtitle": "Moe Multi version 12.54.1",
   "tags": [
+   "moe",
+   "multi",
    "settings",
    "login",
    "fix",
-   "menu",
-   "moe",
-   "multi"
+   "utility"
   ]
  },
  "com.shrubhub.moes.a1784080465.a3855": {
   "category": "other",
-  "date": "2026-12-19",
-  "description": "X 12.53 Moe TwiGalaxy 1.14 is an app developed by Moe's App Hub. The source description provides no additional details about its functions or features.",
+  "date": "2026-12-24",
+  "description": "X 12.54.1 Moe TwiGalaxy 1.14 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "78ae0e3035b574c048d1e5b4647eb05823c2eb62560a197140c5e8ea3d5ffdad",
-  "subtitle": "X 12.53 Moe TwiGalaxy 1.14 by Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c14f605744564ca5e691ab36b1d8871d36a1f984461faaaa842958d8a62dfb61",
+  "subtitle": "X 12.54.1 Moe TwiGalaxy 1.14 by Moe's App Hub",
   "tags": [
-   "x",
-   "12.53",
+   "app",
    "moe",
-   "twigalaxy",
-   "1.14",
-   "app"
+   "twigalaxy"
   ]
  },
  "com.shrubhub.moes.a1784171284.a4620": {
@@ -59541,18 +59550,17 @@
  },
  "com.shrubhub.moes.a1784605714.a2631": {
   "category": "photo-video",
-  "date": "2026-12-19",
-  "description": "YouTube 21.50.4 Moe YouPro 0.3 is a modified version of the YouTube app, offering additional features for an improved viewing experience.",
+  "date": "2026-12-24",
+  "description": "YouTube 21.51.1 Moe YouPro 0.3 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1f4bf2a842f7aa414d3ca406422f1221d6db39946d0482c7d02ffdd0ae3aef8a",
-  "subtitle": "YouTube client with enhanced features",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d800695e4b9b273dbd356c0f7fefb454ba99bbddf6e8d7e585be814ce4a8df88",
+  "subtitle": "YouTube 21.51.1 Moe YouPro 0.3",
   "tags": [
    "youtube",
    "video",
-   "streaming",
-   "modified",
-   "enhanced"
+   "moe",
+   "youpro"
   ]
  },
  "com.shrubhub.moes.a1784605746.a8202": {
@@ -59623,17 +59631,18 @@
  },
  "com.shrubhub.moes.a1786468125.a1650": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 Moe Regram 7.4.1 is a modified version of the Instagram app. It offers additional features compared to the standard app. This version is provided by Moe's App Hub.",
+  "date": "2026-12-24",
+  "description": "Instagram 460.0.0 Moe Regram 7.4.1 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "1b22111aa23ed47959a50606d4bb8b0c369d4a009283f0dd716a0b9b0d01a560",
-  "subtitle": "Instagram client with extra features",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "13393abf391f40d22fe32a83c8fbcd2e76813865e45d546af7bd6b01de176240",
+  "subtitle": "Instagram client",
   "tags": [
    "instagram",
-   "regram",
-   "modified",
    "social",
+   "media",
+   "photo",
+   "video",
    "app"
   ]
  },
@@ -59656,35 +59665,32 @@
  },
  "com.shrubhub.moes.a1787341870.a1135": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok 48.2.0 Moe InfiniTok 1.1.0 is a version of the TikTok app, developed by Moe's App Hub. It includes InfiniTok 1.1.0. The app is categorized as social in the source data.",
+  "date": "2026-12-24",
+  "description": "TikTok 48.3.0 Moe InfiniTok 1.1.0 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "edf44809dd3a37b0c33b3131a3ae94963d2efa0753d5e12b9ca9dd81e306c561",
-  "subtitle": "TikTok 48.2.0 Moe InfiniTok 1.1.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f4342be3017921c911a3e548df8cab757d02ad4197226ba6983133f75051dfb1",
+  "subtitle": "TikTok client by Moe's App Hub",
   "tags": [
    "tiktok",
-   "infinitok",
    "social",
-   "video",
-   "app"
+   "moe",
+   "infinitok"
   ]
  },
  "com.shrubhub.moes.a1788294021.a7853": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 Moe Sparkle 1.7.0 is a version of Instagram released by Moe's App Hub. The description only identifies the app version and developer, with no other details provided.",
+  "date": "2026-12-24",
+  "description": "Instagram 460.0.0 Moe Sparkle 1.7.0 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "056ce4384a35fa2978ab8d45c86f9b2f91929194a4dea55291a8cdd8a9bd7f41",
-  "subtitle": "Instagram 459.1.0 Moe Sparkle 1.7.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7d4bfabb5914abf41382e7e59f0110d57474f52feacf199d3a7a7beaee5e0ce4",
+  "subtitle": "Instagram with Moe Sparkle",
   "tags": [
    "instagram",
-   "moe",
-   "sparkle",
-   "version",
-   "app",
-   "hub"
+   "social",
+   "moe sparkle",
+   "moe's app hub"
   ]
  },
  "com.shrubhub.moes.a1789339062.a3564": {
@@ -59706,17 +59712,16 @@
  },
  "com.shrubhub.moes.a1789344438.a9098": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok 48.2.0 Moe GTok 2.7 is a version of TikTok from Moe's App Hub. The description in the source only states the app name and developer. No additional features or details are provided.",
+  "date": "2026-12-24",
+  "description": "TikTok 48.3.0 Moe GTok 2.7 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "43fd8b3c20fe26bb5517abde70f49011e61ca981792756ffa66b1587d416f671",
-  "subtitle": "TikTok 48.2.0 Moe GTok 2.7",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3ca9002ec69901b088b923b96da2ef219bd104899a702bd0f8ecafbdcf4bd076",
+  "subtitle": "TikTok 48.3.0 Moe GTok 2.7",
   "tags": [
    "tiktok",
    "social",
-   "video",
-   "app"
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1789619839.a5248": {
@@ -59896,19 +59901,18 @@
  },
  "com.shrubhub.moes.a1794431727.a7837": {
   "category": "utilities",
-  "date": "2026-12-22",
-  "description": "WQFilesMoe cache cleaner version 0.9.80 patched from Moe's App Hub.",
-  "features": [
-   "Patched version"
-  ],
+  "date": "2026-12-24",
+  "description": "WQFilesMoe cache cleaner version 0.9.91 patched is a utility tool designed to clear application cache files.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b3bacfd906f02dbf4d587e839c01e6d96da4bfc9b971e1a067aa827c325e6d3b",
-  "subtitle": "Cache cleaner utility by Moe's App Hub",
+  "src_hash": "d08f15e412feb8b3a4fd959a9b0be30eaf88d2750e398ba762909eae777ffc82",
+  "subtitle": "Cache cleaning utility",
   "tags": [
    "cache",
    "cleaner",
    "utility",
-   "files"
+   "files",
+   "storage"
   ]
  },
  "com.shrubhub.moes.a1794431730.a9261": {
@@ -59974,19 +59978,16 @@
  },
  "com.shrubhub.moes.a1794687122.a7972": {
   "category": "other",
-  "date": "2026-12-19",
-  "description": "X 12.53 Moe NFB 7.5.0 is a third-party client for the Twitter platform. The app includes a Home tab where holding the Twitter logo at the top opens the settings menu. The version is 7.5.0 and the build is 12.53, developed by orionblur and published by Moe's App Hub. The app is based on the NeoFree project available on GitHub.",
-  "features": [
-   "Hold logo for settings"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c2689005b557007e70784b2378b510fb3486b6c4a76dda977c10929c820613f4",
-  "subtitle": "Custom Twitter client with settings access",
+  "date": "2026-12-24",
+  "description": "On the Home tab, hold the Twitter logo on the top to open settings. This release is X version 12.54.1 with Moe NFB version 7.5.0, developed by orionblur.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2c948d2710989c959dc3a859b9c1d1afc5a9f7480e2c656663e137b7d8a1caeb",
+  "subtitle": "Twitter and X client modification by orionblur",
   "tags": [
    "twitter",
    "client",
-   "social",
-   "x",
+   "settings",
    "moe",
    "nfb"
   ]
@@ -60038,21 +60039,21 @@
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
-  "date": "2026-12-22",
-  "description": "LocalDevVPN is a local VPN designed to make SideStore work on iOS without requiring a Mac or a USB cable after initial setup. This fork includes the /32 peer route fix for iOS 26.4+ lockdown subnet checks. It allows you to install and renew apps via SideStore using a free Apple ID and works alongside an anisette server configured within SideStore. Created and maintained by SiamSadik under the NOASSERTION license, this open source tool is distributed via sideloading methods such as SideStore, AltStore, or iloader.",
+  "date": "2026-12-24",
+  "description": "LocalDevVPN is a local VPN designed to make SideStore work on iOS without requiring a Mac. This fork includes the 32 peer route fix for the iOS lockdown subnet check. It allows you to install and renew apps via SideStore using a free Apple account. It works together with an anisette server configured in SideStore. No computer or USB cable is needed after the initial setup. This is an open source tool created and maintained by SiamSadik.",
   "features": [
    "Open Source",
    "No Computer Needed"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "43d1350c2bcaf51497eb02fd1269c32a8d6eb6423812866a5885809a546532f3",
-  "subtitle": "Local VPN for SideStore without a computer",
+  "src_hash": "698e89d79bd4d733af8f346db33b2d65a56cfc60e707dc7dea74b52919a1e4fd",
+  "subtitle": "Local VPN for SideStore on iOS",
   "tags": [
    "vpn",
    "sidestore",
-   "development",
+   "developer",
    "network",
-   "ios"
+   "tools"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -79641,25 +79642,25 @@
  },
  "cz.kolbi.wqfiles": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "Explore internal app data, app groups, extensions and system containers with real app names and icons. Edit plist files and use the hex viewer and editor with automatic backups. Select, move files between apps, compress and extract ZIP archives, and import files or folders. Enjoy syntax highlighting, SQLite database viewing and media playback. Backup, restore and delete app data, and share backups via AirDrop. Clean cache to free up space and use Shortcuts actions for files, cleaning and backups on iOS 16 and later. Compatible with iOS 15 through 27, without jailbreak.",
+  "date": "2026-12-24",
+  "description": "WQ Files is a file browser, app data manager and cache cleaner built on the worse_query sandbox technique. Browse other apps containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
   "features": [
-   "No Jailbreak",
-   "Cache Cleaner",
-   "Plist Editor",
-   "SQLite Viewer",
-   "Shortcuts Support"
+   "File browser",
+   "App data manager",
+   "Cache cleaner",
+   "Edit plists and databases",
+   "Backup and restore"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "66a736dc4af5cfdf7032fbacfe075214cf30bb82ef0182edfe9ae3cd4bfcb812",
-  "subtitle": "File explorer, app data manager and cache cleaner",
+  "src_hash": "b4f9499080aeb9721760b6f11ba60d78c4a4590752c67d0865fc0a556342ab1f",
+  "subtitle": "File browser and app data manager for iOS",
   "tags": [
    "files",
    "manager",
-   "cleaner",
-   "explorer",
-   "utility",
-   "storage"
+   "database",
+   "sandbox",
+   "backup",
+   "utilities"
   ]
  },
  "dance.fitness.app": {
@@ -80689,26 +80690,24 @@
   ]
  },
  "dev.offdesk.ios": {
-  "category": "developer",
-  "date": "2026-12-19",
-  "description": "Offdesk is a self-hosted remote terminal for tmux and AI coding agents. It provides one terminal shared by you and your agents. Agents can open, type into, and read terminals through the offdesk CLI, while you watch the same terminals from your phone and take the keyboard when needed. Access Claude Code, Codex, OpenCode, or any terminal program from a browser, iPhone, Android phone, or desktop app. Offdesk connects clients to persistent tmux sessions on your own macOS and Linux machines through one self-hosted Hub. Commands run on the remote machine; clients stream terminal input and output over WebSocket connections. The app installs as Offdesk; the command-line tools are named offdesk CLI\u2026",
+  "category": "utilities",
+  "date": "2026-12-24",
+  "description": "Offdesk runs a team of AI agents on your own computers. Each agent has a role, rules, and memory, and works through Claude Code, Codex, or Antigravity using your existing coding CLI subscriptions. Agents take tasks, hand work to each other, and produce docs, tables, and canvases that you can open on your computer or phone. Offdesk is open source, self-hosted, and requires no account on your local network. Install Offdesk on your computer, create an agent, and scan the QR code with your phone to get started.",
   "features": [
-   "Self-hosted",
-   "Persistent tmux sessions",
-   "WebSocket streaming",
-   "Multi-platform clients",
-   "AI agent support"
+   "Open Source",
+   "Self-Hosted",
+   "No Account Needed"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6bd8306d9bc90dfc278c7b280bc4cd64df4cb86c4081cfe5ff62367d3f41bf85",
-  "subtitle": "Self-hosted remote terminal for tmux and AI coding agents",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8a4936caf62bf4ef775adc57be8715a2303c07fccb50231a6eed4dbfffe6656b",
+  "subtitle": "Run a team of AI agents on your own computers",
   "tags": [
-   "terminal",
-   "tmux",
-   "remote",
    "ai",
-   "self-hosted",
-   "developer"
+   "agents",
+   "developer",
+   "coding",
+   "automation",
+   "tools"
   ]
  },
  "dev.playport.app": {
@@ -83649,22 +83648,24 @@
  },
  "io.github.possiblypengu.readileaf": {
   "category": "entertainment",
-  "date": "2026-12-22",
-  "description": "Vivarium is a native e-reader and audiobook player for iOS linked to BookMaster. Everything runs directly on the device, keeping your books, covers, reading positions, and library within the application. Built using SwiftUI and the Readium toolkit, this app requires iOS 17 or later.",
+  "date": "2026-12-24",
+  "description": "Vivarium Reader is an e-reader and audiobook player for iOS, linked to the Vivarium reading tracker on the web. All books, covers, reading positions, and your library live directly on your device. Built as a native SwiftUI app for iOS 17 and later, it uses the Readium toolkit to deliver a reliable reading and listening experience.",
   "features": [
    "E-reader",
    "Audiobook player",
-   "Device storage"
+   "Reading tracker sync",
+   "On-device library",
+   "Native SwiftUI app"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "011c203eb8a7210abdaf96a19c4dafb86274546ac985048ab8e79da69d8afe4e",
-  "subtitle": "E-reader and audiobook player for iOS",
+  "src_hash": "43835bcb93292f9ed5d0bc27c0d461024638011138e5c9a7538e81aa6c05c30a",
+  "subtitle": "E-reader and audiobook player linked to Vivarium",
   "tags": [
    "reader",
    "audiobook",
    "books",
-   "library",
-   "swiftui"
+   "tracker",
+   "library"
   ]
  },
  "io.github.reefbarman.iplay5": {
@@ -83874,24 +83875,21 @@
  },
  "io.github.twoplay.stashtube": {
   "category": "photo-video",
-  "date": "2026-12-04",
-  "description": "StashTube is a client for your Stash server. It presents your Stash media in a feed with large thumbnails, a miniplayer that keeps playing while you browse, performers and studios as channels, a vertical Shorts feed, and scene markers as looping clips. It connects only to the Stash server you enter and uses its GraphQL API to play streams directly. It has no account, no analytics, and no other services. It is not affiliated with the Stash project. Available in beta on iOS via TestFlight or AltStore/SideStore. The feed includes sort chips, filters for tags, rating, length, and resolution, and support for Stash's saved filters. After an update, the app shows a summary of what's new.",
+  "date": "2026-12-24",
+  "description": "StashTube is a client that connects to your own Stash server through its GraphQL API and plays streams directly. The interface provides a feed with large thumbnails, a miniplayer that continues playing while browsing, performers and studios displayed as channels, a vertical Shorts feed for short portrait videos, and looping scene markers called Loops. The app operates without accounts, ads, analytics, or its own servers, communicating solely with your specified Stash server and your TV when casting.",
   "features": [
-   "No account",
-   "No analytics",
-   "Beta",
-   "Saved filters"
+   "No Ads"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c44a2a91e0c30dd2d188146eea00c4505bf0adb1475a39b33c8aac7fb38c097d",
-  "subtitle": "Stash client for browsing your Stash server",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "01b4358d5490c6071f6242abdfc9b6c407658bb1f1936f5fe85e682d07a57de9",
+  "subtitle": "Connect to your Stash server",
   "tags": [
    "stash",
    "video",
-   "feed",
+   "server",
+   "streaming",
    "client",
-   "graphql",
-   "player"
+   "media"
   ]
  },
  "io.github.utopiacosmica.abstract-color-wheel-ios": {
@@ -101227,24 +101225,24 @@
  },
  "me.ssus.gestaltedit": {
   "category": "utilities",
-  "date": "2026-11-19",
-  "description": "Directly edit com.apple.MobileGestalt.plist on iPhone and iPad. Access capability presets including Siri AI, Dynamic Island, display and iPad features, alongside a full field editor. Includes automatic backup and restoration with a comparison view of modifications before and after. Requires iOS or iPadOS 17.0 or later with developer mode enabled. Requires a signing tool capable of granting MobileGestalt permissions, such as iLoader, as standard sideloading typically cannot write to system configurations. Open source under GPL-3.0-or-later.",
+  "date": "2026-12-24",
+  "description": "Edita el archivo MobileGestalt de tu iPhone directamente en el dispositivo y sin computadora. Incluye presets para activar funciones ocultas como Isla Din\u00e1mica, Apple Intelligence, pantalla siempre activa, nombre del modelo, sonido de encendido, l\u00edmite de carga, Bot\u00f3n de Acci\u00f3n, Camera Control, Apple Pencil, SOS por colisi\u00f3n y Stage Manager. Cuenta con un editor completo para buscar y cambiar cualquier clave a mano, y realiza respaldos autom\u00e1ticos antes y despu\u00e9s de cada cambio. Es de c\u00f3digo abierto y gratuito. Requiere iOS o iPadOS 27.0 o posterior y Modo Desarrollador activado.",
   "features": [
-   "Capability Presets",
-   "Full Field Editor",
-   "Automatic Backup",
-   "Comparison View",
-   "Open Source"
+   "Codigo abierto",
+   "Gratis",
+   "Sin computadora",
+   "Presets incluidos",
+   "Respaldos automaticos"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8f60057e48748e4d09f4698e59555845686b77b167162618ca567831c025779f",
-  "subtitle": "Edit MobileGestalt plist on iPhone and iPad",
+  "src_hash": "59705e38025a1375172c5f6de5c941259683bf547b4086df1f40f9539d8dcd2d",
+  "subtitle": "Edita el MobileGestalt de tu iPhone",
   "tags": [
-   "gestalt",
+   "mobilegestalt",
    "editor",
-   "plist",
-   "system",
-   "tweaks"
+   "sistema",
+   "ajustes",
+   "ios"
   ]
  },
  "me.ssus.placard": {
@@ -101324,19 +101322,19 @@
  },
  "media.conduit.mobile": {
   "category": "entertainment",
-  "date": "2026-10-20",
-  "description": "Conduit is a self-hosted film and television application built around Stremio-compatible add-ons. It allows you to share household profiles, libraries, and watch progress across your devices. Clients fetch catalogs and media directly from add-ons and sources. Features include shared household profiles with independent libraries and watch history, Stremio-compatible catalogs, metadata, streams, and subtitles, web and Electron desktop clients backed by a shared interface, and Android and iOS clients with a shared Compose UI and native playback. This is pre-release software.",
+  "date": "2026-12-24",
+  "description": "Conduit is a self-hosted film and television app built around Stremio-compatible add-ons. Share household profiles, libraries, and watch progress across your devices. Clients fetch catalogs and media directly from add-ons and sources. Features include shared household profiles with independent libraries and watch history, Stremio-compatible catalogs, metadata, streams, and subtitles, add-ons shared between profiles, and a web client with a native desktop app.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "57e5d224063f1a6d45579c4801cbfd8161686e3a4a477f82afa4850bc81e72d4",
+  "src_hash": "72d9f90381af007bb1c5574327fca6ae5850b4c96a3e4a3ff81d97b7202ddc97",
   "subtitle": "Self-hosted film and television app",
   "tags": [
    "streaming",
    "media",
-   "television",
-   "films",
    "stremio",
-   "self-hosted"
+   "self-hosted",
+   "television",
+   "film"
   ]
  },
  "media.madari.madariClient": {
@@ -102646,25 +102644,25 @@
  },
  "net.yuandev.onexray": {
   "category": "utilities",
-  "date": "2026-11-15",
-  "description": "OneXray is a client application that lets you bring your own servers or subscription. Note that OneXray does not provide VPN access or proxy servers. The app is available on iPhone, iPad, Mac, Android, Windows, and Linux, featuring light and dark themes as well as five interface languages. You can share links, Xray JSON, subscriptions, and manual groups, as well as perform server testing. It supports smart and custom routing, raw JSON, and complete provider configurations, including Remnawave.",
+  "date": "2026-12-24",
+  "description": "OneXray is a free, open-source client application. It does not provide VPN servers, sell subscriptions, or charge any fees. Manage your configurations with support for iPhone, iPad, Mac, Android, Windows, and Linux. The app features light and dark themes, and five interface languages. Share links, Xray JSON, subscriptions, manual groups, and perform server testing. Utilize smart and custom routing, raw JSON, and complete provider configurations including Remnawave.",
   "features": [
-   "Cross-platform support",
-   "Smart and custom routing",
-   "Server testing",
-   "Multiple interface languages",
-   "Light and dark themes"
+   "Free",
+   "Open Source",
+   "Multi-Platform",
+   "Server Testing",
+   "Smart Routing"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e5ae643cabc1f7fd719daf4a5cdb7d40a35b92f09d43ce1671ae1b21ebe1903d",
-  "subtitle": "Bring your own servers or subscription",
+  "src_hash": "5eafa9b14594fd788aa60dae5227ee02999674d7de388fbc5de5b6b062297ca5",
+  "subtitle": "Open-source client for server management",
   "tags": [
-   "vpn",
-   "proxy",
-   "servers",
-   "routing",
    "client",
-   "network"
+   "routing",
+   "subscriptions",
+   "server",
+   "network",
+   "tools"
   ]
  },
  "net.yukh.xui.ios": {
@@ -103228,23 +103226,24 @@
  },
  "org.animeko.animeko": {
   "category": "entertainment",
-  "date": "2026-12-09",
-  "description": "Animeko helps you track your anime watching progress and synchronize with Bangumi. It supports danmaku comments and offline caching. The app is not a content licensor.",
+  "date": "2026-12-24",
+  "description": "Animeko is an anime tracking and streaming platform that combines search, watch list management, and playback with community comments. It supports Bangumi cloud collection synchronization, offline caching, BitTorrent playback, and cloud comment filtering. The application is built using 100% Kotlin and Compose Multiplatform.",
   "features": [
-   "Bangumi sync",
-   "Danmaku support",
-   "Offline cache"
+   "Bangumi cloud sync",
+   "Offline caching",
+   "BitTorrent support",
+   "Comment filtering"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c5df10b53c4e9337491ee7748fc446b7df74fcdc987f1b32dd68cacc9f02464a",
-  "subtitle": "Track anime progress, sync Bangumi, support danmaku and off\u2026",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c1ccd91c6fb013c0fc3aae803b1bf780d1f2856fc3ccf22b382d1f708477be9f",
+  "subtitle": "Discover, track, and stream anime with community comments",
   "tags": [
    "anime",
-   "bangumi",
    "tracker",
-   "danmaku",
-   "offline",
-   "progress"
+   "streaming",
+   "torrent",
+   "bangumi",
+   "kotlin"
   ]
  },
  "org.borrowedcache.ultimate531": {
