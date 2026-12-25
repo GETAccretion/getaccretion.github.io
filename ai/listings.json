@@ -1197,23 +1197,24 @@
  },
  "app.alice.videos": {
   "category": "entertainment",
-  "date": "2026-12-22",
-  "description": "Um player de v\u00eddeo para a Alice, feito pela fam\u00edlia: s\u00f3 toca os arquivos que est\u00e3o no pr\u00f3prio aparelho. Os v\u00eddeos entram pelo app Arquivos: cada pasta dentro de V\u00eddeos \u00e9 um canal e o nome do arquivo vira o t\u00edtulo. A tela inicial mostra os v\u00eddeos em cart\u00f5es grandes, com bot\u00f5es no alto para escolher o canal, e tem busca por nome. O player \u00e9 em tela cheia, retoma do ponto onde parou e os v\u00eddeos trocados no servidor saem tamb\u00e9m do aparelho. Modo Crian\u00e7a ligado por padr\u00e3o. Nada sai do aparelho: sem conta, sem internet, sem analytics. Requer iOS 26 ou iPadOS 26.",
+  "date": "2026-12-25",
+  "description": "Os videos da Alice num lugar so, escolhidos pela familia, sem anuncios, sem comentarios e sem sugestoes de fora. A tela inicial traz cartoes grandes e um botao para cada canal. O player funciona em tela cheia, em pe ou deitado, e continua de onde parou. Ao terminar, toca o proximo video da fila. A busca permite encontrar conteudo escrevendo ou falando. Funciona sem internet, pois os videos ficam guardados no aparelho. Os videos vem do servidor da casa ou do app Arquivos, onde cada pasta vira um canal. As configuracoes sao protegidas por uma conta de somar.",
   "features": [
-   "Modo Crian\u00e7a",
-   "Sem internet",
-   "Sem analytics",
-   "Busca por nome"
+   "Sem anuncios",
+   "Sem comentarios",
+   "Busca por voz",
+   "Funciona sem internet"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f8f21da6303bc7f80b2b9ff8726f8c91b1decbe7fd8a52cd3abf07e8f453b7d1",
-  "subtitle": "Um player de v\u00eddeo para a Alice, feito pela fam\u00edlia",
+  "src_hash": "e8c4cee188f35f6a169249b39783e6dbd2c2ec6228c259403c4cd2d7d50d5b24",
+  "subtitle": "Os videos da Alice num lugar so, escolhidos pela familia",
   "tags": [
-   "video",
-   "player",
-   "crianca",
+   "videos",
+   "criancas",
    "familia",
-   "offline"
+   "offline",
+   "player",
+   "canais"
   ]
  },
  "app.altriayu.jellume": {
@@ -1821,19 +1822,24 @@
  },
  "app.jarvis.central": {
   "category": "utilities",
-  "date": "2026-12-23",
-  "description": "O Jarvis Home \u00e9 a central de controle do servidor de casa no iPhone e no iPad para monitorar tudo o que acontece na casa e na m\u00e1quina em um s\u00f3 lugar. Ele mostra estado com diagn\u00f3stico completo e avisos com sugest\u00e3o de corre\u00e7\u00e3o, desempenho de CPU, mem\u00f3ria, temperatura, disco e rede com hist\u00f3rico de at\u00e9 24 horas, e registro do que mudou nos \u00faltimos 14 dias. Oferece atalhos para Home Assistant, OpenCode, painel de IA, terminal SSH e VPN, al\u00e9m de a\u00e7\u00f5es para reiniciar servi\u00e7os com um toque. Inclui controles para port\u00e3o com Face ID e seguran\u00e7a baseada em identidade de VPN sem senhas armazenadas.",
-  "features": [],
+  "date": "2026-12-25",
+  "description": "Gerencie sua casa e servidor diretamente pelo celular. Abra o port\u00e3o, controle a TV e o ar-condicionado, e acompanhe o clima com previs\u00e3o de 7 dias. Monitore sua usina solar, faturas de energia e a velocidade da internet. Acompanhe o desempenho do servidor, incluindo processador, mem\u00f3ria, temperatura, disco, rede, servi\u00e7os, backups e arquivos. Utilize intelig\u00eancia artificial com Claude Code e OpenCode por texto ou voz. Acesse recursos rapidamente por widgets, Central de Controle, bot\u00e3o de A\u00e7\u00e3o e Siri, e receba avisos em caso de falhas. O aplicativo conta com seguran\u00e7a por Face ID para a\u00e7\u00f5es sens\u00edveis e conex\u00e3o direta com a sua rede local.",
+  "features": [
+   "Controle de casa",
+   "Monitor solar",
+   "Metricas de servidor",
+   "Inteligencia artificial",
+   "Seguranca Face ID"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b8cfbec294b567cd74940d9c4f82bf6b7a25b4cf5286c1d2cc441aba6c14fff6",
-  "subtitle": "Central de controle do servidor de casa no iPhone e iPad",
+  "src_hash": "1d1dca5508e3dadb25129700c2c6efd3cd0ab7b6a582fefe15a0b32ba7ef7a13",
+  "subtitle": "Controle sua casa, energia e servidor",
   "tags": [
-   "servidor",
    "casa",
-   "monitoramento",
-   "vpn",
-   "home assistant",
-   "utilitarios"
+   "servidor",
+   "solar",
+   "automacao",
+   "utilidades"
   ]
  },
  "app.kmoney.soothe": {
@@ -3447,6 +3453,20 @@
    "movies",
    "ios",
    "app"
+  ]
+ },
+ "bz.191": {
+  "category": "utilities",
+  "date": "2026-12-25",
+  "description": "Access the 191 wallpaper IPA file provided through cloud storage. Version and system requirements have been checked. The developer and official distribution source are unverified, and the app has not undergone real device installation verification.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6f37af661a494d8a34cb8d0dac60ea8855496f5d4f1006d82cacbe8b9fc1e793",
+  "subtitle": "Wallpaper utility application",
+  "tags": [
+   "wallpaper",
+   "utilities",
+   "ipa"
   ]
  },
  "ca.bomberfish.AppCommander": {
@@ -37530,21 +37550,24 @@
  },
  "com.juananzzz.resonus": {
   "category": "entertainment",
-  "date": "2026-12-13",
-  "description": "Resonus allows playback from servers or local files. Android requires version 7.0. iOS is experimental and not on App Store. No CarPlay, casting, equalizer, or gapless playback yet.",
+  "date": "2026-12-25",
+  "description": "Resonus is a music player for your personal media collection. Connect to Navidrome, OpenSubsonic, Jellyfin or Ampache servers with multi-profile login, multi-library support and automatic server switching. You can also play music files stored directly on your device in local mode. Features include queue synchronization across devices, gapless playback, crossfade, a built-in equalizer, ReplayGain normalization and adjustable playback speed.",
   "features": [
-   "Multi-profile login",
+   "Multi-server support",
    "Local mode",
    "Queue sync",
-   "No Ads"
+   "Equalizer",
+   "Gapless playback"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "7fb06bd25582f97477dd755524eafdcb67a32d4443f383d0d31f5c6c9cb7c42c",
-  "subtitle": "Resonus: Music Server",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "82d9853ccbd501a572f116d7b987cc8985176e7c251061c4eaaf8ba3c3b0693c",
+  "subtitle": "Stream and play local music from various servers",
   "tags": [
    "music",
-   "playback",
-   "server"
+   "stream",
+   "player",
+   "server",
+   "audio"
   ]
  },
  "com.julioverne.netflixchecker": {
@@ -48785,25 +48808,24 @@
  },
  "com.owlens.app": {
   "category": "photo-video",
-  "date": "2026-12-18",
-  "description": "OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, with manual camera controls. Version 2.3.2 improvements include: improved RAW recording startup on iPhone 12 Pro, letting pending preview captures finish before changing camera settings, and separate warm-up timing for 1\u00d7 and 2\u00d7. Reduced idle work, improved microphone recovery after interruptions, and expanded monitoring controls\u2019 tap targets and VoiceOver labels. Retained focus lock during recording, existing 0.5\u00d7 behavior, and the 10-bit Log processing pipeline.",
+  "date": "2026-12-25",
+  "description": "OwLens is a native iOS cinema camera that captures Bayer RAW still frames and processes them on the GPU into grading-friendly 10-bit Log video, featuring manual camera controls. Version 2.4.0 adds direct resolution selection including Open Gate on supported devices, Chroma switching between 10-bit HEVC 4:2:0 and 4:2:2, manual focus adjustment during recording with A/B focus marks and updated focus peaking, precise Auto WB lock, Apple Log 2 viewfinder support, and reduced audio buffering overhead.",
   "features": [
-   "Bayer RAW capture",
-   "10-bit Log video",
-   "Manual camera controls",
-   "GPU processing",
-   "Improved iPhone 12 Pro support"
+   "Manual Camera Controls",
+   "10-bit Log Video",
+   "Bayer RAW Still Frames",
+   "Open Gate Resolution"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "da767dbe80ddc27104c312bd344a5e05fd61e9a54ef884b94b878fcfb9e84066",
-  "subtitle": "Native iOS cinema camera with RAW capture and 10-bit Log vi\u2026",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7b96e9fa71dcd75dba9203ec2869ee5d10e0744128e9f7ed74f48b99b6cc20cb",
+  "subtitle": "Native iOS cinema camera with 10-bit Log video",
   "tags": [
    "camera",
-   "raw",
-   "log",
-   "video",
    "cinema",
-   "ios"
+   "raw",
+   "video",
+   "manual",
+   "log"
   ]
  },
  "com.oxiwyle.modernage3": {
@@ -54736,6 +54758,20 @@
    "steady"
   ]
  },
+ "com.ruib.miaoshang": {
+  "category": "entertainment",
+  "date": "2026-12-25",
+  "description": "\u56e7\u6b21\u5143 IPA provided by Shuheng Cloud Drive. Developer, official release source, and content authorization are unverified. Real device installation has not been verified.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ad7728e76cb94c95b00a5bc8ae749bf7de58ed184c2508719f6c16d6a9eb507f",
+  "subtitle": "\u56e7\u6b21\u5143 application",
+  "tags": [
+   "entertainment",
+   "ipa",
+   "app"
+  ]
+ },
  "com.run.monster.era": {
   "category": "other",
   "date": "2026-10-25",
@@ -60040,21 +60076,24 @@
  },
  "com.siamsadik.LocalDevVPN": {
   "category": "utilities",
-  "date": "2026-12-24",
-  "description": "LocalDevVPN is a local VPN designed to make SideStore work on iOS without requiring a Mac. This fork includes the 32 peer route fix for the iOS lockdown subnet check. It allows you to install and renew apps via SideStore using a free Apple account. It works together with an anisette server configured in SideStore. No computer or USB cable is needed after the initial setup. This is an open source tool created and maintained by SiamSadik.",
+  "date": "2026-12-25",
+  "description": "Cria uma VPN interna no iPhone para permitir que o SideStore instale e renove aplicativos sem precisar de cabo ou computador. O tr\u00e1fego de rede n\u00e3o sai do aparelho, pois esta n\u00e3o \u00e9 uma VPN de navega\u00e7\u00e3o ou privacidade. O aplicativo conta com bot\u00e3o de ligar e desligar com um toque, conex\u00e3o autom\u00e1tica ao abrir, ajustes de endere\u00e7os IP e m\u00e1scara de rede, registro de conex\u00e3o para diagn\u00f3stico de falhas e corre\u00e7\u00e3o de rota para iOS atualizados. O sistema permite manter apenas uma VPN ativa por vez.",
   "features": [
-   "Open Source",
-   "No Computer Needed"
+   "Sem computador",
+   "Conex\u00e3o automatica",
+   "Registro de conexao",
+   "Codigo aberto"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "698e89d79bd4d733af8f346db33b2d65a56cfc60e707dc7dea74b52919a1e4fd",
-  "subtitle": "Local VPN for SideStore on iOS",
+  "src_hash": "c568849563e194ca4e42b1516a770639d5030e5b4e5d40e5e556f91e8872696d",
+  "subtitle": "VPN local para SideStore sem computador",
   "tags": [
    "vpn",
    "sidestore",
-   "developer",
-   "network",
-   "tools"
+   "desenvolvimento",
+   "rede",
+   "utilitarios",
+   "ios"
   ]
  },
  "com.sidewrks.risingracer": {
@@ -65195,6 +65234,25 @@
    "xnsp",
    "wcelite",
    "hbwechathelper"
+  ]
+ },
+ "com.tendieswallpaper": {
+  "category": "utilities",
+  "date": "2026-12-25",
+  "description": "Browse and import .tendies live wallpaper packs. Mirrored with upstream v3.5.2 Build 231 with matching SHA-256. Retains App Group during installation. Please consult upstream instructions regarding system compatibility for actual wallpaper writing functionality. Real device installation has not been verified.",
+  "features": [
+   "Import wallpaper packs",
+   "App Group retention"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ae2c5af80c35c947de923aa013422ed0174b985cde76db97ad21eaddfb505536",
+  "subtitle": "Browse and import live wallpaper packs",
+  "tags": [
+   "wallpaper",
+   "live wallpaper",
+   "tendies",
+   "utilities",
+   "import"
   ]
  },
  "com.tensaiasobi.app": {
@@ -83194,12 +83252,17 @@
  },
  "io.github.decryptu.pokerecomp": {
   "category": "games",
-  "date": "2026-11-03",
-  "description": "Play Pok\u00e9mon Gold, Silver, Crystal, Red, Blue and Yellow from the bedroom to the Hall of Fame. This is written from scratch in GDScript and is not an emulator, static recompilation or disassembly. A user-supplied cartridge dump is SHA-1 verified, decoded once into a cache, then released. Bring your own ROM as no game data is included.",
-  "features": [],
+  "date": "2026-12-25",
+  "description": "Play Game Boy Pok\u00e9mon games from start to finish using a native Godot 4 reimplementation written from scratch in GDScript. This is not an emulator, static recompilation, or disassembly. Gold, Silver, Crystal, Red, Blue, and Yellow are fully playable from the bedroom to the Hall of Fame and credits, while Game Boy Advance games are experimental. User-supplied cartridge dumps are SHA-1 verified, decoded once into a cache, and then released. No game data is included, so you must bring your own ROM file.",
+  "features": [
+   "Native Godot 4",
+   "Written in GDScript",
+   "BGE experimental support",
+   "ROM verification"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a8b2ce82825fab7aa1535a4ca8e403671f421397edad8d38c0d529a713574d37",
-  "subtitle": "Native Godot 4 reimplementation of Game Boy Pok\u00e9mon",
+  "src_hash": "e285858f03ac36aa19ab39aa1354529214f68927bb9e206d17263cf0c3040fc3",
+  "subtitle": "Native Godot 4 Pok\u00e9mon game reimplementation",
   "tags": [
    "pokemon",
    "godot",
@@ -101561,6 +101624,26 @@
    "v1.3"
   ]
  },
+ "mumu.pduola.HDManager": {
+  "category": "utilities",
+  "date": "2026-12-25",
+  "description": "HDmanager is an open-source data manager, backup tool and per-app cache cleaner for iOS 16.0 and later. It allows you to back up and restore app data, clean selected cache and temporary directories, and browse accessible app containers. Access depends on the iOS build and signing environment. All data is processed locally on your device.",
+  "features": [
+   "Open-source",
+   "Local processing"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "33a94ef3a56a252a0162a714eae7de88649f7597b6bdf7617d908d8812fc0b2c",
+  "subtitle": "iOS app data manager and cache cleaner",
+  "tags": [
+   "manager",
+   "backup",
+   "cleaner",
+   "cache",
+   "utilities",
+   "open-source"
+  ]
+ },
  "mumu.pduola.WQManager": {
   "category": "utilities",
   "date": "2026-12-04",
@@ -103522,24 +103605,25 @@
   ]
  },
  "org.floeagent.ios": {
-  "category": "other",
-  "date": "2026-12-24",
-  "description": "Start with a to-do and add it to a project checklist that Proactive Assistant follows. Review proposed steps and check results in the activity section. Choose a new task from the plan, check the project and request, then send. Floe is an open-source AI workspace. Connect your own model, attach a workshop brief, and ask it to build a website with a schedule and list of things to bring. Preview the page, change the start time in the HTML, and refresh to see the result.",
+  "category": "utilities",
+  "date": "2026-12-25",
+  "description": "Build an interactive checklist on iPad and turn a workshop schedule and supply list into an offline web page. Check off items, track counts, and ask Floe to add features like a reset button to the same page. Floe is an open-source AI workspace. Connect a model that supports tools, start a task on iPad, and choose an empty project. You can create pages, add checkboxes, and display item counts in a single file without needing Linux.",
   "features": [
-   "Open-source",
-   "Connect your own model",
-   "Proactive Assistant",
-   "Project checklist"
+   "Open-source AI workspace",
+   "Offline web page export",
+   "Interactive checklists",
+   "iPad compatible"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "cf1b9b7c63ce2fde91b6821bcc386130bbac664fd0265e7437b994648893a98e",
-  "subtitle": "Open-source AI workspace for your projects",
+  "src_hash": "5db15dc1e7f39c8d293252fcb7c7cffacf3fb86182abaa7f0237846be938e82e",
+  "subtitle": "Build interactive checklists on iPad with AI",
   "tags": [
    "ai",
+   "checklist",
    "workspace",
-   "assistant",
-   "developer",
-   "project"
+   "ipad",
+   "utilities",
+   "offline"
   ]
  },
  "org.floeagent.iosbridge": {
