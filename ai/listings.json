@@ -1197,24 +1197,21 @@
  },
  "app.alice.videos": {
   "category": "entertainment",
-  "date": "2026-12-25",
-  "description": "Os videos da Alice num lugar so, escolhidos pela familia, sem anuncios, sem comentarios e sem sugestoes de fora. A tela inicial traz cartoes grandes e um botao para cada canal. O player funciona em tela cheia, em pe ou deitado, e continua de onde parou. Ao terminar, toca o proximo video da fila. A busca permite encontrar conteudo escrevendo ou falando. Funciona sem internet, pois os videos ficam guardados no aparelho. Os videos vem do servidor da casa ou do app Arquivos, onde cada pasta vira um canal. As configuracoes sao protegidas por uma conta de somar.",
+  "date": "2026-12-26",
+  "description": "Os videos da Alice em um lugar so, escolhidos pela familia. Conta com inicio com cartoes grandes e um botao para cada canal, player em tela cheia que continua de onde parou, reproducao automatica do proximo video da fila, busca por nome escrevendo ou falando, e funcionamento offline com videos salvos no aparelho. Os videos vem do servidor da casa ou do app Arquivos. As configuracoes sao protegidas por uma conta de somar e o acesso ao servidor pede convite de uso unico. Requer permissoes de microfone, reconhecimento de fala, rede local e arquivos.",
   "features": [
    "Sem anuncios",
-   "Sem comentarios",
-   "Busca por voz",
    "Funciona sem internet"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e8c4cee188f35f6a169249b39783e6dbd2c2ec6228c259403c4cd2d7d50d5b24",
-  "subtitle": "Os videos da Alice num lugar so, escolhidos pela familia",
+  "src_hash": "c8f28e1a07f43866d6bb70ebce8c897289ae7d9d730cf50880dd7f56bc102012",
+  "subtitle": "Videos da Alice sem anuncios ou recomendacoes externas",
   "tags": [
    "videos",
    "criancas",
    "familia",
    "offline",
-   "player",
-   "canais"
+   "player"
   ]
  },
  "app.altriayu.jellume": {
@@ -12131,24 +12128,19 @@
  },
  "com.battlecreek.offroadoutlaws": {
   "category": "games",
-  "date": "2026-11-26",
-  "description": "Offroad Outlaws is a game modified by @kamohacks. The hack provides free in\u2011app purchases, the ability to buy a custom certificate, access to an Apple ID with paid games, and a group chat.",
+  "date": "2026-12-26",
+  "description": "Offroad Outlaws version 6.1.1 featuring free in-app purchases. This release is a modified app version providing complimentary in-app transactions as specified in the source data.",
   "features": [
-   "Free IAP",
-   "Custom Certificate",
-   "Apple ID Access",
-   "Group Chat"
+   "Free iAP"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "969981b9339cfda30afb91e06eed6254172df2c328afb0eed6978ad842e5983e",
-  "subtitle": "Offroad Outlaws hack with free IAP",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6c4eb66c2fcfdc5292a6910725dd0387fcf44339d6630f20a4e31810c5250f15",
+  "subtitle": "Offroad Outlaws tweak with free in-app purchases",
   "tags": [
    "offroad",
    "outlaws",
-   "hack",
-   "free iap",
-   "certificate",
-   "group chat"
+   "game",
+   "tweak"
   ]
  },
  "com.battleon.aq3d": {
@@ -13561,20 +13553,20 @@
   ]
  },
  "com.brewlog.app": {
-  "category": "utilities",
-  "date": "2026-12-24",
-  "description": "BrewCurve is a pour-over and espresso companion that guides your brew, records it, and tells you what to change next time. It reads BOOKOO Themis Mini and Timemore Black Mirror Dot scales, the BOOKOO Espresso Monitor, and connects to Decent DE1, La Marzocco and GaggiMate machines. Manual machines work with just a scale. Weigh your beans first and the recipe scales to what you weighed. The timer starts with your first pour. Sounds, spoken prompts and start lights announce pour-over steps. A live graph shows weight and flow against the recipe, and an animation shows how to pour. Quick weigh provides a scale and timer without saving.",
+  "category": "lifestyle",
+  "date": "2026-12-26",
+  "description": "BrewCurve is a pour-over and espresso companion that guides your brew, records data, and suggests adjustments for next time. It connects to select smart scales and espresso machines, while manual machines work with just a scale. Features include bean weighing with scalable recipes, an automatic timer, and audio prompts, spoken cues, and start lights for pour-over steps. View a live graph of weight and flow against your recipe with full-screen support, and follow pouring animations.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "be81275bec673cca45d0e62d27d45757b0344a7d828f154b9a9efe218341b345",
-  "subtitle": "Pour-over and espresso companion app",
+  "src_hash": "6121dabcb9d67ffc1f1b63ab6d2593475f884ec05ee6f06ffabbd08620053cad",
+  "subtitle": "Pour-over and espresso companion for brewing",
   "tags": [
    "coffee",
    "espresso",
-   "pour over",
-   "scale",
+   "pour-over",
+   "brew",
    "timer",
-   "brewing"
+   "scale"
   ]
  },
  "com.bridgetech.WhiteNoise": {
@@ -36610,23 +36602,23 @@
   ]
  },
  "com.j0shua.S5LBox": {
-  "category": "utilities",
-  "date": "2026-11-15",
-  "description": "S5LBox brings the iPhone 3G and its original iPhone OS 3.1.3 to your iPhone or iPad. It is the real operating system running inside an app, not a theme or a recreation. Your device does not need to be jailbroken. Rediscover the classics by exploring the familiar Home screen, built-in apps, and compatible apps from the early days of iPhone. Bring your own apps by importing ipa files directly or putting them in the S5LBox IPAs folder in Files. Choose what to install one app at a time without closing the running machine. Explore your files by browsing, previewing, importing, and exporting guest files from Machine Settings, with full filesystem access available after guest jailbreak.",
+  "category": "other",
+  "date": "2026-12-26",
+  "description": "Experience classic iPhone OS on your device. Slide to unlock and explore the familiar home screen, built-in apps, and compatible early iOS applications. Boot iPhone OS 3.1.3 in Machines, or open games directly from Apps using touchHLE. Both features use the same apps and saves for each machine. No JIT or jailbreak is required. Rediscover classics or jump straight into supported games like Angry Birds and Fruit Ninja. Rotate the screen, pause games, and control action with device motion or the on-screen tilt pad.",
   "features": [
    "No Jailbreak Required",
-   "IPA Import Support",
-   "Filesystem Access"
+   "No JIT Required"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7c59696cf89551ef7b80360a25a46036034fb70e98751d50d5c2bef1f16134a8",
-  "subtitle": "Run classic iPhone OS 3.1.3 on your modern iOS device",
+  "src_hash": "97721a98759cfa89aec8344549b04d62c726eec14582e5249b766c08871a9a85",
+  "subtitle": "Classic iPhone OS on your iPhone or iPad",
   "tags": [
-   "emulator",
-   "classic",
    "iphone",
-   "retro",
-   "virtual"
+   "classic",
+   "emulator",
+   "games",
+   "os",
+   "retro"
   ]
  },
  "com.jabhi.clarido": {
@@ -38908,25 +38900,19 @@
   ]
  },
  "com.kuschqin.madeira.steamui": {
-  "category": "games",
-  "date": "2026-12-04",
-  "description": "iDeck lets you run Valve\u2019s Steam client in Big Picture mode and compatible Windows PC games locally on iPhone and iPad. It uses Madeira, Wine, FEX, and Metal for compatibility. This app is experimental and requires iOS 26 or later, JIT, and user-provided Steam files.",
-  "features": [
-   "Experimental",
-   "Requires JIT",
-   "Local PC game playback",
-   "Steam Big Picture support"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d1cff34ea6136994c7b33c221de5a11203e88c880055b89a821977ac38e70aff",
-  "subtitle": "Run Steam and Windows games on iOS",
+  "category": "entertainment",
+  "date": "2026-12-26",
+  "description": "iDeck brings Valve's real Steam client in Big Picture to your iPhone and iPad. This app connects directly to the official GitHub release assets of the upstream project, and requires manual signing and installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ca119b4c0405a7569488bd5f6363ba731fc41b2e368bde91eeb74d5c2c2c3d62",
+  "subtitle": "Bring Steam Big Picture to your iPhone and iPad",
   "tags": [
    "steam",
-   "windows",
-   "games",
-   "wine",
-   "metal",
-   "ios"
+   "gaming",
+   "remote",
+   "client",
+   "big picture"
   ]
  },
  "com.kwalee.drawit": {
@@ -39002,6 +38988,28 @@
    "reader",
    "feed",
    "ambrosia"
+  ]
+ },
+ "com.kyumin.Music.Luma": {
+  "category": "entertainment",
+  "date": "2026-12-26",
+  "description": "Luma Music is a native, open-source player for your own Navidrome, OpenSubsonic, or supported Jellyfin library. It pairs word-timed lyrics and reactive artwork with gapless playback, AirPlay 2, and offline downloads.",
+  "features": [
+   "Open Source",
+   "Offline Downloads",
+   "AirPlay 2 Support",
+   "Gapless Playback"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d860e00aa6848e25e0a5a175a8af688941dc333408fb9212a7f2108c1e8beba2",
+  "subtitle": "Native music player for Navidrome and Jellyfin",
+  "tags": [
+   "music",
+   "player",
+   "navidrome",
+   "jellyfin",
+   "streaming",
+   "audio"
   ]
  },
  "com.kyuzan.eggrypto": {
@@ -42485,24 +42493,24 @@
  },
  "com.md3music.md3music": {
   "category": "entertainment",
-  "date": "2026-11-26",
-  "description": "MD3Music is a Flutter music player that uses the Kugou Music APIthorugh an embedded Rust API server, so it works without an external server. It features MD3 and Apple Music style player pages, word-by-word lyrics, and multiple audio output options.",
+  "date": "2026-12-26",
+  "description": "MD3Music is a music player built with Flutter using the Kugou Music API. It features a built-in embedded Rust API server that operates without requiring an external server. The app offers playback pages in both MD3 and Apple Music styles, supports word-by-word lyrics, and provides multiple audio output capabilities.",
   "features": [
-   "Embedded Rust API server",
-   "MD3 and Apple Music style play",
+   "Built-in Rust API server",
+   "MD3 and Apple Music styles",
    "Word-by-word lyrics",
-   "Multiple audio output options"
+   "Multiple audio outputs",
+   "No external server needed"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c2ca91ceaaa3ab31dc6babcac65c3ad03314e7f9e144f174db8d7263190798e4",
-  "subtitle": "Local music player with Rust server",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a53bb802ffa4a02fce8f9ddf26a4c8e36da53be1c2e6bd7129918fad9cf9553f",
+  "subtitle": "Flutter music player with embedded Rust API",
   "tags": [
    "music",
    "player",
    "flutter",
-   "kugou",
-   "lyrics",
-   "audio"
+   "audio",
+   "lyrics"
   ]
  },
  "com.meal.plan.ios": {
@@ -57029,18 +57037,18 @@
  },
  "com.shrubhub.moes.a1757008016.a8129": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 NYX 1.7.2 Beta is a version of the Instagram app, developed by Moe's App Hub. This is a beta release, indicating it may include experimental features or fixes not yet in the stable version. The app allows users to share photos and videos, follow other users, and interact with content through likes and comments. As a beta, it may have stability issues or incomplete functionality.",
+  "date": "2026-12-26",
+  "description": "Instagram 460.0.0 NYX 1.7.2 Beta is provided by Moe's App Hub. This is a social application featuring version 460.0.0 NYX 1.7.2 Beta.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8a54e0528a189b3486ac6fbbd5eb753f53817d5f7ab1989e4f542668eade8ff4",
-  "subtitle": "Instagram 459.1.0 NYX 1.7.2 Beta",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5d121c2d4a501381cdd50ae46cb892b538b782f133d8d0efdb02d615b6240830",
+  "subtitle": "Instagram beta version from Moe's App Hub",
   "tags": [
    "instagram",
    "beta",
    "social",
-   "photo",
-   "video"
+   "app",
+   "moes app hub"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8190": {
@@ -57108,18 +57116,19 @@
  },
  "com.shrubhub.moes.a1757008016.a8735": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 INK Plus 5.5.2 is a version of the Instagram app. It is provided by Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "Instagram 460.0.0 INK Plus 5.5.2 from Moe's App Hub. Access the social media platform with this customized client version.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "9b9a5656fa67d5022e33ec785260d2921b8ddec01313c016e5264f2794acd311",
-  "subtitle": "Instagram 459.1.0 INK Plus 5.5.2 from Moe's App Hub",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cf085b174d57ea147b80c30eeadc95c47663a6670e97a07b5609ea2a1bf98a41",
+  "subtitle": "Instagram INK Plus client",
   "tags": [
    "instagram",
    "social",
-   "app",
-   "version",
-   "moe's app hub"
+   "media",
+   "network",
+   "photo",
+   "video"
   ]
  },
  "com.shrubhub.moes.a1757008016.a8824": {
@@ -59198,12 +59207,12 @@
  },
  "com.shrubhub.moes.a1777317933.a3342": {
   "category": "other",
-  "date": "2026-12-24",
-  "description": "X 12.54.1 Moe BH 4.4 is an application provided by Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "X 12.55 Moe BH 4.4 from Moe's App Hub.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4933c658a9e6a29c8502711807d2a957f12f7b9e1d714d379d0adee44a5a0ae2",
-  "subtitle": "X 12.54.1 Moe BH 4.4 from Moe's App Hub",
+  "src_hash": "dde9de44b03a898f9ae5363743cc639140b2eafcefdd563e97ea7db44b57a53b",
+  "subtitle": "X version 12.55 by Moe's App Hub",
   "tags": [
    "x",
    "moe",
@@ -59212,12 +59221,12 @@
  },
  "com.shrubhub.moes.a1777317975.a1223": {
   "category": "other",
-  "date": "2026-12-23",
-  "description": "X 12.54.1 Moe DL 2.1.6 Cracked from Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "X 12.55 Moe DL 2.1.6 Cracked",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5b09e58a72a7f25490bfa5b9eeb21e9c098d65652ed557b03a9dcac1f173193d",
-  "subtitle": "X 12.54.1 Moe DL 2.1.6 Cracked",
+  "src_hash": "32a3acc9a531fe3ab4c44c2c9a92c81f8b339f219df30d6ead4070c2da2450fe",
+  "subtitle": "X 12.55 Moe DL 2.1.6 Cracked",
   "tags": [
    "x",
    "moe",
@@ -59228,20 +59237,20 @@
  },
  "com.shrubhub.moes.a1777318077.a9841": {
   "category": "social",
-  "date": "2026-12-24",
-  "description": "Twitter themed app. Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. Enable moes login fix in moemulti menu.",
+  "date": "2026-12-26",
+  "description": "Twitter themed app. Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. Enable Moes login fix in the MoeMulti menu.",
   "features": [
    "Twitter themed",
    "Moe Multi settings"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8614baea19f9845a907def6e565c29c0042fe1e2fb1457af805c32148001f49a",
+  "src_hash": "823174cbe2b8684ea384e72643de6ca2cf96e93b0cc39e7c920182e88dd14fbd",
   "subtitle": "Twitter themed app with Moe Multi settings",
   "tags": [
    "twitter",
-   "moe multi",
    "social",
-   "theme"
+   "theme",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1778444395.a1634": {
@@ -59278,20 +59287,22 @@
   ]
  },
  "com.shrubhub.moes.a1779293035.a1591": {
-  "category": "other",
-  "date": "2026-12-17",
-  "description": "MovieBoxPro 16.5 Patched is a patched version of the MovieBoxPro app, version 16.3, as patched by Moe. The app is provided by Moe's App Hub. No additional features or details are specified in the source text.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "6a307bef78ad477c76fa8465491673969c5a3caa71e05e0892f67a640869d194",
-  "subtitle": "MovieBoxPro 16.5 Patched by Moe's App Hub",
+  "category": "entertainment",
+  "date": "2026-12-26",
+  "description": "MovieBoxPro is a patched streaming application modified by Moe's App Hub. This release features version 16.3 with custom patches applied.",
+  "features": [
+   "Patched version",
+   "Custom mod"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "060ed2aadf7f259f7dfcd7e7d5955550ac78b1f1e549d4b6bd39aec58f79f117",
+  "subtitle": "Patched movie streaming app",
   "tags": [
    "movieboxpro",
-   "patched",
-   "movies",
    "streaming",
-   "app",
-   "moe"
+   "patched",
+   "moe",
+   "movies"
   ]
  },
  "com.shrubhub.moes.a1779734967.a5927": {
@@ -59374,45 +59385,46 @@
  },
  "com.shrubhub.moes.a1783999915.a2195": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "TikTok 48.2.0 Moe RuskTok 10.1.0 is a social app. For login instructions, the developer refers users to their blog page.",
+  "date": "2026-12-26",
+  "description": "If you do not know how to login read my blog page",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f6af07aac164e9f1e604a5105102b78cb12895bc5ee5263d4cfbd1ce1083c815",
-  "subtitle": "TikTok 48.2.0 Moe RuskTok 10.1.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9e31891267b4346232cbf5a3bb7ff3eef9b1738963787ca1678415c57d76860f",
+  "subtitle": "TikTok client modification",
   "tags": [
    "tiktok",
-   "moerusk",
    "social",
-   "login",
-   "video"
+   "video",
+   "media"
   ]
  },
  "com.shrubhub.moes.a1784080268.a9052": {
   "category": "other",
-  "date": "2026-12-24",
-  "description": "Custom version 12.54.1 by Moe's App Hub. Do not sign this application with ESign. Use a three-finger hold gesture to open the Moe Multi settings menu. Make sure to enable the Moe's login fix directly inside the Moe Multi menu.",
-  "features": [],
+  "date": "2026-12-26",
+  "description": "Do not sign with ESign. Use a three-finger hold to open Moe Multi settings. Enable moes login fix in moemulti menu!",
+  "features": [
+   "Moe Multi settings",
+   "Moes login fix"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a9b384987acea69a58bcb3d9a56506797a9a08aace6c85dd3c2f982fbe460388",
-  "subtitle": "Moe Multi version 12.54.1",
+  "src_hash": "fe8521665c8678225521040083b97510b1a1efaebbb190f4689eda17146e69eb",
+  "subtitle": "Moe Multi app settings and login fix tool",
   "tags": [
    "moe",
    "multi",
    "settings",
-   "login",
    "fix",
-   "utility"
+   "login"
   ]
  },
  "com.shrubhub.moes.a1784080465.a3855": {
   "category": "other",
-  "date": "2026-12-24",
-  "description": "X 12.54.1 Moe TwiGalaxy 1.14 from Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "X 12.55 Moe TwiGalaxy 1.15 from Moe's App Hub.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c14f605744564ca5e691ab36b1d8871d36a1f984461faaaa842958d8a62dfb61",
-  "subtitle": "X 12.54.1 Moe TwiGalaxy 1.14 by Moe's App Hub",
+  "src_hash": "c7439fc070fd51d513c6059edb6c10a255ea4bfc8c52eca5ae5b8c7dbdfb8b85",
+  "subtitle": "X 12.55 Moe TwiGalaxy 1.15",
   "tags": [
    "app",
    "moe",
@@ -60015,18 +60027,18 @@
  },
  "com.shrubhub.moes.a1794687122.a7972": {
   "category": "other",
-  "date": "2026-12-24",
-  "description": "On the Home tab, hold the Twitter logo on the top to open settings. This release is X version 12.54.1 with Moe NFB version 7.5.0, developed by orionblur.",
+  "date": "2026-12-26",
+  "description": "This application provides alternative access to settings on the Home tab by holding the Twitter logo on top. Developed by orionblur.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "2c948d2710989c959dc3a859b9c1d1afc5a9f7480e2c656663e137b7d8a1caeb",
-  "subtitle": "Twitter and X client modification by orionblur",
+  "src_hash": "ccf917b5e28c0165f34aad613c1e691e62711af64cf36c5dcb5c15771fe51dea",
+  "subtitle": "Access settings via the Twitter logo on Home tab",
   "tags": [
    "twitter",
-   "client",
    "settings",
+   "home",
    "moe",
-   "nfb"
+   "app"
   ]
  },
  "com.shrubhub.moes.a1797276710.a2614": {
@@ -80711,26 +80723,26 @@
   ]
  },
  "dev.nori.music": {
-  "category": "games",
-  "date": "2026-12-17",
-  "description": "nori is a free music player with no analytics. It plays albums gaplessly or lets AutoMix match beats between songs. Save equalizer settings for each output or start with AutoEQ presets for headphones. Follow lyrics from server or online sources, some with word-level timing. Control playback from another device or invite friends to a jam via link or QR code. Each profile can scrobble to ListenBrainz, Libre.fm, or Last.fm. The apps share a Rust core.",
+  "category": "entertainment",
+  "date": "2026-12-26",
+  "description": "Play albums gaplessly or use AutoMix to match beats between songs. Save equalizer settings for each output or use AutoEQ presets for headphones. Follow along with word by word lyrics from your server or online sources, with automatic listening for missing timestamps. Control playback remotely from another device or invite friends to a jam session using a link or QR code. Each profile supports scrobbling to ListenBrainz, Libre.fm, and Last.fm. The application is free and contains no analytics.",
   "features": [
-   "No Analytics",
-   "Gapless Playback",
-   "AutoMix",
-   "Equalizer Presets",
-   "Lyrics"
+   "Gapless playback",
+   "AutoEQ presets",
+   "Synced lyrics",
+   "Remote control",
+   "Scrobbling support"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "d677f517e12e3bc96f4d54443b978d16c2528a6cd6d60912ac6ae6de3d69e0c3",
-  "subtitle": "Free music player with no analytics",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5eeccd05eec4016e1b44ef04554439965e91d20be79c8f3f1301a139e60dad39",
+  "subtitle": "Stream and sync music with advanced playback controls",
   "tags": [
    "music",
-   "player",
-   "gapless",
-   "automix",
+   "audio",
+   "streaming",
    "equalizer",
-   "lyrics"
+   "lyrics",
+   "player"
   ]
  },
  "dev.objcmsgsend.Climax": {
@@ -80961,17 +80973,11 @@
  },
  "dev.voxline.ios": {
   "category": "utilities",
-  "date": "2026-11-09",
-  "description": "Voxline is a subtitle tool built natively with SwiftUI for macOS and iOS, focused on system-level capabilities. It supports a complete end-to-end on-device processing workflow including local media import, on-device WhisperKit Core ML speech recognition, Apple native offline translation, synchronized bilingual proofreading, and native subtitle and video packaging and export. The app includes a batch media pipeline for multi-file local media queues supporting MP4, MOV, M4V, M4A, MP3, and WAV, and automatically inspects container formats, durations, file sizes, and audio tracks.",
-  "features": [
-   "Batch Media Pipeline",
-   "On-Device WhisperKit Transcrip",
-   "Apple Translation",
-   "Hard and Soft Subtitle Export",
-   "iCloud Sync"
-  ],
+  "date": "2026-12-26",
+  "description": "Voxline is a subtitle tool built natively with SwiftUI for macOS and iOS. It supports an end-to-end on-device workflow, including local media and link import, WhisperKit Core ML and Apple Speech recognition, Apple Translation, bilingual proofreading, and native subtitle and video export. It also includes optional cloud ASR, API translation, and iCloud folder sync.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8f7d1badd7bf27b0a46b2ecd9e8591cc30a7bb473a45ac8c954c6e0f77ef4eb7",
+  "src_hash": "1f7660e53310399f7869d0d851257afc3a0c9e7393489db686864a4830fd5132",
   "subtitle": "Subtitle transcription, translation, and proofreading",
   "tags": [
    "subtitles",
@@ -81489,22 +81495,21 @@
  },
  "eu.vcmi.vcmiclient": {
   "category": "games",
-  "date": "2026-11-09",
-  "description": "VCMI is an open-source, cross-platform rewrite of the Heroes of Might and Magic III game engine. It requires data files copied from the original game to run. Follow the project's instructions to set up the necessary game assets.",
+  "date": "2026-12-26",
+  "description": "Play Heroes of Might and Magic III using this open-source engine. VCMI brings the classic game experience to mobile devices.",
   "features": [
-   "Open Source",
-   "Cross-Platform"
+   "Open-source engine"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "eb553660c13918e6d3d617c054a25eaa718007b76594b9b549331b219a3566be",
-  "subtitle": "Open-source Heroes of Might & Magic III engine",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "332017d59c6585e63527f449179e0012f4828e378501ea875dc5e5f9c0948cb0",
+  "subtitle": "Open-source engine for Heroes of Might and Magic III",
   "tags": [
    "vcmi",
-   "homm3",
    "heroes",
-   "open-source",
-   "engine",
-   "strategy"
+   "might",
+   "magic",
+   "strategy",
+   "game"
   ]
  },
  "evolly.app.chatgpt": {
@@ -83252,24 +83257,24 @@
  },
  "io.github.decryptu.pokerecomp": {
   "category": "games",
-  "date": "2026-12-25",
-  "description": "Play Game Boy Pok\u00e9mon games from start to finish using a native Godot 4 reimplementation written from scratch in GDScript. This is not an emulator, static recompilation, or disassembly. Gold, Silver, Crystal, Red, Blue, and Yellow are fully playable from the bedroom to the Hall of Fame and credits, while Game Boy Advance games are experimental. User-supplied cartridge dumps are SHA-1 verified, decoded once into a cache, and then released. No game data is included, so you must bring your own ROM file.",
+  "date": "2026-12-26",
+  "description": "Play Game Boy and Game Boy Advance Pok\u00e9mon games natively using Godot 4. Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, and LeafGreen are fully playable from the beginning to the Hall of Fame. Written from scratch in GDScript, this is not an emulator, static recompilation, or disassembly. Supply your own cartridge ROM dump, which is SHA-1 verified, decoded once into a cache, and then released. No game data ships with the app. Platform-specific security prompts apply upon first launch.",
   "features": [
-   "Native Godot 4",
+   "Native Godot 4 build",
    "Written in GDScript",
-   "BGE experimental support",
-   "ROM verification"
+   "SHA-1 ROM verification",
+   "Supports generations 1 to 3"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e285858f03ac36aa19ab39aa1354529214f68927bb9e206d17263cf0c3040fc3",
-  "subtitle": "Native Godot 4 Pok\u00e9mon game reimplementation",
+  "src_hash": "0a9c8b0441fe348cb4a1e769af2342a40a0e5a2176a3f1d6f163ec56bcf5c3ee",
+  "subtitle": "Native Godot 4 Pok\u00e9mon games reimplementation",
   "tags": [
    "pokemon",
    "godot",
    "gameboy",
-   "retro",
+   "gba",
    "rpg",
-   "reimplementation"
+   "emulator"
   ]
  },
  "io.github.dynnx.harbor": {
@@ -83838,18 +83843,18 @@
  },
  "io.github.saschb2b.cyberworldendless": {
   "category": "games",
-  "date": "2026-12-21",
-  "description": "Host a Net Square and access the player's guide, project page, and discussions. You must bring three unmodified US ROMs from your own cartridges: Battle Network 6: Cybeast Gregar GBA, Battle Network 5: Double Team DS NDS, and either the Red Sun or Blue Moon edition of Battle Network 4 GBA. No downloads or game data are included with the page, and the application checks for your required ROM files.",
+  "date": "2026-12-26",
+  "description": "Bring three unmodified ROMs from your own cartridges, either the USA or the Japanese version. You need Battle Network 6: Cybeast Gregar (.gba), Battle Network 5: Double Team DS (.nds) and one edition of Battle Network 4, either Red Sun or Blue Moon (.gba). No download or page includes game data. This is what the game checks. Host a net square.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6cf55a323c976d65e6311553f2682ff5bd934323d7766f2f646ca54cd802351e",
-  "subtitle": "Host a Net Square using your own ROMs",
+  "src_hash": "37939878482d04e705a99ffe6bde8ef91384f097ffee54890feeba522b083f03",
+  "subtitle": "Companion app for network game cartridges",
   "tags": [
-   "net square",
-   "battle network",
-   "rom host",
-   "multiplayer",
-   "retro"
+   "rom",
+   "battle",
+   "network",
+   "game",
+   "utility"
   ]
  },
  "io.github.scripta": {
@@ -101569,6 +101574,28 @@
    "anilist",
    "tracking",
    "video"
+  ]
+ },
+ "moe.ouom.neriplayer": {
+  "category": "entertainment",
+  "date": "2026-12-26",
+  "description": "NeriPlayer is a native audio player that combines multi-source streaming, local control, rich lyrics, and self-hosted sync. Manage your audio files and stream content efficiently with a dedicated native interface designed for audio playback and synchronization.",
+  "features": [
+   "Multi-source streaming",
+   "Local control",
+   "Rich lyrics",
+   "Self-hosted sync"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bf2dbfc843844a5da1c5fda4f9d384633c44bca14638b02a16c48af955f9aeac",
+  "subtitle": "Native audio player with streaming and self-hosted sync",
+  "tags": [
+   "audio",
+   "player",
+   "streaming",
+   "music",
+   "sync",
+   "lyrics"
   ]
  },
  "moye.MeloX": {
