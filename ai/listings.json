@@ -1317,18 +1317,24 @@
  },
  "app.batsign.ios": {
   "category": "utilities",
-  "date": "2026-10-15",
-  "description": "BatSign is an on-device signing store with App Store-style automatic updates, background signing and certificate renewal. Built on the open-source Feather project.",
-  "features": [],
+  "date": "2026-12-26",
+  "description": "BatSign is an on-device iOS signing workspace with repository-based app discovery, signing, packaging, and automatic updates. Built on open-source components.",
+  "features": [
+   "Repository-based app discovery",
+   "App signing",
+   "Packaging",
+   "Automatic updates",
+   "Built on open-source component"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e2831549e89d8fa959fd79bb2fe8efeda6900aab7ae6137944d293b54c2e466a",
-  "subtitle": "On-device signing store with automatic updates",
+  "src_hash": "fa786ce6e39038d6b03aed7dc6a1f2f73bf3b4dbda162e396fd3798feb11640c",
+  "subtitle": "On-device iOS signing and app workspace",
   "tags": [
    "signing",
-   "store",
-   "updates",
-   "certificates",
-   "feather"
+   "workspace",
+   "ios",
+   "developer",
+   "utilities"
   ]
  },
  "app.benkyo.Benkyo": {
@@ -1915,22 +1921,18 @@
  },
  "app.local.iPadn": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "Busca, descarga e instala aplicaciones previamente adquiridas con tu Apple ID, incluyendo aquellas removidas de la App Store o versiones anteriores. Permite comparar precios internacionales y descargar betas de TestFlight para iPhone, iPad, Apple TV y Mac. Requiere iniciar sesi\u00f3n con tu cuenta de Apple y solo funciona con apps previamente vinculadas a tu historial de compras. Es un software de c\u00f3digo abierto bajo licencia GPL-2.0, gratuito y sin anuncios.",
-  "features": [
-   "Codigo abierto",
-   "Sin anuncios",
-   "Gratis"
-  ],
+  "date": "2026-12-26",
+  "description": "Find, download, and manage your previously authorized App Store applications and historical versions. This is not an official Apple application. Files match upstream public release SHA-256 hashes and are unsigned. Real-device installation verification has not been performed.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "2d9daf8a9a33902731943ca227673fc038ef4f8d4b75e1a55e849fe421ffe225",
-  "subtitle": "Recupera apps eliminadas y versiones antiguas",
+  "src_hash": "d62c5d6b9f8281ba7c50e998fb9f91e5595ea7581c087e130bb4549cbad6104d",
+  "subtitle": "Manage and download authorized App Store history",
   "tags": [
    "apps",
-   "descargas",
-   "apple",
-   "historial",
-   "utilidades"
+   "history",
+   "management",
+   "download",
+   "utility"
   ]
  },
  "app.local.swipewipe-cleanup": {
@@ -20576,6 +20578,22 @@
    "game"
   ]
  },
+ "com.ephone.app": {
+  "category": "utilities",
+  "date": "2026-12-26",
+  "description": "Experimental virtual phone simulator capable of running supported system images. Some platforms are not yet fully supported, and users must obtain system images legally on their own. This build matches the upstream 2026-12-25 historical Build 73 release package in SHA-256 hash, Git objects, and file size. Subsequent rebuilds of the same version will have different hashes. Ad hoc packages require re-signing. Real device installation has not been verified.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "82cb67d393d992e729776c81225e08aaba6f3c445abc299907c311343e0795e8",
+  "subtitle": "Experimental virtual phone simulator for iOS",
+  "tags": [
+   "simulator",
+   "virtual",
+   "system",
+   "emulator",
+   "utilities"
+  ]
+ },
  "com.epiboly.legado": {
   "category": "utilities",
   "date": "2026-12-18",
@@ -21327,20 +21345,16 @@
  },
  "com.example.piliplus": {
   "category": "entertainment",
-  "date": "2026-12-09",
-  "description": "PiliPlus is an open-source third-party client for Bilibili. It is not the official Bilibili app.",
-  "features": [
-   "Open Source",
-   "Third-Party Client"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f94ea8d14838e7a50258f2850d24ae7f1262754c110cff43ac326e6c6f19c242",
-  "subtitle": "Open-source third-party client for Bilibili",
+  "date": "2026-12-26",
+  "description": "PiliPlus is a third-party client for BiliBili developed using Flutter.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6e27ba21ebb992d29a6068440d89bb99a6b6212708b5cbe0a3d1d85c08f40474",
+  "subtitle": "BiliBili third-party client",
   "tags": [
    "bilibili",
    "client",
-   "third-party",
-   "open-source",
+   "flutter",
    "video",
    "streaming"
   ]
@@ -38900,19 +38914,24 @@
   ]
  },
  "com.kuschqin.madeira.steamui": {
-  "category": "entertainment",
+  "category": "games",
   "date": "2026-12-26",
-  "description": "iDeck brings Valve's real Steam client in Big Picture to your iPhone and iPad. This app connects directly to the official GitHub release assets of the upstream project, and requires manual signing and installation.",
-  "features": [],
+  "description": "Run Valve\u2019s Steam client in Big Picture and compatible Windows PC games locally on iPhone and iPad through Madeira, Wine, FEX and Metal. This app is experimental and requires iOS 26 or later, JIT, and user-provided Steam files.",
+  "features": [
+   "Local PC game play",
+   "Madeira and Wine support",
+   "FEX and Metal powered",
+   "Steam Big Picture"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ca119b4c0405a7569488bd5f6363ba731fc41b2e368bde91eeb74d5c2c2c3d62",
-  "subtitle": "Bring Steam Big Picture to your iPhone and iPad",
+  "src_hash": "d1cff34ea6136994c7b33c221de5a11203e88c880055b89a821977ac38e70aff",
+  "subtitle": "Run Steam and PC games locally on iOS",
   "tags": [
    "steam",
-   "gaming",
-   "remote",
-   "client",
-   "big picture"
+   "games",
+   "emulator",
+   "windows",
+   "pc"
   ]
  },
  "com.kwalee.drawit": {
@@ -57396,18 +57415,17 @@
  },
  "com.shrubhub.moes.a1757106595.a2955": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "VibeTok is a social app for sharing and discovering videos. It includes a login feature. For login instructions, the developer provides a blog page.",
+  "date": "2026-12-26",
+  "description": "If you do not know how to login read my blog page.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0030b8a8a68aa0cf5608e81fd7d2d38cc4ff1e9f30c8788ac07860959de0019d",
-  "subtitle": "Social app for video sharing and discovery",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8b9d9782ec4c235a3b19b704d61994d1cfa057735335eebabebb026bf6dde939",
+  "subtitle": "VibeTok social client",
   "tags": [
    "social",
-   "videos",
-   "sharing",
-   "discovery",
-   "login"
+   "vibetok",
+   "tiktok",
+   "client"
   ]
  },
  "com.shrubhub.moes.a1757106632.a1625": {
@@ -57642,34 +57660,33 @@
  },
  "com.shrubhub.moes.a1758657043.a8761": {
   "category": "other",
-  "date": "2026-12-22",
-  "description": "Wallcraft 3.44 Pro Moe is an app from Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "Wallcraft 3.45 Pro Moe from Moe's App Hub is an application designed for mobile devices.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d174efbf4d660999c66f7e416ab2eae55d6bb0565ec0fc0a46d67ba126eaa746",
-  "subtitle": "Wallcraft 3.44 Pro Moe - Wallpaper App",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bd53518b8a508d0113e04990a78f2af6ce0454d8682e9da8a9efdc6cba836cc1",
+  "subtitle": "Wallcraft 3.45 Pro Moe application",
   "tags": [
    "wallcraft",
    "pro",
    "moe",
    "app",
-   "wallpaper",
-   "customization"
+   "utilities"
   ]
  },
  "com.shrubhub.moes.a1758659552.a5935": {
   "category": "social",
-  "date": "2026-12-21",
-  "description": "Instagram 459.1.0 SC 1.1.1 Moe from Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "Instagram 460.0.0 SC 1.1.1 Moe is a social application provided by Moe's App Hub. Connect with friends, share updates, and view media content through this platform.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a29dc03104b48caca37bc79dea1e4c773c311e6cc9d8a68f64e9cefb99fa68ca",
-  "subtitle": "Instagram 459.1.0 SC 1.1.1 Moe",
+  "src_hash": "e87e5a629dc4c9ea94c6200a473f802e03ac4f7e860f273fe8fee6c0b3bd126f",
+  "subtitle": "Official Instagram client from Moe's App Hub",
   "tags": [
    "instagram",
    "social",
-   "moe",
-   "app"
+   "media",
+   "moe"
   ]
  },
  "com.shrubhub.moes.a1758660348.a6150": {
@@ -59697,19 +59714,16 @@
  },
  "com.shrubhub.moes.a1787252583.a6546": {
   "category": "social",
-  "date": "2026-12-19",
-  "description": "Instagram 459.1.0 Moe NYX 1.7.0 from Moe's App Hub. This is a modified version of Instagram with the NYX module version 1.7.0. It includes features from the NYX module. The app is provided by Moe's App Hub.",
+  "date": "2026-12-26",
+  "description": "Instagram 460.0.0 Moe NYX 1.7.0 from Moe's App Hub.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f019fc3bf23ee5f8c816d3ccf653855e3019d704f97ea819a44d71c9ee39f1aa",
-  "subtitle": "Instagram 459.1.0 Moe NYX 1.7.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ecc34fcac9a4d7f3ec53771e8daf1489c0422fc0eb182a024491c92161bb7d22",
+  "subtitle": "Instagram 460.0.0 Moe NYX 1.7.0",
   "tags": [
    "instagram",
-   "nyx",
-   "mod",
    "social",
-   "app",
-   "hub"
+   "moe nyx"
   ]
  },
  "com.shrubhub.moes.a1787341870.a1135": {
@@ -59950,18 +59964,18 @@
  },
  "com.shrubhub.moes.a1794431727.a7837": {
   "category": "utilities",
-  "date": "2026-12-24",
-  "description": "WQFilesMoe cache cleaner version 0.9.91 patched is a utility tool designed to clear application cache files.",
+  "date": "2026-12-26",
+  "description": "WQFilesMoe cache cleaner 0.9.92 patched from Moe's App Hub.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d08f15e412feb8b3a4fd959a9b0be30eaf88d2750e398ba762909eae777ffc82",
-  "subtitle": "Cache cleaning utility",
+  "src_hash": "3025409c7fc9bbee9be0c534a4f88a57f0bc079d0a64585533a4594a435b6ead",
+  "subtitle": "WQFilesMoe cache cleaner version 0.9.92",
   "tags": [
    "cache",
    "cleaner",
+   "wqfilesmoe",
    "utility",
-   "files",
-   "storage"
+   "patched"
   ]
  },
  "com.shrubhub.moes.a1794431730.a9261": {
@@ -60084,6 +60098,21 @@
    "developer",
    "patch",
    "utility"
+  ]
+ },
+ "com.shrubhub.moes.a1797626885.a2143": {
+  "category": "entertainment",
+  "date": "2026-12-26",
+  "description": "Spotify 9.2.10 Moe Retrine 1.0.3-beta.2 + Pixie.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cd20f1d6e6d950eef79c2629ce3b7c5ad3ad17ecb894429069cf0b7a3907bf70",
+  "subtitle": "Spotify 9.2.10 Moe Retrine 1.0.3-beta.2 + Pixie",
+  "tags": [
+   "spotify",
+   "music",
+   "audio",
+   "streaming"
   ]
  },
  "com.siamsadik.LocalDevVPN": {
@@ -60961,6 +60990,26 @@
    "soccer"
   ]
  },
+ "com.sociart.drift": {
+  "category": "utilities",
+  "date": "2026-12-26",
+  "description": "Drift is an open source interactive wallpaper and video wallpaper tool. The actual wallpaper writing method depends on the system version and signature permissions. It is consistent with the upstream release attachment SHA-256. The app is unsigned, and some functions rely on system compatibility and App Group. Please consult the upstream instructions before use. Real device installation has not been verified.",
+  "features": [
+   "Open source",
+   "Interactive wallpapers",
+   "Video wallpapers"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5beb19efccf7516f65c39303462ad73ba2e0a99597a5550fc5819afe183fa96e",
+  "subtitle": "Interactive and video wallpaper tool",
+  "tags": [
+   "wallpaper",
+   "video",
+   "interactive",
+   "open source",
+   "tools"
+  ]
+ },
  "com.sociart.fpsync": {
   "category": "utilities",
   "date": "2026-12-21",
@@ -60980,6 +61029,26 @@
    "utilities",
    "ipa",
    "network"
+  ]
+ },
+ "com.sociart.launchshield": {
+  "category": "utilities",
+  "date": "2026-12-26",
+  "description": "Open source tool to scan, backup and manage app splash screen ad caches. Involves system permissions and application data; please review upstream compatibility instructions and create a backup before use. Matches upstream release attachment SHA-256. Unsigned, with some features relying on system compatibility and signature permissions. Has not undergone physical device installation verification.",
+  "features": [
+   "Open source",
+   "Ad cache management",
+   "Backup tools"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2f9e689a2b1daa5c0cfe28f7c24edee22fd20beb355b977bb5aca1c003a07b43",
+  "subtitle": "Scan, backup and manage app splash screen ad caches",
+  "tags": [
+   "utility",
+   "cache",
+   "backup",
+   "scanner",
+   "tools"
   ]
  },
  "com.softify.softify": {
@@ -80828,25 +80897,19 @@
  },
  "dev.reloc.ios": {
   "category": "utilities",
-  "date": "2026-11-27",
-  "description": "Reloc connects to the system's com.apple.carkit.service via a local loopback, acting as an iAP2 / MFi-v3 / NMEA peripheral to send real-time coordinates. Requires an external proxy pointing to 10.7.0.1 on the local loopback and an imported pairing file. Supports iPhone with iOS 17.0 or later.",
-  "features": [
-   "Local loopback connection",
-   "iAP2 / MFi-v3 / NMEA periphera",
-   "Real-time coordinate injection",
-   "Requires external proxy",
-   "Requires pairing file"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c2c2e7bc27d1c72329338e2ab6c565962d1784a5ff7ce6361bb6c3973af8e5e5",
-  "subtitle": "CarKit location injection via local loopback",
+  "date": "2026-12-26",
+  "description": "Reloc is a location simulation tool designed for communication protocol research, application development debugging, and authorized testing. This tool is built to comply with third-party terms of service.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e5d88e8b280f6e724998fe8279a293c11087a29bb88a5673df5b8adef7cdd0d0",
+  "subtitle": "Location simulation tool for protocol research",
   "tags": [
-   "carkit",
    "location",
-   "iap2",
-   "mfi",
-   "nmea",
-   "ios"
+   "simulation",
+   "protocol",
+   "debug",
+   "development",
+   "testing"
   ]
  },
  "dev.saeed.tourplanner": {
