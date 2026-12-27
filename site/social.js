@@ -40,6 +40,28 @@
   let hosted = new Set(); // bundle ids the download server serves (supabase/functions/download)
   let ready = false;
 
+  // ---------------------------------------------------------------- coming back from a sign-in
+  // Supabase adds these to the address when a provider or an email link sends someone back.
+  // supabase-js takes the code out again after a successful sign-in, and leaves everything in
+  // place after a failed one.
+  const RETURN_PARAMS = ["code", "error", "error_code", "error_description", "sb_flow_id"];
+  let signInNote = ""; // why the last sign-in failed, shown once on the sign-in page
+  // This page's address without them. If an old error went along with the next try, supabase-js
+  // would reject that sign-in as well, however well it went.
+  function cleanAddress() {
+    const url = new URL(location.href);
+    for (const name of RETURN_PARAMS) url.searchParams.delete(name);
+    if (!url.hash.startsWith("#/")) url.hash = ""; // not one of our routes: errors can be there too
+    return url.href;
+  }
+  const returnAddress = () => cleanAddress().split("#")[0]; // must match uri_allow_list in scripts/supabase_setup.py
+  // What a sign-in left in the address (query or hash), or null
+  function leftover() {
+    const found = new URLSearchParams(location.hash.startsWith("#/") ? "" : location.hash.slice(1));
+    new URLSearchParams(location.search).forEach((value, name) => found.set(name, value));
+    return RETURN_PARAMS.some((name) => found.has(name)) ? found : null;
+  }
+
   // ---------------------------------------------------------------- data layer
   const api = cfg.fake ? fakeApi() : supabaseApi();
 
@@ -81,11 +103,11 @@
         const ext = (await r.json()).external || {};
         return PROVIDERS.map((p) => p.id).filter((id) => ext[id]);
       },
-      oauth: async (provider) => ok(await sb().auth.signInWithOAuth({ provider, options: { redirectTo: location.href.split("#")[0] } })),
-      signUp: async (email, password, username) => ok(await sb().auth.signUp({ email, password, options: { data: { username }, emailRedirectTo: location.href.split("#")[0] } })),
+      oauth: async (provider) => ok(await sb().auth.signInWithOAuth({ provider, options: { redirectTo: returnAddress() } })),
+      signUp: async (email, password, username) => ok(await sb().auth.signUp({ email, password, options: { data: { username }, emailRedirectTo: returnAddress() } })),
       signIn: async (email, password) => ok(await sb().auth.signInWithPassword({ email, password })),
-      magicLink: async (email) => ok(await sb().auth.signInWithOtp({ email, options: { shouldCreateUser: false, emailRedirectTo: location.href.split("#")[0] } })),
-      resetPassword: async (email) => ok(await sb().auth.resetPasswordForEmail(email, { redirectTo: location.href.split("#")[0] })),
+      magicLink: async (email) => ok(await sb().auth.signInWithOtp({ email, options: { shouldCreateUser: false, emailRedirectTo: returnAddress() } })),
+      resetPassword: async (email) => ok(await sb().auth.resetPasswordForEmail(email, { redirectTo: returnAddress() })),
       signOut: async () => ok(await sb().auth.signOut()),
       profileById: async (id) => ok(await sb().from("profile_stats").select("*").eq("id", id).maybeSingle()),
       profileByName: async (name) => ok(await sb().from("profile_stats").select("*").eq("username", name).maybeSingle()), // citext: case-insensitive
@@ -949,7 +971,9 @@
       h("button", { class: "btn ghost", type: "button", onclick: async () => { if (!email.value) return (msg.textContent = "Enter your email first."); try { await api.resetPassword(email.value); msg.textContent = "Check your email to reset your password."; } catch (e) { msg.textContent = e.message; } } }, "Forgot password"));
     const fields = h("div", { class: "signup-fields" }, ...signupOnly);
     const social = h("div", { class: "oauth", hidden: true });
-    const form = h("form", { class: "card-form auth" }, h("h1", { class: "view-title" }), social, h("label", { for: "au-email" }, "Email"), email, h("label", { for: "au-pass" }, "Password"), pass, fields, submit, msg, extra, switcher);
+    const note = signInNote ? h("p", { class: "form-msg", role: "status" }, signInNote) : null;
+    signInNote = "";
+    const form = h("form", { class: "card-form auth" }, h("h1", { class: "view-title" }), note, social, h("label", { for: "au-email" }, "Email"), email, h("label", { for: "au-pass" }, "Password"), pass, fields, submit, msg, extra, switcher);
     api.providers().then((ids) => {
       if (!ids.length) return;
       social.replaceChildren(
@@ -1043,9 +1067,15 @@
     try {
       await setUser(await api.load());
       hosted = new Set(await api.hosted().catch(() => []));
-      if (me.user && /[?&]code=/.test(location.search)) {
-        history.replaceState(null, "", location.pathname + location.hash); // tidy the address bar
-        if (!location.hash.startsWith("#/me")) goBack();
+      const failed = leftover(); // still there once supabase-js is done: that sign-in didn't go through
+      if (failed) {
+        history.replaceState(null, "", cleanAddress()); // so a reload or the next try starts fresh
+        if (!me.user) {
+          signInNote = failed.get("error_code") === "otp_expired"
+            ? "That email link has expired or was already used. Sign in below, or ask for a new link."
+            : "That sign-in didn't go through. Please try again.";
+          location.hash = "#/signin";
+        } else if (!location.hash.startsWith("#/me")) goBack(); // already signed in from before
       }
     } catch (e) {
       $("account").replaceChildren();
