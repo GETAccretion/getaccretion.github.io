@@ -62,6 +62,25 @@
     return RETURN_PARAMS.some((name) => found.has(name)) ? found : null;
   }
 
+  // ---------------------------------------------------------------- choosing a new password
+  // Open only after a password reset link. supabase-js says so (PASSWORD_RECOVERY) when the server
+  // accepts the link's one-time code in the browser that asked for it. Kept for this tab, because
+  // phones often reload a page while someone is away in their password app.
+  const RESET_MS = 15 * 60_000;
+  let reset = null; // { id, at }: whose password may be changed here, and since when
+  function allowReset(user) {
+    reset = user ? { id: user.id, at: Date.now() } : null;
+    try {
+      if (reset) sessionStorage.setItem("acc.reset", JSON.stringify(reset));
+      else sessionStorage.removeItem("acc.reset");
+    } catch { /* private mode */ }
+  }
+  function mayReset() {
+    let from = reset;
+    try { from ||= JSON.parse(sessionStorage.getItem("acc.reset") || "null"); } catch { /* private mode */ }
+    return Boolean(from && me.user && from.id === me.user.id && Date.now() - from.at < RESET_MS);
+  }
+
   // ---------------------------------------------------------------- data layer
   const api = cfg.fake ? fakeApi() : supabaseApi();
 
@@ -92,6 +111,8 @@
             document.head.append(s);
           });
         }
+        // before the first wait: the link in the address is read, and announced, while the page starts
+        sb().auth.onAuthStateChange((event, session) => { if (event === "PASSWORD_RECOVERY" && session) allowReset(session.user); });
         const { data } = await sb().auth.getSession();
         sb().auth.onAuthStateChange((_e, session) => setUser(session ? session.user : null));
         return data.session ? data.session.user : null;
@@ -108,6 +129,7 @@
       signIn: async (email, password) => ok(await sb().auth.signInWithPassword({ email, password })),
       magicLink: async (email) => ok(await sb().auth.signInWithOtp({ email, options: { shouldCreateUser: false, emailRedirectTo: returnAddress() } })),
       resetPassword: async (email) => ok(await sb().auth.resetPasswordForEmail(email, { redirectTo: returnAddress() })),
+      setPassword: async (password) => ok(await sb().auth.updateUser({ password })),
       signOut: async () => ok(await sb().auth.signOut()),
       profileById: async (id) => ok(await sb().from("profile_stats").select("*").eq("id", id).maybeSingle()),
       profileByName: async (name) => ok(await sb().from("profile_stats").select("*").eq("username", name).maybeSingle()), // citext: case-insensitive
@@ -174,6 +196,7 @@
     const changed = (me.user && me.user.id) !== (user && user.id);
     me.user = user;
     if (!changed) return;
+    if (!user) allowReset(null);
     me.profile = user ? await api.profileById(user.id).catch(() => null) : null;
     me.key = user ? await api.downloadKey().catch(() => null) : null;
     renderAccount();
@@ -1023,6 +1046,46 @@
     page(mode === "signup" ? "Create account" : "Sign in", form);
   }
 
+  function renderNewPassword() {
+    const { h } = A;
+    const head = h("h1", { class: "view-title" }, "Choose a new password");
+    if (!mayReset()) {
+      page("Choose a new password", h("div", { class: "card-form auth" }, head,
+        h("p", {}, "This page opens from the link in a password reset email. ",
+          me.user ? "To get one, sign out first, then tap Forgot password on the sign-in page." : "To get one, enter your email on the sign-in page and tap Forgot password."),
+        h("div", { class: "actions" }, h("a", { class: "btn primary", href: me.user ? "#/me" : "#/signin" }, me.user ? "Open your account" : "Go to sign in"))));
+      return;
+    }
+    // the address, for the reader and for password apps
+    const email = h("input", { class: "input", id: "np-email", type: "email", autocomplete: "username", readonly: true, value: me.user.email || "" });
+    const pass = h("input", { class: "input", id: "np-pass", type: "password", autocomplete: "new-password", minlength: 8, required: true, placeholder: "At least 8 characters" });
+    const again = h("input", { class: "input", id: "np-again", type: "password", autocomplete: "new-password", minlength: 8, required: true });
+    const msg = h("p", { class: "form-msg", role: "status" });
+    const submit = h("button", { class: "btn primary", type: "submit" }, "Save new password");
+    const form = h("form", { class: "card-form auth" }, head,
+      h("label", { for: "np-email" }, "Account"), email,
+      h("label", { for: "np-pass" }, "New password"), pass,
+      h("label", { for: "np-again" }, "New password again"), again, submit, msg);
+    form.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      msg.textContent = "";
+      if (pass.value.length < 8) return (msg.textContent = "Use at least 8 characters.");
+      if (pass.value !== again.value) return (msg.textContent = "The two passwords aren't the same.");
+      if (!mayReset()) return renderNewPassword(); // the 15 minutes are over, or someone signed out elsewhere
+      submit.disabled = true;
+      try {
+        await api.setPassword(pass.value);
+        allowReset(null);
+        goBack();
+        A.toast("Password changed. You're signed in.");
+      } catch (err) {
+        msg.textContent = err.message;
+        submit.disabled = false;
+      }
+    });
+    page("Choose a new password", form);
+  }
+
   function reportDialog({ postId, profileId }) {
     const reason = window.prompt(postId ? "What's wrong with this post? (spam, harassment, malware link…)" : "What's wrong with this account?");
     if (!reason || !reason.trim()) return;
@@ -1034,6 +1097,7 @@
     const path = r.path;
     if (path === "/feed") return renderFeed(r.params || {});
     if (path === "/signin") return renderSignIn(r.params || {});
+    if (path === "/new-password") return renderNewPassword();
     if (path === "/me") return renderSettings();
     if (path === "/notifications") return renderNotifications();
     if (path === "/link") return renderLink(r.params || {});
@@ -1076,7 +1140,7 @@
             : "That sign-in didn't go through. Please try again.";
           location.hash = "#/signin";
         } else if (!location.hash.startsWith("#/me")) goBack(); // already signed in from before
-      }
+      } else if (reset) location.hash = "#/new-password"; // they came from a reset email
     } catch (e) {
       $("account").replaceChildren();
       console.warn(e);
@@ -1141,7 +1205,7 @@
       load: async () => (seed(), cur ? { id: cur.id, email: `${cur.username}@example.com` } : null),
       signUp: async (email, password, username) => { const u = { id: `u${users.length + 1}`, username, display_name: "", bio: "", color: "F59E0B", role: "user", banned: false, created_at: new Date().toISOString() }; users.push(u); cur = u; return { session: { user: { id: u.id, email } } }; },
       signIn: async (email) => { cur = users.find((u) => email.startsWith(u.username)) || users[1]; return { user: { id: cur.id, email } }; },
-      magicLink: async () => delay(null), resetPassword: async () => delay(null),
+      magicLink: async () => delay(null), resetPassword: async () => delay(null), setPassword: async () => delay(null),
       providers: async () => delay(cfg.fakeProviders || PROVIDERS.map((p) => p.id)),
       oauth: async (provider) => { const u = { id: `u${users.length + 1}`, username: `user_${provider}${users.length}`, display_name: `${provider} person`, bio: "", color: "3B82F6", role: "user", banned: false, created_at: new Date().toISOString() }; users.push(u); cur = u; setUser({ id: u.id, email: `${provider}@example.com` }); },
       signOut: async () => { cur = null; },

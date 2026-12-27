@@ -42,7 +42,7 @@ class Element extends EventTarget {
 }
 
 // One page load at `address`. `disk` and `session` carry over between loads, as in a browser tab.
-async function open(address, { disk = storage(), session = storage(), badCode = false } = {}) {
+async function open(address, { disk = storage(), session = storage(), badCode = false, weak = false } = {}) {
   let url = new URL(address);
   const sent = [];
   let left = null; // where the page sent the visitor (the provider)
@@ -68,7 +68,7 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
   };
   async function backend(input, init = {}) {
     const request = new URL(typeof input === 'string' ? input : input.url);
-    sent.push({ path: request.pathname, query: request.searchParams, body: init.body ? JSON.parse(init.body) : null });
+    sent.push({ path: request.pathname, query: request.searchParams, method: init.method, auth: new Headers(init.headers).get('authorization'), body: init.body ? JSON.parse(init.body) : null });
     const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
     if (request.pathname === '/auth/v1/settings') return json({ external: { google: true } });
     if (request.pathname === '/auth/v1/token') {
@@ -76,6 +76,9 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
         : json({ access_token: token(), refresh_token: 'r', token_type: 'bearer', expires_in: 3600, user: USER });
     }
     if (request.pathname === '/rest/v1/profile_stats') return json({ id: USER.id, username: 'person', role: 'user' });
+    if (request.pathname === '/auth/v1/user' && init.method === 'PUT') {
+      return weak ? json({ code: 'weak_password', message: 'Password is too easy to guess.' }, 422) : json(USER);
+    }
     if (request.pathname === '/auth/v1/signup') return json({ ...USER, identities: [] });
     return json(request.pathname.startsWith('/rest/') ? [] : {});
   }
@@ -100,7 +103,7 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
   };
   const route = () => {
     const [place, query] = url.hash.slice(1).split('?');
-    if (place === '/signin') document.dispatchEvent(new CustomEvent('acc:route', { detail: { path: place, params: Object.fromEntries(new URLSearchParams(query)) } }));
+    if (['/signin', '/new-password'].includes(place)) document.dispatchEvent(new CustomEvent('acc:route', { detail: { path: place, params: Object.fromEntries(new URLSearchParams(query)) } }));
   };
   context.Acc = { h, route, toast() {}, adRoute: () => false, setTrending() {}, apps: () => [], app: () => null, icon: () => new Element('i'), fmt: String };
   vm.runInContext(SOCIAL, context);
@@ -124,6 +127,12 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
     async signUp() {
       const fill = (id, value) => { all().find(el => el.id === id).value = value; };
       fill('au-email', 'person@example.invalid'); fill('au-pass', 'long-enough'); fill('au-user', 'person');
+      all().find(el => el.tag === 'form').dispatchEvent(new Event('submit', { cancelable: true }));
+      await settle();
+    },
+    async newPassword(first, second = first) {
+      const fill = (id, value) => { all().find(el => el.id === id).value = value; };
+      fill('np-pass', first); fill('np-again', second);
       all().find(el => el.tag === 'form').dispatchEvent(new Event('submit', { cancelable: true }));
       await settle();
     },
@@ -216,4 +225,70 @@ test('email links never carry an old error either', async () => {
   const page = await open(`${HOME}?ref=friend&code=good`, failed);
   assert.equal(page.signedIn(), true);
   assert.equal(page.address(), `${HOME}?ref=friend`);
+});
+
+// ask for a reset email on the sign-in page, and get the browser it was asked from
+async function askForReset() {
+  const page = await open(`${HOME}#/signin`);
+  page.fillEmail();
+  await page.press('Forgot password');
+  assert.match(page.text(), /Check your email to reset your password/);
+  return page;
+}
+const changes = page => page.sent.filter(request => request.path === '/auth/v1/user' && request.method === 'PUT');
+
+test('a password reset link opens a page that sets the new password', async () => {
+  const page = await open(`${HOME}?code=good`, await askForReset());
+  assert.equal(page.signedIn(), true);
+  assert.equal(page.address(), `${HOME}#/new-password`);
+  await page.newPassword('a-new-password');
+  assert.equal(changes(page).length, 1);
+  assert.deepEqual(changes(page)[0].body.password, 'a-new-password');
+  assert.match(changes(page)[0].auth, /^Bearer ey/); // as the person the link signed in
+  assert.equal(page.address(), `${HOME}#/feed`);
+  // the link is used up: the page is closed again
+  await page.go('#/new-password');
+  assert.match(page.text(), /opens from the link in a password reset email/);
+});
+
+test('the new password page stays open through a reload, for 15 minutes', async () => {
+  const page = await open(`${HOME}?code=good`, await askForReset());
+  const again = await open(page.address(), page);
+  assert.match(again.text(), /New password again/);
+  const saved = JSON.parse(page.session.getItem('acc.reset'));
+  page.session.setItem('acc.reset', JSON.stringify({ ...saved, at: saved.at - 16 * 60_000 }));
+  assert.match((await open(page.address(), page)).text(), /opens from the link in a password reset email/);
+});
+
+test('a password that does not match, is short or is refused is not saved', async () => {
+  const page = await open(`${HOME}?code=good`, { ...(await askForReset()), weak: true });
+  await page.newPassword('a-new-password', 'another-password');
+  assert.match(page.text(), /aren't the same/);
+  await page.newPassword('short');
+  assert.match(page.text(), /at least 8 characters/);
+  assert.equal(changes(page).length, 0);
+  await page.newPassword('password1');
+  assert.match(page.text(), /too easy to guess/);
+  assert.equal(page.address(), `${HOME}#/new-password`);
+});
+
+test('without a valid reset link nobody gets to change a password', async () => {
+  const closed = /opens from the link in a password reset email/;
+  // signed out
+  assert.match((await open(`${HOME}#/new-password`)).text(), closed);
+  // signed in the ordinary way
+  const start = await open(`${HOME}#/signin`);
+  const signedIn = await open((await google(start, 'code=good')).back, start);
+  assert.notEqual(signedIn.address(), `${HOME}#/new-password`);
+  await signedIn.go('#/new-password');
+  assert.match(signedIn.text(), closed);
+  // a link the server refuses, or one opened in another browser
+  for (const page of [await open(`${HOME}?code=used`, { ...(await askForReset()), badCode: true }), await open(`${HOME}?code=elsewhere`)]) {
+    assert.equal(page.signedIn(), false);
+    await page.go('#/new-password');
+    assert.match(page.text(), closed);
+  }
+  // allowed for one account, signed in as another
+  signedIn.session.setItem('acc.reset', JSON.stringify({ id: 'someone-else', at: Date.now() }));
+  assert.match((await open(`${HOME}#/new-password`, signedIn)).text(), closed);
 });
