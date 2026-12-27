@@ -37,12 +37,13 @@ class Element extends EventTarget {
   setAttribute(name, value) { this[name] = value; }
   get textContent() { return this.kids.map(kid => (kid instanceof Element ? kid.textContent : String(kid))).join(' '); }
   set textContent(text) { this.kids = [text]; }
+  get isConnected() { return true; }
   querySelector(tag) { return this.all().find(el => el.tag === tag); }
   all() { return this.kids.filter(kid => kid instanceof Element).flatMap(kid => [kid, ...kid.all()]); }
 }
 
 // One page load at `address`. `disk` and `session` carry over between loads, as in a browser tab.
-async function open(address, { disk = storage(), session = storage(), badCode = false, weak = false } = {}) {
+async function open(address, { disk = storage(), session = storage(), badCode = false, weak = false, answers = {} } = {}) {
   let url = new URL(address);
   const sent = [];
   let left = null; // where the page sent the visitor (the provider)
@@ -70,6 +71,8 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
     const request = new URL(typeof input === 'string' ? input : input.url);
     sent.push({ path: request.pathname, query: request.searchParams, method: init.method, auth: new Headers(init.headers).get('authorization'), body: init.body ? JSON.parse(init.body) : null });
     const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+    const planned = answers[request.pathname]; // [status, body] for this test only
+    if (planned) return json(planned[1], planned[0]);
     if (request.pathname === '/auth/v1/settings') return json({ external: { google: true } });
     if (request.pathname === '/auth/v1/token') {
       return badCode ? json({ code: 'flow_state_not_found', message: 'invalid flow state' }, 404)
@@ -122,6 +125,12 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
       const button = all().find(el => el.tag === 'button' && el.textContent.trim() === label);
       assert.ok(button, `no "${label}" button`);
       button.dispatchEvent(new Event('click'));
+      await settle();
+    },
+    button: label => all().find(el => el.tag === 'button' && el.textContent.startsWith(label)),
+    async signIn() {
+      this.fillEmail(); all().find(el => el.id === 'au-pass').value = 'long-enough';
+      all().find(el => el.tag === 'form').dispatchEvent(new Event('submit', { cancelable: true }));
       await settle();
     },
     async signUp() {
@@ -215,14 +224,14 @@ test('email links never carry an old error either', async () => {
   failed.fillEmail();
   await failed.press('Email me a sign-in link');
   await failed.press('Forgot password');
-  assert.equal(redirect(failed, 'otp'), `${HOME}?ref=friend`);
-  assert.equal(redirect(failed, 'recover'), `${HOME}?ref=friend`);
+  assert.equal(redirect(failed, 'otp'), `${HOME}?ref=friend&mail=signin`);
+  assert.equal(redirect(failed, 'recover'), `${HOME}?ref=friend&mail=reset`);
   await failed.go('#/signin?mode=signup');
   await failed.signUp();
-  assert.equal(redirect(failed, 'signup'), `${HOME}?ref=friend`);
+  assert.equal(redirect(failed, 'signup'), `${HOME}?ref=friend&mail=signup`);
   assert.match(failed.text(), /check your email and tap the confirmation link/);
   // the confirmation, sign-in or reset link opened in the same browser signs in
-  const page = await open(`${HOME}?ref=friend&code=good`, failed);
+  const page = await open(`${HOME}?ref=friend&mail=signup&code=good`, failed);
   assert.equal(page.signedIn(), true);
   assert.equal(page.address(), `${HOME}?ref=friend`);
 });
@@ -238,7 +247,7 @@ async function askForReset() {
 const changes = page => page.sent.filter(request => request.path === '/auth/v1/user' && request.method === 'PUT');
 
 test('a password reset link opens a page that sets the new password', async () => {
-  const page = await open(`${HOME}?code=good`, await askForReset());
+  const page = await open(`${HOME}?mail=reset&code=good`, await askForReset());
   assert.equal(page.signedIn(), true);
   assert.equal(page.address(), `${HOME}#/new-password`);
   await page.newPassword('a-new-password');
@@ -252,7 +261,7 @@ test('a password reset link opens a page that sets the new password', async () =
 });
 
 test('the new password page stays open through a reload, for 15 minutes', async () => {
-  const page = await open(`${HOME}?code=good`, await askForReset());
+  const page = await open(`${HOME}?mail=reset&code=good`, await askForReset());
   const again = await open(page.address(), page);
   assert.match(again.text(), /New password again/);
   const saved = JSON.parse(page.session.getItem('acc.reset'));
@@ -291,4 +300,59 @@ test('without a valid reset link nobody gets to change a password', async () => 
   // allowed for one account, signed in as another
   signedIn.session.setItem('acc.reset', JSON.stringify({ id: 'someone-else', at: Date.now() }));
   assert.match((await open(`${HOME}#/new-password`, signedIn)).text(), closed);
+});
+
+test('an email link opened in another browser says what to do next', async () => {
+  const elsewhere = async (query, expected) => {
+    const page = await open(`${HOME}?${query}`);
+    assert.equal(page.signedIn(), false);
+    assert.equal(page.address(), `${HOME}#/signin`);
+    assert.match(page.text(), expected);
+    assert.doesNotMatch(page.text(), FAILURE);
+  };
+  await elsewhere('mail=signup&code=x', /Your email is confirmed\. Sign in below/);
+  await elsewhere('mail=signup&error=access_denied&error_code=otp_expired', /may be confirmed already, so try signing in/);
+  await elsewhere('mail=signin&code=x', /couldn't sign you in here\. It only works in the browser you asked from/);
+  await elsewhere('mail=reset&code=x', /couldn't reset your password here/);
+  await elsewhere('mail=reset&error=access_denied&error_code=otp_expired', /expired or was already used/);
+});
+
+const LIMIT = seconds => [429, { code: 'over_email_send_rate_limit', message: `For security purposes, you can only request this after ${seconds} seconds.` }];
+const resends = page => page.sent.filter(request => request.path === '/auth/v1/resend');
+
+test('after signing up, the confirmation email can be sent again once the minute is over', async () => {
+  const page = await open(`${HOME}#/signin?mode=signup`);
+  await page.signUp();
+  assert.match(page.text(), /Look in your spam folder too/);
+  const button = page.button('Send the email again');
+  assert.equal(button.disabled, true);
+  assert.match(button.textContent, /\((60|59) s\)/);
+});
+
+test('pressing Create account again does not show a refusal but the time left', async () => {
+  const page = await open(`${HOME}#/signin?mode=signup`, { answers: { '/auth/v1/signup': LIMIT(47) } });
+  await page.signUp();
+  assert.match(page.text(), /We already sent you an email/);
+  assert.doesNotMatch(page.text(), /For security purposes/);
+  assert.match(page.button('Send the email again').textContent, /\((47|46) s\)/);
+});
+
+test('signing in before confirming offers the email again, with a link this browser can use', async () => {
+  const answers = { '/auth/v1/token': [400, { code: 'email_not_confirmed', message: 'Email not confirmed' }], '/auth/v1/resend': [200, {}] };
+  const page = await open(`${HOME}#/signin`, { answers });
+  await page.signIn();
+  assert.match(page.text(), /Confirm your email first/);
+  const button = page.button('Send the email again');
+  assert.equal(button.disabled, false);
+  await button.onclick();
+  assert.match(page.text(), /Sent again to person@example\.invalid/);
+  assert.equal(resends(page).length, 1);
+  assert.equal(resends(page)[0].body.type, 'signup');
+  assert.ok(resends(page)[0].body.code_challenge);
+  assert.equal(resends(page)[0].query.get('redirect_to'), `${HOME}?mail=signup`);
+  assert.equal(button.disabled, true); // a minute until the next one
+  answers['/auth/v1/resend'] = LIMIT(30);
+  await button.onclick();
+  assert.match(page.text(), /already on its way/);
+  assert.match(button.textContent, /\((30|29) s\)/);
 });

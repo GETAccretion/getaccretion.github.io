@@ -45,21 +45,44 @@
   // supabase-js takes the code out again after a successful sign-in, and leaves everything in
   // place after a failed one.
   const RETURN_PARAMS = ["code", "error", "error_code", "error_description", "sb_flow_id"];
+  // Our own mark on the links in emails, so a link that can't sign someone in can say what to do next.
+  // Supabase only signs in the browser that asked for the email, and mail apps often open another one.
+  const MAIL = "mail"; // signup, signin or reset
   let signInNote = ""; // why the last sign-in failed, shown once on the sign-in page
   // This page's address without them. If an old error went along with the next try, supabase-js
   // would reject that sign-in as well, however well it went.
   function cleanAddress() {
     const url = new URL(location.href);
-    for (const name of RETURN_PARAMS) url.searchParams.delete(name);
+    for (const name of [...RETURN_PARAMS, MAIL]) url.searchParams.delete(name);
     if (!url.hash.startsWith("#/")) url.hash = ""; // not one of our routes: errors can be there too
     return url.href;
   }
-  const returnAddress = () => cleanAddress().split("#")[0]; // must match uri_allow_list in scripts/supabase_setup.py
+  function returnAddress(mail) { // must match uri_allow_list in scripts/supabase_setup.py
+    const url = new URL(cleanAddress().split("#")[0]);
+    if (mail) url.searchParams.set(MAIL, mail);
+    return url.href;
+  }
   // What a sign-in left in the address (query or hash), or null
   function leftover() {
     const found = new URLSearchParams(location.hash.startsWith("#/") ? "" : location.hash.slice(1));
     new URLSearchParams(location.search).forEach((value, name) => found.set(name, value));
     return RETURN_PARAMS.some((name) => found.has(name)) ? found : null;
+  }
+  // Why nobody is signed in after that. A code with no error means Supabase accepted the email link itself.
+  function whyNot(found) {
+    const mail = found.get(MAIL);
+    const accepted = found.has("code") && !found.has("error") && !found.has("error_code");
+    if (mail === "signup") {
+      return accepted
+        ? "Your email is confirmed. Sign in below to finish."
+        : "That link has expired or was already used. Your email may be confirmed already, so try signing in below.";
+    }
+    if (accepted && (mail === "signin" || mail === "reset")) {
+      return `That link couldn't ${mail === "reset" ? "reset your password" : "sign you in"} here. It only works in the browser you asked from, and only once. Ask for a new one below, then open it in this browser.`;
+    }
+    return found.get("error_code") === "otp_expired"
+      ? "That email link has expired or was already used. Sign in below, or ask for a new link."
+      : "That sign-in didn't go through. Please try again.";
   }
 
   // ---------------------------------------------------------------- choosing a new password
@@ -125,10 +148,12 @@
         return PROVIDERS.map((p) => p.id).filter((id) => ext[id]);
       },
       oauth: async (provider) => ok(await sb().auth.signInWithOAuth({ provider, options: { redirectTo: returnAddress() } })),
-      signUp: async (email, password, username) => ok(await sb().auth.signUp({ email, password, options: { data: { username }, emailRedirectTo: returnAddress() } })),
+      signUp: async (email, password, username) => ok(await sb().auth.signUp({ email, password, options: { data: { username }, emailRedirectTo: returnAddress("signup") } })),
+      // the confirmation email once more
+      resend: async (email) => ok(await sb().auth.resend({ type: "signup", email, options: { emailRedirectTo: returnAddress("signup") } })),
       signIn: async (email, password) => ok(await sb().auth.signInWithPassword({ email, password })),
-      magicLink: async (email) => ok(await sb().auth.signInWithOtp({ email, options: { shouldCreateUser: false, emailRedirectTo: returnAddress() } })),
-      resetPassword: async (email) => ok(await sb().auth.resetPasswordForEmail(email, { redirectTo: returnAddress() })),
+      magicLink: async (email) => ok(await sb().auth.signInWithOtp({ email, options: { shouldCreateUser: false, emailRedirectTo: returnAddress("signin") } })),
+      resetPassword: async (email) => ok(await sb().auth.resetPasswordForEmail(email, { redirectTo: returnAddress("reset") })),
       setPassword: async (password) => ok(await sb().auth.updateUser({ password })),
       signOut: async () => ok(await sb().auth.signOut()),
       profileById: async (id) => ok(await sb().from("profile_stats").select("*").eq("id", id).maybeSingle()),
@@ -974,6 +999,9 @@
       ));
   }
 
+  // "For security purposes, you can only request this after 47 seconds." -> 47, anything else -> 0
+  const waitSeconds = (err) => Number((/only request this after (\d+) second/i.exec(err.message) || [])[1] || 0);
+
   function renderSignIn(params = {}) {
     const { h } = A;
     if (me.user) { location.hash = `#/u/${encodeURIComponent((me.profile || {}).username || "")}`; return; }
@@ -993,10 +1021,40 @@
       h("button", { class: "btn ghost", type: "button", onclick: async () => { if (!email.value) return (msg.textContent = "Enter your email first."); try { await api.magicLink(email.value); msg.textContent = "Check your email for a sign-in link."; } catch (e) { msg.textContent = e.message; } } }, "Email me a sign-in link"),
       h("button", { class: "btn ghost", type: "button", onclick: async () => { if (!email.value) return (msg.textContent = "Enter your email first."); try { await api.resetPassword(email.value); msg.textContent = "Check your email to reset your password."; } catch (e) { msg.textContent = e.message; } } }, "Forgot password"));
     const fields = h("div", { class: "signup-fields" }, ...signupOnly);
+    // The confirmation email again. Supabase sends one a minute to an address and refuses more, so the
+    // button counts down instead of letting people run into that.
+    const resend = h("button", { class: "btn ghost", type: "button" });
+    const resendBox = h("div", { class: "actions small-actions", hidden: true }, resend);
+    let waiting = 0; // the countdown's timer
+    function offerResend(address, seconds) {
+      clearInterval(waiting);
+      const until = Date.now() + seconds * 1000;
+      const tick = () => {
+        const left = Math.ceil((until - Date.now()) / 1000);
+        resend.disabled = left > 0;
+        resend.textContent = left > 0 ? `Send the email again (${left} s)` : "Send the email again";
+        if (left <= 0 || !form.isConnected) clearInterval(waiting);
+      };
+      resend.onclick = async () => {
+        resend.disabled = true;
+        try {
+          await api.resend(address);
+          msg.textContent = `Sent again to ${address}. Look in your spam folder too.`;
+          offerResend(address, 60);
+        } catch (err) {
+          const wait = waitSeconds(err);
+          msg.textContent = wait ? "An email is already on its way. Look in your spam folder too." : err.message;
+          offerResend(address, wait);
+        }
+      };
+      resendBox.hidden = false;
+      waiting = setInterval(tick, 1000);
+      tick();
+    }
     const social = h("div", { class: "oauth", hidden: true });
     const note = signInNote ? h("p", { class: "form-msg", role: "status" }, signInNote) : null;
     signInNote = "";
-    const form = h("form", { class: "card-form auth" }, h("h1", { class: "view-title" }), note, social, h("label", { for: "au-email" }, "Email"), email, h("label", { for: "au-pass" }, "Password"), pass, fields, submit, msg, extra, switcher);
+    const form = h("form", { class: "card-form auth" }, h("h1", { class: "view-title" }), note, social, h("label", { for: "au-email" }, "Email"), email, h("label", { for: "au-pass" }, "Password"), pass, fields, submit, msg, resendBox, extra, switcher);
     api.providers().then((ids) => {
       if (!ids.length) return;
       social.replaceChildren(
@@ -1018,19 +1076,23 @@
       user.required = mode === "signup";
       age.required = mode === "signup";
       pass.autocomplete = mode === "signup" ? "new-password" : "current-password";
-      switcher.replaceChildren(mode === "signup" ? "Already have an account? " : "New here? ", h("a", { href: "#", onclick: (e) => { e.preventDefault(); mode = mode === "signup" ? "signin" : "signup"; msg.textContent = ""; paint(); } }, mode === "signup" ? "Sign in" : "Create an account"));
+      switcher.replaceChildren(mode === "signup" ? "Already have an account? " : "New here? ", h("a", { href: "#", onclick: (e) => { e.preventDefault(); mode = mode === "signup" ? "signin" : "signup"; msg.textContent = ""; resendBox.hidden = true; paint(); } }, mode === "signup" ? "Sign in" : "Create an account"));
     };
     paint();
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       msg.textContent = "";
+      resendBox.hidden = true;
       submit.disabled = true;
       try {
         if (mode === "signup") {
           if (!/^[A-Za-z0-9_]{3,20}$/.test(user.value)) throw new Error("Usernames are 3–20 letters, numbers or underscores.");
           const res = await api.signUp(email.value.trim(), pass.value, user.value.trim());
           if (res && res.session) { await setUser(res.session.user); location.hash = "#/me"; A.toast("Welcome to Accretion"); }
-          else msg.textContent = "Almost done: check your email and tap the confirmation link.";
+          else {
+            msg.textContent = "Almost done: check your email and tap the confirmation link. Look in your spam folder too.";
+            offerResend(email.value.trim(), 60);
+          }
         } else {
           const res = await api.signIn(email.value.trim(), pass.value);
           await setUser(res.user || (res.session && res.session.user));
@@ -1038,7 +1100,14 @@
           A.toast("Signed in");
         }
       } catch (err) {
-        msg.textContent = err.message;
+        const wait = waitSeconds(err);
+        if (mode === "signup" && wait) { // pressed Create account again: the first email is on its way
+          msg.textContent = "We already sent you an email. Tap the confirmation link in it, and look in your spam folder too.";
+          offerResend(email.value.trim(), wait);
+        } else if (mode === "signin" && /email not confirmed/i.test(err.message)) {
+          msg.textContent = "Confirm your email first: tap the link we sent you when you signed up.";
+          offerResend(email.value.trim(), 0);
+        } else msg.textContent = err.message;
       } finally {
         submit.disabled = false;
       }
@@ -1135,12 +1204,13 @@
       if (failed) {
         history.replaceState(null, "", cleanAddress()); // so a reload or the next try starts fresh
         if (!me.user) {
-          signInNote = failed.get("error_code") === "otp_expired"
-            ? "That email link has expired or was already used. Sign in below, or ask for a new link."
-            : "That sign-in didn't go through. Please try again.";
+          signInNote = whyNot(failed);
           location.hash = "#/signin";
         } else if (!location.hash.startsWith("#/me")) goBack(); // already signed in from before
-      } else if (reset) location.hash = "#/new-password"; // they came from a reset email
+      } else {
+        if (new URLSearchParams(location.search).has(MAIL)) history.replaceState(null, "", cleanAddress());
+        if (reset) location.hash = "#/new-password"; // they came from a reset email
+      }
     } catch (e) {
       $("account").replaceChildren();
       console.warn(e);
@@ -1205,7 +1275,7 @@
       load: async () => (seed(), cur ? { id: cur.id, email: `${cur.username}@example.com` } : null),
       signUp: async (email, password, username) => { const u = { id: `u${users.length + 1}`, username, display_name: "", bio: "", color: "F59E0B", role: "user", banned: false, created_at: new Date().toISOString() }; users.push(u); cur = u; return { session: { user: { id: u.id, email } } }; },
       signIn: async (email) => { cur = users.find((u) => email.startsWith(u.username)) || users[1]; return { user: { id: cur.id, email } }; },
-      magicLink: async () => delay(null), resetPassword: async () => delay(null), setPassword: async () => delay(null),
+      magicLink: async () => delay(null), resetPassword: async () => delay(null), setPassword: async () => delay(null), resend: async () => delay(null),
       providers: async () => delay(cfg.fakeProviders || PROVIDERS.map((p) => p.id)),
       oauth: async (provider) => { const u = { id: `u${users.length + 1}`, username: `user_${provider}${users.length}`, display_name: `${provider} person`, bio: "", color: "3B82F6", role: "user", banned: false, created_at: new Date().toISOString() }; users.push(u); cur = u; setUser({ id: u.id, email: `${provider}@example.com` }); },
       signOut: async () => { cur = null; },
