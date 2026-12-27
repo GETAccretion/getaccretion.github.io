@@ -1667,19 +1667,25 @@
  },
  "app.gevun.music": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "A music player for your Navidrome library on iPhone. You can choose which sections the Library page shows. Favorite songs, albums, and artists are synced with Navidrome and available offline. You can see an artist's top songs, biography, and similar artists. Stream in original quality or a lower quality, set separately for Wi-Fi and mobile data. Background playback and lock-screen controls allow streams to continue after a dropped connection. You can follow synced lyrics and tap a line to jump to it. You can add songs to your queue, play next, remove or clear what's up next, and repeat tracks or albums. Your queue is automatically saved and restored with offline recovery and Navidrome sync.\u2026",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "2d1792b0c23fbdd9897e14b524490035a38657fa583f2a7088a174b2bd05df49",
-  "subtitle": "Music Player for Navidrome",
+  "date": "2026-12-27",
+  "description": "Play the music on your Navidrome server on iPhone and iPad. Browse and search your albums, artists, songs, genres, and playlists. Stream in original quality or choose a smaller size for mobile data and Wi-Fi. Follow synced lyrics and tap a line to jump to it. View artist photos and animated album covers from Apple Music. Make playlists and star favorites that sync with your server. Pick up your playback queue where you left off, use crossfade between songs, and even out volume with ReplayGain. Choose a light, dark, or automatic theme and use more than one server.",
+  "features": [
+   "Browse and search music",
+   "Stream original quality",
+   "Synced lyrics",
+   "Playlist and favorite sync",
+   "Multiple server support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d4fa19c61ca175c0e18aa08034296cda678658c3314c07c457be862d633d0975",
+  "subtitle": "Play music from your Navidrome server",
   "tags": [
-   "music",
-   "offline",
    "navidrome",
-   "streaming",
-   "lyrics",
-   "album"
+   "music",
+   "stream",
+   "player",
+   "audio",
+   "server"
   ]
  },
  "app.gifdeck.library": {
@@ -2053,25 +2059,19 @@
  },
  "app.naviamp.ios": {
   "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "Naviamp is an independent third-party client for the Navidrome music server. It is not affiliated with or endorsed by the Navidrome project. The app lets you play music from the server you choose. Available for macOS (Mac App Store), Windows (Microsoft Store), and Linux (official x86_64 Flatpak from the developer's signed GitHub Pages repository). The Linux package includes Java and runs on X11 or XWayland. Beta builds are available through TestFlight for macOS and iOS. Existing Flatpak installations can update through the signed remote.",
-  "features": [
-   "Mac App Store",
-   "Microsoft Store",
-   "Linux Flatpak",
-   "TestFlight beta",
-   "Signed packages"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7295a49d140ee2d0b2b8c630376822c47e14c3f6bc9dc2f5d60501f9431e8735",
-  "subtitle": "Independent music player for Navidrome servers",
+  "date": "2026-12-27",
+  "description": "Naviamp is a music player designed for Navidrome, Subsonic, OpenSubsonic servers, Jellyfin, and Bandcamp. It is an independent third-party client that runs across multiple platforms. Listen to your music library by connecting directly to your supported self-hosted media servers.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e3f47d31054e1619d7ce2e89d6b587d08cc43ce8dc954381baaca807c44cded6",
+  "subtitle": "Music player for Navidrome and Subsonic servers",
   "tags": [
    "music",
    "player",
    "navidrome",
-   "server",
-   "macos",
-   "windows"
+   "subsonic",
+   "jellyfin",
+   "bandcamp"
   ]
  },
  "app.netfish.ios": {
@@ -15132,19 +15132,17 @@
  },
  "com.chromanoir.Zeit": {
   "category": "other",
-  "date": "2026-12-17",
-  "description": "Halide is a camera app with professional features. It offers manual controls for exposure, focus, and more, allowing precise adjustments. The app is designed for photographers who want a hands-on approach to capturing images on iOS devices.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "92b43f167438f5f96d371177af15f41f67ca52b1bc03c6b2abc9d7d9c9bf1c66",
-  "subtitle": "Pro camera app with manual controls",
+  "date": "2026-12-27",
+  "description": "Halide application with subscription unlocked.",
+  "features": [
+   "Unlocked"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "510df75c54432a3e341c5cef1aa71cb8c71600b6d4cb5522ae09c8be70293774",
+  "subtitle": "Halide application",
   "tags": [
-   "camera",
-   "photography",
-   "manual",
-   "exposure",
-   "focus",
-   "pro"
+   "halide",
+   "unlocked"
   ]
  },
  "com.chucklefish.inmost": {
@@ -17985,21 +17983,18 @@
  },
  "com.devz.mc360": {
   "category": "games",
-  "date": "2026-10-31",
-  "description": "MCX360 Edition is a native iOS port of Minecraft: Xbox 360 Edition Title Update 9, built using the ReXGlue static recompilation SDK. Xbox 360 code is recompiled ahead of time to run natively on iPhone, and graphics run through Vulkan on Metal via MoltenVK. Developer mode may be required on certain iOS versions.\n\nYou must provide your own copy of the game, including data files such as textures, sounds, worlds, and the original default.xex from a disc and title update you own. This project is not affiliated with Mojang, Microsoft, or 4J Studios.",
-  "features": [
-   "Native iOS Port",
-   "Vulkan Graphics via MoltenVK"
-  ],
+  "date": "2026-12-27",
+  "description": "MCX360 Edition is a native port of Minecraft: Xbox 360 Edition Title Update 9, built with the ReXGlue static recompilation SDK. The Xbox 360 code is recompiled ahead of time to run natively on iOS, using Vulkan graphics on Metal via MoltenVK. You need your own copy of the game. This project does not include the game data files such as textures, sounds, worlds, or the original default.xex, which you must provide from a disc and title update you own. This project is not affiliated with Mojang, Microsoft, or 4J Studios.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b065d2eb1a81a34b90dba41a037a4cc2e6c5186ad84e2a1cb118816a8a7e5ed6",
-  "subtitle": "Minecraft Xbox 360 Edition port for iOS",
+  "src_hash": "9fa9132cadf7c702f6ebf4620b0eeb67bc2a1f73f775f4d9b382d93527e91ec1",
+  "subtitle": "Native port of Minecraft Xbox 360 Edition",
   "tags": [
    "minecraft",
    "xbox360",
-   "gaming",
    "port",
-   "retro"
+   "native",
+   "game"
   ]
  },
  "com.devz.megaman64": {
@@ -48818,19 +48813,19 @@
  },
  "com.owenselles.CloudNow2": {
   "category": "games",
-  "date": "2026-12-19",
-  "description": "CloudNow is a native cloud gaming app for Apple TV. GeForce NOW and Xbox Cloud Gaming run as separate provider modes behind one tvOS interface. Each provider keeps its own account, catalog, settings, session, signaling, quality, and input behavior. It is an independent, unofficial client, not affiliated with NVIDIA or Microsoft. CloudNow is distributed through TestFlight, release IPA files, and source builds. It is not available from the App Store. Option A: TestFlight. Join Beta to test selected pull-request changes before they are merged. Option B: Pre-built IPA: Download the latest CloudNow.ipa.",
+  "date": "2026-12-27",
+  "description": "CloudNow is a native cloud gaming app for Apple TV. GeForce NOW and Xbox Cloud Gaming run as separate provider modes behind one tvOS interface. Each provider keeps its own account, catalog, settings, session, signaling, quality, and input behavior. This is an independent, unofficial client and is not affiliated with, endorsed by, or sponsored by NVIDIA or Microsoft.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f4f4120081ef5f624bb64a99e3354df84045ddec73090eba57a2569791849183",
-  "subtitle": "Native cloud gaming client for Apple TV",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "acf455707722706b629bc48a30f2fd164b982e5e3214ed9ded8448fc405f7566",
+  "subtitle": "Native cloud gaming app for Apple TV",
   "tags": [
-   "cloud gaming",
-   "apple tv",
-   "geforce now",
-   "xbox cloud gaming",
-   "tvos",
-   "streaming"
+   "cloud",
+   "gaming",
+   "apple",
+   "tv",
+   "xbox",
+   "geforce"
   ]
  },
  "com.owlens.app": {
@@ -83320,24 +83315,24 @@
  },
  "io.github.decryptu.pokerecomp": {
   "category": "games",
-  "date": "2026-12-26",
-  "description": "Play Game Boy and Game Boy Advance Pok\u00e9mon games natively using Godot 4. Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, and LeafGreen are fully playable from the beginning to the Hall of Fame. Written from scratch in GDScript, this is not an emulator, static recompilation, or disassembly. Supply your own cartridge ROM dump, which is SHA-1 verified, decoded once into a cache, and then released. No game data ships with the app. Platform-specific security prompts apply upon first launch.",
+  "date": "2026-12-27",
+  "description": "Play Game Boy and Game Boy Advance Pok\u00e9mon games natively using a reimplementation written from scratch in GDScript. This is not an emulator, static recompilation, or disassembly. Play Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, and LeafGreen from start to finish. Bring your own user-supplied ROM, which is SHA-1 verified and decoded once into a cache. Diamond, Pearl, Platinum, HeartGold, and SoulSilver are in development and accessible through advanced settings. No game data is included.",
   "features": [
-   "Native Godot 4 build",
+   "Native Godot 4 engine",
    "Written in GDScript",
-   "SHA-1 ROM verification",
-   "Supports generations 1 to 3"
+   "ROM verification",
+   "Cache decoding"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "0a9c8b0441fe348cb4a1e769af2342a40a0e5a2176a3f1d6f163ec56bcf5c3ee",
-  "subtitle": "Native Godot 4 Pok\u00e9mon games reimplementation",
+  "src_hash": "edf2c0aacf9e7fe90ba0828c7eeccc71004025977a824f890c4398f0cdca88ca",
+  "subtitle": "Native Godot 4 Pok\u00e9mon game reimplementation",
   "tags": [
    "pokemon",
    "godot",
    "gameboy",
    "gba",
-   "rpg",
-   "emulator"
+   "reimplementation",
+   "retro"
   ]
  },
  "io.github.dynnx.harbor": {
@@ -83697,22 +83692,25 @@
  },
  "io.github.nikitasud.latentjam.kmp": {
   "category": "entertainment",
-  "date": "2026-12-21",
-  "description": "Participate in the closed test to help LatentJam get onto Google Play. Google requires at least 12 people in a closed test for 14 days in a row before the app can go public. Joining takes a minute: join the testers group, then tap Become a tester on the test page and install. The app features no account requirements, no analytics, no ads, and no internet permission on Android.",
+  "date": "2026-12-27",
+  "description": "LatentJam is a local music player that uses on-device models to analyze your library and queue similar sounding songs. Features include a personalized discovery view, metadata tag editing, synced lyrics support, and a visual library map. The app requires no account, tracks no analytics, contains no ads, and processes everything locally on your device without sending your listening data anywhere.",
   "features": [
    "No Ads",
-   "No Account",
-   "No Analytics"
+   "No Account Required",
+   "No Analytics",
+   "On-Device Models",
+   "Synced Lyrics"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "29af85a1f3a7447f601943531e759507867b2c81d8bda5e53fc6cce20a4d01e4",
-  "subtitle": "Help test and publish LatentJam on Google Play",
+  "src_hash": "853cf8b1efa23154010bc392ba9c1537877db33b8ead8a1b3d473b2bce38ef9b",
+  "subtitle": "Smart local music player with AI shuffle",
   "tags": [
-   "latentjam",
-   "tester",
-   "closed test",
-   "google play",
-   "entertainment"
+   "music",
+   "player",
+   "local",
+   "shuffle",
+   "lyrics",
+   "offline"
   ]
  },
  "io.github.normalllll.freepiv": {
@@ -102841,25 +102839,25 @@
  },
  "net.yukh.xui.ios": {
   "category": "utilities",
-  "date": "2026-10-19",
-  "description": "Native mobile client for managing 3x-ui panels over the REST API. Access your dashboard, inbounds, clients with QR sharing, nodes, and Xray config on the go. Connect to several panels and switch between them from one app with multi-instance support. Compatible with 3x-ui panels up to v3.10.0 using the panel stable REST API. Panel v3.10.0 requires app v0.15.1 or newer for creating Shadowsocks inbounds and MASQUE support.",
+  "date": "2026-12-27",
+  "description": "Native mobile client for managing 3x-ui panels over the REST API. Access your dashboard, inbounds, clients with QR sharing, nodes, and Xray configuration from your mobile device. Multi-instance support allows you to connect to several panels and switch between them seamlessly from a single application.",
   "features": [
    "Dashboard access",
    "Inbounds management",
-   "QR code sharing",
-   "Multi-instance support",
-   "REST API connection"
+   "Client QR sharing",
+   "Node management",
+   "Multi-instance support"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "00ee012b6fe604f32d7198a17f131798b118fd88e52893caf1e046bb688549cd",
-  "subtitle": "Native mobile client for managing 3x-ui panels",
+  "src_hash": "7aff550e56a4e52adc9f65ad207d217b4f13bd6754b2a7af3c6e2d31aeb32b10",
+  "subtitle": "Manage 3x-ui panels over REST API on the go",
   "tags": [
+   "3x-ui",
    "manager",
-   "panel",
-   "rest",
    "api",
-   "network",
-   "utility"
+   "server",
+   "xray",
+   "dashboard"
   ]
  },
  "neurolist.app.neurolist": {
