@@ -1463,25 +1463,25 @@
  },
  "app.concat.editor": {
   "category": "photo-video",
-  "date": "2026-11-27",
-  "description": "Concat is a free open source video editor for macOS Windows Linux and Android. It provides auto captions voice isolation text to speech background removal animations effects titles multi track cutting and 4k export. No watermark account subscription or upload. The AI models download once from settings and work offline. Runs on your machine. Suitable for TikTok Reels Shorts YouTube tutorials screen recordings podcast clips and memes. Also includes a built in MCP server for AI agents and a JSON RPC API for scripts.",
+  "date": "2026-12-27",
+  "description": "Concat is a free, open-source video editor for Windows, macOS, Linux, and Android. Cut videos by editing transcripts, turn long recordings into shorts, add word-level captions, remove backgrounds, and export in 4K. There are no watermarks, accounts, or subscriptions required. Everything runs locally on your device, including the AI features, and works offline after initial model downloads. It supports TikTok, Instagram Reels, YouTube Shorts, full-length videos, tutorials, podcasts, and memes. It also includes a built-in MCP server and JSON-RPC API for AI agents and scripts.",
   "features": [
-   "No Ads",
-   "Unlocked",
-   "Offline AI",
-   "No Upload",
-   "MCP Server"
+   "No Watermark",
+   "No Account",
+   "No Subscription",
+   "Open Source",
+   "Works Offline"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "93641598d915ed49120c258ec1ecdde0f57c0a129a8359567ffaa250a7f0026f",
-  "subtitle": "Concat Video Editor",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0694df941c0812721bf2f4840cecf737eb0203b3e4c17547bbb98c67919109be",
+  "subtitle": "Open-source AI video editor for transcripts and shorts",
   "tags": [
-   "video",
-   "editor",
-   "ai",
-   "tutorial",
-   "music",
-   "apps"
+   "video editor",
+   "transcript editing",
+   "ai captions",
+   "shorts maker",
+   "open source",
+   "4k export"
   ]
  },
  "app.cranberry.cure": {
@@ -2060,10 +2060,10 @@
  "app.naviamp.ios": {
   "category": "entertainment",
   "date": "2026-12-27",
-  "description": "Naviamp is a music player designed for Navidrome, Subsonic, OpenSubsonic servers, Jellyfin, and Bandcamp. It is an independent third-party client that runs across multiple platforms. Listen to your music library by connecting directly to your supported self-hosted media servers.",
+  "description": "Naviamp is a music player for Navidrome, Subsonic, OpenSubsonic servers, Jellyfin, and Bandcamp. It is an independent third party client that runs on macOS, Windows, Linux, Android, and iOS. Access your self hosted music libraries and streaming servers through a dedicated client application designed to play your music collection across multiple operating systems.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e3f47d31054e1619d7ce2e89d6b587d08cc43ce8dc954381baaca807c44cded6",
+  "src_hash": "7f4054077cbde2787112704750a81f37597be45220e68df74b08219f3ca93a94",
   "subtitle": "Music player for Navidrome and Subsonic servers",
   "tags": [
    "music",
@@ -2071,7 +2071,7 @@
    "navidrome",
    "subsonic",
    "jellyfin",
-   "bandcamp"
+   "streaming"
   ]
  },
  "app.netfish.ios": {
@@ -31767,24 +31767,21 @@
  },
  "com.imxieyi.andarium": {
   "category": "utilities",
-  "date": "2026-12-07",
-  "description": "Andarium runs the Android system on iPhone and iPad. It is built on the Kernarium runtime, which runs a real Linux kernel natively and emulates only the code of the apps, with graphics drawn through Metal. It needs iOS 26 or later. With a free Apple ID, Android gets less memory. JIT is optional and experimental.",
+  "date": "2026-12-27",
+  "description": "Run Android 17 (LineageOS 24) inside iOS using a real native Linux kernel and Metal graphics. Install and use Android apps on your iPhone or iPad. The app is open source under the GPL-2.0 license and requires iOS 26 or later on an iPhone or iPad with an A14/M1 chip or newer. Installation is done via sideloading by adding the source to SideStore. Performance can be improved using JIT, though 32-bit Android apps run slower with JIT enabled.",
   "features": [
-   "Real Linux kernel",
-   "Metal graphics",
-   "Optional JIT",
-   "Free Apple ID support"
+   "Open Source",
+   "Free"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "fdaf773701d5faa0bd3e41ba62405267a7866cdcefbd3220007688f62fd60fb2",
-  "subtitle": "Run Android on iPhone and iPad",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9b42b9798b74caa80720171fb2ade59010e4137f63750164af487668e57b1d06",
+  "subtitle": "Run Android inside iOS with native Linux kernel",
   "tags": [
    "android",
    "emulator",
    "linux",
-   "kernel",
-   "metal",
-   "ios"
+   "sideload",
+   "utilities"
   ]
  },
  "com.inakitajes.Calisthenial": {
@@ -79779,25 +79776,24 @@
  },
  "cz.kolbi.wqfiles": {
   "category": "utilities",
-  "date": "2026-12-24",
-  "description": "WQ Files is a file browser, app data manager and cache cleaner built on the worse_query sandbox technique. Browse other apps containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
+  "date": "2026-12-27",
+  "description": "Explorador de archivos, gestor de datos de apps y limpiador de cach\u00e9 para iOS 15 a 27. Funciona sin jailbreak y sin exploit de kernel mediante las t\u00e9cnicas worse_query y hotd0g para acceder a los contenedores de otras aplicaciones. Permite explorar datos internos, App Groups y extensiones mostrando el nombre e icono real de cada app. Incluye editor plist, visor hexadecimal con respaldo autom\u00e1tico, compresi\u00f3n y extracci\u00f3n ZIP, visor SQLite, reproductor multimedia, gesti\u00f3n de respaldos y limpieza de cach\u00e9 para liberar espacio. Soporta acciones de Atajos desde iOS 16 y est\u00e1 disponible en varios idiomas.",
   "features": [
-   "File browser",
-   "App data manager",
-   "Cache cleaner",
-   "Edit plists and databases",
-   "Backup and restore"
+   "Sin jailbreak",
+   "Limpiador de cach\u00e9",
+   "Editor plist",
+   "Soporte de Atajos"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b4f9499080aeb9721760b6f11ba60d78c4a4590752c67d0865fc0a556342ab1f",
-  "subtitle": "File browser and app data manager for iOS",
+  "src_hash": "66a736dc4af5cfdf7032fbacfe075214cf30bb82ef0182edfe9ae3cd4bfcb812",
+  "subtitle": "Explorador de archivos, datos de apps y limpiador",
   "tags": [
-   "files",
-   "manager",
-   "database",
-   "sandbox",
-   "backup",
-   "utilities"
+   "archivos",
+   "explorador",
+   "limpiador",
+   "cache",
+   "gestor",
+   "utilidades"
   ]
  },
  "dance.fitness.app": {
@@ -80932,25 +80928,25 @@
   ]
  },
  "dev.seedseeker.ios": {
-  "category": "other",
-  "date": "2026-12-21",
-  "description": "Seed Seeker is an extremely fast seed finder for Shattered Pixel Dungeon, written in Rust. It delivers significantly faster performance than Java seed finders on benchmark queries. Create rich queries with multiple requirements across melee and thrown weapons, armor, wands, and rings. Share your searches easily using short links. Scout today's UTC daily run, or choose any past or future date. Explore interactive fullscreen floors and the Imp Vault, reveal secrets, and find the Rat King.",
+  "category": "utilities",
+  "date": "2026-12-27",
+  "description": "Find seeds for Shattered Pixel Dungeon quickly using rich queries that include multiple requirements for weapons, armor, wands, and rings. Share searches using short links, scout daily runs for past, current, or future UTC dates, and explore interactive fullscreen maps to reveal secrets, locate the Imp Vault, and find the Rat King. Written in Rust.",
   "features": [
-   "Fast performance",
    "Rich queries",
    "Share links",
    "Daily scouting",
-   "Interactive maps"
+   "Interactive maps",
+   "Native apps"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ed83dfc6f5f912527d1110f188fcabfebf41b419255c23bd373bf214d0b3f2c3",
+  "src_hash": "6eccc2609a2a7d0025ac1a97f3497cdbe6cabcd0c7ee98a325cf637201947313",
   "subtitle": "Fast seed finder for Shattered Pixel Dungeon",
   "tags": [
    "seed",
    "finder",
-   "shattered",
-   "pixel",
    "dungeon",
+   "game",
+   "utility",
    "rust"
   ]
  },
