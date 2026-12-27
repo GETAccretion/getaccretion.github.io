@@ -1,0 +1,219 @@
+// Signing in on the store: site/social.js with the real supabase-js, in a small stand-in browser.
+// A failed return (?error=…) must not travel along with the next try, or that one is rejected too.
+const assert = require('node:assert/strict');
+const { webcrypto } = require('node:crypto');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+const { test } = require('node:test');
+
+const SITE = path.join(__dirname, '../../site');
+const read = name => fs.readFileSync(path.join(SITE, name), 'utf8');
+const SOCIAL = read('social.js');
+const VENDOR = SOCIAL.match(/vendor\/supabase-[\d.]+\.js/)[0];
+const LIBRARY = read(VENDOR);
+const HOME = 'https://store.invalid/';
+const API = 'https://backend.invalid';
+const FAILED = 'error=invalid_request&error_code=flow_state_already_used&error_description=State+has+already+been+used';
+const USER = { id: 'u1', aud: 'authenticated', email: 'person@example.invalid', app_metadata: {}, user_metadata: {}, created_at: '2026-01-01T00:00:00Z' };
+
+const b64 = value => Buffer.from(JSON.stringify(value)).toString('base64url');
+const token = () => `${b64({ alg: 'HS256', typ: 'JWT' })}.${b64({ sub: USER.id, exp: Math.floor(Date.now() / 1000) + 3600 })}.c2ln`;
+const settle = () => new Promise(resolve => setTimeout(resolve, 60));
+
+function storage(data = new Map()) {
+  return {
+    data,
+    getItem: key => (data.has(key) ? data.get(key) : null),
+    setItem: (key, value) => data.set(key, String(value)),
+    removeItem: key => data.delete(key),
+  };
+}
+
+class Element extends EventTarget {
+  constructor(tag) { super(); this.tag = tag; this.kids = []; this.classList = { toggle() {}, add() {}, remove() {} }; }
+  append(...kids) { this.kids.push(...kids); }
+  replaceChildren(...kids) { this.kids = kids; }
+  setAttribute(name, value) { this[name] = value; }
+  get textContent() { return this.kids.map(kid => (kid instanceof Element ? kid.textContent : String(kid))).join(' '); }
+  set textContent(text) { this.kids = [text]; }
+  querySelector(tag) { return this.all().find(el => el.tag === tag); }
+  all() { return this.kids.filter(kid => kid instanceof Element).flatMap(kid => [kid, ...kid.all()]); }
+}
+
+// One page load at `address`. `disk` and `session` carry over between loads, as in a browser tab.
+async function open(address, { disk = storage(), session = storage(), badCode = false } = {}) {
+  let url = new URL(address);
+  const sent = [];
+  let left = null; // where the page sent the visitor (the provider)
+  const elements = new Map();
+  const windowEvents = new EventTarget();
+  const document = Object.assign(new EventTarget(), {
+    visibilityState: 'visible',
+    documentElement: new Element('html'),
+    getElementById(id) { if (!elements.has(id) && id !== 'adsbygoogle-js') elements.set(id, new Element('div')); return elements.get(id) || null; },
+    createElement: tag => new Element(tag),
+    createElementNS: (_ns, tag) => new Element(tag),
+  });
+  const location = {
+    get href() { return url.href; }, get search() { return url.search; }, get pathname() { return url.pathname; },
+    get hostname() { return url.hostname; }, get origin() { return url.origin; }, get hash() { return url.hash; },
+    set hash(value) {
+      const before = url.href;
+      url.hash = value;
+      if (url.href !== before) setTimeout(() => { route(); windowEvents.dispatchEvent(new Event('hashchange')); }, 0);
+    },
+    assign(to) { left = new URL(to); },
+    reload() {},
+  };
+  async function backend(input, init = {}) {
+    const request = new URL(typeof input === 'string' ? input : input.url);
+    sent.push({ path: request.pathname, query: request.searchParams, body: init.body ? JSON.parse(init.body) : null });
+    const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json' } });
+    if (request.pathname === '/auth/v1/settings') return json({ external: { google: true } });
+    if (request.pathname === '/auth/v1/token') {
+      return badCode ? json({ code: 'flow_state_not_found', message: 'invalid flow state' }, 404)
+        : json({ access_token: token(), refresh_token: 'r', token_type: 'bearer', expires_in: 3600, user: USER });
+    }
+    if (request.pathname === '/rest/v1/profile_stats') return json({ id: USER.id, username: 'person', role: 'user' });
+    if (request.pathname === '/auth/v1/signup') return json({ ...USER, identities: [] });
+    return json(request.pathname.startsWith('/rest/') ? [] : {});
+  }
+  const context = vm.createContext({
+    document, location, localStorage: disk, sessionStorage: session, crypto: webcrypto, fetch: backend,
+    history: { state: null, replaceState(_state, _title, to) { url = new URL(to, url); } },
+    addEventListener: windowEvents.addEventListener.bind(windowEvents), removeEventListener() {},
+    ACCRETION_CONFIG: { supabaseUrl: API, supabaseKey: 'public' },
+    console: { ...console, warn() {} }, setTimeout, clearTimeout, setInterval: () => 0, clearInterval() {},
+    URL, URLSearchParams, Headers, Request, Response, AbortController, TextEncoder, TextDecoder, CustomEvent, Event, btoa, atob, navigator: {}, WebSocket: class {},
+  });
+  context.window = context.self = context;
+  document.head = { append(script) { assert.equal(script.src, VENDOR); vm.runInContext(LIBRARY, context); script.onload(); } };
+  const h = (tag, attrs, ...kids) => {
+    const el = new Element(tag);
+    for (const [key, value] of Object.entries(attrs || {})) {
+      if (key.startsWith('on')) el.addEventListener(key.slice(2), value);
+      else el.setAttribute(key, value);
+    }
+    el.append(...kids.flat().filter(kid => kid !== null && kid !== undefined && kid !== false));
+    return el;
+  };
+  const route = () => {
+    const [place, query] = url.hash.slice(1).split('?');
+    if (place === '/signin') document.dispatchEvent(new CustomEvent('acc:route', { detail: { path: place, params: Object.fromEntries(new URLSearchParams(query)) } }));
+  };
+  context.Acc = { h, route, toast() {}, adRoute: () => false, setTrending() {}, apps: () => [], app: () => null, icon: () => new Element('i'), fmt: String };
+  vm.runInContext(SOCIAL, context);
+  document.dispatchEvent(new CustomEvent('acc:ready'));
+  route();
+  await settle();
+  const all = () => [...elements.values()].flatMap(el => el.all());
+  return {
+    disk, session, sent,
+    address: () => url.href,
+    left: () => left,
+    signedIn: () => context.AccAuth.signedIn(),
+    text: () => [...elements.values()].map(el => el.textContent).join(' '),
+    async go(hash) { location.hash = hash; await settle(); },
+    async press(label) {
+      const button = all().find(el => el.tag === 'button' && el.textContent.trim() === label);
+      assert.ok(button, `no "${label}" button`);
+      button.dispatchEvent(new Event('click'));
+      await settle();
+    },
+    async signUp() {
+      const fill = (id, value) => { all().find(el => el.id === id).value = value; };
+      fill('au-email', 'person@example.invalid'); fill('au-pass', 'long-enough'); fill('au-user', 'person');
+      all().find(el => el.tag === 'form').dispatchEvent(new Event('submit', { cancelable: true }));
+      await settle();
+    },
+    fillEmail() { all().find(el => el.id === 'au-email').value = 'person@example.invalid'; },
+  };
+}
+const FAILURE = /That sign-in didn't go through/;
+
+// press "Continue with Google", and come back to the address the page asked for plus `result`
+async function google(page, result) {
+  await page.press('Continue with Google');
+  const back = new URL(page.left().searchParams.get('redirect_to'));
+  const asked = back.href;
+  new URLSearchParams(result).forEach((value, key) => back.searchParams.set(key, value));
+  return { asked, back: back.href };
+}
+
+test('a first Google sign-in works and leaves a clean address', async () => {
+  const start = await open(`${HOME}#/signin`);
+  const { asked, back } = await google(start, 'code=good');
+  assert.equal(asked, HOME);
+  const page = await open(back, start);
+  assert.equal(page.signedIn(), true);
+  assert.equal(new URL(page.address()).search, '');
+  assert.doesNotMatch(page.text(), FAILURE);
+});
+
+test('after a failed return the visitor sees why, and the next try signs them in', async () => {
+  const start = await open(`${HOME}#/signin`);
+  const first = await google(start, FAILED);
+  const failed = await open(`${first.back}#${FAILED}`, start); // Supabase puts errors in the hash as well
+  assert.equal(failed.signedIn(), false);
+  assert.equal(failed.address(), `${HOME}#/signin`);
+  assert.match(failed.text(), FAILURE);
+  const second = await google(failed, 'code=good');
+  assert.equal(second.asked, HOME); // the old error stays behind
+  const page = await open(second.back, failed);
+  assert.equal(page.signedIn(), true);
+  assert.equal(new URL(page.address()).search, '');
+});
+
+test('a code that is refused, or was opened in another browser, is a failed return too', async () => {
+  const start = await open(`${HOME}#/signin`);
+  const { back } = await google(start, 'code=used');
+  for (const page of [await open(back, { ...start, badCode: true }), await open(`${HOME}?code=elsewhere`)]) {
+    assert.equal(page.signedIn(), false);
+    assert.equal(page.address(), `${HOME}#/signin`);
+    assert.match(page.text(), FAILURE);
+  }
+});
+
+test('an expired email link says so', async () => {
+  const page = await open(`${HOME}?error=access_denied&error_code=otp_expired&error_description=x`);
+  assert.equal(page.address(), `${HOME}#/signin`);
+  assert.match(page.text(), /That email link has expired or was already used/);
+});
+
+test('the failure note shows once, and other addresses are left alone', async () => {
+  const page = await open(`${HOME}?ref=friend&${FAILED}`);
+  assert.equal(page.address(), `${HOME}?ref=friend#/signin`);
+  await page.go('#/signin?mode=signup');
+  assert.doesNotMatch(page.text(), FAILURE);
+  for (const address of [HOME, `${HOME}?ref=friend#/app/x`, `${HOME}#/link?code=ABCD`]) {
+    assert.equal((await open(address)).address(), address);
+  }
+});
+
+test('a failed return keeps someone who is already signed in signed in', async () => {
+  const start = await open(`${HOME}#/signin`);
+  const signedIn = await open((await google(start, 'code=good')).back, start);
+  signedIn.session.setItem('acc.back', '#/app/x');
+  const page = await open(`${HOME}?${FAILED}`, signedIn);
+  assert.equal(page.signedIn(), true);
+  assert.equal(page.address(), `${HOME}#/app/x`);
+});
+
+test('email links never carry an old error either', async () => {
+  const redirect = (page, end) => page.sent.find(request => request.path === `/auth/v1/${end}`).query.get('redirect_to');
+  const failed = await open(`${HOME}?ref=friend&code=old&${FAILED}`);
+  failed.fillEmail();
+  await failed.press('Email me a sign-in link');
+  await failed.press('Forgot password');
+  assert.equal(redirect(failed, 'otp'), `${HOME}?ref=friend`);
+  assert.equal(redirect(failed, 'recover'), `${HOME}?ref=friend`);
+  await failed.go('#/signin?mode=signup');
+  await failed.signUp();
+  assert.equal(redirect(failed, 'signup'), `${HOME}?ref=friend`);
+  assert.match(failed.text(), /check your email and tap the confirmation link/);
+  // the confirmation, sign-in or reset link opened in the same browser signs in
+  const page = await open(`${HOME}?ref=friend&code=good`, failed);
+  assert.equal(page.signedIn(), true);
+  assert.equal(page.address(), `${HOME}?ref=friend`);
+});
