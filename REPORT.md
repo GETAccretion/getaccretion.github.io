@@ -1,18 +1,18 @@
 # Source report
 
-Built 2026-12-27 06:44 UTC.
+Built 2026-12-27 13:54 UTC.
 
 | | |
 |---|---|
-| Apps in `source.json` | **5221** (6143 KB) |
+| Apps in `source.json` | **5347** (6282 KB) |
 | Apps in `curated.json` | **732** (766 KB) |
-| Listings read | 50797 |
-| Apps listed by more than one source (newest kept) | 1819 |
-| Listings skipped (http-only, no icon, no date, bad bundle ID) | 7716 |
+| Listings read | 50926 |
+| Apps listed by more than one source (newest kept) | 1820 |
+| Listings skipped (http-only, no icon, no date, bad bundle ID) | 7590 |
 | Listings excluded (Patreon-only or AltStore PAL, cannot install here) | 4049 |
-| Dead download links held back (retested every build) | 12900 |
-| Links on hold (whole host failing, kept for now) | 124 |
-| Sources | 283: 265 ok, 18 from cache, 0 failed |
+| Dead download links held back (retested every build) | 12608 |
+| Links on hold (whole host failing, kept for now) | 0 |
+| Sources | 283: 264 ok, 19 from cache, 0 failed |
 
 ## Sources
 
@@ -20,22 +20,22 @@ Built 2026-12-27 06:44 UTC.
 
 | Source | Status | Listed | Used | Skipped | Latest release | List |
 |---|---|---:|---:|---:|---|---|
-| [fastsign (organized)](https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/fastsign.json) | ok | 3322 | 2789 | 5244 | 2026-11-21 | discovered |
+| [fastsign (organized)](https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/fastsign.json) | ok | 3321 | 2788 | 5245 | 2026-11-21 | discovered |
 | [IPALibrary Source](https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_source.json) | ok | 809 | 803 | 25 | 2026-12-19 | discovered |
-| [dsewerek's general apps](https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/general.json) | ok | 1583 | 701 | 428 | 2026-12-27 | discovered |
+| [dsewerek's general apps](https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/general.json) | ok | 1583 | 700 | 428 | 2026-12-27 | discovered |
 | [Altmaker by RipeStore](https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json) | ok | 437 | 341 | 5 | 2026-12-27 | discovered |
+| [Moe's App Hub — Shrubbery](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json) | ok | 239 | 239 | 3 | 2026-12-25 | discovered |
 | [MySign IPA's](https://raw.githubusercontent.com/Gliddd4/gliddd4-repo/refs/heads/main/app.json) | cached | 239 | 140 | 13 | 2025-01-01 | curated |
-| [Moe's App Hub — Shrubbery](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json) | ok | 111 | 111 | 131 | 2026-12-25 | discovered |
-| [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json) | ok | 146 | 62 | 0 | 2026-12-27 | discovered |
+| [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json) | ok | 147 | 60 | 0 | 2026-12-27 | discovered |
 | [Laincat 工具箱 · 工具与其他](https://raw.githubusercontent.com/laincat/AltStore/main/apps-other.json) | ok | 42 | 24 | 0 | 2026-12-27 | discovered |
 | [Laincat 工具箱 · ACG 与阅读](https://raw.githubusercontent.com/laincat/AltStore/main/apps-acg.json) | ok | 24 | 20 | 0 | 2026-12-27 | discovered |
 | [shmarket](https://raw.githubusercontent.com/SuShuheng/ipa-apps/main/source.json) | ok | 30 | 16 | 0 | 2026-12-26 | discovered |
 | [Laincat 工具箱 · 游戏与模拟器](https://raw.githubusercontent.com/laincat/AltStore/main/apps-games.json) | ok | 22 | 14 | 1 | 2026-12-27 | discovered |
 | [Laincat 工具箱 · 影视与视频](https://raw.githubusercontent.com/laincat/AltStore/main/apps-video.json) | ok | 20 | 14 | 1 | 2026-12-27 | discovered |
+| [JT Source](https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json) | ok | 24 | 10 | 2 | 2026-12-26 | discovered |
 | [Quark Source++](https://raw.githubusercontent.com/quarksources/quarksources.github.io/main/quarksource%2B%2B.json) | ok | 22 | 9 | 0 | 2021-11-18 | discovered |
-| [JT Source](https://raw.githubusercontent.com/Zeus-JT/jt-source/main/source.json) | ok | 24 | 8 | 2 | 2026-12-23 | discovered |
 | [iDevPatcher](https://raw.githubusercontent.com/Astear17/iDevicePatcher/main/repo.json) | ok | 20 | 7 | 1 | 2025-12-12 | discovered |
-| [Laincat 工具箱 · 音乐](https://raw.githubusercontent.com/laincat/AltStore/main/apps-music.json) | ok | 8 | 7 | 0 | 2026-12-26 | discovered |
+| [Laincat 工具箱 · 音乐](https://raw.githubusercontent.com/laincat/AltStore/main/apps-music.json) | ok | 8 | 7 | 0 | 2026-12-27 | discovered |
 | [Kevin's GitHub Sideload Source](https://raw.githubusercontent.com/KB01111/Sideload-Sources/main/source.json) | ok | 55 | 4 | 0 | 2026-12-27 | discovered |
 | [RipeStore](https://bit.ly/RipeStore) | ok | 9 | 4 | 0 | 2025-12-17 | discovered |
 | [Eabusham2's Apps](https://raw.githubusercontent.com/Eabusham2/altsource/main/apps.json) | ok | 4 | 4 | 0 | 2026-12-05 | discovered |
@@ -58,7 +58,8 @@ Built 2026-12-27 06:44 UTC.
 | [OpenJKDF2 for iOS (unofficial)](https://raw.githubusercontent.com/sithewok13-dev/OpenJKDF2-iOS/claude/openjkdf2-ios-build-2gcr9s/packaging/ios/altstore-source.json) | ok | 2 | 2 | 0 | 2026-12-26 | discovered |
 | [TessySource](https://raw.githubusercontent.com/xT3SSY/TessyTV-iOS/main/altstore/source.json) | ok | 2 | 2 | 0 | 2026-12-22 | discovered |
 | [my github apps](https://raw.githubusercontent.com/yeeet7/altstore_source/main/source.json) | ok | 2 | 2 | 0 | 2025-07-14 | discovered |
-| [Yorin](https://raw.githubusercontent.com/yorinapp/yorin-ios/main/sidestore/yorin.json) | ok | 2 | 2 | 0 | 2026-12-24 | discovered |
+| [Yorin](https://raw.githubusercontent.com/yorinapp/yorin-ios/main/sidestore/yorin.json) | ok | 2 | 2 | 0 | 2026-12-27 | discovered |
+| [AppTesters IPA Repo](https://repo.apptesters.org) | ok | 10902 | 1 | 189 | 2026-12-27 | discovered |
 | [CyPwn IPA Library](https://raw.githubusercontent.com/luh-99/SideStoreAndAltStore-Sources/main/CyPwn%20iPA%20Library/source.json) | ok | 193 | 1 | 6 | 2025-09-01 | discovered |
 | [WuXu's Library++](https://wuxu1.github.io/wuxu-complete-plus.json) | ok | 35 | 1 | 2 | 2026-12-26 | curated |
 | [DanielTheManiel's Repo](https://raw.githubusercontent.com/Dan1elTheMan1el/IOS-Repo/refs/heads/main/altstore-repo.json) | ok | 9 | 1 | 3 | 2026-12-07 | discovered |
@@ -89,7 +90,6 @@ Built 2026-12-27 06:44 UTC.
 | [FXseek 手机端](https://raw.githubusercontent.com/FRr688/FXseekMobile/main/dist/altstore.json) | ok | 1 | 1 | 0 | 2026-10-18 | discovered |
 | [FriesI23's Source](https://raw.githubusercontent.com/FriesI23/altstore-repo/master/_site/repo/source.json) | ok | 1 | 1 | 0 | 2026-12-23 | discovered |
 | [Accretion App](https://raw.githubusercontent.com/GETAccretion/accretion-app/main/app-repo.json) | ok | 1 | 1 | 0 | 2026-12-27 | curated |
-| [Lumisound](https://raw.githubusercontent.com/HollowHeavenXR/Lumisound/main/ios/altstore-source.json) | cached | 1 | 1 | 0 | 2026-06-03 | discovered |
 | [Jabberwocky's Apps](https://raw.githubusercontent.com/Jabberwocky7777/Pokedex-Tracker/main/apps.json) | ok | 1 | 1 | 0 | 2026-11-16 | discovered |
 | [Nightshift](https://raw.githubusercontent.com/Jannehy/nightshift-ios/main/altstore.json) | ok | 1 | 1 | 0 | 2026-12-18 | discovered |
 | [TwitchPlusK](https://raw.githubusercontent.com/Knoks1111/TwitchPlusK/main/update.json) | ok | 1 | 1 | 0 | 2026-12-19 | discovered |
@@ -149,17 +149,16 @@ Built 2026-12-27 06:44 UTC.
 | [MindSpace](https://raw.githubusercontent.com/vkr1729/MindSpace-iOS/main/apps.json) | ok | 1 | 1 | 0 | 2026-08-31 | discovered |
 | [WarpScout-X](https://raw.githubusercontent.com/warpscout-x/warpscout-x.github.io/main/apps.json) | ok | 1 | 1 | 0 | 2026-12-12 | discovered |
 | [FileManager](https://raw.githubusercontent.com/xsxs18-dev/FileManager/main/altstore-source.json) | ok | 1 | 1 | 0 | 2026-10-28 | discovered |
-| [Yorin Friends](https://raw.githubusercontent.com/yorinapp/yorin-ios/main/sidestore/yorin-friends.json) | ok | 1 | 1 | 0 | 2026-12-24 | discovered |
+| [Yorin Friends](https://raw.githubusercontent.com/yorinapp/yorin-ios/main/sidestore/yorin-friends.json) | ok | 1 | 1 | 0 | 2026-12-27 | discovered |
 | [Spotube](https://raw.githubusercontent.com/zKevinLy/aiostore/main/sources/spotube.json) | ok | 1 | 1 | 0 | 2026-12-25 | discovered |
 | [Coop 🐤舍](https://raw.githubusercontent.com/zhdsmy/Coop-release/main/Coop-source.json) | ok | 1 | 1 | 0 | 2026-12-26 | discovered |
 | [Radar](https://raw.githubusercontent.com/zrtnb6/Radar-ios/main/source.json) | ok | 1 | 1 | 0 | 2026-11-21 | discovered |
 | [GHN - IPA Library](https://raw.githubusercontent.com/RadhityaOG/IPA-Libary/main/repo.json) | ok | 13231 | 0 | 371 | 2026-12-27 | discovered |
-| [AppTesters IPA Repo](https://repo.apptesters.org) | ok | 10900 | 0 | 189 | 2026-12-27 | discovered |
-| [AppTesters IPA Repo](https://raw.githubusercontent.com/RipeStore/repos/main/apptesters.json) | ok | 10899 | 0 | 189 | 2026-12-27 | discovered |
+| [AppTesters IPA Repo](https://raw.githubusercontent.com/RipeStore/repos/main/apptesters.json) | ok | 10900 | 0 | 189 | 2026-12-27 | discovered |
 | [AppTesters IPA Repo](https://raw.githubusercontent.com/luh-99/SideStoreAndAltStore-Sources/main/source.json) | ok | 4552 | 0 | 275 | 2025-09-05 | discovered |
 | [Neoncat-OG IPA Library](https://raw.githubusercontent.com/Neoncat-OG/TrollStore-IPAs/main/apps_esign.json) | ok | 1988 | 0 | 0 | 2026-04-11 | curated |
 | [swaggyP36000 IPA Library](https://raw.githubusercontent.com/swaggyP36000/TrollStore-IPAs/main/apps_esign.json) | ok | 623 | 0 | 0 | 2023-12-27 | curated |
-| [CyPwn IPA Library](https://ipa.cypwn.xyz/cypwn.json) | ok | 204 | 0 | 6 | 2026-08-28 | discovered |
+| [CyPwn IPA Library](https://ipa.cypwn.xyz/cypwn.json) | ok | 203 | 0 | 6 | 2026-07-23 | discovered |
 | [OwO Source](https://repo.owo.network/) | ok | 154 | 0 | 0 | 2026-12-26 | curated |
 | [Altmaker by RipeStore](https://raw.githubusercontent.com/RipeStore/repos/main/AltMaker.json) | cached | 146 | 0 | 10 | 2026-10-14 | discovered |
 | [Laincat 工具箱](https://raw.githubusercontent.com/laincat/AltStore/main/apps.json) | ok | 123 | 0 | 2 | 2026-12-27 | discovered |
@@ -180,7 +179,7 @@ Built 2026-12-27 06:44 UTC.
 | [Quark Source Cracked](https://raw.githubusercontent.com/quarksources/quarksources.github.io/main/quarksource-cracked.json) | ok | 5 | 0 | 0 | 2020-12-18 | discovered |
 | [Quark Source](https://raw.githubusercontent.com/quarksources/quarksources.github.io/main/quarksource.json) | ok | 5 | 0 | 0 | 2022-10-17 | discovered |
 | [xN1ckuz's SideBox](https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/main/repo.json) | ok | 5 | 0 | 0 | 2026-12-23 | discovered |
-| [Sidelix App Store](https://appstore.sidelix.vip/repos/altstore.php) | ok | 4 | 0 | 329 | 2026-12-20 | discovered |
+| [Sidelix App Store](https://appstore.sidelix.vip/repos/altstore.php) | cached | 4 | 0 | 329 | 2026-12-20 | discovered |
 | [MDC Essentials](https://raw.githubusercontent.com/TheResonanceTeam/.default-sources/main/essentials/mdc.essentials.json) | ok | 4 | 0 | 0 | 2023-06-29 | discovered |
 | [Quantum Source](https://raw.githubusercontent.com/atelierstore/Atelier/main/Packages/AtelierKit/Tests/SourceKitTests/Fixtures/quantum.json) | ok | 4 | 0 | 1 | 2025-10-23 | discovered |
 | [Qn_'s AltStore Repo](https://raw.githubusercontent.com/luh-99/SideStoreAndAltStore-Sources/main/Qn_%E2%80%99s%20AltStore%20Repo/source.json) | ok | 4 | 0 | 0 | 2024-02-27 | discovered |
@@ -272,6 +271,7 @@ Built 2026-12-27 06:44 UTC.
 | [My Example Source](https://raw.githubusercontent.com/0Charliecat/altsource.js/main/example_from_altstore_docu.json) | ok | 0 | 0 | 2 |  | discovered |
 | [My Apps](https://raw.githubusercontent.com/Father-Web3/altsource-lint/main/examples/source.json) | ok | 0 | 0 | 1 |  | discovered |
 | [Ghostune](https://raw.githubusercontent.com/GhostuneApp/Ghostune-IOS/main/source.json) | cached | 0 | 0 | 1 |  | discovered |
+| [Lumisound](https://raw.githubusercontent.com/HollowHeavenXR/Lumisound/main/ios/altstore-source.json) | cached | 0 | 0 | 1 |  | discovered |
 | [Michael-128](https://raw.githubusercontent.com/Michael-128/qBitControl-releases/main/source.json) | ok | 0 | 0 | 1 |  | discovered |
 | [R3ALCYB3R's Apps](https://raw.githubusercontent.com/R3ALCYB3R/Lightning-Struck/main/apps.json) | ok | 0 | 0 | 1 |  | discovered |
 | [BlueMatter](https://raw.githubusercontent.com/RajnishOne/qbitconnect-releases/main/altstore-pal.json) | ok | 0 | 0 | 1 |  | discovered |
@@ -310,6 +310,7 @@ Built 2026-12-27 06:44 UTC.
 - `https://raw.githubusercontent.com/Gliddd4/gliddd4-repo/refs/heads/main/app.json`: cached (HTTPError: HTTP Error 404: Not Found)
 - `https://altstore.ignitedemulator.com`: cached (URLError: <urlopen error [Errno -2] Name or service not known>)
 - `https://appfair.net/altstore.json`: cached (HTTPError: HTTP Error 404: Not Found)
+- `https://appstore.sidelix.vip/repos/altstore.php`: cached (HTTPError: HTTP Error 520: <none>)
 - `https://raw.githubusercontent.com/GhostuneApp/Ghostune-IOS/main/source.json`: cached (HTTPError: HTTP Error 404: Not Found)
 - `https://raw.githubusercontent.com/HollowHeavenXR/Lumisound/main/ios/altstore-source.json`: cached (HTTPError: HTTP Error 404: Not Found)
 - `https://raw.githubusercontent.com/NexSideloading/app-source/main/repo.json`: cached (JSONDecodeError: Expecting value: line 137 column 3 (char 7337))
@@ -329,13 +330,23 @@ Built 2026-12-27 06:44 UTC.
 
 | App | Version | Date | From |
 |---|---|---|---|
+| PiliPlus | 2.2.2 | 2026-12-27 | raw.githubusercontent.com |
+| MoviePilot | 2.2.1 | 2026-12-27 | raw.githubusercontent.com |
+| NeriPlayer | 1.0.0 | 2026-12-27 | raw.githubusercontent.com |
+| C64 Commander | 1.3.0 | 2026-12-27 | raw.githubusercontent.com |
+| OneXray | 26.12.5 | 2026-12-27 | raw.githubusercontent.com |
+| MiruShin | 3.3.30 | 2026-12-27 | raw.githubusercontent.com |
+| pokerecomp | 0.1.94 | 2026-12-27 | raw.githubusercontent.com |
+| Yorin Friends | 0.23.1 | 2026-12-27 | raw.githubusercontent.com |
+| Yorin | 0.23.1 | 2026-12-27 | raw.githubusercontent.com |
+| BiliSail | 1.3.4 | 2026-12-27 | raw.githubusercontent.com |
+| Hand Mouse | 1.1.0 | 2026-12-27 | raw.githubusercontent.com |
+| Hand Tracker | 1.1.0 | 2026-12-27 | raw.githubusercontent.com |
 | Accretion | 1.0.48 | 2026-12-27 | raw.githubusercontent.com |
 | cilicili | 2.3 | 2026-12-27 | raw.githubusercontent.com |
 | Floe Agent | 1.9.21 | 2026-12-27 | raw.githubusercontent.com |
 | SealSkin | 1430fa6 | 2026-12-27 | raw.githubusercontent.com |
 | Sonara | 2.1.3 | 2026-12-27 | raw.githubusercontent.com |
-| Hand Mouse | 1.1.0 | 2026-12-27 | raw.githubusercontent.com |
-| Hand Tracker | 1.1.0 | 2026-12-27 | raw.githubusercontent.com |
 | Cyberworld | 0.30.2 | 2026-12-27 | raw.githubusercontent.com |
 | XeniOS | 2.4.9 | 2026-12-27 | raw.githubusercontent.com |
 | Naviamp | 2.14.1 | 2026-12-27 | raw.githubusercontent.com |
@@ -344,13 +355,3 @@ Built 2026-12-27 06:44 UTC.
 | Bird Chaser | 2.62.0 | 2026-12-27 | raw.githubusercontent.com |
 | RustRadar | 1.1.2 | 2026-12-27 | raw.githubusercontent.com |
 | FlowDownload | 3.2.0 | 2026-12-27 | raw.githubusercontent.com |
-| SideInstaller | 2.7.2 | 2026-12-27 | raw.githubusercontent.com |
-| Husk | 3.5 | 2026-12-27 | raw.githubusercontent.com |
-| Madeira | 0.3.23 | 2026-12-27 | raw.githubusercontent.com |
-| JSCodePad | 1.12.0 | 2026-12-27 | raw.githubusercontent.com |
-| LookUp | 13.1.2 | 2026-12-27 | raw.githubusercontent.com |
-| Halide | 3.5.2 | 2026-12-27 | raw.githubusercontent.com |
-| VeneraX | 3.0.7 | 2026-12-27 | raw.githubusercontent.com |
-| OpenParsec | 2.1.0 | 2026-12-27 | raw.githubusercontent.com |
-| MoviePilot | 2.2.0 | 2026-12-27 | raw.githubusercontent.com |
-| Arrmate | 2.12.0 | 2026-12-26 | raw.githubusercontent.com |
