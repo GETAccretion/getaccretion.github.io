@@ -1,6 +1,6 @@
 # Source report
 
-Built 2026-12-28 05:21 UTC.
+Built 2026-12-28 05:32 UTC.
 
 | | |
 |---|---|
@@ -23,10 +23,10 @@ Built 2026-12-28 05:21 UTC.
 | [fastsign (organized)](https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/fastsign.json) | ok | 3298 | 2767 | 5268 | 2026-11-21 | discovered |
 | [IPALibrary Source](https://raw.githubusercontent.com/2nkn0w/ipalibrary.me-source/main/ipalibrary_source.json) | ok | 809 | 803 | 25 | 2026-12-19 | discovered |
 | [dsewerek's general apps](https://raw.githubusercontent.com/dsewerek/dsewerek-s-source/main/general.json) | ok | 1580 | 699 | 431 | 2026-12-28 | discovered |
-| [Altmaker by RipeStore](https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json) | ok | 437 | 341 | 5 | 2026-12-27 | discovered |
+| [Altmaker by RipeStore](https://raw.githubusercontent.com/RipeStore/altmaker/main/AltMaker.json) | ok | 437 | 340 | 5 | 2026-12-27 | discovered |
 | [MySign IPA's](https://raw.githubusercontent.com/Gliddd4/gliddd4-repo/refs/heads/main/app.json) | cached | 239 | 140 | 13 | 2025-01-01 | curated |
 | [Moe's App Hub — Shrubbery](https://raw.githubusercontent.com/zoinkdoggie94/moes/refs/heads/main/apps.json) | ok | 71 | 71 | 171 | 2026-12-25 | discovered |
-| [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json) | ok | 147 | 60 | 0 | 2026-12-27 | discovered |
+| [AltGallery](https://raw.githubusercontent.com/bebound/AltGallery/master/all-apps.json) | ok | 147 | 61 | 0 | 2026-12-28 | discovered |
 | [Laincat 工具箱 · 工具与其他](https://raw.githubusercontent.com/laincat/AltStore/main/apps-other.json) | ok | 42 | 24 | 0 | 2026-12-27 | discovered |
 | [Laincat 工具箱 · ACG 与阅读](https://raw.githubusercontent.com/laincat/AltStore/main/apps-acg.json) | ok | 24 | 20 | 0 | 2026-12-27 | discovered |
 | [shmarket](https://raw.githubusercontent.com/SuShuheng/ipa-apps/main/source.json) | ok | 30 | 16 | 0 | 2026-12-26 | discovered |
@@ -213,7 +213,7 @@ Built 2026-12-28 05:21 UTC.
 | [WSF Source](https://raw.githubusercontent.com/WhySooooFurious/Ultimate-Sideloading-Guide/refs/heads/main/raw-files/app-repo.json) | ok | 1 | 0 | 4 | 2024-12-10 | curated |
 | [osu!](https://raw.githubusercontent.com/apikusu/altstore/main/res/osu/index.json) | ok | 1 | 0 | 0 | 2026-12-23 | discovered |
 | [YouTubeRebornPlus Source](https://raw.githubusercontent.com/arichornlover/arichornlover.github.io/refs/heads/main/apps2.json) | ok | 1 | 0 | 0 | 2025-06-12 | curated |
-| [APP](https://raw.githubusercontent.com/bebound/AltGallery/master/apps/APP/apps.json) | ok | 1 | 0 | 0 | 2026-12-26 | discovered |
+| [APP](https://raw.githubusercontent.com/bebound/AltGallery/master/apps/APP/apps.json) | ok | 1 | 0 | 0 | 2026-12-28 | discovered |
 | [ARMSX2](https://raw.githubusercontent.com/bebound/AltGallery/master/apps/ARMSX2/apps.json) | ok | 1 | 0 | 0 | 2026-12-20 | discovered |
 | [Account Atlas](https://raw.githubusercontent.com/bebound/AltGallery/master/apps/AccountAtlas/apps.json) | ok | 1 | 0 | 0 | 2026-12-18 | discovered |
 | [AirBeep](https://raw.githubusercontent.com/bebound/AltGallery/master/apps/AirBeep/apps.json) | ok | 1 | 0 | 0 | 2026-12-15 | discovered |
@@ -322,6 +322,9 @@ Built 2026-12-28 05:21 UTC.
 
 | App | Version | Date | From |
 |---|---|---|---|
+| APP | 3.3.5 | 2026-12-28 | raw.githubusercontent.com |
+| WrapPin | 1.0.30 | 2026-12-28 | raw.githubusercontent.com |
+| Ghost Remote | 1.7.5 | 2026-12-28 | raw.githubusercontent.com |
 | iCube | 1.0.0 | 2026-12-28 | provenance-emu.com |
 | 小浣熊阅读 | 0.1.30 | 2026-12-28 | raw.githubusercontent.com |
 | Provenance Alpha | 3.4.0 | 2026-12-28 | provenance-emu.com |
@@ -344,6 +347,3 @@ Built 2026-12-28 05:21 UTC.
 | SealSkin | 006ad34 | 2026-12-27 | raw.githubusercontent.com |
 | Seed Seeker | 0.25.1 | 2026-12-27 | raw.githubusercontent.com |
 | cilicili | 2.3.1 | 2026-12-27 | raw.githubusercontent.com |
-| AnymeX | 3.2.4 | 2026-12-27 | raw.githubusercontent.com |
-| Netfish | 0.9.20 | 2026-12-27 | raw.githubusercontent.com |
-| gen1recomp | 0.8.83 | 2026-12-27 | raw.githubusercontent.com |
