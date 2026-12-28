@@ -514,6 +514,28 @@
    "watch"
   ]
  },
+ "NNSAD.Livebox": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Manage sideloaded apps within LiveContainer. Features store sources, GitHub binding, and external link update sources. Supports downloading, update checking, IPA archiving, and pre-update snapshots. Handles unsigned IPAs and requires iOS 17.6 or later.",
+  "features": [
+   "Store Sources",
+   "GitHub Binding",
+   "IPA Archiving",
+   "Update Snapshots"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f7f1f71772d0913f34c3f040eb693ea1c8236e240983f6209bf4e7cae4f3398f",
+  "subtitle": "Manage sideloaded apps in LiveContainer",
+  "tags": [
+   "livecontainer",
+   "sideload",
+   "ipa",
+   "manager",
+   "github",
+   "utilities"
+  ]
+ },
  "PHCXZHD53T.com.enki.insights": {
   "category": "other",
   "date": "2026-11-25",
@@ -1151,25 +1173,19 @@
   ]
  },
  "ani.baka": {
-  "category": "utilities",
-  "date": "2026-10-14",
-  "description": "AniBaka \u662f\u4e00\u4e2a\u57fa\u4e8e Flutter \u7684\u8de8\u5e73\u53f0\u756a\u5267\u805a\u5408\u4e0e\u5a92\u4f53\u64ad\u653e\u5ba2\u6237\u7aef\uff0c\u652f\u6301\u591a\u756a\u5267\u6e90\u3001\u5f39\u5e55\u3001\u5b57\u5e55\u3001\u79bb\u7ebf\u7f13\u5b58\u4e0e\u672c\u5730\u5a92\u4f53\u5e93\uff0c\u5e76\u63d0\u4f9b\u52a8\u6f2b\u5b9e\u65f6\u8d85\u5206\u8fa8\u7387\u753b\u8d28\u589e\u5f3a\u3002",
-  "features": [
-   "\u591a\u756a\u5267\u6e90",
-   "\u5f39\u5e55\u5b57\u5e55",
-   "\u79bb\u7ebf\u7f13\u5b58",
-   "\u672c\u5730\u5a92\u4f53\u5e93",
-   "\u8d85\u5206\u8fa8\u7387\u589e\u5f3a"
-  ],
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "AniBaka is an open-source cross-platform animation playback application. This listing provides the unsigned iOS build released by upstream. You need to provide your own certificate to sign and install the app on your device.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "407ab4b6f76f66fa7c6ff87b350298e7cd8508b58f8f081b3cb86bfa27ab871c",
-  "subtitle": "\u8de8\u5e73\u53f0\u756a\u5267\u805a\u5408\u4e0e\u5a92\u4f53\u64ad\u653e\u5ba2\u6237\u7aef",
+  "src_hash": "697ebaa23925d185cc2e65902d9b1d1608f110ac2dcd3da6dbce2c65fcc5c980",
+  "subtitle": "Open-source cross-platform animation player",
   "tags": [
-   "\u52a8\u6f2b",
-   "\u64ad\u653e\u5668",
-   "\u756a\u5267",
-   "\u5f39\u5e55",
-   "\u5a92\u4f53\u5e93"
+   "animation",
+   "player",
+   "open source",
+   "cross-platform",
+   "video"
   ]
  },
  "app.aidoku.Aidoku": {
@@ -1192,6 +1208,28 @@
    "opensource"
   ]
  },
+ "app.alembic.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Run the real yt-dlp on your phone with a native interface and built-in FFmpeg. Pick presets or exact video and audio streams, choose containers, trim sections, and embed cover art and metadata before saving to the Files app. yt-dlp updates itself automatically from official GitHub releases, and every update is verified against its release signature before use. Enjoy a private experience with no accounts, no ads, and no tracking.",
+  "features": [
+   "No Ads",
+   "No Tracking",
+   "No Accounts",
+   "Built-in FFmpeg"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "94b9de49d88492c889be5191d55df12b8a65ad56a2137585a60457d36414b33b",
+  "subtitle": "Native yt-dlp client with built-in FFmpeg",
+  "tags": [
+   "yt-dlp",
+   "ffmpeg",
+   "media",
+   "download",
+   "video",
+   "audio"
+  ]
+ },
  "app.alice.videos": {
   "category": "entertainment",
   "date": "2026-12-26",
@@ -1209,6 +1247,28 @@
    "familia",
    "offline",
    "player"
+  ]
+ },
+ "app.altbridge.client": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "AltBridge is an iOS management client that automatically converts GitHub Releases into AltStore or SideStore application sources. This app requires a self-hosted Docker server to function. Please note that unsigned IPAs require signing before they can be installed on your device.",
+  "features": [
+   "GitHub Release conversion",
+   "AltStore source generation",
+   "SideStore support",
+   "Docker integration"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "444b55b0b92c8165a580b008c394991802a48f6ed4524904e9552302c03f4e01",
+  "subtitle": "Convert GitHub Releases to AltStore sources",
+  "tags": [
+   "github",
+   "altstore",
+   "sidestore",
+   "ipa",
+   "utilities",
+   "management"
   ]
  },
  "app.altriayu.jellume": {
@@ -1293,6 +1353,28 @@
    "social",
    "liquid-glass",
    "filters"
+  ]
+ },
+ "app.bain.liquidmusic": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "iOS native liquid glass music player supporting local song and lyric import, NetEase Cloud and QQ Music web libraries, iTunes previews, and custom audio sources. Unsigned IPA requiring signature before installation.",
+  "features": [
+   "Local song import",
+   "Lyric support",
+   "Web music libraries",
+   "iTunes previews",
+   "Custom audio sources"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "06468b5c276ca19022c298247f07a5cc606d471fd05fbdb059bcec23fa491aea",
+  "subtitle": "iOS native liquid glass music player",
+  "tags": [
+   "music",
+   "player",
+   "audio",
+   "lyrics",
+   "streaming"
   ]
  },
  "app.bannrs.ios": {
@@ -1561,6 +1643,29 @@
    "tca",
    "ios",
    "open-source"
+  ]
+ },
+ "app.eroko.reader": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Eroko is a native multi-site adult content client that allows you to read manga, watch videos, and listen to audio within a single library. This application is restricted to adults only and includes an explicit content warning along with an app lock feature for privacy. Please note that this is an unsigned IPA file and must be signed prior to installation.",
+  "features": [
+   "Multi-site content",
+   "Manga reader",
+   "Video player",
+   "Audio player",
+   "App lock"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7352f0b91c87aaa2e361c7679e83f88d18a71a3ea1d412530ca4ee2c31cb132a",
+  "subtitle": "Adult content client for manga, video and audio",
+  "tags": [
+   "adult",
+   "manga",
+   "video",
+   "audio",
+   "client",
+   "reader"
   ]
  },
  "app.eyad.HorizonCamera": {
@@ -1842,6 +1947,29 @@
    "utilidades"
   ]
  },
+ "app.kitemaps.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Free open source navigation application featuring real time traffic, speed camera alerts, and offline maps. The application requires no account and features no tracking. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Real time traffic",
+   "Speed alerts",
+   "Offline maps",
+   "No account needed",
+   "No tracking"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d18707b1edb8343908aef7234c74d24b8f372e6882f64cb025d59022cbbccc47",
+  "subtitle": "Open source navigation with traffic and offline maps",
+  "tags": [
+   "navigation",
+   "maps",
+   "traffic",
+   "offline",
+   "open source",
+   "gps"
+  ]
+ },
  "app.kmoney.soothe": {
   "category": "lifestyle",
   "date": "2026-11-06",
@@ -1947,6 +2075,27 @@
    "delete photos",
    "organize",
    "gallery"
+  ]
+ },
+ "app.lyricfloat.remote": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Lyric Float displays synchronized lyrics from Spotify on your iPhone. It supports picture-in-picture mode and lock screen live activities. This is an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "Synced Lyrics",
+   "Picture in Picture",
+   "Lock Screen Live Activities",
+   "Spotify Integration"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4c7751f34842d598ae436000e65fe4dffea3a96fbccaed40589f26defb2bf81b",
+  "subtitle": "Spotify synced lyrics for iPhone",
+  "tags": [
+   "spotify",
+   "lyrics",
+   "music",
+   "widget",
+   "lock screen"
   ]
  },
  "app.mangatan.mangatan": {
@@ -2056,6 +2205,27 @@
    "subsonic",
    "jellyfin",
    "streaming"
+  ]
+ },
+ "app.netcatty.ios": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Netcatty is a native iOS client built with SwiftUI, featuring an SSH terminal, SFTP, and Dynamic Island integration. This is currently an alpha release. The app is provided as an unsigned IPA and requires signing prior to installation.",
+  "features": [
+   "SSH Terminal",
+   "SFTP",
+   "Dynamic Island"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c98aa9264b457494487bdc21138fff15ff9b2b7adbbc2b42d806ca0d036135dc",
+  "subtitle": "Native iOS client with SSH and SFTP",
+  "tags": [
+   "netcat",
+   "ssh",
+   "sftp",
+   "terminal",
+   "swiftui",
+   "client"
   ]
  },
  "app.netfish.ios": {
@@ -3698,6 +3868,28 @@
    "game"
   ]
  },
+ "cc.itsa13c.LumenTV": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "LumenTV is a native IPTV player designed with an iOS 26 liquid glass style. It supports M3U and M3U8 playlists, Xtream Codes, electronic program guides, and picture-in-picture playback. Users must provide their own live streaming sources. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "M3U and M3U8 support",
+   "Xtream Codes",
+   "Program guide",
+   "Picture-in-picture"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a3e3d0d950da146e5e64d774ece796802906612cd1cc93da16163915b504599f",
+  "subtitle": "Native IPTV player with liquid glass style",
+  "tags": [
+   "iptv",
+   "player",
+   "streaming",
+   "m3u",
+   "video",
+   "live"
+  ]
+ },
  "cc.jasfun.wizard": {
   "category": "games",
   "date": "2026-11-06",
@@ -3715,6 +3907,23 @@
    "game",
    "ipa",
    "modification"
+  ]
+ },
+ "cc.novelia.ios.port": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "This is an unofficial third-party SwiftUI iOS client for the light novel machine translation bot. Please note that this is an unsigned IPA file and requires signing before installation on your device.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5ecd3744c0a49bde742e1453f9f95ec9b138ff297707ece35bdd124c6d851d55",
+  "subtitle": "Third-party SwiftUI client for machine translation",
+  "tags": [
+   "novelia",
+   "client",
+   "reader",
+   "novel",
+   "swiftui",
+   "unofficial"
   ]
  },
  "cc.relive.reliveapp": {
@@ -3966,6 +4175,22 @@
    "apps"
   ]
  },
+ "cn.crossdesk.mobile.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "CrossDesk Mobile is an enhanced, third-party cross-platform derivative client, not an official release. It provides native iOS remote desktop and terminal capabilities featuring a liquid glass interface. Please note that this is an unsigned IPA file and requires signing prior to installation on your device.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6d81a1bf6670ea23cec20ab9b24ef13704f5b6a622a060baa30e62db7a22f45f",
+  "subtitle": "Native iOS remote desktop and terminal",
+  "tags": [
+   "remote",
+   "desktop",
+   "terminal",
+   "client",
+   "ipa"
+  ]
+ },
  "cn.danatech.xingseus": {
   "category": "other",
   "date": "2026-11-26",
@@ -3975,6 +4200,25 @@
   "src_hash": "4f8397ef47e09cd2cf7cc6bff5047893c551aa9935e242ec6793c6c37a7d518d",
   "subtitle": "Injected with Premium",
   "tags": []
+ },
+ "cn.easytier": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "EasyTier iOS client built for iOS 15.5 and later. This app provides virtual networking capabilities. Note that this is a third-party automatically built version. The author designates this as a TrollStore unsigned package, and installation with standard signatures may be restricted.",
+  "features": [
+   "Virtual networking",
+   "iOS 15.5 support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "eb3908723f3d8b33b80fb0ab2946d5c1fa1b342aff2ee763ad2d1add3285b110",
+  "subtitle": "EasyTier iOS client for virtual networking",
+  "tags": [
+   "easytier",
+   "networking",
+   "vpn",
+   "virtual",
+   "client"
+  ]
  },
  "cn.gblw.AppsDump": {
   "category": "utilities",
@@ -3988,6 +4232,48 @@
    "appsdump3",
    "utility",
    "cypwn"
+  ]
+ },
+ "cn.mtune.ios.sideload": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "MTune is a self-hosted iOS music player that connects to Synology NAS, FNOS, and OpenSubsonic services. It supports third-party music sources, download management, and CarPlay integration. Based on Beans-Music, this is an unsigned IPA project that requires signing before installation.",
+  "features": [
+   "NAS connection",
+   "OpenSubsonic support",
+   "Download management",
+   "CarPlay support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a8a742afc49adb7df93023f0d2edbcdc14517995ba0e272e219f8dbf26a03f40",
+  "subtitle": "Self-hosted music player for NAS and OpenSubsonic",
+  "tags": [
+   "music",
+   "player",
+   "nas",
+   "streaming",
+   "carplay"
+  ]
+ },
+ "cn.youzifeile.chirp": {
+  "category": "social",
+  "date": "2026-12-28",
+  "description": "Chirp is an open-source, self-hosted voice chat client and an alternative to TeamSpeak. It supports end-to-end encryption for your communications. Please note that this application is currently in an alpha release and requires iOS 27. Distributed as an unsigned IPA file, it requires signing prior to installation on your device.",
+  "features": [
+   "Open Source",
+   "Self Hosted",
+   "End-to-End Encryption"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8eac856a950cd4b46ceaf7b78004876c189058f2a70006c188f07610400f22bb",
+  "subtitle": "Open-source self-hosted voice chat client",
+  "tags": [
+   "voice chat",
+   "teamspeak",
+   "encryption",
+   "self hosted",
+   "open source",
+   "social"
   ]
  },
  "co.airapps.dictionary": {
@@ -4894,6 +5180,22 @@
    "exploration"
   ]
  },
+ "com.5gokturk.gdecrypted": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Cross-region App Store search, version comparison, and IPA download management. Export, sign, and install applications. Requires iOS 16.4 or later. Unsigned IPAs require signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4f36e68ce3101d8c8d0d4b88c068e7a8ad6a4fbaeb408d95e3c95814c3402444",
+  "subtitle": "Search App Store regions, manage and export IPA files",
+  "tags": [
+   "appstore",
+   "ipa",
+   "manager",
+   "region",
+   "utilities"
+  ]
+ },
  "com.686udjie.Trop": {
   "category": "entertainment",
   "date": "2026-12-04",
@@ -5070,6 +5372,23 @@
    "satella",
    "ios",
    "utility"
+  ]
+ },
+ "com.AnRomanianGuy.FOSS.Clover": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Klover is a native iOS client for Kavita that allows you to read manga, EPUB files, and PDFs with support for offline downloads. This is an unsigned IPA file and requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "430dc5f67cc2170b51d44ba3e237fea4aa637f7b5ad8e10c7726a35e0317fcab",
+  "subtitle": "Native Kavita client for manga, EPUB, and PDF",
+  "tags": [
+   "kavita",
+   "manga",
+   "epub",
+   "pdf",
+   "reader",
+   "client"
   ]
  },
  "com.AndresCanella.Wakeouts": {
@@ -9337,6 +9656,38 @@
    "training"
   ]
  },
+ "com.alexbatalov.fallout-ce": {
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Play Fallout on modern operating systems. This application allows you to run the classic game smoothly on current hardware and modern software environments.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "fa345e4ba818fc904d10b6bd2bab5f1deb6bfeec50dd59cba22f9051a91d4a0e",
+  "subtitle": "Fallout for modern operating systems",
+  "tags": [
+   "fallout",
+   "rpg",
+   "retro",
+   "classic",
+   "gaming"
+  ]
+ },
+ "com.alexbatalov.fallout2-ce": {
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Play Fallout 2 on modern operating systems. This application brings the classic role-playing game to current devices, allowing you to run and play the original game smoothly without compatibility issues.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0149ffee552409a19aa9c650eefdb9e84934120546c29f454bc5fe5e3c96a0bb",
+  "subtitle": "Fallout 2 for modern operating systems",
+  "tags": [
+   "fallout 2",
+   "rpg",
+   "classic",
+   "gaming",
+   "retro"
+  ]
+ },
  "com.alexfox.camx": {
   "category": "photo-video",
   "date": "2026-10-30",
@@ -9513,6 +9864,27 @@
    "accessibility",
    "productivity",
    "dictation"
+  ]
+ },
+ "com.aloha.music": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Aloha is an iOS music player featuring plugin-based audio source parsing. It supports custom sources, cloud drives, servers, and home screen widgets. This is an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "Plugin audio sources",
+   "Custom source support",
+   "Cloud drive and server",
+   "Desktop widgets"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a4d792c94cb8d23f73fd3231b21fe7b64d07d0acf0820e203f4dbf38a9841e1f",
+  "subtitle": "iOS music player with custom sources",
+  "tags": [
+   "music",
+   "player",
+   "audio",
+   "widget",
+   "streaming"
   ]
  },
  "com.alohabrowser.alohabrowser": {
@@ -10492,6 +10864,27 @@
    "pro"
   ]
  },
+ "com.apex.apexduanju": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "ApexDrama is a third-party, unofficial client for streaming short dramas and anime series. It allows users to watch live-action dramas and animated series without requiring a login or displaying advertisements. Please note that this is an unsigned IPA file and must be signed before installation on your iOS device.",
+  "features": [
+   "No Login Required",
+   "No Ads",
+   "Live-Action Dramas",
+   "Anime Series Support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c34240f328ba749fc4ab79705c9ef0eb4299462806d2a39339641dc11df4d1d5",
+  "subtitle": "Third-party client for short dramas and anime",
+  "tags": [
+   "drama",
+   "anime",
+   "streaming",
+   "client",
+   "video"
+  ]
+ },
  "com.app-livity": {
   "category": "lifestyle",
   "date": "2026-11-13",
@@ -10774,6 +11167,28 @@
    "pro",
    "mobile",
    "capture"
+  ]
+ },
+ "com.apple.mobile.MobileHouseArrest": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "DeviceToolbox is a side-loading privilege utility for iOS built with Swift 6 and SwiftUI. It includes features for kernel escape, system containers, full device file access, wallpaper management, AI feature activation, model spoofing, and operation logs. Logs can be uploaded manually, and the app does not collect personal data. It supports unsigned IPAs and enterprise-signed side-load installation.",
+  "features": [
+   "Kernel Escape",
+   "System Containers",
+   "Full Device Files",
+   "Model Spoofing",
+   "Operation Logs"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c74b4e1e41a8516b4e11bb57f83d2c6481ad71820d0aa96f07cbeadf280ed44f",
+  "subtitle": "iOS side-loading and system utility toolkit",
+  "tags": [
+   "developer",
+   "toolbox",
+   "system",
+   "files",
+   "sideload"
   ]
  },
  "com.apple.mobilephone-call": {
@@ -11104,24 +11519,22 @@
  },
  "com.armsx2.ios": {
   "category": "games",
-  "date": "2026-11-21",
-  "description": "ARMSX2 is a free and open-source PlayStation 2 emulator based on PCSX2. It features native ARM64 JIT recompilers for running PS2 games on phones, PCs, and gaming handhelds.",
+  "date": "2026-12-28",
+  "description": "ARMSX2 is an open-source PlayStation 2 emulator based on PCSX2. It features a native ARM64 JIT recompiler, allowing you to run PS2 games on mobile phones, PCs, and handheld devices.",
   "features": [
-   "Free",
    "Open Source",
-   "ARM64 JIT",
-   "Cross-platform"
+   "ARM64 JIT Recompiler",
+   "Cross Platform"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "9f5e1707676c63fb3d9abf5ceeda9f0c66c9ee9673d0866fdc96ccc7f0d2977e",
-  "subtitle": "Open-source PS2 emulator with ARM64 JIT",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5ed36666b6909081760ca6a6fecf90ad178e7bc386faff5f95b2b1d1106c04bd",
+  "subtitle": "Open-source PlayStation 2 emulator",
   "tags": [
-   "ps2",
    "emulator",
-   "arm64",
-   "open-source",
+   "ps2",
    "pcsx2",
-   "gaming"
+   "gaming",
+   "arm64"
   ]
  },
  "com.armsx2.ios.nightly": {
@@ -11146,18 +11559,18 @@
  },
  "com.armsx3.ARMSX3": {
   "category": "games",
-  "date": "2026-11-10",
-  "description": "ARMSX3 is an open-source PlayStation 3 emulator for iOS based on RPCS3. It requires an A14 or newer chip and iOS 17.4 or later. Running games requires JIT enabled via the built-in activator with paired files or StikDebug, along with user-provided PS3 system software and game ROMs which are not included. Re-signing with AltStore or SideStore preserves required entitlements. Starting from version 0.0.2, the bundle ID is changed to com.armsx3.ARMSX3, so users must manually export saves and settings using the backup and restore function from older versions before upgrading.",
+  "date": "2026-12-28",
+  "description": "ARMSX3 is a PlayStation 3 emulator port based on RPCS3. It requires an A14 or newer chip and iOS 17.4 or later. To run games, you need to enable JIT and provide your own PS3 system software and game disc images. When re-signing, please keep the original entitlements. Treating it as a completely unsigned package will result in lost permissions and crashes.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "80e3a5527afbba277eaf2d663b8d89e73d85f7e89107a92ef467e06f9b1bd7bf",
+  "src_hash": "58ac09338352e3873697df81b0f30744f8a174ca8de08dd36a58f362ea42cd6a",
   "subtitle": "PlayStation 3 emulator for iOS",
   "tags": [
    "emulator",
    "ps3",
    "rpcs3",
    "gaming",
-   "console"
+   "playstation"
   ]
  },
  "com.art.artbook": {
@@ -11385,6 +11798,29 @@
    "deb"
   ]
  },
+ "com.atelier.app": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Atelier is a local sideloading store in alpha version. Add AltStore sources or GitHub repositories to download, sign, install, and update applications directly on your device. Unsigned IPA files require signing before installation.",
+  "features": [
+   "AltStore source support",
+   "GitHub repository support",
+   "Download applications",
+   "Sign applications",
+   "Install and update"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "37fbc4c9d8b6f1062dba3f99ff0033ae818ac5fc6b7e80781d67960d58f11cee",
+  "subtitle": "Local sideloading store for apps",
+  "tags": [
+   "sideload",
+   "ipa",
+   "store",
+   "install",
+   "update",
+   "utilities"
+  ]
+ },
  "com.ates.DELTARUNE": {
   "category": "games",
   "date": "2026-11-24",
@@ -11481,19 +11917,25 @@
  },
  "com.audionplayer.audion": {
   "category": "entertainment",
-  "date": "2026-12-16",
-  "description": "Audion is a local-first, privacy-respecting music player built with Tauri and Rust. It supports playing local lossless audio formats including FLAC, ALAC, WAV, OPUS, MP3, and AAC. You can stream from self-hosted servers or use extensible community plugins. Features include word/syllable-synced lyrics, custom CSS themes, an equalizer, and background audio playback.",
+  "date": "2026-12-28",
+  "description": "Audion is an open source local music player designed to help you manage your local music library. It supports synchronized lyrics, custom themes, and plugins. It is a cross-platform application. Please note that this is an unsigned IPA file and requires signing before installation.",
   "features": [
-   "No Ads",
-   "Unlocked"
+   "Local music library",
+   "Synchronized lyrics",
+   "Custom themes",
+   "Plugin support",
+   "Cross-platform"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "6580128617ca35251050c36fd4011c789865798976ac46a96b316db40c86bbc0",
-  "subtitle": "Local-first music player",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0ddaf78d44270224501849b43af5244e94f3421aa435fde1a2ea315a907bca6d",
+  "subtitle": "Open source local music player",
   "tags": [
    "music",
-   "privacy",
-   "audio"
+   "player",
+   "audio",
+   "lyrics",
+   "offline",
+   "opensource"
   ]
  },
  "com.auralyrics.app": {
@@ -11817,6 +12259,28 @@
    "manga",
    "client",
    "open-source"
+  ]
+ },
+ "com.azcar.lingkong": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "AZCar is a native companion client for your vehicle. After pairing via QR code, you can remotely control sentry mode, view real-time footage from four directions, check vehicle status, and review sentry events. This is the distribution package repository. The IPA is unsigned and requires signing before installation.",
+  "features": [
+   "Remote Sentry Control",
+   "Four-Way Live Feed",
+   "Vehicle Status Check",
+   "Sentry Event Logs",
+   "QR Code Pairing"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c2ed02cc4abb999ec968d4597576d75f702f8f0a2e6eeeb666ccd931199efa1c",
+  "subtitle": "Native client for AZCar",
+  "tags": [
+   "car",
+   "companion",
+   "vehicle",
+   "monitor",
+   "remote"
   ]
  },
  "com.babuyo.footy.master.oversea": {
@@ -12259,25 +12723,24 @@
  },
  "com.beans.app": {
   "category": "entertainment",
-  "date": "2026-11-24",
-  "description": "An open-source SwiftUI music player for iOS 15 and above. It includes built-in support for NetEase Cloud Music, QQ Music, and Kugou Music. Features local playlists, offline downloads, word-by-word lyrics, multiple player page layouts, and an equalizer for customization.",
+  "date": "2026-12-28",
+  "description": "Beans Music is an open-source music player built with SwiftUI. It aggregates multiple music platforms and supports local playlist management, lyrics display, offline downloads, and a highly customizable playback interface.",
   "features": [
    "Open Source",
    "Local Playlists",
+   "Lyrics Display",
    "Offline Downloads",
-   "Word-by-word Lyrics",
-   "Multiple Player Layouts"
+   "Customizable Interface"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3cfc0d39c23b583dc5e0e642d09357c37f2318514e33187e829911c00eee383d",
-  "subtitle": "Open-source SwiftUI music player for iOS 15+",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b737e5d7789b4a9687052504275b0b23afa08ec106a5540e663a45c7692e2004",
+  "subtitle": "Open-source music player built with SwiftUI",
   "tags": [
    "music",
    "player",
    "swiftui",
    "offline",
-   "lyrics",
-   "equalizer"
+   "audio"
   ]
  },
  "com.beansbytes.pine": {
@@ -13912,6 +14375,29 @@
    "diet"
   ]
  },
+ "com.c12n.dfdm": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "DF Download Manager is an open source iOS fork of AB Download Manager. It features multi-connection segmented downloading, queue categorization, a built-in browser to capture downloads, and support for downloads from Telegram and other sources. This is an unsigned IPA project and requires signing before installation.",
+  "features": [
+   "Multi-connection downloads",
+   "Queue categorization",
+   "Built-in browser",
+   "Telegram support",
+   "Open source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f3737cb0a979bdee562ceb7e87176254747b3aa2b0492fa077b9d627c5c38166",
+  "subtitle": "Multi-connection file download manager",
+  "tags": [
+   "download",
+   "manager",
+   "files",
+   "browser",
+   "queue",
+   "tools"
+  ]
+ },
  "com.c1d3r.Hot-Tub": {
   "category": "lifestyle",
   "date": "2026-10-27",
@@ -14891,25 +15377,25 @@
  },
  "com.chrismack.locus": {
   "category": "utilities",
-  "date": "2026-11-26",
-  "description": "Locus is a free, open-source iPhone location teleport tool from ChrisMack32. Tap the map or search a place to send coordinates through Apple's developer location service into locationd, so Maps and other apps see the spoofed GPS rather than a Wi-Fi lookup that outdoor GPS can overwrite. Use the live joystick to walk, run, cycle or drive with light speed variation, and route on real roads and footpaths with MapKit. Draw a path or import and export GPX files_modules. Background keep-alive, a live status bar\u946b and drop alerts keep you informed. Save favorites and recents, and follow a first-run setup walkthrough. Everything runs on-device: no analytics,Py nothing uploaded.",
+  "date": "2026-12-28",
+  "description": "Teleport your iPhone location by tapping the map, searching a place, or driving a route. Locus injects coordinates through Apple's developer location service so Maps and other apps see the spoofed GPS. This is a free and open-source tool. It requires iOS 18 or later and a one-time pairing setup.",
   "features": [
-   "Open source",
-   "No analytics",
-   "On-device only",
-   "GPX import/export",
-   "Joystick control"
+   "Free and open-source",
+   "Tap the map",
+   "Search a place",
+   "Drive a route",
+   "Requires iOS 18+"
   ],
-  "model": "tokenlab:DeepSeek-V4.1-Flash",
-  "src_hash": "a8f570edb1acb79966f369a676728c3aa58400bca6e6dccddca104c4d9b503ff",
-  "subtitle": "Open-source iPhone GPS location teleport",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d4ac618a00cdfae62dc4df817028bfec0313d9fd696509197d99b381fba0ae7c",
+  "subtitle": "Free and open-source iPhone location teleport",
   "tags": [
    "location",
+   "spoof",
    "gps",
    "teleport",
-   "open-source",
-   "mapkit",
-   "joystick"
+   "maps",
+   "coordinates"
   ]
  },
  "com.chrissotraidis.caesarpad": {
@@ -16125,6 +16611,29 @@
    "social"
   ]
  },
+ "com.coolerwave.coolerhermes": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Get Herm\u00e8s and Ultra watch faces on any Apple Watch. Works with a free Apple ID with no paid developer account and no jailbreak required.",
+  "features": [
+   "Hermes watch faces",
+   "Ultra watch faces",
+   "Free Apple ID compatible",
+   "No paid account needed",
+   "No jailbreak required"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ce177635f6c7b9ab2d84cc515df4faec62926bc703414bc6b59d37ce1d2e43fa",
+  "subtitle": "Hermes and Ultra watch faces for Apple Watch",
+  "tags": [
+   "watch faces",
+   "apple watch",
+   "hermes",
+   "ultra",
+   "personalization",
+   "customization"
+  ]
+ },
  "com.coolstar.taurine": {
   "category": "developer",
   "date": "2026-11-07",
@@ -16766,6 +17275,29 @@
    "entertainment"
   ]
  },
+ "com.cryoxidemc.org": {
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Play real Minecraft: Java Edition 26.3 natively on iPhone and iPad. This app is powered by Rust and Metal with zero JIT, zero jailbreak, and zero ads. It requires no JIT and launches like a normal iOS app. Join real Minecraft: Java Edition 26.3 multiplayer servers. Features built-in optimization mods, a floating mod bar, customizable touch controls, Bluetooth controller and keyboard and mouse support, and a built-in friends list with live online status and one-tap server join. It is free and open source and requires a Microsoft account that owns Minecraft: Java Edition.",
+  "features": [
+   "No JIT Required",
+   "No Ads",
+   "Multiplayer Servers",
+   "Optimization Mods",
+   "Open Source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "931884f16d15307dd7153d0b31265128f913b239f9f7624505211eb1b2bd06f2",
+  "subtitle": "Play Minecraft Java Edition natively on iOS",
+  "tags": [
+   "minecraft",
+   "java",
+   "gaming",
+   "multiplayer",
+   "rust",
+   "metal"
+  ]
+ },
  "com.csj.ling": {
   "category": "other",
   "date": "2026-11-04",
@@ -17023,6 +17555,25 @@
    "ios"
   ]
  },
+ "com.cyletix.cyime.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "CyIME is an iOS port of librime, featuring a main application and a keyboard extension. This is currently an early M0 release with incomplete functionality. It is distributed as an unsigned IPA and requires signing before installation.",
+  "features": [
+   "Keyboard extension",
+   "librime engine"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c129d624f60c275669a9f171edee2c1f1cb1f8a2da03528f330678fcd58f30b0",
+  "subtitle": "librime iOS port with keyboard extension",
+  "tags": [
+   "cyime",
+   "librime",
+   "keyboard",
+   "input",
+   "ipa"
+  ]
+ },
  "com.d3p.olympic": {
   "category": "games",
   "date": "2026-11-19",
@@ -17055,6 +17606,28 @@
    "hero",
    "game",
    "strategy"
+  ]
+ },
+ "com.dadoit.mobileslicer": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "MobileSlicer is an early beta utility app for mobile devices. Open STL and 3MF files, edit them, slice them, and share or send the print file directly. The application is based on OrcaSlicer and is not a product of Bambu Lab.",
+  "features": [
+   "Open STL files",
+   "Open 3MF files",
+   "Edit 3D models",
+   "Slice models",
+   "Share print files"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9926fca01f123192cd39bbcd5f180c2a79b8e8214fd47b8ce6b149b281727039",
+  "subtitle": "Open, edit, slice and share STL and 3MF files",
+  "tags": [
+   "slicer",
+   "3d printing",
+   "stl",
+   "3mf",
+   "orcaslicer"
   ]
  },
  "com.daerigame.babysasin": {
@@ -17144,6 +17717,28 @@
    "anime"
   ]
  },
+ "com.daijincy.hasslekamcn": {
+  "category": "photo-video",
+  "date": "2026-12-28",
+  "description": "Unofficial iOS rebuild of Hassle Kam featuring an XPAN widescreen and X2D II camera body interface. Includes 8 shooting modes, 19 film filters, and photo frames with watermarks. This is a third-party project and is not affiliated with Hasselblad. Unsigned IPA requiring signature before installation.",
+  "features": [
+   "XPAN widescreen",
+   "8 shooting modes",
+   "19 film filters",
+   "Frame watermarks",
+   "Camera interface"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7f711c27ec1da0ad7fb4040b99773a1048cb647de45e6fa068de7d421a06cff6",
+  "subtitle": "XPAN widescreen and X2D II camera interface",
+  "tags": [
+   "camera",
+   "filter",
+   "photography",
+   "watermark",
+   "interface"
+  ]
+ },
  "com.dailymotion.dailymotion": {
   "category": "photo-video",
   "date": "2026-10-20",
@@ -17210,6 +17805,28 @@
    "pro",
    "ipa",
    "apptesters"
+  ]
+ },
+ "com.dam.metoo": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "metoo is a fast, native remote control for Apple Music on macOS. It features a native iOS Liquid Glass UI with Light, Dark, and Tinted icons, sub-10ms local WebSocket sync, and zero-config Bonjour discovery. Save direct IP or .local connections for use inside LiveContainer. Enjoy instant RAM-indexed library search, playlist artwork mosaics, and Up Next queue management. The app includes an Apple Music-style AirPlay picker with volume sliders, live Mac-to-iPhone AAC audio streaming via Core Audio Process Tap, and full English and Spanish language support. Requires the free macOS companion app.",
+  "features": [
+   "Native iOS UI",
+   "Sub-10ms WebSocket sync",
+   "Bonjour discovery",
+   "AirPlay picker",
+   "Live audio streaming"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ee61a989db5e8c9b881909d0513452fbcb3dcdb3dd2a2c86b43a57c391e2c6e5",
+  "subtitle": "Native remote control for Apple Music on macOS",
+  "tags": [
+   "remote",
+   "apple music",
+   "macos",
+   "streaming",
+   "audio"
   ]
  },
  "com.damien.paperreality": {
@@ -17313,6 +17930,28 @@
    "health",
    "habits",
    "ios"
+  ]
+ },
+ "com.dapangzichao.mangodemo": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Mango Demo is designed to verify the distribution, download, signing, and installation processes of self-hosted AltStore sources. The application operates completely offline and contains no network features. It displays the version, Bundle ID, distribution method, and a click counter.",
+  "features": [
+   "No Network Required",
+   "Version Display",
+   "Bundle ID Info",
+   "Click Counter"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "33cf83ad98ca77b3705f17d8476574f33f9746018b18b7a589960d0ce3ce8645",
+  "subtitle": "Verify AltStore source distribution and installation",
+  "tags": [
+   "altstore",
+   "source",
+   "verify",
+   "offline",
+   "utility",
+   "developer"
   ]
  },
  "com.darkmat13r.gestureDrawing": {
@@ -17584,6 +18223,27 @@
    "catalog"
   ]
  },
+ "com.defaultnotes.app": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "A local notes application featuring Markdown editing and preview, to-do lists, tag classification, and import and export functions. The app features a HyperOS style interface. Please note that this is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Markdown editing",
+   "To-do lists",
+   "Tag classification",
+   "Import and export"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "342aaf09bb5e95a9b0933357acc3763b155f7f9b4b1e8d958978ef513fa6cf2f",
+  "subtitle": "HyperOS style local notes app",
+  "tags": [
+   "notes",
+   "markdown",
+   "todo",
+   "productivity",
+   "utilities"
+  ]
+ },
  "com.defnf.icopc": {
   "category": "games",
   "date": "2026-10-27",
@@ -17715,6 +18375,26 @@
    "advanced",
    "customization",
    "mod",
+   "ipa"
+  ]
+ },
+ "com.denia.jmreader": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "JM Reader is an unofficial third-party reading client for JMComic designed with a clean interface and no ads. This is an unsigned IPA file that requires signing before installation on your iOS device.",
+  "features": [
+   "Clean interface",
+   "No Ads"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "75d16f3beeaef1fd4430358069251d64d5f1cd9bc23409537026b83d25edede3",
+  "subtitle": "Third party reading client for JMComic",
+  "tags": [
+   "reader",
+   "client",
+   "comic",
+   "reading",
+   "unofficial",
    "ipa"
   ]
  },
@@ -18502,6 +19182,23 @@
    "games"
   ]
  },
+ "com.dlyuanfen.githubstore": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Native SwiftUI GitHub release browser for iPhone. Browse and download IPA files, follow starred repository updates, and share downloaded files to signing tools for installation. Does not include signing functionality and does not sell certificates. Downloaded IPA files are unsigned and require signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "aceb0acd8d398b27f45eb24127c27c193ed67f321c2d5dc5bd9ebcd8832d0ebc",
+  "subtitle": "Browse and download GitHub releases on your iPhone",
+  "tags": [
+   "github",
+   "ipa",
+   "releases",
+   "swiftui",
+   "repository",
+   "downloader"
+  ]
+ },
  "com.dmg.carmechanicshopsimulator": {
   "category": "games",
   "date": "2026-12-04",
@@ -18682,6 +19379,22 @@
   "tags": [
    "subscription",
    "unlocked"
+  ]
+ },
+ "com.dotline.game": {
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Dotline is a minimalist idle game where dots travel along conveyor belts through workstations to increase value and sell. Upgrade your production lines, run multiple parallel lines, and utilize reincarnation chips. The game supports offline earnings. Note that this is an unsigned IPA file and requires signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5bb3be895ccd6224c3c1ed59cd51167ee4555366e166997c7335e761d37329fb",
+  "subtitle": "Minimalist idle game with production lines",
+  "tags": [
+   "idle",
+   "minimalist",
+   "strategy",
+   "simulation",
+   "factory"
   ]
  },
  "com.doubledaggerstudio.littlekittybigcity": {
@@ -19166,6 +19879,29 @@
    "tower",
    "random",
    "game"
+  ]
+ },
+ "com.duolens.camera": {
+  "category": "photo-video",
+  "date": "2026-12-28",
+  "description": "Designed for iPhone Duo, this high-definition computational photography camera offers 16-bit linear light Lanczos-3 HDR+ RAW and 15 popular film filters with .cube 3D LUT import. Features include highlight halation, black diffusion, grain, handheld real-time slow shutter, double exposure, 65:24 cinematic aspect ratio, EXIF watermark frames, and Duo external screen live view with 6 animations. Supports automatic renewal every 7 days via AltStore and SideStore.",
+  "features": [
+   "HDR+ RAW",
+   "3D LUT Import",
+   "Double Exposure",
+   "EXIF Watermark",
+   "External Screen View"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ada9c417f8f9d1c2ef5a340fb4477a96547794e4df5d521b54a29647d1f837a2",
+  "subtitle": "High-definition computational photography camera for iPhone\u2026",
+  "tags": [
+   "camera",
+   "photography",
+   "raw",
+   "filters",
+   "duo",
+   "hdr"
   ]
  },
  "com.duolingo.DuolingoMobile": {
@@ -20147,6 +20883,28 @@
    "production"
   ]
  },
+ "com.elixor.ios": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Elixor is an independent third-party iOS audio and video application designed for discovering, collecting, organizing, and playing movies and television series. This application is distributed as an unsigned IPA file and requires signing prior to installation on your iOS device.",
+  "features": [
+   "Independent app",
+   "Movie discovery",
+   "TV show management",
+   "Media playback",
+   "Collection organization"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5e6f89ccce4033605e0b20443ece6ea6d94d1a143bb78eda8951fd308d417909",
+  "subtitle": "Discover, collect and play movies and TV shows",
+  "tags": [
+   "movies",
+   "tv shows",
+   "media player",
+   "entertainment",
+   "video"
+  ]
+ },
  "com.elsonbaty.chillio": {
   "category": "entertainment",
   "date": "2026-11-24",
@@ -21118,6 +21876,25 @@
    "old style"
   ]
  },
+ "com.example.biliplus": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "BiliPlus is an independently implemented third-party iOS client for Bilibili featuring a liquid glass interface. This is a third-party open source project and is not affiliated with the official Bilibili platform. It is distributed as an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Open source",
+   "Liquid glass interface"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "88312a9e19446d6f028e370e4ffdf3901b3b5839f4c9bd7437da9e2f5bbfdcbd",
+  "subtitle": "Independent third-party Bilibili client",
+  "tags": [
+   "bilibili",
+   "client",
+   "third-party",
+   "video",
+   "ios"
+  ]
+ },
  "com.example.cloudstream": {
   "category": "entertainment",
   "date": "2026-10-26",
@@ -21171,6 +21948,29 @@
    "unverified",
    "cloud",
    "drive"
+  ]
+ },
+ "com.example.huasideload": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Install custom watch faces, your own apps and music on your Huawei watch using your iPhone. Does not require an Android phone. Supports unsigned IPA files, which must be signed prior to installation.",
+  "features": [
+   "Custom watch faces",
+   "App installation",
+   "Music transfer",
+   "No Android needed",
+   "IPA signing support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "24a6609a2d29116d9fe565fee1b405db135947b07fc4e838044463412f6107cd",
+  "subtitle": "Install custom watch faces and music on Huawei watches",
+  "tags": [
+   "huawei",
+   "watch",
+   "sideload",
+   "ipa",
+   "utilities",
+   "smartwatch"
   ]
  },
  "com.example.kazumi": {
@@ -21566,6 +22366,23 @@
    "ipa",
    "ttjb",
    "social"
+  ]
+ },
+ "com.fangge.kernelisu": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Pure offline device information dashboard to view system version, CPU, memory, storage, battery, and other data. The iOS version is a port of the same interface. Unsigned IPA requiring signature before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9438208dbbc662bfb7a232addeb52b84c2acfdbccdb104f489d64af4b640722c",
+  "subtitle": "Offline device information dashboard",
+  "tags": [
+   "device",
+   "info",
+   "system",
+   "hardware",
+   "offline",
+   "dashboard"
   ]
  },
  "com.fanqu.b8": {
@@ -24426,6 +25243,29 @@
    "ios"
   ]
  },
+ "com.ghsaimo.antigravity": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Multigravity is an open-source native mobile companion for Google Antigravity AI Agent. It includes dynamic island support, push notifications, and quota widgets. This is currently a beta release. The IPA is unsigned and requires signing before installation.",
+  "features": [
+   "Open source",
+   "Dynamic island",
+   "Push notifications",
+   "Quota widgets",
+   "Beta release"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "029068282901d9706f086107dd5e66e393a0832407659c5262c4321a1b042305",
+  "subtitle": "Open-source mobile companion for Google Antigravity",
+  "tags": [
+   "antigravity",
+   "ai",
+   "companion",
+   "widget",
+   "developer",
+   "beta"
+  ]
+ },
  "com.giants-software.fs16": {
   "category": "lifestyle",
   "date": "2026-10-25",
@@ -25182,6 +26022,27 @@
    "ipa",
    "modified",
    "education"
+  ]
+ },
+ "com.google.Antigravity": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Google Antigravity iOS \u7684\u7b2c\u4e09\u65b9\u6c49\u5316\u4fee\u590d\u7248\uff0c\u5168\u754c\u9762\u7b80\u4f53\u4e2d\u6587\uff0c\u4fee\u590d\u81ea\u7b7e\u540e Google \u767b\u5f55\u62a5\u9519\u4e0e\u6587\u4ef6\u4e0a\u4f20\u95ee\u9898\uff0c\u975e Google \u5b98\u65b9\u53d1\u884c\u3002\u672a\u7b7e\u540d IPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [
+   "\u7b80\u4f53\u4e2d\u6587\u754c\u9762",
+   "\u4fee\u590d\u767b\u5f55\u62a5\u9519",
+   "\u4fee\u590d\u6587\u4ef6\u4e0a\u4f20"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "37d9fe0a1b113a0b2656cb2d22ca1bd75cf1607e6c7a0bb24dd99e9ec44f87da",
+  "subtitle": "Google Antigravity \u4e2d\u6587\u4fee\u590d\u7248",
+  "tags": [
+   "antigravity",
+   "\u6c49\u5316",
+   "\u4fee\u590d",
+   "\u8c37\u6b4c",
+   "ipa",
+   "\u5de5\u5177"
   ]
  },
  "com.google.GoogleDigitalEditions": {
@@ -28469,6 +29330,25 @@
    "authorized"
   ]
  },
+ "com.guomu.huangguo": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "\u679c\u5e55\uff08Dramora\uff09\u662f\u4e00\u4e2a\u7b2c\u4e09\u65b9\u9ec4\u679c\u77ed\u5267\u975e\u5b98\u65b9 Flutter \u5ba2\u6237\u7aef\u3002\u652f\u6301\u79bb\u7ebf\u7f13\u5b58\u529f\u80fd\u4ee5\u53ca\u8fdc\u7a0b\u516c\u544a\u67e5\u770b\u3002\u6ce8\u610f\u672c\u5e94\u7528\u4e3a\u672a\u7b7e\u540d IPA\uff0c\u9700\u8981\u8fdb\u884c\u7b7e\u540d\u540e\u65b9\u53ef\u5b89\u88c5\u4f7f\u7528\u3002",
+  "features": [
+   "\u79bb\u7ebf\u7f13\u5b58",
+   "\u8fdc\u7a0b\u516c\u544a"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1f69c5a82ddb64c58b2e4e19b45edc8e1709709b7f43d9e947b1e972275e02ef",
+  "subtitle": "\u7b2c\u4e09\u65b9\u9ec4\u679c\u77ed\u5267 Flutter \u5ba2\u6237\u7aef",
+  "tags": [
+   "\u77ed\u5267",
+   "\u5ba2\u6237\u7aef",
+   "\u79bb\u7ebf\u7f13\u5b58",
+   "\u7b2c\u4e09\u65b9",
+   "flutter"
+  ]
+ },
  "com.guthookhikes.ATHiker": {
   "category": "utilities",
   "date": "2026-11-03",
@@ -29685,25 +30565,18 @@
  },
  "com.hghub.huangguo": {
   "category": "entertainment",
-  "date": "2026-11-14",
-  "description": "HGhubX is a third-party client built with Rust and Tauri 2. It offers immersive vertical playback and uses Fluent design for the interface. The upstream project provides only an unsigned iOS package; you must sign it with your own Apple ID or install via TrollStore. The source code is licensed under PolyForm Noncommercial 1.0.0, permitting personal learning and non-commercial use only. Commercial use is prohibited. Project source is available on GitHub.",
-  "features": [
-   "Rust + Tauri 2",
-   "Vertical playback",
-   "Fluent design",
-   "Self-sign required",
-   "Non-commercial license"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "ad141ea826a6b8e47e433cb04ad5434f4d4a6d3c7d5669a45904831026a5fd00",
-  "subtitle": "Third-party client with vertical playback",
+  "date": "2026-12-28",
+  "description": "This is a community cross-platform port enhanced edition of HGhub, precompiled and packaged by Kepler16f based on upstream source code. This is not an official upstream release. The application is provided as an unsigned IPA file and requires signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "df1116e39a6b0eb201ebdff3500901e37617dc678f0295b2c6d9438a309cdcf5",
+  "subtitle": "Community cross-platform port enhanced edition",
   "tags": [
-   "third-party",
-   "video-player",
-   "rust",
-   "tauri",
-   "fluent-design",
-   "open-source"
+   "hghub",
+   "community",
+   "port",
+   "enhanced",
+   "client"
   ]
  },
  "com.hghubx.app": {
@@ -30255,6 +31128,50 @@
    "modification"
   ]
  },
+ "com.huami.battlab": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Analyze system logs for mobile battery health and underlying data. This is a read-only analysis system designed to check battery status and low-level data. Developed by huami1314. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Read-only analysis",
+   "System log check",
+   "Battery health"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1c7c72e78f1c88a464d5b3a02a6fc8209c2ce2f77c22df584a49f88824fc755a",
+  "subtitle": "Mobile battery telemetry and health analysis",
+  "tags": [
+   "battery",
+   "health",
+   "telemetry",
+   "analysis",
+   "logs",
+   "utilities"
+  ]
+ },
+ "com.huami.darkspeed": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Network speed floating window displays upload and download speeds in the status bar area in real time. Adjust position, size, and units. Supports lock screen display and frame rate text. Experimental low-level implementation requiring valid certificate signing for installation. Free IDs may have insufficient permissions, and compatibility depends on the device and system version.",
+  "features": [
+   "Real-time speed",
+   "Adjustable position",
+   "Lock screen display",
+   "Unit customization",
+   "Frame rate text"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "32041b680598a8d3d202ae0164e1f331770645360619bdd48d72b79c5cc3a7e1",
+  "subtitle": "Real-time network speed floating window",
+  "tags": [
+   "network",
+   "speed",
+   "monitor",
+   "status",
+   "floating",
+   "utility"
+  ]
+ },
  "com.huami.facet": {
   "category": "utilities",
   "date": "2026-12-24",
@@ -30289,6 +31206,26 @@
    "region code",
    "backup",
    "configuration",
+   "utilities"
+  ]
+ },
+ "com.huami.mloc": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "MLoc is a local location simulation tool by huami1314 that operates via the gs-loc man-in-the-middle link. It supports fixed location settings, route simulation, and GPX paths. This tool is only compatible with system versions where the vulnerability has not been patched, specifically requiring iOS 26 up to versions prior to 27.3.1. It is provided as an unsigned IPA file and must be signed before installation.",
+  "features": [
+   "Fixed position",
+   "Route simulation",
+   "GPX path support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2977910f73b4a1b05ed13a5dded01d339eb0f7ee9b363c937a8be5fe9d3f0fcd",
+  "subtitle": "Local location simulation tool",
+  "tags": [
+   "location",
+   "simulation",
+   "gpx",
+   "gps",
    "utilities"
   ]
  },
@@ -30651,6 +31588,26 @@
    "smash"
   ]
  },
+ "com.hvrizxn.velvet": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Semi-jailbreak tool based on the Terminus vulnerability for iOS 27.0.1 through 27.2.1. Includes a plugin package manager and an injection layer. Modifies mobile processes only and is not a full jailbreak. Experimental and use with caution. Delivered as an unsigned IPA file which requires signing before installation.",
+  "features": [
+   "Plugin package manager",
+   "Injection layer",
+   "Modifies mobile processes"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f791156ea8b31e001c29cbf1b6b7e6432b195fd0bf6948cdfa04fb5f0f99be5c",
+  "subtitle": "Terminus vulnerability semi-jailbreak for iOS 27",
+  "tags": [
+   "jailbreak",
+   "terminus",
+   "ios",
+   "ipa",
+   "utility"
+  ]
+ },
  "com.hwqgrhhjfd.idlefastfood": {
   "category": "games",
   "date": "2026-11-25",
@@ -30806,6 +31763,23 @@
    "treasure"
   ]
  },
+ "com.hzs.mom": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Public updated iOS client for MOM, designed for 115 cloud streaming and direct link playback. This is an unsigned IPA installation package that requires manual signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "011452e22e2284754623a55caa27f19ba64caea7252d827360bde316bdcd294e",
+  "subtitle": "iOS client for 115 cloud streaming",
+  "tags": [
+   "mom",
+   "streaming",
+   "cloud",
+   "client",
+   "ipa",
+   "video"
+  ]
+ },
  "com.i.dfr": {
   "category": "other",
   "date": "2026-11-08",
@@ -30892,6 +31866,26 @@
    "live"
   ]
  },
+ "com.iamgasgass.iloaderx": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Native sideloading tool to install SideStore and LiveContainer directly on iOS 27 entirely on the device. Created by the same author as siboot X. Unsigned IPA files require signing before installation.",
+  "features": [
+   "Native tool",
+   "SideStore support",
+   "LiveContainer support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d1995523023d16da960ac0c265a54862cff5b87c7501c8f8c47c381d68bda099",
+  "subtitle": "Native sideloading tool for iOS devices",
+  "tags": [
+   "sideload",
+   "sidestore",
+   "livecontainer",
+   "ipa",
+   "utilities"
+  ]
+ },
  "com.ianclawson.DeltaPacEdition": {
   "category": "other",
   "date": "2026-10-20",
@@ -30961,6 +31955,29 @@
    "audio"
   ]
  },
+ "com.icarus.replica": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "This is a protocol demonstration application rebuilt after local static reverse engineering of iCarry. It includes research experiments for iAP2 frame parsing, control message splitting, encrypted channels, and Wi-Fi credential exchange. This tool is intended for research purposes only. The distributed IPA is unsigned and requires signing prior to installation.",
+  "features": [
+   "iAP2 frame parsing",
+   "Control message splitting",
+   "Encrypted channels",
+   "Wi-Fi credential exchange",
+   "Research purpose tool"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "931e82bf181d9f4aa73099c79796297c564f06aef3d88a8f876c97f2cb2ce57b",
+  "subtitle": "Protocol demo app for iCarry reverse engineering",
+  "tags": [
+   "icarus",
+   "icarry",
+   "iap2",
+   "reverse",
+   "protocol",
+   "research"
+  ]
+ },
  "com.icecoldapps.fileconverter": {
   "category": "utilities",
   "date": "2026-11-25",
@@ -31010,6 +32027,29 @@
    "ios",
    "tweak",
    "utility"
+  ]
+ },
+ "com.iconpull.app": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Extract all application icons from IPA packages and save them as PNG files. Supports extracting dark mode icons, tinted icons, and App Store marketing materials. Note that the IPA file must be unsigned, and requires signing before installation.",
+  "features": [
+   "Extract app icons",
+   "Save as PNG",
+   "Dark mode icons",
+   "Tinted icons",
+   "App Store materials"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ffd3d0188ed15ce7b1a9b84e0c45182cc8efc945537726c61a2f144b12cc3c5a",
+  "subtitle": "Extract app icons from IPA files",
+  "tags": [
+   "ipa",
+   "icon",
+   "extract",
+   "png",
+   "developer",
+   "utilities"
   ]
  },
  "com.icsm.client": {
@@ -31611,6 +32651,22 @@
    "delivery",
    "morocco",
    "tracking"
+  ]
+ },
+ "com.im.carcontrol.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "\u667a\u5df1\u8f66\u4e3b\u7b2c\u4e09\u65b9\u8f66\u63a7\u5ba2\u6237\u7aef\uff0c\u9002\u914d L6/L7/LS6/LS7/LS8/LS9\uff0c\u652f\u6301\u684c\u9762\u5c0f\u7ec4\u4ef6\u4e0e\u84dd\u7259\u63a7\u8f66\u3002\u975e\u5b98\u65b9\uff0c\u672a\u7b7e\u540d IPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7e4c4a270b9aa55c53965dd24485eed620602389e0898104b1fe137345bc5171",
+  "subtitle": "\u7b2c\u4e09\u65b9\u8f66\u63a7\u5ba2\u6237\u7aef",
+  "tags": [
+   "\u667a\u5df1",
+   "\u8f66\u63a7",
+   "\u5c0f\u7ec4\u4ef6",
+   "\u84dd\u7259",
+   "ipa"
   ]
  },
  "com.imageline.FLStudioMobileHD": {
@@ -32253,6 +33309,29 @@
    "video",
    "radio",
    "comics"
+  ]
+ },
+ "com.iosdm.downloader": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Lightweight native multithreaded download manager with resume support. It handles magnet links, torrents, Xunlei links, and direct links to various overseas cloud storage services. It works with proxy routing tools like Surge and Clash. This is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Multithreaded downloads",
+   "Resume support",
+   "Magnet and torrent support",
+   "Cloud storage direct links",
+   "Proxy routing support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "defe94b793dacecbf6bd37b231445b1d1bf8d46c52b3d28fdf63177c9a107b4f",
+  "subtitle": "Lightweight native multithreaded download manager",
+  "tags": [
+   "downloader",
+   "manager",
+   "torrent",
+   "magnet",
+   "proxy",
+   "utility"
   ]
  },
  "com.ipaomtk.4k.wallpapers.widgets.plaw.152558": {
@@ -35967,25 +37046,23 @@
  },
  "com.ipaside.escapeos": {
   "category": "utilities",
-  "date": "2026-11-25",
-  "description": "EscapeOS lets you browse, edit, back up, and restore another app's Data container on your device, including Documents, Library, and tmp folders. You can copy files, compress and extract archives in formats like zip, 7z, tar, gz, bz2, xz, lz4, lzma, and deb. It also provides SQLite viewing and generates SHA-256 manifests for every backup. No jailbreak is requiredwf, and it does not access Keychain. Requires iOS 26.0 or later, LocalDevVPN, and a pairing file placed by iPASide.",
+  "date": "2026-12-28",
+  "description": "EscapeOS is a utility used to browse and backup the data containers of other applications. It operates without requiring device jailbreak and does not access the keychain. This tool is suitable for exporting application data and creating local backups. It requires the use of iPASide for sideloading functionality.",
   "features": [
-   "No Jailbreak",
-   "File Copy",
-   "Archive Support",
-   "SQLite Viewing",
-   "SHA-256 Manifests"
+   "No Jailbreak Required",
+   "Backup App Data",
+   "Export Data",
+   "Local Backups"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "32482729ff3154519da50f480b279b5ed89d7834fdddcc00646c2efbb743e952",
-  "subtitle": "Manage app data containers on device",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6a2c9460a72ef4326c57034393dc528308d7aac18fbddd3b351205447bbfb7ce",
+  "subtitle": "Browse and backup app data containers",
   "tags": [
-   "data",
    "backup",
-   "restore",
-   "files",
-   "sqlite",
-   "archive"
+   "data",
+   "utility",
+   "manager",
+   "sideload"
   ]
  },
  "com.iphonecake.appcakej": {
@@ -36137,19 +37214,24 @@
  },
  "com.ireloc.ios": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "iReloc is an on-device location simulation app for iPhone and iPad. It uses the system CoreAccessories framework to create a virtual peripheral that injects real-time coordinates as a standard GPS accessory. No physical hardware, computer, VPN, or Wi-Fi is required. It operates independently over cellular networks.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5eae03c6319ba7ccbb28e56c9b43ed6b65df05d9bdb2de6d7bc8a7d68173202c",
-  "subtitle": "On-device GPS simulation via virtual accessory",
+  "date": "2026-12-28",
+  "description": "iPhone and iPad virtual peripheral location simulation tool. Create a virtual peripheral connection on your device to send coordinates to the system as a standard peripheral GPS, achieving peripheral-level location simulation. This is a maintained branch of the discontinued Reloc project featuring a Chinese interface, free and open source.",
+  "features": [
+   "Virtual peripheral connection",
+   "Standard peripheral GPS",
+   "Chinese interface",
+   "Free and open source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e5740b81f97a4ce891275449cc0fb03644082d46b8b8e3cbcd28d00cff3e032c",
+  "subtitle": "iPhone and iPad virtual peripheral location simulation tool",
   "tags": [
+   "reloc",
    "gps",
    "location",
    "simulation",
-   "iphone",
-   "ipad",
-   "coreaccessories"
+   "peripheral",
+   "utilities"
   ]
  },
  "com.irisstudio.textro": {
@@ -36475,6 +37557,26 @@
    "voice",
    "languages",
    "tools"
+  ]
+ },
+ "com.itsalec.ipaicons": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Extract full quality application icons from IPA files and export them as PNG images. Note that IPA files are unsigned and require signing before installation.",
+  "features": [
+   "Extract icons",
+   "Export as PNG"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c793617795378b84a6cbe393df14370ebc8a2a07fc42a5decf7338ed4154b049",
+  "subtitle": "Extract high quality app icons from IPA files",
+  "tags": [
+   "ipa",
+   "icons",
+   "extract",
+   "png",
+   "export",
+   "utilities"
   ]
  },
  "com.itspector.yardrage": {
@@ -36902,21 +38004,18 @@
  },
  "com.javdb.avplay2": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "AvPlay is an entertainment app for adults, providing playback of audiovisual content. The developer offers an unsigned iOS installation package from the upstream release, which requires self-signing to install. The upstream repository does not provide source code or an open-source license.",
-  "features": [
-   "Unsigned build",
-   "Self-sign required"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "90649d9cf388e7c02ec2bcbc74525e347292446bca809486bab018965bc6bdb5",
-  "subtitle": "Adult video player app with unsigned iOS build",
+  "date": "2026-12-28",
+  "description": "AvPlay is an entertainment application. The upstream source provides only the installation package without source code. The package is unsigned and requires manual signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0635a21060606b5f3807ae4664b950e1b0d7e1e659874ee441c9c41bd25b0ee9",
+  "subtitle": "Unsigned installation package player",
   "tags": [
-   "adult",
-   "video",
    "player",
-   "ios",
-   "unsigned"
+   "media",
+   "video",
+   "entertainment",
+   "package"
   ]
  },
  "com.javdb.com": {
@@ -36935,19 +38034,18 @@
  },
  "com.jbdotparty.Erosion": {
   "category": "utilities",
-  "date": "2026-12-18",
-  "description": "Kianuni \u7ef4\u62a4\u7684\u4e2d\u82f1\u53cc\u8bed\u7cfb\u7edf\u914d\u7f6e\u5de5\u5177\u3002\u5f53\u524d\u6784\u5efa\u6700\u4f4e\u53ef\u5b89\u88c5\u4e8e iOS / iPadOS 26.0\u3002\u6309\u4f5c\u8005\u8bf4\u660e\uff0c26.x \u4ec5\u90e8\u5206\u529f\u80fd\u53ef\u7528\uff0c27.0 \u81f3 27.2.1 \u53ca 27.3 beta 1 \u529f\u80fd\u5b8c\u6574\uff0c27.3 beta 2 \u8d77\u6838\u5fc3\u914d\u7f6e\u8bfb\u5199\u53d7\u9650\u3002\u4fee\u6539\u7cfb\u7edf\u914d\u7f6e\u53ef\u80fd\u5bfc\u81f4\u8bbe\u5907\u5f02\u5e38\u6216\u6570\u636e\u4e22\u5931\uff0c\u8bf7\u5148\u5907\u4efd\u3002\u8f6f\u4ef6\u65e0\u6cd5\u4e3a\u7f3a\u5c11 eSIM \u786c\u4ef6\u7684\u8bbe\u5907\u589e\u52a0 eSIM \u652f\u6301\u3002",
+  "date": "2026-12-28",
+  "description": "Erosion-CN is the Simplified Chinese localized version of the Erosion toolbox. It features enhanced write and backup workflows tailored for iOS and iPadOS 27.x, with partial support for 26.x releases. Please note that resigning the app requires at least one App Group permission to function correctly.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "e935d6fd534c4c1bfa7883de0d40a3d34ca0e4e7dcecbfc309adcce63b13e0a1",
-  "subtitle": "\u4e2d\u82f1\u53cc\u8bed\u7cfb\u7edf\u914d\u7f6e\u5de5\u5177",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0b9abdc8b795bed40c9dca92c56422548c05395d3ad0a063fe66132c6724aca8",
+  "subtitle": "Simplified Chinese localization of Erosion toolbox",
   "tags": [
-   "system",
-   "configuration",
-   "chinese",
-   "english",
-   "ios",
-   "ipados"
+   "toolbox",
+   "backup",
+   "utility",
+   "localization",
+   "developer"
   ]
  },
  "com.jbdotparty.PancakeStore": {
@@ -37251,6 +38349,48 @@
    "jellyfin",
    "subsonic",
    "emby"
+  ]
+ },
+ "com.joffroy.evictlib": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Identify the largest photos and videos taking up space on your device. Compress HEVC and HEIC files to free up iCloud photo storage. This app is free, open source, and requires no subscriptions. Note that this is an unsigned IPA file and must be signed before installation.",
+  "features": [
+   "Free",
+   "Open Source",
+   "No Subscriptions"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8fccd0e99d646d4af3bb1a1df1f151ac5f92c27bf8884780d91b68e41e11e096",
+  "subtitle": "Find and compress large photos and videos",
+  "tags": [
+   "storage",
+   "compress",
+   "icloud",
+   "photos",
+   "video",
+   "cleaner"
+  ]
+ },
+ "com.johndie.crest": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Local music and audiobook player for playing FLAC, DSD, Opus and other files stored on your phone. It features no streaming, no accounts, and no tracking. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "No Streaming",
+   "No Accounts",
+   "No Tracking"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1ffa8553a07596c5cfedae83777c758de92a7cd9aaff65eb6fd68cab42a60bf4",
+  "subtitle": "Local music and audiobook player",
+  "tags": [
+   "music",
+   "audiobook",
+   "player",
+   "flac",
+   "audio",
+   "local"
   ]
  },
  "com.joincarbon.nutrition": {
@@ -37868,20 +39008,18 @@
   ]
  },
  "com.kdt.livecontainer": {
-  "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "LiveContainer+SideStore is an entertainment app that lets you run unsigned IPA files directly from the LiveContainer project's GitHub Release assets. You need to sign the IPA yourself before installation. This app is part of the LiveContainer project and is documented at livecontainer.github.io. The source code is available on GitHub. No additional features are provided beyond running the IPA files.",
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "An extended implementation of LiveContainer.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "5ea9815aea897c553849a25a176d448d07604f6b6f7e53f25ed616f235696690",
-  "subtitle": "Run unsigned IPA apps on your device",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cb65b67eada7dddba588f8ad715bf2118ee5f812dd6596ec406e7bbab8d26888",
+  "subtitle": "An extended implementation of LiveContainer",
   "tags": [
-   "ipa",
-   "sideload",
    "livecontainer",
-   "side store",
-   "unsigned",
-   "install"
+   "extended",
+   "implementation",
+   "developer"
   ]
  },
  "com.kdt.livecontainer212": {
@@ -38191,18 +39329,24 @@
  },
  "com.kianuni.Camlo": {
   "category": "utilities",
-  "date": "2026-11-21",
-  "description": "Make, preview and export lock screen wallpapers on iPhone and iPad. Supports dynamic transitions, live photos, videos and 3D parallax effects. Direct writing to the lock screen depends on the system version and signature permissions. Creation and export of .tendies wallpaper packages remain available on later system versions.",
-  "features": [],
+  "date": "2026-12-28",
+  "description": "Camlo is a lock screen and live wallpaper workshop built on native Core Animation. It features real-time try-on, gyroscope 3D parallax, day and night dual wallpapers, AI subject cutout for clock occlusion, and tools to convert videos and live photos into dynamic wallpapers.",
+  "features": [
+   "Real-time try-on",
+   "Gyroscope 3D parallax",
+   "Day and night dual wallpapers",
+   "AI subject cutout",
+   "Live photo conversion"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8985782dc38c2940193051ebca93ace4d6b07771068b515ce2d19e4300eaac8c",
-  "subtitle": "Create, preview and export lock screen wallpapers",
+  "src_hash": "38b20534e712c78df2d0d71531ec91f2dfa345765a99297cbc5b0d383ef80994",
+  "subtitle": "Zero-threshold lock screen and live wallpaper workshop",
   "tags": [
    "wallpaper",
    "lock screen",
-   "live photo",
-   "parallax",
-   "video"
+   "animation",
+   "widgets",
+   "customization"
   ]
  },
  "com.kiloo.subwaysurfers": {
@@ -39336,6 +40480,25 @@
    "iphone"
   ]
  },
+ "com.lbastudios.App-Installer": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "App Installer allows you to install IPA files directly on your device without needing a computer. Manage and install your applications quickly and easily from your device storage.",
+  "features": [
+   "On-device installation",
+   "IPA support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bc046ec935bdd75199c8d4c48f972dbe35053d3640db19fe578f08fb404f025c",
+  "subtitle": "On-device IPA installer",
+  "tags": [
+   "installer",
+   "ipa",
+   "developer",
+   "tools",
+   "apps"
+  ]
+ },
  "com.ld.TakeBrowser": {
   "category": "utilities",
   "date": "2026-10-14",
@@ -39817,6 +40980,28 @@
    "media"
   ]
  },
+ "com.leo.bookself": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Self-hosted reader client featuring a local book library, SMB home server support, and EPUB and PDF reading capabilities. The interface replicates Apple Books and the application contains zero telemetry. This is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Local book library",
+   "SMB home server",
+   "EPUB and PDF reading",
+   "Zero telemetry"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "34fbba69b59f537dbcc83c6cda97a36e68f44a53720380c9e61b5569b1fd31bf",
+  "subtitle": "Self-hosted reader for local library and SMB",
+  "tags": [
+   "reader",
+   "books",
+   "smb",
+   "epub",
+   "pdf",
+   "library"
+  ]
+ },
  "com.leolam.Activity-Moniter": {
   "category": "utilities",
   "date": "2026-10-18",
@@ -39895,6 +41080,23 @@
    "structured",
    "planner",
    "productivity"
+  ]
+ },
+ "com.leonardobaptiste.laracustom": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Eagle is an experimental iOS personalization tool based on DarkSword. This app is an unsigned IPA file and requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6a8c7230262acd1ad047298ca41c92de2b7525b0e9cf13d0ad729ad99299efaf",
+  "subtitle": "Experimental iOS personalization tool",
+  "tags": [
+   "eagle",
+   "personalization",
+   "customization",
+   "tool",
+   "ipa",
+   "utilities"
   ]
  },
  "com.leoncorp.joseon": {
@@ -40694,25 +41896,46 @@
  },
  "com.liuliuya.PiliNative": {
   "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "LiLite is a native third-party Bilibili client built from scratch using SwiftUI and UIKit. It supports both mpv and AVPlayer playback engines, danmaku (bullet comments), picture-in-picture, and offline caching. The app is adapted for iOS 26 Liquid Glass design.",
+  "date": "2026-12-28",
+  "description": "A native third-party Bilibili client written from scratch using SwiftUI and UIKit. Features dual core support for mpv and AVPlayer, bullet comments, picture-in-picture mode, and offline caching. Designed with support for iOS liquid glass aesthetics.",
   "features": [
-   "mpv and AVPlayer dual engines",
-   "Danmaku support",
-   "Picture-in-Picture",
+   "mpv and AVPlayer",
+   "Bullet comments",
+   "Picture-in-picture",
    "Offline caching",
-   "iOS 26 Liquid Glass"
+   "Native SwiftUI"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "257e81e022b9d1b9fa0a22c0a029605eeacf703fc2776fdd8983d128efde28cd",
-  "subtitle": "Native third-party Bilibili client with dual players",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "03778360997ca770d496bb4c43b1210b6f3a7bf4a52aabc8081690ef292e3084",
+  "subtitle": "Native third-party client for Bilibili",
   "tags": [
    "bilibili",
+   "client",
    "video",
-   "danmaku",
-   "offline",
-   "pip",
-   "ios"
+   "streaming",
+   "player",
+   "native"
+  ]
+ },
+ "com.liuying.ios": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "LumiTV is a cross-platform video and media aggregator client developed from PandaTv. It includes movies and television shows, short dramas, live television broadcasts, and danmu comments. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Video Aggregation",
+   "Short Dramas",
+   "Live TV",
+   "Danmu Comments"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "54ce44ca6c63f8925872f14a8a84c498aa79b2c34b529047c872d99addd8989c",
+  "subtitle": "Cross-platform video and live TV client",
+  "tags": [
+   "tv",
+   "video",
+   "live",
+   "streaming",
+   "media"
   ]
  },
  "com.livingcodelabs.bakerbusiness3": {
@@ -40806,24 +42029,22 @@
  },
  "com.llayerlinux.LSX4RuntimeProbe": {
   "category": "games",
-  "date": "2026-11-09",
-  "description": "An open-source PlayStation 4/5 emulator for Android and iOS. The current iOS build supports PS4 gameplay and requires iOS 26+ with JIT.",
+  "date": "2026-12-28",
+  "description": "LSX4 is an open source PlayStation 4 and 5 emulator built for Android and iOS. The current iOS build supports playing PlayStation 4 games. Running the emulator requires iOS version 26 or higher and JIT must be enabled.",
   "features": [
    "Open Source",
-   "PS4 Emulation",
-   "iOS 26+ Required",
-   "JIT Required"
+   "PS4 Game Support"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "642c970a68775102ee8d5b46986a034bf631bef442d97d46a4314ca75c224c62",
-  "subtitle": "Open-source PS4/5 emulator for iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1c388a26d701ab5be132afe279a81ed9c1bb338660ce999c6ffc57db3db0974b",
+  "subtitle": "Open source PlayStation 4 and 5 emulator",
   "tags": [
-   "ps4",
    "emulator",
-   "open-source",
-   "ios",
-   "jit",
-   "gaming"
+   "playstation",
+   "ps4",
+   "ps5",
+   "gaming",
+   "opensource"
   ]
  },
  "com.llloooggg.letsflutssh": {
@@ -40862,19 +42083,45 @@
  },
  "com.local.STV": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "i\u77ed\u5267 is a cross-platform playback and reading framework for iOS/iPadOS 16.0 and later. The app itself does not include any video, book, comic, or channel sources. It supports importing content through plugins, TVBox configurations, local novels, and Telegram channels. It provides video playback, comic reading, and audiobook-style novel listening.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "cacfd507f11355eccd2a505883749acebd4a6370501d85bc4d93d50bcc05019a",
-  "subtitle": "Cross-platform player and reader framework",
+  "date": "2026-12-28",
+  "description": "i\u77ed\u5267 is a free open-source iOS aggregated player to watch short dramas, videos, comics, and browse Telegram channel content in one app. Built with SwiftUI, it connects to various content sources using a QuickJS plugin sandbox. The playback core is AetherEngine, which includes built-in decoding components such as FFmpeg and dav1d. The project is open-sourced under the GPL-3.0 license.",
+  "features": [
+   "Open Source",
+   "Free",
+   "SwiftUI",
+   "Plugin Sandbox"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f1c9d38255b3f9185cfbdd9c3e3e37c69c92e71d047a9ab6f44604f91f80d0db",
+  "subtitle": "Free open-source player for short dramas and media",
   "tags": [
    "player",
-   "reader",
-   "tvbox",
-   "comic",
-   "novel",
-   "plugin"
+   "drama",
+   "video",
+   "comics",
+   "telegram",
+   "opensource"
+  ]
+ },
+ "com.local.ipadn": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "\u5728 iPhone \u548c iPad \u4e0a\u641c\u7d22\u3001\u4e0b\u8f7d\u3001\u5b89\u88c5\u4f60\u62e5\u6709\u7684 App\u3002\u652f\u6301\u5386\u53f2\u7248\u672c\u3001\u5df2\u4e0b\u67b6\u5e94\u7528\u3001\u591a\u5730\u533a\u6bd4\u4ef7\u4e0e\u539f\u751f\u5b89\u88c5\u3002\u6b64\u6761\u76ee\u6765\u81ea Alex0510 \u5206\u53c9\u4ed3\u5e93\u7684\u53d1\u5e03\u5305\uff0c\u975e\u5b98\u65b9\u6e20\u9053\uff0c\u767b\u5f55 Apple ID \u524d\u8bf7\u81ea\u884c\u786e\u8ba4\u5305\u6765\u6e90\u53ef\u4fe1\u3002",
+  "features": [
+   "\u5386\u53f2\u7248\u672c",
+   "\u5df2\u4e0b\u67b6\u5e94\u7528",
+   "\u591a\u5730\u533a\u6bd4\u4ef7",
+   "\u539f\u751f\u5b89\u88c5"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c4634bbca0ef01e5548c0a4caab6e7e50c75e4afbcfcf67e166ba48a5efa3115",
+  "subtitle": "\u5728 iPhone \u548c iPad \u4e0a\u641c\u7d22\u4e0e\u5b89\u88c5\u5e94\u7528",
+  "tags": [
+   "app",
+   "\u4e0b\u8f7d",
+   "\u5386\u53f2\u7248\u672c",
+   "\u5de5\u5177",
+   "\u5e94\u7528"
   ]
  },
  "com.local.pokedextracker": {
@@ -40892,6 +42139,22 @@
    "progress",
    "collection",
    "guide"
+  ]
+ },
+ "com.localtypeless.app": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "\u5168\u672c\u5730\u8fd0\u884c\u7684\u8bed\u97f3\u8f93\u5165\u4e0e\u53e3\u8bed\u6574\u7406\u5de5\u5177\uff0c\u57fa\u4e8e Qwen3 \u8bed\u97f3\u8bc6\u522b\u4e0e\u6587\u672c\u6574\u7406\u6a21\u578b\u5728\u795e\u7ecf\u5f15\u64ce\u79bb\u7ebf\u63a8\u7406\uff0c\u5e26\u81ea\u5b9a\u4e49\u952e\u76d8\u3002\u672a\u7b7e\u540d IPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1ea76f953d9f1a020e420788953bb7f9bb0cabddff16b9477ac37d7e4649160b",
+  "subtitle": "\u5168\u672c\u5730\u8fd0\u884c\u7684\u8bed\u97f3\u8f93\u5165\u4e0e\u53e3\u8bed\u6574\u7406\u5de5\u5177",
+  "tags": [
+   "\u8bed\u97f3\u8f93\u5165",
+   "\u79bb\u7ebf",
+   "\u81ea\u5b9a\u4e49\u952e\u76d8",
+   "qwen3",
+   "\u5de5\u5177"
   ]
  },
  "com.locket.Locket": {
@@ -41041,6 +42304,25 @@
    "ios",
    "mobile",
    "thrilling"
+  ]
+ },
+ "com.loopsign.app": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "LoopSign is an iOS sideload signer featuring local loop auto-renewal. It is designed for unsigned IPA files, which must be signed before installation on your device.",
+  "features": [
+   "Local loop auto-renewal",
+   "Sign unsigned IPAs"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "38961b14728f43cb0fd0d015289784e400fa015bf02a61d319aa49cff3793991",
+  "subtitle": "iOS sideoad signer with auto-renewal",
+  "tags": [
+   "signer",
+   "ipa",
+   "sideload",
+   "ios",
+   "utility"
   ]
  },
  "com.louisanslow.record": {
@@ -41439,6 +42721,22 @@
    "ipa",
    "app",
    "ios"
+  ]
+ },
+ "com.lyrenne.ipad": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Lyrenne is an iPad port and third-party YouTube Music player. Log in to your account to view your recommendations, playlists, and library. This is an unofficial application. It is provided as an unsigned IPA file and requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "43dc1800761fbe08dfba30439923a9ccfcac40f5e8854222b52d05b72fca7c76",
+  "subtitle": "iPad port of the third-party YouTube Music player",
+  "tags": [
+   "music",
+   "player",
+   "youtube",
+   "client",
+   "streaming"
   ]
  },
  "com.lyricflow.app": {
@@ -42414,6 +43712,26 @@
    "muslim"
   ]
  },
+ "com.mcdfsteve.enji": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "\u7f51\u6613\u4e91\u97f3\u4e50\u7b2c\u4e09\u65b9\u975e\u5b98\u65b9\u5ba2\u6237\u7aef\u3002\u8f6f\u4ef6\u5c0f\u5de7\u987a\u624b\uff0c\u652f\u6301\u672c\u5730\u6b4c\u66f2\u81ea\u52a8\u5339\u914d\u6b4c\u8bcd\u4e0e\u5c01\u9762\u3002\u517c\u5bb9 iPhone \u4e0e iPad \u8bbe\u5907\u3002\u8bf7\u6ce8\u610f\u672c\u5e94\u7528\u4e3a\u672a\u7b7e\u540d IPA\uff0c\u9700\u8981\u7b7e\u540d\u540e\u624d\u80fd\u5b89\u88c5\u4f7f\u7528\u3002",
+  "features": [
+   "\u672c\u5730\u6b4c\u66f2\u914d\u6b4c\u8bcd",
+   "\u81ea\u52a8\u5339\u914d\u5c01\u9762",
+   "iPhone\u4e0eiPad\u652f\u6301"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0a177a5b1941144f6a8bf6c748120f80345755537e6adb6a214a47cb72502edc",
+  "subtitle": "\u7f51\u6613\u4e91\u97f3\u4e50\u7b2c\u4e09\u65b9\u5ba2\u6237\u7aef",
+  "tags": [
+   "\u97f3\u4e50",
+   "\u5ba2\u6237\u7aef",
+   "\u7f51\u6613\u4e91",
+   "\u672c\u5730\u97f3\u4e50",
+   "\u64ad\u653e\u5668"
+  ]
+ },
  "com.mcdiamondfinder.app": {
   "category": "other",
   "date": "2026-10-20",
@@ -42472,24 +43790,24 @@
  },
  "com.md3music.md3music": {
   "category": "entertainment",
-  "date": "2026-12-26",
-  "description": "MD3Music is a music player built with Flutter using the Kugou Music API. It features a built-in embedded Rust API server that operates without requiring an external server. The app offers playback pages in both MD3 and Apple Music styles, supports word-by-word lyrics, and provides multiple audio output capabilities.",
+  "date": "2026-12-28",
+  "description": "MD3Music is a music player featuring a Material 3 design inspired by Apple Music. Built using Flutter and Rust, the app includes an integrated Kugou Music interface. It supports searching for tracks, managing playlists, viewing lyrics, and playing audio in lossless quality.",
   "features": [
-   "Built-in Rust API server",
-   "MD3 and Apple Music styles",
-   "Word-by-word lyrics",
-   "Multiple audio outputs",
-   "No external server needed"
+   "Lossless playback",
+   "Playlist support",
+   "Lyrics display",
+   "Music search"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a53bb802ffa4a02fce8f9ddf26a4c8e36da53be1c2e6bd7129918fad9cf9553f",
-  "subtitle": "Flutter music player with embedded Rust API",
+  "src_hash": "863c838429dde48c44daf9cb9fdf3ae3b00835b9fa7eda85af5d580516315c66",
+  "subtitle": "Material 3 music player built with Flutter and Rust",
   "tags": [
    "music",
    "player",
-   "flutter",
-   "audio",
-   "lyrics"
+   "lossless",
+   "playlist",
+   "lyrics",
+   "audio"
   ]
  },
  "com.meal.plan.ios": {
@@ -43500,6 +44818,23 @@
    "game"
   ]
  },
+ "com.mios.flasher": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "This is an iOS remake of the Ninebot TFT instrument firmware and theme flasher, synchronized with the upstream miosflasher project. It is a third-party tool designed for compatible electric vehicles. Please confirm your vehicle model and firmware version before performing any flashing operations. This app is distributed as an unsigned IPA file and requires manual signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4d74cd397cf4056b7333d1f1d775a1682b6d262225941f9c98daa5ad34db7345",
+  "subtitle": "iOS version of the Ninebot TFT firmware flasher",
+  "tags": [
+   "ninebot",
+   "firmware",
+   "flasher",
+   "tft",
+   "scooter",
+   "tools"
+  ]
+ },
  "com.mirazbakis.Odysseus": {
   "category": "utilities",
   "date": "2026-12-23",
@@ -43518,24 +44853,22 @@
   ]
  },
  "com.mirazbakis.altload": {
-  "category": "developer",
-  "date": "2026-10-19",
-  "description": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription required.",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "AltLoad is an open-source application that allows you to install sideloading tools such as AltStore and SideStore directly on your iPhone without needing a computer. This app requires iOS 17.4 or later.",
   "features": [
-   "No Mac",
-   "No PC",
-   "No subscription"
+   "Open source",
+   "No computer required"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "fd7f9707d9ff092abd37612ef759f449d558d27b749ba57e00c2d5657d31fe66",
-  "subtitle": "Sign and install AltStore on your iPhone without a PC",
+  "src_hash": "9369d8ad49baf6899019d3091f85b297bf3835ace78a79b6dc6a0215e30c9255",
+  "subtitle": "Install sideloading tools directly on iPhone",
   "tags": [
    "altstore",
    "sidestore",
-   "livecontainer",
    "sideload",
-   "apple id",
-   "installer"
+   "utilities",
+   "ios"
   ]
  },
  "com.mirazbakis.icontain": {
@@ -43558,6 +44891,22 @@
    "developer",
    "ios",
    "apps"
+  ]
+ },
+ "com.mistj.nodeseek": {
+  "category": "social",
+  "date": "2026-12-28",
+  "description": "NodeSeek \u8bba\u575b\u7684\u975e\u5b98\u65b9 iOS \u5ba2\u6237\u7aef\u3002\u8fd9\u662f\u4e00\u4e2a\u7b2c\u4e09\u65b9\u9879\u76ee\uff0c\u4e0e NodeSeek \u5b98\u65b9\u65e0\u5173\u3002\u6ce8\u610f\u672c\u5e94\u7528\u4e3a\u672a\u7b7e\u540d IPA\uff0c\u9700\u8981\u7b7e\u540d\u540e\u624d\u80fd\u5b89\u88c5\u4f7f\u7528\u3002",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c63a91fa29b1d841fe640ee01598af8884773d145be00ad0c79aef82b4874ef3",
+  "subtitle": "NodeSeek \u8bba\u575b\u7684\u975e\u5b98\u65b9 iOS \u5ba2\u6237\u7aef",
+  "tags": [
+   "nodeseek",
+   "forum",
+   "client",
+   "social",
+   "community"
   ]
  },
  "com.miyagames.happycitizen.ios": {
@@ -44446,22 +45795,24 @@
  },
  "com.mori.downloader": {
   "category": "utilities",
-  "date": "2026-12-24",
-  "description": "Save videos, photos, and audio from 18 platforms with built-in media tools. No watermarks, accounts, or tracking by Mori. Some platforms are processed by third-party download services, listed in PRIVACY.md.\n\nDownload media in three steps:\n\n- Copy a video, photo, or music link from any supported app.\n- Open Mori. The app reads the clipboard automatically, or tap the Paste button and then Analyze.\n\nFor installation steps and troubleshooting, read the User Guide.",
+  "date": "2026-12-28",
+  "description": "Mori supports saving videos, images and audio from 16 platforms without watermarks. It requires no login and does not track users. All processing is completed locally on the device and includes built-in media processing tools.",
   "features": [
-   "No Watermarks",
-   "No Accounts",
-   "No Tracking"
+   "No Login",
+   "No Tracking",
+   "Local Processing",
+   "Watermark Removal",
+   "Media Tools"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "80fdcb5ca7f47a289211fd1e738b5c289fd92062badb363a443e0a3d8de43968",
-  "subtitle": "Save media from 18 platforms without watermarks",
+  "src_hash": "38da0dc7c8014982c8139e0e8ebb1b66e5907433abcdcc1346b4b841e6b86805",
+  "subtitle": "Save videos, photos and audio without watermarks",
   "tags": [
-   "download",
+   "save",
    "media",
    "video",
-   "photo",
    "audio",
+   "watermark",
    "tools"
   ]
  },
@@ -44535,16 +45886,16 @@
  "com.moviepilot.app": {
   "category": "entertainment",
   "date": "2026-12-28",
-  "description": "MoviePilot iOS client featuring native system navigation, search, and shortcut panels. Business pages, pop-up content, and plugin interfaces reuse MoviePilot-Frontend. This version includes standard iOS IPA files, with legacy compatibility packages available for older systems that do not meet the minimum requirements. Requires manual signing and installation.",
+  "description": "MoviePilot client for iOS using native system navigation, search, and shortcut panels. Business pages, pop-up content, and plugin interfaces reuse MoviePilot-Frontend. This app connects directly to the official GitHub release assets and requires manual signing and installation.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c83bde0044d2f30199c455ca51b93ae8a0135553e3995b97b114c1f69f8a1671",
-  "subtitle": "iOS client for MoviePilot",
+  "src_hash": "590ee0c3b075593c85c4ab72d0195bd004e02015d33d4017694d8fc64a2656b2",
+  "subtitle": "MoviePilot client for iOS",
   "tags": [
    "moviepilot",
    "client",
    "media",
-   "streaming",
+   "frontend",
    "utility"
   ]
  },
@@ -44735,25 +46086,23 @@
  },
  "com.music.bitchord": {
   "category": "entertainment",
-  "date": "2026-12-18",
-  "description": "BitChord is a native SwiftUI app for iOS that lets you search, browse, and play the YouTube Music catalogue. It includes synced lyrics from a dozen providers, downloads, crossfade, Automix, SMB and WebDAV library support, Last.fm scrobbling, and Listen Together. Requires iOS 17 or later.",
+  "date": "2026-12-28",
+  "description": "BitChord is an open source YouTube Music client ported from the Android version. Users can search, play, and manage playlists. The app features a native interface and supports background playback.",
   "features": [
-   "Synced lyrics",
-   "Downloads",
-   "Crossfade",
-   "Automix",
-   "Listen Together"
+   "Open Source",
+   "Background Playback",
+   "Playlist Management",
+   "Native Interface"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "c58e24b0d46ec174d283821a088f5badb5f28557940a81ce1306b3d85c4136c1",
-  "subtitle": "Native SwiftUI YouTube Music client with lyrics and downloa\u2026",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c5e0147f1695f5367ebc09a7bfa99665f944c018f8f8b49a4571f2f3f180bcbf",
+  "subtitle": "Open source YouTube Music client",
   "tags": [
-   "youtube music",
    "music",
-   "lyrics",
-   "downloads",
-   "swiftui",
-   "ios"
+   "youtube",
+   "streaming",
+   "audio",
+   "client"
   ]
  },
  "com.music.bitchord.1.0.1": {
@@ -45426,6 +46775,28 @@
    "game"
   ]
  },
+ "com.myvpn.client": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "MyVPN is a native VPN client based on sing-box. It supports VLESS Reality, Hysteria2, Trojan, and Shadowsocks protocols. Please note that users must provide their own certificate signing with the appropriate permissions. The application is provided as an unsigned IPA file.",
+  "features": [
+   "VLESS Reality",
+   "Hysteria2",
+   "Trojan",
+   "Shadowsocks"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "68c241b022a96b942f77758ab6d41f438bda0b38e89b04fe03df50fcdc55868e",
+  "subtitle": "Native VPN client based on sing-box",
+  "tags": [
+   "vpn",
+   "sing-box",
+   "network",
+   "proxy",
+   "client",
+   "utility"
+  ]
+ },
  "com.n3twork.tetris": {
   "category": "games",
   "date": "2026-12-28",
@@ -45495,6 +46866,29 @@
    "ipa",
    "ios",
    "streaming"
+  ]
+ },
+ "com.nails808.noise": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "An open-source offline sample material manager that records material sources and licenses, tracks usage, detects duplicates, and performs batch processing. All data stays on your local device. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Offline mode",
+   "Source tracking",
+   "Usage tracking",
+   "Duplicate detection",
+   "Batch processing"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2944a33ec6fd887a8e1b8b500e27959599ac42fe1ede3d8ff29ecc2ca2249736",
+  "subtitle": "Open-source offline sample material manager",
+  "tags": [
+   "samples",
+   "audio",
+   "manager",
+   "offline",
+   "open-source",
+   "utility"
   ]
  },
  "com.naine.doer": {
@@ -46077,6 +47471,22 @@
    "manager",
    "simulation",
    "unlimited"
+  ]
+ },
+ "com.neonplayer.ios": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "NeonPlayer is the native iOS port of the NeonPlayer media player. This is an unsigned IPA file that requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ac3f1011de25957c559018fdb64b612082f5ee3444ad221866637c063ae6d59c",
+  "subtitle": "Native iOS port of NeonPlayer",
+  "tags": [
+   "neonplayer",
+   "media player",
+   "video player",
+   "ipa",
+   "entertainment"
   ]
  },
  "com.neptune.darkstar": {
@@ -47433,20 +48843,19 @@
  },
  "com.nusanx.studio": {
   "category": "games",
-  "date": "2026-11-26",
-  "description": "Transforms legal Nintendo Switch game containers (.nsp/.xci) into standalone native iOS/iPadOS apps directly on-device. ARM64 game code runs natively while Switch NVN/OpenGL shaders are translated to Apple Metal. Requires an M1 iPad or A17 Pro iPhone with iOS/iPadOS 26 or newer.",
-  "features": [
-   "Native iOS/iPadOS Apps",
-   "Metal Shader Translation"
-  ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "b72ac9c4d6a0a622d502def4d72e9069b926b9191aa7fd269ffedf37ce419502",
-  "subtitle": "NusaNX: Convert Switch Games on iOS",
+  "date": "2026-12-28",
+  "description": "NusaNX converts Nintendo Switch game containers, specifically .nsp and .xci files, directly into native iOS and iPadOS ARM64 applications on your device. The app utilizes Apple Metal rendering for graphics. Users must provide their own game files to use this application.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7abcc2d26f32cf9b8e57a4fda8d11ba83096867eeb2ec35fefab49443574380e",
+  "subtitle": "Convert Switch games to iOS native apps",
   "tags": [
-   "nintendo",
    "switch",
-   "ios",
-   "games"
+   "emulator",
+   "converter",
+   "nsp",
+   "xci",
+   "metal"
   ]
  },
  "com.nuvio.hub": {
@@ -48913,6 +50322,29 @@
    "app"
   ]
  },
+ "com.pandatv.ios": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "LibreTV is a native SwiftUI video aggregator and player that requires no self-hosted backend. It is compatible with LibreTV video source subscriptions and TVBox configurations. The app supports multi-source aggregated search, offline downloads, picture-in-picture playback, and playback speed adjustment. This is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Multi-source search",
+   "Offline downloads",
+   "Picture-in-picture",
+   "Playback speed control",
+   "TVBox compatible"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "383705fc3924025a06b2075798a595f92d56e9b2b138e3674f9057d680b15577",
+  "subtitle": "Native SwiftUI video aggregator and player",
+  "tags": [
+   "player",
+   "video",
+   "streaming",
+   "swiftui",
+   "tvbox",
+   "media"
+  ]
+ },
  "com.panicbyte.byephotos": {
   "category": "utilities",
   "date": "2026-11-21",
@@ -49370,6 +50802,28 @@
    "match",
    "results",
    "ios"
+  ]
+ },
+ "com.personal.echokeep": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "EchoKeep is a low power all day background audio recording tool for iOS. It supports removing silence to keep only speech, offline speech to text conversion, and AI friendly export options. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Low power",
+   "Background recording",
+   "Silence removal",
+   "Offline transcription",
+   "AI friendly export"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "bc1e019492adc483cf4c7d2f9551de81a3996192bc30734fcf4ae88198654a15",
+  "subtitle": "Low power all day background audio recorder",
+  "tags": [
+   "recorder",
+   "audio",
+   "transcript",
+   "utilities",
+   "background"
   ]
  },
  "com.petnoter": {
@@ -51949,6 +53403,25 @@
    "study"
   ]
  },
+ "com.qiaoborui.ledger.mobile": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Ledger is an iOS client for Beancount, offering double-entry bookkeeping and ledger viewing capabilities. This release provides the package repository, while the source code is available in the author beancount-ledger-web repository. Please note that this is an unsigned IPA file and requires signing prior to installation on your device.",
+  "features": [
+   "Double-entry bookkeeping",
+   "Ledger viewing"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "02382936beca615ec6f5158e9a574ededb3a3588f652dd287d2af5f91d836c2f",
+  "subtitle": "Beancount ledger client for iOS",
+  "tags": [
+   "beancount",
+   "ledger",
+   "bookkeeping",
+   "finance",
+   "accounting"
+  ]
+ },
  "com.qiiwi.backpackergo": {
   "category": "games",
   "date": "2026-11-17",
@@ -51988,6 +53461,28 @@
    "ad blocker",
    "browser",
    "utilities"
+  ]
+ },
+ "com.qingtang.3106": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "3106 is a jailbreak-free iOS container management tool based on sandbox vulnerabilities. It lets you browse application data containers, replace arbitrary files with backup and one-click restore, edit MobileGestalt parameters with preset options and factory restore, clean caches, and back up or restore app archives. You can migrate folders between applications, replace notification sounds, create lock screen wallpapers and dialer themes, write lock screen text, and adjust Dynamic Island layouts. It supports iOS 17.0 to 18.7.1 and 26.0 to 27.3 beta 1, with Simplified Chinese, English, and Vietnamese interfaces. Note that iOS 26.7 and above requires App Group permissions when resigning.",
+  "features": [
+   "Jailbreak-free",
+   "File replacement",
+   "Cache cleaning",
+   "Data backup",
+   "Multilingual"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "98c0d411e0eb9e8cfc375eadb2ca8d645e2e05a49ce30a3f57ee1b7b416a7e3c",
+  "subtitle": "iOS container management tool",
+  "tags": [
+   "container",
+   "management",
+   "sandbox",
+   "backup",
+   "utility"
   ]
  },
  "com.qrsacn.free": {
@@ -52178,6 +53673,28 @@
    "forecast",
    "rain",
    "personalized"
+  ]
+ },
+ "com.rajendra.blazifyplayer": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Blazify is a free and open-source SwiftUI music player. It supports music streaming, local music playback, synchronized lyrics, and an equalizer. The app contains no ads and no tracking. This is an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "Music streaming",
+   "Local music",
+   "Synchronized lyrics",
+   "Equalizer",
+   "No ads"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6ee53b009de20e8c24a1eb7b2950961724572060d764577133fd4d585ecccbe8",
+  "subtitle": "SwiftUI music player for streaming and local files",
+  "tags": [
+   "music",
+   "player",
+   "streaming",
+   "lyrics",
+   "audio"
   ]
  },
  "com.raktech.wallgenie": {
@@ -53934,23 +55451,24 @@
  },
  "com.rileytestut.Delta": {
   "category": "games",
-  "date": "2026-10-20",
-  "description": "Delta is an all-in-one emulator for iOS that builds upon GBA4iOS, adding support for multiple game systems including NES, SNES, N64, Game Boy, Game Boy Advance, and Nintendo DS. Play your favorite games with support for PS4, PS5, Xbox, MFi controllers, and keyboards with customizable button mappings. Features include save states with automatic backups, quick save and load functions, fast forward, and support for system-specific cheat codes.",
+  "date": "2026-12-28",
+  "description": "Delta is the successor to GBA4iOS, offering in-app emulation for multiple game consoles including GBA, Nintendo DS, SNES, N64, and Genesis. It includes features such as save states, cheat codes, external controller support, and cloud synchronization.",
   "features": [
-   "Multiple Systems",
-   "Controller Support",
    "Save States",
-   "Cheats"
+   "Cheat Codes",
+   "Controller Support",
+   "Cloud Sync"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e82c85daadf8f40b4b446cca5fdb260b6e621dbe2cb56f50aa30631dfb391ea3",
-  "subtitle": "All-in-one emulator for iOS game systems",
+  "src_hash": "ee98ac7cb050c9bcce770523a26248c714a1adbfe4bb5f7cecdabd3256d1f35a",
+  "subtitle": "Multi-console game emulator for iOS",
   "tags": [
    "emulator",
    "retro",
-   "games",
+   "gaming",
+   "console",
    "nintendo",
-   "console"
+   "gba"
   ]
  },
  "com.rileytestut.Delta.Alpha": {
@@ -55650,6 +57168,25 @@
    "learn"
   ]
  },
+ "com.selfuse.koma": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Koma is a native client for manga and anime. This is an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "No Ads",
+   "Native Client"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7828012e6c6a91657bc8a315c2ecff6ec81755fd9e8d3007652066a5795264b2",
+  "subtitle": "Manga and anime native client",
+  "tags": [
+   "manga",
+   "anime",
+   "reader",
+   "client",
+   "ipa"
+  ]
+ },
  "com.selxo.mangatan": {
   "category": "entertainment",
   "date": "2026-10-31",
@@ -56182,6 +57719,28 @@
    "rpg",
    "alien",
    "action"
+  ]
+ },
+ "com.shotnine.3ddatum": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "3D Datum is a parametric CAD and 3D scanning app for iPhone and iPad. It is free, open source, and works offline. Sketch with constraints and dimensions, then extrude, revolve, sweep, loft, fillet, shell, and pattern. Modify any earlier step or named size and subsequent steps update automatically. Scan objects using guided photos, LiDAR, or the Face ID camera, then remove tables, close holes, and convert scans into solids. Measure, section, weigh, and estimate stress. Import and export various file formats including STEP, IGES, STL, OBJ, PLY, USDZ, DXF, 3MF, drawings, and G-code. This is an early version; keep a STEP export of important files. Object capture and LiDAR require a Pro model.",
+  "features": [
+   "Parametric CAD",
+   "3D scanning",
+   "Works offline",
+   "Open source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f2180c27e89af994b09e25287801e8d08de67880862d0a914872dd7e4debee0e",
+  "subtitle": "Parametric CAD and 3D scanning for iOS",
+  "tags": [
+   "cad",
+   "3d scanner",
+   "parametric",
+   "modeling",
+   "lidar",
+   "utilities"
   ]
  },
  "com.showmania.co": {
@@ -62996,6 +64555,23 @@
    "video"
   ]
  },
+ "com.ssrrt.cfoptip": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Cloudflare optimal IP iOS native version featuring official ranges, fast random selection, and SNI verification domains. This is an unsigned IPA file that requires signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "caa6e5e6d22179641671325f41a75adb847ebd0159c5432093690f88e185de11",
+  "subtitle": "Cloudflare optimal IP iOS native version",
+  "tags": [
+   "cloudflare",
+   "ip",
+   "network",
+   "utility",
+   "ipa",
+   "dns"
+  ]
+ },
  "com.st.dts": {
   "category": "games",
   "date": "2026-10-25",
@@ -65622,6 +67198,27 @@
    "utility"
   ]
  },
+ "com.therenery.ipafetch": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Aggregate multiple AltStore and SideStore format software sources and track new versions of sideloadable apps. Import sources instantly by extracting links from shared text. The app does not host installation packages. It handles unsigned IPAs which require signing before installation.",
+  "features": [
+   "Source aggregation",
+   "Version tracking",
+   "One-click import"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7a8740ed089c540cad1637a4a9362a702020e215aa251f296feb98998dad4d3a",
+  "subtitle": "Track sideloaded apps and aggregate software sources",
+  "tags": [
+   "altstore",
+   "sidestore",
+   "ipa",
+   "repository",
+   "sideload",
+   "utilities"
+  ]
+ },
  "com.thewayapp.mobile": {
   "category": "lifestyle",
   "date": "2026-11-07",
@@ -67237,6 +68834,22 @@
    "streaming"
   ]
  },
+ "com.txslicknick.aperature": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Aperature is a native iPhone client built using WKWebView and the MPV playback core. The package is built and published via GitHub cloud. This application is distributed as an unsigned IPA file and requires signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c7c0dcb11780cd223e83577df34ac8b55cd7c722bf6588d4ce3d2fb45634b78b",
+  "subtitle": "Native client for aperature.lol",
+  "tags": [
+   "client",
+   "mpv",
+   "video",
+   "player",
+   "native"
+  ]
+ },
  "com.tylerhillsman.Stickies": {
   "category": "other",
   "date": "2026-11-06",
@@ -67272,6 +68885,22 @@
    "writer",
    "smart",
    "ios"
+  ]
+ },
+ "com.tyty97299.glassdata": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "GlassData \u662f\u4e00\u6b3e\u9690\u79c1\u4f18\u5148\u7684 iOS \u6570\u636e\u7528\u91cf\u8ffd\u8e2a\u5de5\u5177\u3002\u5b83\u91c7\u7528\u6db2\u6001\u73bb\u7483\u754c\u9762\u8bbe\u8ba1\uff0c\u5e76\u63d0\u4f9b\u4fbf\u6377\u7684\u684c\u9762\u5c0f\u7ec4\u4ef6\u3002\u672c\u5e94\u7528\u4e3a\u672a\u7b7e\u540d IPA\uff0c\u9700\u8981\u7b7e\u540d\u540e\u624d\u80fd\u5b89\u88c5\u4f7f\u7528\u3002",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "2b336be569379664bb1cf21f6285cf708d2160f649b3d1fe0476c5e25d35fccf",
+  "subtitle": "\u9690\u79c1\u4f18\u5148\u7684\u6570\u636e\u7528\u91cf\u8ffd\u8e2a",
+  "tags": [
+   "\u6d41\u91cf\u76d1\u63a7",
+   "\u6570\u636e\u7528\u91cf",
+   "\u5c0f\u7ec4\u4ef6",
+   "\u9690\u79c1\u4f18\u5148",
+   "\u5de5\u5177"
   ]
  },
  "com.ubercab.UberEats": {
@@ -74397,24 +76026,20 @@
  },
  "com.void.muffinemu": {
   "category": "games",
-  "date": "2026-11-01",
-  "description": "Wii U emulator for iPhone and iPad, built around Cemu. Play on-screen, use the GamePad, or switch to your TV. Free and open source. Games, keys and system files are not included. Add games from Files including WUA, WUD and WUX formats, and install updates and DLC within the app. Features automatic HD box art and game info retrieval, custom art packs up to 4K, and multiple library view options. Includes a Metal renderer built for Apple GPUs with Vulkan as an option, graphic packs, resolution scaling, brightness boost, and desktop Cemu shader cache support. Optional JIT support via StikDebug or LiveContainer. Includes on-screen controls modeled after a real Wii U GamePad with skins, a layout\u2026",
+  "date": "2026-12-28",
+  "description": "MuffinEMU is a Wii U emulator for iPhone and iPad, based on Cemu. It is free and open source, featuring a Metal renderer.",
   "features": [
-   "Open Source",
-   "Metal Renderer",
-   "Custom Layouts",
-   "External Display"
+   "Open Source"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ae30aa77ca7f71235e59dd385869a2e4deb680509129d73a2b66bb6288952079",
-  "subtitle": "Play Wii U games on your iPhone and iPad",
+  "src_hash": "6c21936645643ed1ab398aa3d96ff0219f8f052a475ca677a5d5b16937cdabd6",
+  "subtitle": "Wii U emulator for iPhone and iPad",
   "tags": [
    "emulator",
    "wiiu",
    "cemu",
    "gaming",
-   "retro",
-   "console"
+   "metal"
   ]
  },
  "com.void.smarttube.app": {
@@ -74880,6 +76505,23 @@
    "lifestyle",
    "pro",
    "modified"
+  ]
+ },
+ "com.webrap.gitstore": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Browse open source iOS apps and releases on GitHub. Save your favorite apps, track new versions, and send IPA files to sideloading tools or download them using the built-in downloader. Includes unsigned IPA files that require signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9c6add5dcdbe8c44171fbf4858648a4053cbbabdebe1130256efda27b66b9902",
+  "subtitle": "Browse and track GitHub iOS apps",
+  "tags": [
+   "github",
+   "ipa",
+   "sideload",
+   "open source",
+   "developer",
+   "utilities"
   ]
  },
  "com.webzen.mupocketknights.ios.apple": {
@@ -75665,6 +77307,27 @@
    "xeela"
   ]
  },
+ "com.xel.code2video": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Render Remotion project archives or HTML and JavaScript code directly into MP4 videos on your iPhone. Features frame by frame preview and three.js scene support without needing a computer or server. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "No Computer Needed",
+   "Frame Preview",
+   "Three.js Support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cef1178b45aa324fb64d0a59f9b2828610abe78873ad26bb3d1756d082834e36",
+  "subtitle": "Render Remotion and code to MP4 on iPhone",
+  "tags": [
+   "remotion",
+   "video",
+   "render",
+   "code",
+   "mp4",
+   "utilities"
+  ]
+ },
  "com.xenios.jp": {
   "category": "games",
   "date": "2026-11-11",
@@ -75890,25 +77553,23 @@
  },
  "com.xsxs18.FileManager": {
   "category": "utilities",
-  "date": "2026-10-24",
-  "description": "FileManager is a local, sideloaded file manager for iOS with a focus on security. Hide folders, lock them with Face ID, password-protect PDFs with owner or user passwords, and create AES-256 encrypted zip archives. Operation requires no account, server, or analytics. Features include a hidden second vault and configurable self-destruct after repeated failed Face ID attempts.",
+  "date": "2026-12-28",
+  "description": "Local iOS file manager designed for sideloading. Create PDF files and apply real password protection. Secure your data with AES-256 encrypted ZIP archives. Integrate smoothly with the system Share Sheet to manage and transfer your files efficiently.",
   "features": [
-   "No Account Required",
-   "No Server",
-   "No Analytics",
-   "Face ID Lock",
-   "AES-256 Encryption"
+   "PDF creation",
+   "Password protection",
+   "AES-256 encrypted ZIP",
+   "Share Sheet integration"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8855610a4edba92c0349eb92df3e0dc95128e66cbaccacc77377f7aa518d3198",
-  "subtitle": "Secure local file manager with encryption and vaults",
+  "src_hash": "d03df70d28dc6eaecb30fcc510c7237d25cebed9c7397736bcd900b929f7e99e",
+  "subtitle": "Local iOS file manager with encryption and PDF tools",
   "tags": [
-   "files",
-   "security",
+   "file manager",
+   "pdf",
+   "zip",
    "encryption",
-   "privacy",
-   "vault",
-   "pdf"
+   "security"
   ]
  },
  "com.xtcarts.gametracker": {
@@ -75945,25 +77606,25 @@
  },
  "com.xuegao.theosmobilecompiler": {
   "category": "developer",
-  "date": "2026-12-04",
-  "description": "Dylix is a native iOS plugin development workbench. Manage source code and edit code directly on your phone. It includes embedded Clang, LLD, and Logos to compile dylib and deb files locally. An AI assistant can read header files, explain code, and modify projects, subject to permissions.",
+  "date": "2026-12-28",
+  "description": "Dylix brings a complete plugin development workstation directly to your iPhone and iPad. Build, compile, and debug plugin projects on your device. The app features an integrated AI development assistant, Git management tools, and a suite of binary tools to streamline your mobile workflow.",
   "features": [
-   "On-device source management",
-   "Built-in Clang and LLD",
-   "Logos support",
-   "Local dylib and deb compilatio",
-   "AI code assistance"
+   "Build and compile projects",
+   "Debug plugins on device",
+   "AI development assistant",
+   "Git management",
+   "Binary tools"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "8a19d11ff92d3ecb39055c5e1e8e983c2e7214465a2747b5e2e0af8a9e1f1418",
-  "subtitle": "Native iOS plugin development workbench for on-device coding",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "54185e8744ad417ca6ff73e3b422f5824625a024baa8fba472d99e679237232b",
+  "subtitle": "Plugin development workstation for iPhone and iPad",
   "tags": [
-   "ios",
+   "developer",
    "plugin",
+   "git",
    "compiler",
-   "dylib",
-   "deb",
-   "ai"
+   "debugging",
+   "mobile"
   ]
  },
  "com.xycz.simple-live": {
@@ -76176,6 +77837,28 @@
    "game"
   ]
  },
+ "com.yg.frankenmix": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "FrankenMix is a DJ mashup tool that automatically detects BPM, beat, and key. It features multi-track timeline arrangement for transitions and supports AI-assisted arrangement. Users can export their mixes as MP3 or WAV files. This is an iOS wrapper for the web version, provided as an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "Auto BPM Detection",
+   "Multi-track Timeline",
+   "AI Arrangement",
+   "MP3 and WAV Export"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3cd478f088d3a27b43c336e6e47692e8217839283da4c108b8101fdc48e0e99b",
+  "subtitle": "DJ mashup tool with BPM detection and AI mixing",
+  "tags": [
+   "dj",
+   "mashup",
+   "bpm",
+   "music",
+   "audio",
+   "mix"
+  ]
+ },
  "com.yima.MpjexM3U8": {
   "category": "utilities",
   "date": "2026-12-04",
@@ -76302,22 +77985,23 @@
   ]
  },
  "com.yoroin.globalrefresh": {
-  "category": "other",
-  "date": "2026-11-25",
-  "description": "\u57fa\u4e8e iOS \u753b\u4e2d\u753b\u7684\u60ac\u6d6e\u7a97\u5de5\u5177\uff0c\u53ef\u8f85\u52a9\u89e3\u9501 ProMotion 120Hz \u8868\u73b0\uff0c\u652f\u6301\u81ea\u5b9a\u4e49\u60ac\u6d6e\u7a97\u5927\u5c0f\uff08\u53ef\u5b8c\u5168\u9690\u85cf\uff09\u3001\u540e\u53f0\u4fdd\u6d3b\u4ee5\u53ca\u591a\u60ac\u6d6e\u7a97\u5171\u5b58\u3002\u9002\u914d iOS 15\u201327\u3002",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "GlobalRefresh is a utility tool that uses the iOS Picture-in-Picture mechanism to display a floating window on the screen and increase the refresh rate. It is designed to provide high refresh rate support for scenarios that do not natively support it.",
   "features": [
-   "\u540e\u53f0\u4fdd\u6d3b",
-   "\u591a\u60ac\u6d6e\u7a97\u5171\u5b58",
-   "\u81ea\u5b9a\u4e49\u5927\u5c0f"
+   "Floating window",
+   "High refresh rate",
+   "Picture-in-Picture support"
   ],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "8fe72da54896fcc702b1cf3d4695b42e71cc59575c2272e8cf2bbda829a28f7e",
-  "subtitle": "GlobalRefresh - \u753b\u4e2d\u753b\u60ac\u6d6e\u7a97",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5ed77e59fb4c8bceadd002916b8055377eeb22d87d51e6e87ad0b199a4d5aa9f",
+  "subtitle": "Global high refresh rate floating window tool",
   "tags": [
-   "\u753b\u4e2d\u753b",
-   "\u60ac\u6d6e\u7a97",
-   "\u4fdd\u6d3b",
-   "120hz"
+   "refresh rate",
+   "utility",
+   "display",
+   "floating window",
+   "tools"
   ]
  },
  "com.yoshisuga.activeGS": {
@@ -77162,6 +78846,26 @@
    "dynamic island",
    "photos",
    "utility"
+  ]
+ },
+ "com.zyfzsi.ninebotmirror": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Cast your phone screen to your Ninebot electric vehicle dashboard to bypass the original vehicle widgets and display vehicle information. This is an unofficial open source project and is not affiliated with Ninebot. It is an unsigned IPA and requires signing before installation.",
+  "features": [
+   "Open source",
+   "Screen casting",
+   "Dashboard display"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c8594991818c1444f700adbffabf3c8f73875f46ddc2dd695d7901f8be1ba267",
+  "subtitle": "Cast your phone screen to your Ninebot dashboard",
+  "tags": [
+   "ninebot",
+   "dashboard",
+   "screen cast",
+   "electric vehicle",
+   "utilities"
   ]
  },
  "com.zynga.FarmVille2CountryEscape": {
@@ -79765,6 +81469,22 @@
    "backup"
   ]
  },
+ "cz.radys.impostor": {
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Free Czech party mini game built with Flutter. This is an unsigned IPA file and requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5cfaed76a5abd5d886b5224b538797a12431bd130d478938ce0bafbb00fb94b1",
+  "subtitle": "Free Czech party mini game",
+  "tags": [
+   "party",
+   "game",
+   "flutter",
+   "czech",
+   "ipa"
+  ]
+ },
  "dance.fitness.app": {
   "category": "lifestyle",
   "date": "2026-10-20",
@@ -80145,6 +81865,28 @@
    "minipaper"
   ]
  },
+ "design.tyncherov.molti": {
+  "category": "lifestyle",
+  "date": "2026-12-28",
+  "description": "Native iOS client in SwiftUI available in Russian and English. Includes 37 topics across UX/UI and QA, 226 lessons, and over 2,300 questions based on sources like NN/g, Apple HIG, Material 3, W3C, Figma Help, and ISTQB. Features 8 interactive mechanics, over 613 SVG illustrations, a 5-step learning path, a 6-axis skill radar, and a professional exam. Track progress with spaced repetition for mistakes, a calendar, streak protection, 12 collectible 3D awards, an animated mascot, Dynamic Island support, progress sync with Telegram, card sharing, widgets, and Spotlight search. Free and without ads.",
+  "features": [
+   "No Ads",
+   "Offline Capable",
+   "Widgets",
+   "Spotlight Search"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "536e00fff07c18a2dcac42b9d20a797683045dea5b1a8d6ff1fd3a06d18af2f1",
+  "subtitle": "UX/UI and QA learning app",
+  "tags": [
+   "ux",
+   "ui",
+   "qa",
+   "learning",
+   "design",
+   "testing"
+  ]
+ },
  "design.vek.colorGearX": {
   "category": "utilities",
   "date": "2026-10-18",
@@ -80345,6 +82087,51 @@
    "utility"
   ]
  },
+ "dev.catloc.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "CatLoc is a three-in-one location tool for iPhone that combines peripheral positioning, virtual positioning, and a built-in local development VPN tunnel. It supports map point selection, joystick control, route playback, and GPX file import and export with a Chinese interface. Requires iOS 18 or later.",
+  "features": [
+   "Peripheral positioning",
+   "Virtual positioning",
+   "Local dev vpn",
+   "Map point selection",
+   "GPX import export"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "82d57f43162bb0e21c8790bd2f255f8f5f1039e79212246f5d1ed6c170130ee9",
+  "subtitle": "iPhone location tool for peripheral and virtual positioning",
+  "tags": [
+   "location",
+   "gps",
+   "vpn",
+   "developer",
+   "tool",
+   "navigation"
+  ]
+ },
+ "dev.dragonfly.app": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Dragonfly is a native video streaming and IPTV live broadcast client. It is compatible with TVBox and CatVod subscription configurations as well as M3U live sources. Users must provide their own subscriptions. This is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "IPTV live broadcast",
+   "TVBox compatible",
+   "CatVod compatible",
+   "M3U playlist support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0edf49afb6696068f322dbbef9a63694bfa7aba66e10b6ce8ba975c72c55a2f8",
+  "subtitle": "IPTV and video streaming client",
+  "tags": [
+   "iptv",
+   "streaming",
+   "video",
+   "client",
+   "player",
+   "media"
+  ]
+ },
  "dev.espressu.EspressU": {
   "category": "games",
   "date": "2026-11-18",
@@ -80386,6 +82173,20 @@
    "ipad",
    "mangadex",
    "sync"
+  ]
+ },
+ "dev.fusionapp.Fusion": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Fusion.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3dd931cc7879016a1abad484e2ff91f16892cc1409fba2a4b4dcc0e952abdda4",
+  "subtitle": "Fusion app",
+  "tags": [
+   "fusion",
+   "developer",
+   "tool"
   ]
  },
  "dev.huichen.atlas": {
@@ -80571,6 +82372,29 @@
    "statically recompiled"
   ]
  },
+ "dev.kryvanta.idesk": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Get a desktop mode for iPhone and iPad featuring movable windows, a browser, files, and widgets. Run IPA applications on an external screen or within the browser without jailbreaking your device. Unsigned IPA files require signing before installation.",
+  "features": [
+   "Movable windows",
+   "External screen support",
+   "Browser",
+   "File manager",
+   "Widgets"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e866585bca99d4b208b406af240fa5cc9d19fd66d4ea8063afb455f055062c1a",
+  "subtitle": "Desktop mode for iPhone and iPad",
+  "tags": [
+   "desktop",
+   "windows",
+   "files",
+   "browser",
+   "widgets",
+   "ipa"
+  ]
+ },
  "dev.leoestremadoyro.AnimeTracker": {
   "category": "entertainment",
   "date": "2026-10-15",
@@ -80588,20 +82412,19 @@
   ]
  },
  "dev.linuxrunner.app": {
-  "category": "developer",
-  "date": "2026-12-04",
-  "description": "LinuxRunner brings ARM64 Linux userspace to iPhone and iPad through a custom instruction interpreter, an optional JIT engine and a Linux compatibility layer. Run Linux applications, explore desktop environments and take your workspace to an external display.",
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Run ARM64 Linux programs and desktop environments on iOS. No jailbreak, virtual machine, or JIT required.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "fd6737f5afd4652daae91e7509888fd2b224407d2b5544ca88a7772f99e96b0a",
-  "subtitle": "Run ARM64 Linux apps on iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "291d890984420b996a81335221f385e6ac31ba4a40253984d0c98f106e6b45c4",
+  "subtitle": "Run ARM64 Linux programs and desktop environments",
   "tags": [
    "linux",
    "arm64",
-   "jit",
-   "compatibility",
+   "desktop",
    "terminal",
-   "development"
+   "emulator"
   ]
  },
  "dev.lyra.app": {
@@ -80663,23 +82486,19 @@
  },
  "dev.melee.melee-pc.KMT3995P5V": {
   "category": "games",
-  "date": "2026-12-04",
-  "description": "A native port of Super Smash Bros. Melee (NTSC-U 1.02) built from the decompilation project, with modern rendering and quality-of-life options. You must provide your own dump of the original game disc to play; no game data is included.",
-  "features": [
-   "Modern rendering",
-   "Quality-of-life options",
-   "Requires game disc dump"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "43cd29b6f644bac2c7662a160f081e20db6b65908cbc5408f006c421da630761",
-  "subtitle": "Native port of Super Smash Bros. Melee",
+  "date": "2026-12-28",
+  "description": "Melee-PC is a native port of Super Smash Bros Melee, currently in the beta stage. Rollback netcode has not been implemented yet. Users must provide their own game files to play.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "fdb6ee06f136fd211bdce9b3b568396a4fadd3714def82cc69c70c00d15b916d",
+  "subtitle": "Native port of Super Smash Bros Melee",
   "tags": [
    "melee",
    "smash",
-   "port",
-   "decomp",
    "nintendo",
-   "fighting"
+   "fighting",
+   "port",
+   "beta"
   ]
  },
  "dev.mineek.MuffinStoreJailed": {
@@ -80944,23 +82763,23 @@
  },
  "dev.twilitrealm.dusk": {
   "category": "games",
-  "date": "2026-12-18",
-  "description": "Dusklight is a reverse-engineered reimplementation of Twilight Princess. It aims to be as accurate as possible to the original while also providing new options, enhancements, and tools to customize your experience. Dusklight does not provide any copyrighted assets. You must provide your own copy of the original game. At a minimum, Dusklight requires a GPU with support for D3D12, Vulkan 1.1+, or Metal. For older devices, best-effort support is provided for D3D11 and OpenGL ES (Android), but will not achieve full accuracy or performance. Your experience with specific hardware, operating systems, and drivers may vary. Dusklight currently supports all commercial discs except for Wii's Korean re\u2026",
+  "date": "2026-12-28",
+  "description": "Dusklight is a reverse-engineered reimplementation of The Legend of Zelda: Twilight Princess, running natively on iOS and Mac. It features high-definition rendering and modern controller support. Users must provide their own game resource files.",
   "features": [
-   "Accurate to original",
-   "New options",
-   "Enhancements",
-   "Customization tools"
+   "Native iOS and Mac support",
+   "High-definition rendering",
+   "Modern controller support"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "746a45c076a3ecb9fe12af7a7c1fdd741950e3f59a7bc2f9df15e472be48b7d3",
-  "subtitle": "Reverse-engineered reimplementation of Twilight Princess",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "34ea2cbe72d747f230b42cd8a138c0d38f21f7872da9d518d1a97ef33b3beef3",
+  "subtitle": "Zelda Twilight Princess engine for iOS and Mac",
   "tags": [
-   "twilight princess",
-   "reimplementation",
-   "emulator",
-   "game",
-   "zelda"
+   "zelda",
+   "twilight",
+   "princess",
+   "engine",
+   "gaming",
+   "retro"
   ]
  },
  "dev.vita3k.Vita3KIos": {
@@ -81763,6 +83582,26 @@
    "workout",
    "tracker",
    "health"
+  ]
+ },
+ "fr.horizon.app": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Paste or share a public link, choose video or audio, and your iPhone handles the rest directly without a server, advertisements, or account creation. Videos are saved to the Photos app, while audio files remain stored within Horizon and the Files app. This tool is intended for saving your own content or media you have the legal right to copy. Horizon is not affiliated with any of the supported websites.",
+  "features": [
+   "No Ads",
+   "No Account Required",
+   "Direct Download"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e872e635ea4894e7bc467f46082aad7b63f093141b1f9db4e9c161d321271a58",
+  "subtitle": "Download videos and audio from public links",
+  "tags": [
+   "video",
+   "audio",
+   "download",
+   "link",
+   "media"
   ]
  },
  "fr.moblo": {
@@ -83132,6 +84971,29 @@
    "patched"
   ]
  },
+ "io.github.a126800.hoardy": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Hoardy is a third-party native SwiftUI rewrite of the desktop bookmark tool for iPhone. Save links, organize them by collection tags, use a private space, and manage drafts across four platforms. All data is stored locally on your device with support for export and backup. This is an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "Save links",
+   "Collection tags",
+   "Private space",
+   "Four platform drafts",
+   "Local data backup"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e7f1f2d5cced41006bed294111cf2db9f618fcafd8746981f4a427894731ad08",
+  "subtitle": "Native desktop bookmark tool rewritten for iPhone",
+  "tags": [
+   "bookmarks",
+   "links",
+   "organizer",
+   "privacy",
+   "drafts",
+   "backup"
+  ]
+ },
  "io.github.accretionmods.thewandererplus": {
   "category": "games",
   "date": "2026-11-07",
@@ -83197,6 +85059,48 @@
    "ios"
   ]
  },
+ "io.github.brainer00.eirenyu": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Manage your manga library, track reading progress, and discover manga, webtoons, and light novels with this open-source unofficial client for MangaBaka. This is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Open source",
+   "Library management",
+   "Reading progress tracking",
+   "Discovery for manga and light "
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b26d265a81bcdd77b66cc19d76b2e795fe19a705b2ce630804740406c7b2bd68",
+  "subtitle": "Unofficial MangaBaka client for manga and novels",
+  "tags": [
+   "manga",
+   "reader",
+   "comics",
+   "library",
+   "tracker",
+   "client"
+  ]
+ },
+ "io.github.brainer00.mangabaka-ios": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Independently maintained open-source iOS application designed for the MangaBaka tracking platform. Access and manage your reading progress directly from your mobile device.",
+  "features": [
+   "Open Source",
+   "MangaBaka Integration",
+   "Reading Tracker"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "dcd00f0f477d68ddf7ceaabd420518d23001f7253475f3a53e38e543832c530e",
+  "subtitle": "Open-source MangaBaka tracking client",
+  "tags": [
+   "mangabaka",
+   "manga",
+   "tracker",
+   "open source",
+   "reader"
+  ]
+ },
  "io.github.bthuner.gase": {
   "category": "games",
   "date": "2026-10-25",
@@ -83219,20 +85123,26 @@
   ]
  },
  "io.github.ccch1mneyyy.dshgo": {
-  "category": "utilities",
-  "date": "2026-12-18",
-  "description": "DSH Go is a community iOS app distributed as a stable upstream IPA. It was automatically discovered using GitHub popularity and recent-activity signals, with 61,838 repository stars at the time of addition (this is not a user rating). The app is not security-audited or endorsed; review the upstream project before installing.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "331006a930302c8221cc0c60c5424c1bc57c420ab3f388fe5f7b2280a1a3e4e8",
-  "subtitle": "Community iOS app distributed as stable upstream IPA",
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "dsh-go brings DeepSeek Harness to your mobile device. You can run it locally or remotely connect and control DSH sessions on your computer. Key capabilities include viewing task progress, switching sessions, sharing extensions, and home screen widgets. Built with Flutter, the iOS version is currently in active development, and user feedback is welcome for any issues encountered.",
+  "features": [
+   "Run locally",
+   "Remote control",
+   "Task progress",
+   "Session switching",
+   "Widgets"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a1adb5ee6a88e808f0ac3e3aa84b04bfc1ceb94eec694a5c55e113ab017467dc",
+  "subtitle": "Run and remote control DeepSeek Harness on mobile",
   "tags": [
-   "ios",
-   "community",
-   "ipa",
-   "github",
-   "upstream",
-   "app"
+   "deepseek",
+   "harness",
+   "remote",
+   "developer",
+   "flutter",
+   "utility"
   ]
  },
  "io.github.clabeuhtegrite.cartouche": {
@@ -83291,6 +85201,22 @@
    "gameboy",
    "nds",
    "gba"
+  ]
+ },
+ "io.github.dragonemprorx90.omnidive": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Control your iPhone using voice commands. This app is a modified version based on Stardive, designed for iOS 18. Please note that this is a third-party modified version and an unsigned IPA file that requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "e3cd0f69975735fd4ee8cb57584d19815dd843c04e32b2f715109ed750db59c5",
+  "subtitle": "Voice control for iPhone",
+  "tags": [
+   "voice control",
+   "stardive",
+   "ios 18",
+   "ipa",
+   "utilities"
   ]
  },
  "io.github.dynnx.harbor": {
@@ -83414,6 +85340,26 @@
    "apps"
   ]
  },
+ "io.github.janhurn9400.FlyEQ": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "FlyEQ is a companion app for Airoha AB157x chip earphones. It provides battery level monitoring, noise cancellation mode control, and a true equalizer adjustment. Please note this is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Battery level",
+   "Noise cancellation",
+   "Equalizer adjustment"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "063b063d5a2f850a9e6dba0519a0331e1e28d2f3da8bfe35e64185812ee4a83e",
+  "subtitle": "Companion app for Airoha AB157x chip earphones",
+  "tags": [
+   "earphones",
+   "audio",
+   "equalizer",
+   "bluetooth",
+   "utility"
+  ]
+ },
  "io.github.jatsrahul.oss.aiengine": {
   "category": "utilities",
   "date": "2026-12-21",
@@ -83483,23 +85429,21 @@
  },
  "io.github.johnny901901901.applesauce": {
   "category": "games",
-  "date": "2026-11-24",
-  "description": "Applesauce is an unofficial port that lets you play 32-bit iPhone games on modern devices. It includes two emulator cores: HyperHLE v1.0.6 and touchHLE 0.2.3. You can choose which core runs each game. This app is an unaffiliated fork, endorsed by neither project. JIT must be enabled for each new app process. No games are included.",
+  "date": "2026-12-28",
+  "description": "Applesauce enables support for playing older 32-bit iOS games on modern iPhones. It does not require a jailbreak, but running the app requires JIT to be enabled. This app is designed for playing early iPhone exclusive games and reliving retro mobile gaming experiences.",
   "features": [
-   "Two emulator cores",
-   "Choose core per game",
-   "No games included"
+   "No Jailbreak Required",
+   "JIT Support"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "0c8de246998ce6259aff324d50f9cc4f0f8d18e14b5ec84734d690b68d0dcfbb",
-  "subtitle": "32-bit iPhone game emulator for modern iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "08c08070fba52612e82c1ab1385f7c1d6bb34efd59bdac35c8b22127b149e772",
+  "subtitle": "Run 32-bit classic iOS games on modern iPhones",
   "tags": [
+   "classic",
+   "games",
    "emulator",
    "32-bit",
-   "iphone",
-   "games",
-   "hyperhle",
-   "touchhle"
+   "retro"
   ]
  },
  "io.github.johnny901901901.applesauce.skateitfix": {
@@ -83758,17 +85702,24 @@
  },
  "io.github.reefbarman.iplay5": {
   "category": "entertainment",
-  "date": "2026-11-25",
-  "description": "Play with on-screen virtual controls or a supported controller such as a DualSense, Xbox, Backbone, or GameSir. By default, virtual controls stay out of the way while a controller is connected. Stream your PS5 to your iPhone over Wi-Fi with hardware HEVC/H.264 decoding, Metal, HDR, up to 1080p60, game controller support, controller or phone gyro, touchscreen as the DualSense touchpad, automatic console discovery and PSN sign-in for linking. Tuned for the iPhone Duo's inner screen and works on any iPhone running iOS 17 or later.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "b915e07545b7a2dbaf5a1d0c79f122945660610dc2b2fbd6966943efdbb4673a",
-  "subtitle": "Play & Stream on Your Phone",
+  "date": "2026-12-28",
+  "description": "iPlay5 is an open source client based on chiaki-ng designed to stream your PS5 to your iPhone over a local network. It supports DualSense and other game controllers, HEVC and HDR video, and streaming resolutions up to 1080p at 60 frames per second. Please note that this is an unsigned IPA file and requires signing before installation on your device.",
+  "features": [
+   "Local network streaming",
+   "Controller support",
+   "HEVC and HDR",
+   "Up to 1080p60"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "30bb154bf451e2afadeba5cec519cd2781b36ba9ea273196dc7d197d01f92cad",
+  "subtitle": "Open source PS5 remote play client",
   "tags": [
-   "play",
-   "stream",
    "ps5",
-   "iphone"
+   "remote play",
+   "streaming",
+   "chiaki",
+   "gaming",
+   "client"
   ]
  },
  "io.github.reefbarman.iplaynow": {
@@ -83915,6 +85866,22 @@
    "game"
   ]
  },
+ "io.github.stivengjekaj.asabunko": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "A calm reader for manga, comics, light novels, and web novels. Supports OPDS, LNReader, Suwayomi, Aidoku, and Pape.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "294f7656cb1b38d7614e0667485e01f2231d9c812da04a246a0d23e88a881e05",
+  "subtitle": "Reader for manga, comics, and novels",
+  "tags": [
+   "reader",
+   "manga",
+   "comics",
+   "novels",
+   "books"
+  ]
+ },
  "io.github.thatguymcd.dkrr.ios": {
   "category": "games",
   "date": "2026-12-07",
@@ -83959,6 +85926,23 @@
    "statistics",
    "episodes",
    "sync"
+  ]
+ },
+ "io.github.touhougo.chogumi": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Chogumi is an unofficial third-party iOS client for Bangumi, available at bgm.tv. This is a pre-release version that requires iOS 26. The application is distributed as an unsigned IPA file and must be signed before installation on your device.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "28e42512f6dcae83e4432db79cd8e714ce5bd1e114b04246121d061102fb918d",
+  "subtitle": "Third-party iOS client for Bangumi",
+  "tags": [
+   "bangumi",
+   "client",
+   "anime",
+   "manga",
+   "tracker",
+   "unofficial"
   ]
  },
  "io.github.twoplay.stashtube": {
@@ -84449,6 +86433,23 @@
    "remastered",
    "game",
    "ios"
+  ]
+ },
+ "io.motohub.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "\u628a iPhone \u7684\u5bfc\u822a\u4e0e\u9a91\u884c\u6570\u636e\u6295\u5230\u6469\u6258\u8f66\u81ea\u5e26\u5c4f\u5e55\u4e0a\uff0c\u652f\u6301 CFMOTO\u3001Voge\u3001Zontes \u7b49\u591a\u54c1\u724c EasyConn \u4eea\u8868\u3002\u4ec5\u53d1\u5e03\u5305\u4ed3\u5e93\u3001\u65e0\u6e90\u7801\u3002\u672a\u7b7e\u540d IPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "dd3a63cb3c4557a2869588edfc41b88cfeae33bbf29b1b2c95987d55b3fa7506",
+  "subtitle": "\u6295\u5c04 iPhone \u5bfc\u822a\u4e0e\u9a91\u884c\u6570\u636e\u5230\u6469\u6258\u8f66\u5c4f\u5e55",
+  "tags": [
+   "\u6469\u6258\u8f66",
+   "\u5bfc\u822a",
+   "\u6295\u5c4f",
+   "\u4eea\u8868\u76d8",
+   "easyconn",
+   "ipa"
   ]
  },
  "io.movieclaw.app": {
@@ -86179,6 +88180,45 @@
    "offline"
   ]
  },
+ "local.autosign.store": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Native iOS client that works with AutoSign on a local network Mac to install, update, and renew applications, as well as manage app sources. Requires your own Mac and unsigned IPA files.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c8a8ca1f631e5130274e49a69ca451cecd4c7de976a2a110f76311ebc42e2778",
+  "subtitle": "Manage app installation and signing via local Mac",
+  "tags": [
+   "autosign",
+   "ipa",
+   "signing",
+   "utilities",
+   "management"
+  ]
+ },
+ "local.lily.ios": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Lily is a native SwiftUI third-party client for YouTube Music. It is an unofficial application and not a modified build. Features include seamless playback, time-synced lyrics, offline downloads, an equalizer, and a sleep timer. Requires iOS 26.0 or later.",
+  "features": [
+   "Seamless Playback",
+   "Synced Lyrics",
+   "Offline Downloads",
+   "Equalizer",
+   "Sleep Timer"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cd4a2c3976149ea79817328b964825ff10dc48730c81a87c0d2feeb952b5578c",
+  "subtitle": "YouTube Music client with lyrics and downloads",
+  "tags": [
+   "music",
+   "streaming",
+   "player",
+   "client",
+   "offline",
+   "songs"
+  ]
+ },
  "local.tolkara.app": {
   "category": "developer",
   "date": "2026-11-08",
@@ -86254,6 +88294,27 @@
    "save",
    "backup",
    "firmware"
+  ]
+ },
+ "m.c.g.a.i-iwara": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Unofficial Iwara cross-platform client built with Flutter, supporting video browsing and playback. This is an open source project. The distributed IPA file is unsigned and requires signing before installation on your device.",
+  "features": [
+   "Open Source",
+   "Cross Platform",
+   "Browse Media",
+   "Video Playback"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "17ec6ca12e62794db6f08575e187cfdf4deede34ab5b30c593866802df11b0a7",
+  "subtitle": "Unofficial Iwara cross-platform client",
+  "tags": [
+   "iwara",
+   "client",
+   "video",
+   "flutter",
+   "opensource"
   ]
  },
  "mad.royale.tanks": {
@@ -101160,20 +103221,19 @@
   ]
  },
  "me.oatmealdome.DolphiniOS-njb-patreon-beta": {
-  "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "DolphiniOS is a port of the Dolphin Emulator to iOS and iPadOS. For installation instructions and downloads, check our website. The upstream project is at https://github.com/OatmealDome/dolphin-ios. IPA downloads are linked to the official GitHub Release assets. Users must sign and install the app themselves.",
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "DolphiniOS is an iOS port of the Dolphin emulator for GameCube and Wii. This version runs without requiring a jailbreak. Please note that the stable release has been discontinued and this is now a beta channel version.",
   "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "88d24042c1497156875bd698a93e7894999520f6b556780c039de82f673b59c0",
-  "subtitle": "Dolphin Emulator for iOS and iPadOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "22a59fe36a8f6ed00e288dee7460feecd71259cbb686ce9889bb2021449bf89a",
+  "subtitle": "GameCube and Wii emulator for iOS",
   "tags": [
    "emulator",
-   "dolphin",
-   "ios",
-   "ipados",
    "gamecube",
-   "wii"
+   "wii",
+   "gaming",
+   "beta"
   ]
  },
  "me.oatmealdome.DolphiniOS-ts-patreon-beta": {
@@ -101238,25 +103298,23 @@
  },
  "me.rrmm.douduo": {
   "category": "social",
-  "date": "2026-12-04",
-  "description": "DouDuo is an open-source, free third-party client for Douyin (not official). Built with native SwiftUI, it supports iPhone Duo foldable screens, iPad, and regular iPhone. The installation package is an unsigned IPA that requires signing with your own certificate. It is intended for personal learning and communication only.",
+  "date": "2026-12-28",
+  "description": "Open source free third party Douyin client, written in native SwiftUI. Supports iPhone Duo foldables, iPad and standard iPhone. The installation package is an unsigned IPA and requires signing with your own certificate. For personal study and communication only.",
   "features": [
    "Open Source",
    "Free",
-   "Native SwiftUI",
-   "Supports Foldable iPhone",
-   "Supports iPad"
+   "Native SwiftUI"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "ead796632e969c2d4b8edb0d1b02c353eb7d9a60a77e878f9cb8e1c6d09ffcb8",
-  "subtitle": "Open-source third-party Douyin client",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9534032f3c45111d66b8c2a6d76f49b9ceb261676596ee16d132faa3d7d2b890",
+  "subtitle": "Open source third party client for Douyin",
   "tags": [
    "douyin",
    "client",
    "swiftui",
-   "open-source",
-   "ipa",
-   "third-party"
+   "ipad",
+   "foldable",
+   "social"
   ]
  },
  "me.rrmm.hongguo": {
@@ -102886,6 +104944,23 @@
    "android"
   ]
  },
+ "nl.madebypatrick.apps2samsung": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "One-click app installer for Samsung TVs, projectors and smart monitors running Tizen. Install popular applications such as Jellyfin and Moonlight directly to your Samsung smart devices.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3ef2390cd69a363c918355ec6cee34b5275976a97b95a48107b3d7824faa327b",
+  "subtitle": "One-click app installer for Samsung displays",
+  "tags": [
+   "samsung",
+   "installer",
+   "tizen",
+   "tv",
+   "jellyfin",
+   "moonlight"
+  ]
+ },
  "nl.netsecnederland.RadioCarPlay": {
   "category": "utilities",
   "date": "2026-11-04",
@@ -102972,21 +105047,17 @@
  },
  "novadev.iram-plus": {
   "category": "utilities",
-  "date": "2026-12-17",
-  "description": "Grant sideloaded apps the Increased Memory Limit and Extended Virtual Addressing entitlements directly on device. Sign in with the Apple Account that signed the apps, pick an app and add the entitlement, then reinstall it. Works only with apps signed by an Apple account, not with enterprise certificates.",
-  "features": [
-   "On-device entitlement modifica",
-   "Supports Increased Memory Limi",
-   "Supports Extended Virtual Addr"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "07468b3cf6004de86cffcb20e5f34cb97314165463ea38680143a9814501a1fe",
-  "subtitle": "Add memory entitlements to sideloaded apps",
+  "date": "2026-12-28",
+  "description": "iRAM+ is designed to grant the Increased Memory Limit permission to your sideloaded applications. This allows apps that are normally restricted by system memory limits to utilize more RAM. It is well suited for running memory-intensive tools such as emulators and virtual machines.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1e5898bc46785695c84d6648f5aedadb2facdf05a2f486efc7bf08c52ef2f529",
+  "subtitle": "Enable increased memory limit for sideloaded apps",
   "tags": [
-   "sideloading",
-   "entitlements",
    "memory",
-   "ios",
+   "ram",
+   "sideload",
+   "emulator",
    "utility"
   ]
  },
@@ -103233,6 +105304,27 @@
    "chaos"
   ]
  },
+ "opensource.jasmine": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Jasmine is a third-party cross-platform client for JM Comic, supporting iOS, macOS, Android, Windows, and Linux. Browse, search, and download content for offline reading with a Chinese interface. This application is open source and free. It is provided as an unsigned IPA file and requires self-signing for installation.",
+  "features": [
+   "Open Source",
+   "Offline Reading",
+   "Cross Platform",
+   "Free"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "22eddfbafe2a9cb96c765b79ecef0e033d68271be4d09bc16983385868bf8a4d",
+  "subtitle": "Third-party client for JM Comic",
+  "tags": [
+   "comic",
+   "reader",
+   "manga",
+   "client",
+   "offline"
+  ]
+ },
  "opensource.pansy": {
   "category": "photo-video",
   "date": "2026-11-02",
@@ -103347,24 +105439,23 @@
  },
  "org.animeko.animeko": {
   "category": "entertainment",
-  "date": "2026-12-24",
-  "description": "Animeko is an anime tracking and streaming platform that combines search, watch list management, and playback with community comments. It supports Bangumi cloud collection synchronization, offline caching, BitTorrent playback, and cloud comment filtering. The application is built using 100% Kotlin and Compose Multiplatform.",
+  "date": "2026-12-28",
+  "description": "Animeko is a comprehensive anime tracking and viewing platform featuring Danmu comments. It supports Bangumi cloud collection synchronization, offline caching, BitTorrent downloads, and cloud Danmu filtering. The app is built using Kotlin and Compose Multiplatform.",
   "features": [
-   "Bangumi cloud sync",
-   "Offline caching",
-   "BitTorrent support",
-   "Comment filtering"
+   "Bangumi Sync",
+   "Offline Caching",
+   "Torrent Downloads",
+   "Danmu Filtering"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c1ccd91c6fb013c0fc3aae803b1bf780d1f2856fc3ccf22b382d1f708477be9f",
-  "subtitle": "Discover, track, and stream anime with community comments",
+  "src_hash": "5ca22fc1c9803d5c8d5dcadc3f2c690a0a1bdc34806d1de17f37a0dcc30400ca",
+  "subtitle": "Anime streaming platform with cloud sync and downloads",
   "tags": [
    "anime",
-   "tracker",
    "streaming",
-   "torrent",
-   "bangumi",
-   "kotlin"
+   "tracker",
+   "download",
+   "video"
   ]
  },
  "org.borrowedcache.ultimate531": {
@@ -103515,24 +105606,25 @@
  },
  "org.d2rmobile.app": {
   "category": "games",
-  "date": "2026-10-24",
-  "description": "D2R Mobile enables offline play for Diablo II: Resurrected. Play using touch controls or a controller. Features include one-tap Runewords, 100-level Greater Rifts, and Reign of the Warlock. Built natively with ARM, Metal, and Vulkan support. The software is open source and requires you to provide your own Switch game files.",
+  "date": "2026-12-28",
+  "description": "D2R Mobile allows Diablo 2 Resurrected to run offline on iPhone, iPad and Apple Silicon Mac with a native ARM build. Users must provide their own legitimate game files, as the program does not include any game resources.",
   "features": [
+   "Native ARM Build",
    "Offline Play",
-   "Controller Support",
-   "Touch Controls",
-   "Open Source"
+   "iPhone Support",
+   "iPad Support",
+   "Mac Support"
   ],
-  "model": "gemini:gemini-3.5-flash",
-  "src_hash": "3a0791a4bf5febf1f61d09ecb61a42894fe112ff6d65dde4dca8d665acf79de5",
-  "subtitle": "Play Diablo II: Resurrected offline",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "85df1b14d1f733739f30ecdf61f40648c0460ade34e8befd4573c826a7b84bd5",
+  "subtitle": "Play Diablo 2 Resurrected on iPhone, iPad and Mac",
   "tags": [
    "diablo",
-   "resurrected",
-   "d2r",
+   "rpg",
    "offline",
-   "controller",
-   "switch"
+   "gaming",
+   "arm",
+   "utility"
   ]
  },
  "org.darkreader.DarkReaderSafari": {
@@ -103919,22 +106011,19 @@
  },
  "org.ipawatch.app": {
   "category": "utilities",
-  "date": "2026-12-18",
-  "description": "IPA Watch subscribes to GitHub Releases and tracks IPA releases for selected iOS apps. It is developed by Amer Alotaibi and is based on the upstream project at https://github.com/ahalotaibi/IPA-Watch.",
-  "features": [
-   "GitHub Releases tracking",
-   "IPA release notifications"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "10604f5df7d03137a69f9edaa9b651af4e53935cc79aa7c5255bceba4eb9ac83",
-  "subtitle": "Track iOS App IPA Releases via GitHub",
+  "date": "2026-12-28",
+  "description": "Track sideloaded iOS app releases and updates on GitHub. Receive notifications on your iPhone when new versions are available. Unsigned IPA files require signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6ec2b3d8b598d48999defc716afa2ff5f560cc15c7704c11e4ce2c4d40b21e45",
+  "subtitle": "Track GitHub iOS app updates",
   "tags": [
    "github",
-   "releases",
    "ipa",
-   "tracking",
+   "updates",
+   "tracker",
    "ios",
-   "utility"
+   "sideload"
   ]
  },
  "org.jellyfin.swiftfin": {
@@ -105368,6 +107457,22 @@
    "editor"
   ]
  },
+ "rs.ipatool.ios": {
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Search, purchase and download IPA files of App Store applications directly, including older and removed versions. This tool operates without JIT. Downloaded IPAs are unsigned and require signing before installation. Users must log in with their own Apple account to use the application.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b5257b623bcde1ea34f41de6d93346c92df5f2f50236bf1bc882a590ee8166f4",
+  "subtitle": "Search, buy and download App Store IPAs",
+  "tags": [
+   "ipa",
+   "download",
+   "app store",
+   "utility",
+   "apple"
+  ]
+ },
  "rs.robius.robrix": {
   "category": "social",
   "date": "2026-11-05",
@@ -106308,6 +108413,26 @@
    "opensource"
   ]
  },
+ "studio.blackpaw.appwright": {
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Build SwiftUI apps directly on your iPhone with optional AI agent assistance. Export as unsigned IPA files that require signing before installation through tools like SideStore.",
+  "features": [
+   "SwiftUI builder",
+   "AI agent assistance",
+   "Unsigned IPA export"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "73bf3fa03db1c2a05236dd78b4820a29fa32e63c3679458b7c12710c2c720bb8",
+  "subtitle": "Build SwiftUI apps on iPhone",
+  "tags": [
+   "swiftui",
+   "developer",
+   "coding",
+   "ipa",
+   "ai"
+  ]
+ },
  "studio.gameberry.idlehunter": {
   "category": "games",
   "date": "2026-11-25",
@@ -106764,44 +108889,67 @@
    "esp"
   ]
  },
+ "tv.bangumi.czy0729": {
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "Bangumi is a third-party iOS client for the bgm.tv anime and manga community. Manage your anime watching, collections, ratings, and reviews in one place. Keep track of entries for anime, books, music, and games with a Chinese language interface. Please note this is an unsigned IPA file and requires self-signing for installation.",
+  "features": [
+   "Track anime",
+   "Manage collections",
+   "Ratings and reviews",
+   "Chinese interface"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0258cbac234a1f5986f4537ac54fdefa9954baa8157cbaf9b6122f100f6b181d",
+  "subtitle": "Third-party iOS client for Bangumi bgm.tv",
+  "tags": [
+   "bangumi",
+   "anime",
+   "manga",
+   "tracker",
+   "client"
+  ]
+ },
  "tv.danmaku.bilianime": {
   "category": "utilities",
-  "date": "2026-12-16",
-  "description": "A tweak for the official BiliBili iOS app that adds SponsorBlock segment detection and auto-skip via dylib injection. Identifies sponsorship, self-promotion, interaction reminders, intros, outros, and off-topic segments. Each category can be set to skip, warn, or ignore. Segments appear as colored markers on the playback progress bar. Data sourced from the BiliBiliSponsorBlock project.",
+  "date": "2026-12-28",
+  "description": "BiliSponsorBlock is a plugin for the official Bilibili app that identifies, prompts, and automatically skips sponsored segments by injecting a dylib. Data is sourced from the BilibiliSponsorBlock project. Users need to inject this plugin into the Bilibili client themselves to use it.",
   "features": [
-   "SponsorBlock integration",
-   "Auto-skip segments",
-   "Category-based controls",
-   "Progress bar markers",
-   "Community-sourced data"
+   "Segment identification",
+   "Automatic skip",
+   "Prompt notifications"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "6c4b61bb0d6d2f2786e383271794d866dc0755803820e3d7b683f0543e8912e0",
-  "subtitle": "SponsorBlock plugin for BiliBili iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "19814b776adfbfb31167f95eeac2f16594de86aed414083b3c8bc5206ccce7ae",
+  "subtitle": "Skip sponsored segments in Bilibili",
   "tags": [
    "bilibili",
-   "sponsorblock",
-   "video-skip",
    "plugin",
-   "tweak",
-   "utility"
+   "sponsorblock",
+   "utilities",
+   "dylib"
   ]
  },
  "tv.onside.app": {
-  "category": "games",
-  "date": "2026-12-11",
-  "description": "Onside TV is a live sports scores and TV player app for iPhone. Formerly known as Nebulo, it lets you check scores and find which channel is showing a game on your own TV service. The app does not include any channels; you must sign in with M3U or Xtream credentials from your TV provider.\n\nSports coverage includes live scores, schedules, and standings for NFL, college football, NBA, WNBA, college basketball, MLB, NHL, soccer, F1, golf, tennis, MMA, and more. You can favorite teams, leagues, drivers, and golfers to see their next game or live score on the home screen. Team, league, and driver pages include schedules, results, standings, rosters, and stats.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "017b6ba3f816318d64f4ab17313c2592719bc308a70c5b9cb51781fc2b6e3478",
-  "subtitle": "Live sports scores and TV player in one app",
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "An open source sports scores and TV playback application for iOS. View real-time scores and watch matches using your own channel sources. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Open Source",
+   "Real-Time Scores",
+   "Custom Channel Sources",
+   "TV Playback"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5f499beedd7e19e84d14b1c5683753da4558efa398d08677e4a4cbaa0aee94d3",
+  "subtitle": "Sports scores and TV streaming app",
   "tags": [
    "sports",
    "scores",
    "tv",
-   "live",
-   "nfl",
-   "nba"
+   "streaming",
+   "open source",
+   "matches"
   ]
  },
  "tv.solea.player": {
@@ -107847,19 +109995,24 @@
  },
  "wow.caicai.coda": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Coda is a native SwiftUI music client for Mac, iPhone, and iPad. It allows you to search, favorite, and play music from multiple sources in one interface, including NetEase Cloud Music, QQ Music, KuGou Music, Qishui Music, and Bodian Music.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "491fdaf3d6f8faed38730869ef881fae5246fc192b5e059da49126673b3ae19f",
-  "subtitle": "SwiftUI music client for Mac, iPhone, iPad",
+  "date": "2026-12-28",
+  "description": "Coda is an independently maintained native music client. The app does not include built-in music platforms; users install third-party plugins in settings to connect audio sources, and available functions are determined by the plugins. Features include scrolling lyrics, playlists, downloads, and iCloud synchronization. The IPA is unsigned and requires signing before installation.",
+  "features": [
+   "Scrolling lyrics",
+   "Playlist support",
+   "Downloads",
+   "iCloud sync",
+   "Plugin system"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "04d653d42b34a75b668818dbfbd40bb8fd18b3786835ae4df7e6b2a2f9c71c7b",
+  "subtitle": "Native music client with plugin support",
   "tags": [
    "music",
-   "swiftui",
-   "mac",
-   "iphone",
-   "ipad",
-   "multi-source"
+   "client",
+   "player",
+   "plugins",
+   "audio"
   ]
  },
  "ws.hbang.Terminal3": {
