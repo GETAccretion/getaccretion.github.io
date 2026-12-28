@@ -140,7 +140,8 @@ On older devices, or if the full list loads slowly, use Accretion Core.
   stays live.
 - **No dead links.** Every download link is tested with each build, every 6 hours. A version
   whose file returns 404/410 is dropped at once and the app falls back to an older working
-  version or another source; if a whole host fails at once it gets one more check first. Hosts
+  version or another source; if a whole host fails at once it gets one more check first. A host that
+  is down altogether is dropped after two days without an answer. Hosts
   confirmed broken by hand go in `dead_hosts.txt` and skip that extra check. Every dropped link
   is retested on each build and the version comes back as soon as it works. An app with no
   working download left is hidden, and its page (and any old link to it) shows the closest apps
