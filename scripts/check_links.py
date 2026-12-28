@@ -37,7 +37,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from common import USER_AGENT, load_json, path, plausible_day, read_list, today
+from common import load_json, path, plausible_day, read_list, today
 
 DEAD_AFTER = 1
 DEAD_AFTER_HOST_WIDE = 2
@@ -45,6 +45,9 @@ DEAD_AFTER_SILENT = 8  # checks in a row without any answer from the whole host 
 HOST_WIDE_MIN_LINKS = 50
 HOST_WIDE_SHARE = 0.9
 DEAD_STATUS = {404, 410}
+# the name the download proxy asks with (workers/download-proxy/index.js): some hosts answer by name,
+# so asking with another one says nothing about the downloads people get
+DOWNLOAD_AGENT = "Accretion-Download/1.0"
 
 
 def dead_after(entry):
@@ -80,7 +83,7 @@ def unclear(url, reason):
 def status(url):
     """'alive', 'dead' or 'unknown' for one download URL."""
     for method, extra in (("HEAD", {}), ("GET", {"Range": "bytes=0-0"})):
-        req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT, **extra})
+        req = urllib.request.Request(url, method=method, headers={"User-Agent": DOWNLOAD_AGENT, **extra})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 r.read(1)
