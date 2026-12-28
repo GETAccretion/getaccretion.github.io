@@ -449,21 +449,18 @@
  },
  "Mailroom.Canary-iOS": {
   "category": "utilities",
-  "date": "2026-12-10",
-  "description": "Canary Mail is an email client with pro features unlocked. Some features may only work with TrollStore or jailbreak. Requires iOS 13.0 or later. Tweak by Ravand.",
+  "date": "2026-12-28",
+  "description": "Canary is an application featuring injected Pro functionality.",
   "features": [
-   "Pro features unlocked"
+   "Injected with Pro"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7f5376e6e5e18351845f12dad76d0e9dd1678bf0dcd3494658db94b087042ea1",
-  "subtitle": "Email app with pro features unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "14324958bbc3d1d435eac1326da00bf962c14326d94e9883086d9037935b3fc7",
+  "subtitle": "Pro version available",
   "tags": [
-   "email",
-   "mail",
+   "canary",
    "pro",
-   "unlocked",
-   "trollstore",
-   "jailbreak"
+   "utilities"
   ]
  },
  "MehmetCanAlaca.Pin-Travel": {
@@ -1740,25 +1737,19 @@
   ]
  },
  "app.intentchat": {
-  "category": "social",
-  "date": "2026-10-30",
-  "description": "Lingogram is a client based on Swiftgram with server-sided AI capabilities.\n\nKey features:\n- Ghost Mode for anonymous message reading and story viewing\n- Location spoofing\n- Screenshot capture allowed in restricted sections\n- No advertisements\n\nUsage and Troubleshooting:\n- Tap the Chats tab 5 times to access app settings.\n- To fix connection issues, turn off Allow Saving Protected Content.\n- If chats do not open, go to device Settings > Lingogram > Reset Metadata.",
-  "features": [
-   "No Ads",
-   "Ghost Mode",
-   "Location Spoof",
-   "No Screenshot Restriction"
-  ],
-  "model": "gemini:gemini-3.5-flash",
-  "src_hash": "b0e7cd93f6049f48e8c008f7178ba0861f57427e95da393a570d66a7ad5ce203",
-  "subtitle": "Swiftgram fork with AI features and privacy tools",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Lingogram is an alternative messaging client with AI IPA. This is the iOS installation file for the application.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7c3da3dac387e0cc8f20af9f18183d84e73f6306565ef9d6f19135a317b26c13",
+  "subtitle": "Alternative messaging client with AI IPA",
   "tags": [
-   "lingogram",
-   "swiftgram",
-   "ghost mode",
+   "messaging",
+   "client",
    "ai",
-   "chat",
-   "messaging"
+   "ipa",
+   "chat"
   ]
  },
  "app.introscape.com": {
@@ -1959,26 +1950,19 @@
   ]
  },
  "app.mangatan.mangatan": {
-  "category": "entertainment",
-  "date": "2026-11-10",
-  "description": "Watch anime and YouTube, and read manga and novels in one app. Look up words and save useful sentences without leaving your story. Access local videos, YouTube, manga, EPUBs, web novels, and podcasts. Understand content in context by looking up words with imported dictionaries, using on-device manga OCR, and working with interactive subtitles. Keep what matters by saving sentences with audio and images. Review using Manatan SRS with account sync, or export to Anki. Install the app to start with an automatically included dictionary, open any supported media, look up words, and save sentences while you go.",
-  "features": [
-   "Interactive Subtitles",
-   "Manga OCR",
-   "Dictionary Support",
-   "SRS Review",
-   "Anki Sync"
-  ],
+  "category": "developer",
+  "date": "2026-12-28",
+  "description": "Choose an SDK for media, flashcards, and audio changes. Use stable Rust to build WebAssembly components, verify exported interfaces, and write them to target components. Download a prebuilt CLI or install it from crates.io. Place WebM files beside a recording manifest named clips.json. Run cargo add manatan-audio-sdk in your Rust project to read original WebM bytes for specific entries from voices.mnaudio. Includes support for self-hosting and Flatpak packaging on Linux.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7e473968330ff708efea9dbd5720d5cc2ac46320bc26b1deaec4abb3e8423475",
-  "subtitle": "Watch, read, and learn with integrated tools",
+  "src_hash": "a2e317c6d2d4f94ba38a0889f2cb5c60c422436e15554930e40c112344366138",
+  "subtitle": "Audio and media SDK for Rust developers",
   "tags": [
-   "anime",
-   "manga",
-   "reader",
-   "dictionary",
-   "srs",
-   "learning"
+   "rust",
+   "sdk",
+   "audio",
+   "media",
+   "cli"
   ]
  },
  "app.mmap.mobile": {
@@ -3860,18 +3844,19 @@
   ]
  },
  "chat.bitchat": {
-  "category": "utilities",
-  "date": "2026-10-15",
-  "description": "bitchat is a decentralized messaging application created by @binnichtaktivsipas.",
+  "category": "other",
+  "date": "2026-12-28",
+  "description": "Bitchat is a decentralized Bluetooth mesh chat application. It allows you to communicate over Bluetooth mesh networks without requiring a traditional internet connection.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9fb1df6fdc1126b2f5b9c7701e54735051d2b9410242cfad79ecdfd3459cc4f6",
-  "subtitle": "Decentralized messaging tool",
+  "src_hash": "16adefc31c310351dba2b01b78e7e86ab38e69a20b383ffd6ee1cb8e49c5e644",
+  "subtitle": "Decentralized Bluetooth mesh chat",
   "tags": [
    "chat",
-   "messaging",
+   "bluetooth",
+   "mesh",
    "decentralized",
-   "communication"
+   "offline"
   ]
  },
  "club.boxbox.widgets-ios": {
@@ -4139,19 +4124,20 @@
   ]
  },
  "co.appnation.geniechat": {
-  "category": "utilities",
-  "date": "2026-10-25",
-  "description": "Genie AI Chat Pro provides access to ChatGPT Premium models through a third party application. This utility offers an alternative way to utilize advanced artificial intelligence chat capabilities.",
-  "features": [],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "9f0840ca375bca6b41c2a62b2df7ef294c24652c211f0d1089b3bc53daf3667b",
-  "subtitle": "Access ChatGPT Premium models through a third party app",
+  "category": "other",
+  "date": "2026-12-28",
+  "description": "Genie is an application that comes injected with Pro features.",
+  "features": [
+   "Pro"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d2d8db3b5bc406bd3b83f3028a2b773997995833542d5f710af80e68869aacdd",
+  "subtitle": "Pro version available",
   "tags": [
-   "ai",
-   "chat",
-   "gpt",
-   "assistant",
-   "utility"
+   "genie",
+   "pro",
+   "app",
+   "utilities"
   ]
  },
  "co.appnation.geniechat.watchapp": {
@@ -4172,15 +4158,15 @@
  },
  "co.appnation.interiordesigner": {
   "category": "other",
-  "date": "2026-10-15",
-  "description": "Arch is an application developed by Unknown developer, shared by @binnichtaktivsipas.",
+  "date": "2026-12-28",
+  "description": "Arch is an application injected with Pro features.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d955d0d3130819cdce7c316b0ace8a64c4b5e06e33fea372993993c2fcbe794a",
-  "subtitle": "An application by Unknown developer",
+  "src_hash": "2b959046ddb8ee13bfaf16755732c516ae1e17c749e9386a168c6434536a017b",
+  "subtitle": "Injected with Pro",
   "tags": [
    "arch",
-   "unknown developer",
+   "pro",
    "utility"
   ]
  },
@@ -5845,19 +5831,18 @@
  },
  "com.GLESign.HollowKnight": {
   "category": "games",
-  "date": "2026-10-27",
-  "description": "Hollow Knight v1.5.78.11833b5 ported to iOS. Requires iOS 11.0. Fixes crashes in some cutscenes. Explore hidden kingdoms, battle foes, and unlock new abilities in this atmospheric adventure.",
+  "date": "2026-12-28",
+  "description": "Play the Hollow Knight iOS port on your mobile device. This application brings the game experience to iOS, created by GLESign and developed in collaboration with HollowKnight x CyPwn.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "1364874ba1606cdabd8817d7d3361d67fa0e98fc18edb51d09b3c6c21fe607db",
-  "subtitle": "Port of Hollow Knight for iOS",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9f77cc077cff1c97ecd018f1b0800ca4932b2a70e8d6c436a399ed2365e5e597",
+  "subtitle": "Play the Hollow Knight iOS port",
   "tags": [
    "hollow knight",
-   "ios",
    "port",
-   "adventure",
-   "action",
-   "platformer"
+   "ios",
+   "game",
+   "action"
   ]
  },
  "com.GLESign.PlantsVsZombiesRH": {
@@ -5948,24 +5933,18 @@
   ]
  },
  "com.Impera.stickmanparty": {
-  "category": "games",
-  "date": "2026-11-06",
-  "description": "Stickman Party is a collection of four\u2011player stickman mini\u2011games. The app offers an in\u2011app purchase to acquire gems, coins and remove advertisements. It requires iOS 12.0 or later. A known workaround for launch freezes is to disable internet before opening the game and re\u2011enable it afterward.",
-  "features": [
-   "4\u2011Player",
-   "No Ads",
-   "In\u2011App Purchases"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e2e98ac8a61dde931e595aa77edaa3bc03fafdb57aa18232e95c621e11e940e7",
-  "subtitle": "4\u2011player stickman mini\u2011games",
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "StickmanParty is an application available from Karbin-Store. This app provides entertainment features centered around stickman themes. Use the application to access gameplay and party activities.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8aa5202b72e05fe8d0550101be2e1a4bb47d8d252b0d01418eab02f90434fe5b",
+  "subtitle": "StickmanParty application",
   "tags": [
    "stickman",
    "party",
-   "multiplayer",
-   "mini\u2011games",
-   "ios",
-   "games"
+   "games",
+   "entertainment"
   ]
  },
  "com.InputStreamPlayer": {
@@ -14656,23 +14635,20 @@
   ]
  },
  "com.charliemchapman.dark-noise": {
-  "category": "other",
-  "date": "2026-11-03",
-  "description": "Dark Noise provides ambient sound tracks for relaxation or focus. The tweak unlocks the subscription content. Version 3.4.6 is patched.",
-  "features": [
-   "Subscription Unlocked",
-   "Patched"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "80b28c477afa590b4faf0dea05cc1e062c6a553d754f99cfd68ee7b4d9f3f5e0",
-  "subtitle": "Ambient sounds with subscription unlocked",
+  "category": "lifestyle",
+  "date": "2026-12-28",
+  "description": "Dark Noise provides ambient soundscapes designed to help users with focus, relaxation, and better sleep.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "927c7535f3a6bad97b2f1a9173443146fe032da1eb802e901b414fcce8e7da6b",
+  "subtitle": "Ambient soundscapes for focus, relaxation, and sleep",
   "tags": [
    "ambient",
-   "sounds",
+   "sound",
    "noise",
-   "subscription",
-   "unlocked",
-   "patched"
+   "focus",
+   "relaxation",
+   "sleep"
   ]
  },
  "com.charliemonroe.Downie": {
@@ -22745,20 +22721,17 @@
   ]
  },
  "com.floatcamellia.prettyup": {
-  "category": "photo-video",
-  "date": "2026-11-03",
-  "description": "PrettyUp is an AI-powered body editor for video. Minimum iOS version 15.0 required. The source describes a method to access pro features by tapping buy then cancel.",
+  "category": "other",
+  "date": "2026-12-28",
+  "description": "PrettyUp is an application that comes injected with in-app purchases. It provides functionality as described in the source data without additional features or modifications.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d94eb9374cbf9f7aa5eed25608b6df0adc575cbaba7c9f361c5c0a13f6429e2e",
-  "subtitle": "AI Body Editor Video",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b8fa022e0a9765f6e96bc48fff0e1a4f03380edde0b0c73c3a7974fda22e615c",
+  "subtitle": "App utility with injected IAP",
   "tags": [
-   "ai",
-   "body",
-   "editor",
-   "video",
-   "photo-video",
-   "ios"
+   "prettyup",
+   "utility",
+   "iap"
   ]
  },
  "com.flowind.shae": {
@@ -24011,22 +23984,22 @@
   ]
  },
  "com.gamelounge.loopsie.ios": {
-  "category": "other",
-  "date": "2026-10-29",
-  "description": "Loopsie: AI Image Effects version 8.20.2. The tweak provides a subscription unlocked state. Published by @riftysIPAlibrary. Developer information not specified.",
+  "category": "photo-video",
+  "date": "2026-12-28",
+  "description": "LoopsiePro is an app that allows you to easily animate parts of your photos. This version is injected with Pro features, developed based on user requests.",
   "features": [
-   "Subscription Unlocked"
+   "Pro Version",
+   "Photo Animation"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a61c71955e9783faafd33cbfdcdf520ef7d6dd3c78f5e434c06852e0b0471983",
-  "subtitle": "AI image effects with subscription unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "7f22704282c17a27b869674a238cb4bf67be06303bba2b6f471620348c954ecf",
+  "subtitle": "Animate parts of your photos easily",
   "tags": [
-   "ai",
-   "image",
-   "effects",
-   "subscription",
-   "unlocked",
-   "photo"
+   "loopsiepro",
+   "animate",
+   "photos",
+   "pro",
+   "editor"
   ]
  },
  "com.gamepub.cc.i": {
@@ -28577,20 +28550,20 @@
  },
  "com.h3d2.1998cam": {
   "category": "photo-video",
-  "date": "2026-11-24",
-  "description": "1998 Cam is a vintage camera app with pro features unlocked. It requires iOS 15.6 or later.",
+  "date": "2026-12-28",
+  "description": "1998Cam is a vintage camera application that comes with Pro features injected. Capture photos with a retro aesthetic and style using the included professional tools and options.",
   "features": [
-   "Pro features unlocked"
+   "Pro features included"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "59514324c88aad4fc147e8eabe46921b486224ef13cfbd56565cf38698ddf5b3",
-  "subtitle": "Vintage Camera with Pro Features Unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "62cc23bd904806f632caa31d67a901a7fe7998eb95148089d12f7ca097161235",
+  "subtitle": "Vintage camera app with Pro features",
   "tags": [
-   "vintage",
    "camera",
+   "vintage",
+   "retro",
    "photo",
-   "pro",
-   "unlocked"
+   "pro"
   ]
  },
  "com.haaretz.TheMarker": {
@@ -36086,22 +36059,21 @@
   ]
  },
  "com.ipopapp.imagesearchfree": {
-  "category": "utilities",
-  "date": "2026-10-27",
-  "description": "Reverse Image Search App version 8.3 includes a Satella tweak that unlocks the subscription. The package is distributed by riftysIPAlibrary.",
+  "category": "other",
+  "date": "2026-12-28",
+  "description": "Reverse Image Search App with pro features unlocked. Click Pro at the top right and select the purchase button to access pro functionality.",
   "features": [
    "Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e0adea7f31570f5b1f3f9513b7ccf00bc5246b096e7cb076ad10481a47c1a143",
-  "subtitle": "Reverse image search with subscription unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "76ea0beaed2fe5750edb605fb83088a6f5b216bf5e35baf5cdc84088b56e619f",
+  "subtitle": "Reverse image search with pro features unlocked",
   "tags": [
-   "reverse image search",
-   "unlocked",
-   "utility",
-   "version 8.3",
-   "tweak",
-   "satella"
+   "reverse",
+   "image",
+   "search",
+   "photo",
+   "pro"
   ]
  },
  "com.iptv.player": {
@@ -38257,20 +38229,20 @@
  },
  "com.kimen.aptvpro": {
   "category": "other",
-  "date": "2026-10-15",
-  "description": "APTV with Pro unlocked. Requires minimum OS version 14.0.",
+  "date": "2026-12-28",
+  "description": "Aptv application injected with Pro features.",
   "features": [
-   "Pro Unlocked"
+   "Pro"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "7378eaa23e530e0d4fcb691fd235ba7c8afb5e3dccf500b59a86b6cf2bdb9cfd",
-  "subtitle": "APTV app",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c6c09f7cf33bbc9ccf3eab7750dfc2e21f4f32d10542155fc0cf22f953969529",
+  "subtitle": "Aptv application",
   "tags": [
    "aptv",
+   "pro",
+   "video",
    "streaming",
-   "media",
-   "player",
-   "video"
+   "media"
   ]
  },
  "com.kinemaster.kios": {
@@ -39797,22 +39769,18 @@
  },
  "com.lens.ai.app": {
   "category": "utilities",
-  "date": "2026-10-28",
-  "description": "Lens AI: Scanner & Identifier version 1.0.24 with Pro features unlocked. The build is patched and provided by @riftysIPAlibrary.",
+  "date": "2026-12-28",
+  "description": "LensAI is an application injected with Pro features.",
   "features": [
-   "Pro Unlocked",
-   "Patched"
+   "Pro"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "66391761a74b7fbf7e27e3573b5031e193e2a0bea5533d02479bdc15f26be1da",
-  "subtitle": "AI-powered scanner & identifier",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "51b6948a85e40cd15ece67fc58df80e5e005ab945de35edf42bac8b3cfd082dd",
+  "subtitle": "Injected with Pro features",
   "tags": [
-   "scanner",
-   "identifier",
-   "ai",
+   "lensai",
    "pro",
-   "unlocked",
-   "patched"
+   "utility"
   ]
  },
  "com.lensa.app": {
@@ -39833,21 +39801,20 @@
  },
  "com.lensdistortions.Lens-Distortions": {
   "category": "photo-video",
-  "date": "2026-10-28",
-  "description": "LD - Photo & Video Finishing version 6.9.2. This patched release provides premium features unlocked. Distributed by @riftysIPAlibrary.",
+  "date": "2026-12-28",
+  "description": "LD is a photo and video finishing app. This version includes premium unlocked content.",
   "features": [
-   "Premium Unlocked",
-   "Patched"
+   "Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "475aabbecf97e810d0c1dc1064c8d570c8a9290117867b22a4a489789762bd2d",
-  "subtitle": "Photo & video finishing with premium features unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ff7569af3dad51a0bf95f02218f8ff921ce15cc0699ea103ceb26e67f05b96cb",
+  "subtitle": "Photo and video finishing",
   "tags": [
-   "photo editing",
-   "video editing",
-   "premium",
-   "patched",
-   "finishing"
+   "photo",
+   "video",
+   "finishing",
+   "editing",
+   "media"
   ]
  },
  "com.leolam.Activity-Moniter": {
@@ -44567,19 +44534,18 @@
  },
  "com.moviepilot.app": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "MoviePilot iOS client using native navigation, search, and quick panel; reuses MoviePilot-Frontend for business pages, popups, and plugin UI. Upstream project at github.com/jxxghp/MoviePilot-App. IPA downloads from GitHub Release assets; requires manual signing and installation.",
+  "date": "2026-12-28",
+  "description": "MoviePilot iOS client featuring native system navigation, search, and shortcut panels. Business pages, pop-up content, and plugin interfaces reuse MoviePilot-Frontend. This version includes standard iOS IPA files, with legacy compatibility packages available for older systems that do not meet the minimum requirements. Requires manual signing and installation.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "590ee0c3b075593c85c4ab72d0195bd004e02015d33d4017694d8fc64a2656b2",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c83bde0044d2f30199c455ca51b93ae8a0135553e3995b97b114c1f69f8a1671",
   "subtitle": "iOS client for MoviePilot",
   "tags": [
    "moviepilot",
-   "ios",
    "client",
-   "frontend",
-   "github",
-   "ipa"
+   "media",
+   "streaming",
+   "utility"
   ]
  },
  "com.moymer.falou": {
@@ -45462,20 +45428,20 @@
  },
  "com.n3twork.tetris": {
   "category": "games",
-  "date": "2026-11-15",
-  "description": "Tetris is a puzzle game. Version 7.3.3 includes a modification that removes ads.",
+  "date": "2026-12-28",
+  "description": "Play the classic block puzzle game Tetris. Rotate and position falling blocks to clear complete lines and score points. Features an injected with premium version.",
   "features": [
-   "No Ads"
+   "Premium version"
   ],
-  "model": "gemini:gemini-3.5-flash",
-  "src_hash": "b2f1e7e290418b71f189ffe2ca6de77e9056974952b7f237bc2bcd3760198fe3",
-  "subtitle": "Ad-free Tetris puzzle game",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4bbae8ad1ef709680767f7ceb5d3ca3b8e3ca614b809fca3a45a098001f56417",
+  "subtitle": "Classic block puzzle game",
   "tags": [
    "tetris",
    "puzzle",
-   "game",
-   "ad-free",
-   "no-ads"
+   "blocks",
+   "classic",
+   "arcade"
   ]
  },
  "com.na.istb": {
@@ -45867,23 +45833,19 @@
  },
  "com.ncs.gbox": {
   "category": "developer",
-  "date": "2026-11-15",
-  "description": "GBox is an application designed for signing applications using a certificate, ensuring secure installation and management of IPA files directly on your device. This version is updated to 5.7.3 and created by GLESign.",
-  "features": [
-   "IPA file management",
-   "Certificate signing",
-   "Secure installation"
-  ],
+  "date": "2026-12-28",
+  "description": "GBox is an iOS signer that does not need a computer. It is used for debugging and testing iOS apps during the development phase.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "3f515790366f495e137db8c9650ab450550e12b2d7e4af42ea9600dd0c3401dd",
-  "subtitle": "Sign and manage IPA files securely with certificates",
+  "src_hash": "e317b754c434b63037f0bedc5fc77e07661695d66fe360032767b1f5743554ab",
+  "subtitle": "iOS signer for app debugging and testing",
   "tags": [
    "gbox",
-   "ipa",
-   "signing",
-   "certificate",
+   "signer",
+   "debugging",
+   "testing",
    "developer",
-   "utility"
+   "ios"
   ]
  },
  "com.nct.nhaccuatui": {
@@ -52274,6 +52236,23 @@
    "port"
   ]
  },
+ "com.randomityguy.mbphaxe": {
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Marble Blast Platinum is a port of Marble Blast Gold, Ultra, Platinum and PlatinumQuest. The app features marble physics from OpenMBU and collision detection, with game logic partially built from scratch and adapted from the Marble Blast Web Port. The web browser port includes touch controls for mobile devices. Desktop versions are available for Windows, Mac and Linux, including support for the Steam Deck. Mac users must place the app file in the Applications folder and bypass Gatekeeper to run it.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c2068b1d1e3641a7fd6897d01a70eaadddbca95edc79b30f1cd9131a73eb289b",
+  "subtitle": "Marble Blast port with classic physics and levels",
+  "tags": [
+   "marble",
+   "blast",
+   "platformer",
+   "physics",
+   "retro",
+   "arcade"
+  ]
+ },
  "com.randomityguy.mbpqhaxe": {
   "category": "games",
   "date": "2026-11-13",
@@ -52292,23 +52271,18 @@
  },
  "com.randomityguy.mbuhaxe": {
   "category": "games",
-  "date": "2026-11-26",
-  "description": "MBHaxe is a Haxe port of Marble Blast Gold, Ultra, Platinum, and PlatinumQuest. The marble physics code was taken from OpenMBU, with original collision detection and game logic partially from scratch and with permission from Marble Blast Web Port. The browser port supports touch controls and can be played on mobile devices. The game is available on Windows, Mac, and Linux. The Linux port supports Steam Deck. For Mac, place the .app file in /Applications or ~/Applications and bypass Gatekeeper since the app is not signed.",
-  "features": [
-   "Touch Controls",
-   "Steam Deck Support",
-   "Multiple Versions"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "564df91bc89068da1074f56f1c0b96087373e98e9e9f3bd661f2d1b6e242e529",
-  "subtitle": "Classic marble rolling game with multiple versions",
+  "date": "2026-12-28",
+  "description": "MBHaxe is a Haxe port of Marble Blast Gold, Ultra, Platinum and PlatinumQuest. The marble physics code was taken from OpenMBU.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c6a35f45836a1f7ddca3b5f8f19bf17cb0006c00008ed2f564a17c9f7d1bdf4a",
+  "subtitle": "A Haxe port of classic marble games",
   "tags": [
    "marble",
-   "ball",
-   "physics",
-   "platformer",
    "port",
-   "haxe"
+   "physics",
+   "game",
+   "retro"
   ]
  },
  "com.rarewire.TheAtlanticNewstand": {
@@ -55160,26 +55134,21 @@
   ]
  },
  "com.sanobld.laststats": {
-  "category": "utilities",
-  "date": "2026-12-23",
-  "description": "LastStats shows what you really listen to by reading your Last.fm history and turning it into stats, rankings, recaps and animated artist pages. View your dashboard with now playing, recent tracks, friends activity and a calendar of recent weeks. Explore artist, album and track pages featuring your stats, global stats, tags, popular tracks, translated biographies, lyrics, animated posters and a 3D flip cover. Look back using charts, multi-year heatmaps, rankings, day-by-day history, and daily, weekly, monthly and yearly recaps shareable as images. Manage your favorites with love tracks, artists and albums using folders and filters.",
+  "category": "entertainment",
+  "date": "2026-12-28",
+  "description": "LastStats shows what you really listen to by reading your Last.fm and ListenBrainz history, along with files exported from your music services. It turns your listening data into stats, rankings, recaps and animated artist pages. View a dashboard featuring your now playing status, recent tracks, friends activity, an activity card and a calendar of recent weeks. Connect Last.fm, ListenBrainz or both to merge your history, and add data from Spotify, Deezer, Apple Music, YouTube Music, Amazon Music or any CSV file.",
   "features": [
-   "Dashboard",
-   "Animated artist pages",
-   "Recaps",
-   "Charts",
-   "Favorites"
+   "No Ads"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e8e731397cafb3ca39c8d09258ffd30fb2e8c2fbbe012120ac084b2cf8f01a5a",
-  "subtitle": "Your Last.fm stats, rankings, recaps and animated pages",
+  "src_hash": "c4340353ec1de221474b42c2cc78eac1f29565f01f106298d55c1da9e4b1750d",
+  "subtitle": "View stats, rankings and history from your music services",
   "tags": [
    "music",
    "stats",
-   "lastfm",
    "history",
-   "charts",
-   "recaps"
+   "dashboard",
+   "rankings"
   ]
  },
  "com.saturdaytechnologies.Pause-Camera": {
@@ -55371,18 +55340,18 @@
  },
  "com.scottgames.fivenights": {
   "category": "games",
-  "date": "2026-10-24",
-  "description": "Five Nights at Freddy's is a point-and-click survival horror game developed and published by Scott Cawthon. Players must survive the night while monitoring security cameras and managing limited resources against animatronic characters.",
+  "date": "2026-12-28",
+  "description": "Five Nights at Freddy's is a 2014 point-and-click survival horror game developed and published by Scott Cawthon.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ce3add8a6e852c16ef2a6358901b0c024015ceb2a307b3cf69d9f5ecf822726e",
+  "src_hash": "cdd8cfbf391a0c9b68957238b5804b4a95f4c87920a941e71f3cb31ce40d3c80",
   "subtitle": "Point-and-click survival horror game",
   "tags": [
    "horror",
    "survival",
-   "strategy",
-   "indie",
-   "retro"
+   "fnaf",
+   "game",
+   "point and click"
   ]
  },
  "com.scottgames.fivenights3": {
@@ -60950,20 +60919,18 @@
   ]
  },
  "com.snowman.altos-odyssey": {
-  "category": "developer",
-  "date": "2026-11-01",
-  "description": "Altos Odyssey is a paid app on the App Store, version 1.3.0.",
+  "category": "social",
+  "date": "2026-12-28",
+  "description": "Join my telegram at t.me/riftysIPAlibrary.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "5a8c8054ad4494cfbbe75a46480f9bd7667ae3225232df58189b6207e8b6e64d",
-  "subtitle": "Paid App Store app, version 1.3.0",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3e94404ec177c0ba606f655420b88920878c69c0e7138a01686caa89bf2fa1f7",
+  "subtitle": "Join telegram for riftysIPAlibrary",
   "tags": [
    "altos",
    "odyssey",
-   "paid",
-   "appstore",
-   "version",
-   "1.3.0"
+   "telegram",
+   "library"
   ]
  },
  "com.soccerFitYou.App": {
@@ -61270,21 +61237,22 @@
  },
  "com.sp67.flero": {
   "category": "games",
-  "date": "2026-10-24",
-  "description": "Flero is a modified version of Geometry Dash. This is a completely free modification that does not require JIT. Created by Flero.",
+  "date": "2026-12-28",
+  "description": "Flero is a mod menu for Geometry Dash on iOS. It requires no jailbreak and no JIT to run. The status of the application is active and functional.",
   "features": [
-   "Completely free",
-   "No JIT required"
+   "No JB",
+   "No JIT",
+   "Mod Menu"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "1aa5948060c91946905f0709bfb897448a39a5cc7d1a597ba9ad08a96a94ab72",
-  "subtitle": "Modified version of Geometry Dash",
+  "src_hash": "5e9e4be1de80d279dca795a86120129276b660e334a2901c58879a4348642510",
+  "subtitle": "iOS Mod Menu for Geometry Dash",
   "tags": [
    "geometry dash",
-   "flero",
-   "mod",
-   "game",
-   "platformer"
+   "mod menu",
+   "ios",
+   "no jailbreak",
+   "flero"
   ]
  },
  "com.space.breaker.game": {
@@ -64477,33 +64445,47 @@
   ]
  },
  "com.suversal.wrappin": {
-  "category": "other",
-  "date": "2026-11-27",
-  "description": "WrapPin sets a fixed location or moves along a walking or driving route on an iPhone running iOS 18 or newer, without a jailbreak and without installing a MITM root certificate. It uses the iOS developer location simulation service. The app interface is available in English and Simplified Chinese and follows the system language. Use WrapPin only on devices you own and control. Do not use it to deceive other people, fabricate evidence, bypass security restrictions, or break the rules of third-party services. This guide uses the free route: iLoader + SideStore + LocalDevVPN + WrapPin.",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "fc46881de9df7dfdcf22d025729bda9ec5e2449f60a00f2d46b2545024e060bb",
-  "subtitle": "WrapPin - Free Route Simulator",
-  "tags": []
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "WrapPin \u662f Sean Howarth \u539f\u9879\u76ee Roam Control \u7684\u975e\u5b98\u65b9\u793e\u533a\u4e2d\u6587\u5206\u652f\u3002\u901a\u8fc7\u8bbe\u5907\u914d\u5bf9\uff0c\u7528\u6237\u53ef\u4ee5\u5728 iPhone \u4e0a\u9009\u62e9\u56fa\u5b9a\u4f4d\u7f6e\u3001\u6a21\u62df\u6b65\u884c\u6216\u9a7e\u8f66\u8def\u7ebf\uff0c\u5e76\u5728\u505c\u6b62\u65f6\u6062\u590d\u771f\u5b9e\u4f4d\u7f6e\u3002",
+  "features": [
+   "\u56fa\u5b9a\u4f4d\u7f6e",
+   "\u6a21\u62df\u6b65\u884c",
+   "\u6a21\u62df\u9a7e\u8f66",
+   "\u6062\u590d\u771f\u5b9e\u4f4d\u7f6e"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "567c5886568e84c697bd7d0d7f13f110754786fa896f5ec78ec7afd4927444df",
+  "subtitle": "\u6a21\u62dfiPhone\u4f4d\u7f6e\u4e0e\u79fb\u52a8\u8def\u7ebf",
+  "tags": [
+   "\u5b9a\u4f4d",
+   "\u6a21\u62df",
+   "\u8def\u7ebf",
+   "\u5bfc\u822a",
+   "\u5de5\u5177"
+  ]
  },
  "com.suversal.wrappin.selfsigned": {
-  "category": "other",
-  "date": "2026-11-14",
-  "description": "WrapPin Tunnel lets you change your device\u2019s location to any place you choose. It requires iOS 18 or later. Changing the location also changes the device\u2019s date and time unless you disable \u201cSet Time Zone Automatically\u201d in Settings > General > Date & Time. The developer provides a tutorial for enabling JIT without a computer and offers a paid developer certificate via contact. Additional links include a group chat, YouTube, TikTok, and a shop. The app is distributed through FastSign (CertFish) for sideloading.",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "WrapPin sets a fixed location or moves along a walking or driving route on an iPhone running iOS 18 or newer, without requiring a jailbreak or a MITM root certificate. It uses the iOS developer location simulation service. The interface supports English and Simplified Chinese, matching your system language. This tool requires a physical iPhone or iPad running iOS or iPadOS 18 or newer with a passcode set, and works with the free route using iLoader, SideStore, LocalDevVPN, and WrapPin. Use only on devices you own and control.",
   "features": [
-   "Change Location",
-   "iOS 18+"
+   "No Jailbreak Required",
+   "No Root Certificate",
+   "Walking and Driving Routes",
+   "English and Chinese Support",
+   "iOS 18 Compatible"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "cea3b0c6e28cbdd1927612b36452f3ad299aeb7c675686ee498f6f9d9610967c",
-  "subtitle": "Change device location on iOS 18+",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1bf2bd939db2c3b8364babb2a09a0902ddd507c3e7f4854f45336a65d90fc40c",
+  "subtitle": "Simulate location on iOS 18 or newer without jailbreak",
   "tags": [
    "location",
-   "spoof",
+   "gps",
+   "simulation",
+   "route",
    "ios18",
-   "jit",
-   "sideload",
-   "certificate"
+   "utility"
   ]
  },
  "com.suwayomi.tachideskSorayomi": {
@@ -65001,20 +64983,20 @@
   ]
  },
  "com.tapstub.app": {
-  "category": "other",
-  "date": "2026-12-22",
-  "description": "TapStub logs your tap-to-pay purchases and sorts them into business and personal categories for tax time. This is test build 31, released on December 21, 2026.",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "TapStub logs your tap-to-pay purchases and sorts them into business and personal categories for tax time.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "732957d870405d44e776f43ee30abd7216a06115ec847badbaf4ee1f8c84a3b9",
-  "subtitle": "Log and sort tap-to-pay purchases for taxes",
+  "src_hash": "2d8ee072801d121c92ff037aa54210cfd6e019fdad6ad01bee8c161992f1b174",
+  "subtitle": "Log tap-to-pay purchases for tax time",
   "tags": [
    "tap to pay",
    "purchases",
    "taxes",
    "business",
    "personal",
-   "tracker"
+   "finance"
   ]
  },
  "com.tareq.chromasmith": {
@@ -75455,26 +75437,19 @@
   ]
  },
  "com.woodsign.Widgy": {
-  "category": "utilities",
-  "date": "2026-11-10",
-  "description": "Widgy provides widgets for Home Screen, Lock Screen, and Apple Watch. Version 4.20 requires iOS 16.0. The app is patched with Pro features unlocked. A paid certificate with App Groups configured is required. Restart the app if features remain locked.",
-  "features": [
-   "Pro Unlocked",
-   "Patched",
-   "Home Screen Widgets",
-   "Lock Screen Widgets",
-   "Watch Widgets"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "0a229514c9a6fb6aba0fa7949757ea68242cb6e1992f51030cddcd680f9ba807",
-  "subtitle": "Widgets for Home, Lock, and Watch screens",
+  "category": "other",
+  "date": "2026-12-28",
+  "description": "With Widgy, your desktop becomes your desktop. Create any widget you can imagine to perfectly match your style. Get all the info you need, exactly how you want it, without the clutter.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5a0170a9a8fb858eaf5ef1db4c720cfa6bf8e5242fc0f32e84e22186c0263107",
+  "subtitle": "Create custom widgets for your desktop",
   "tags": [
    "widgets",
-   "home-screen",
-   "lock-screen",
-   "apple-watch",
    "customization",
-   "utilities"
+   "desktop",
+   "style",
+   "info"
   ]
  },
  "com.woopss.faker2": {
@@ -81757,22 +81732,21 @@
   ]
  },
  "fr.adriencarvalot.Timetable": {
-  "category": "other",
-  "date": "2026-11-08",
-  "description": "Timetable app with premium features included.",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Manage your schedule with Timetable, a quick and simple application. This version includes the pro version unlocked for full access to all features. Organize your daily activities efficiently with a clean interface designed for straightforward time management.",
   "features": [
-   "Premium"
+   "Pro Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "e68e9a7598e3769965a3f24b65fea9780af362a06b30d04813d13b78c9ec0bf4",
-  "subtitle": "Premium timetable planner",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4a7eee9d667a81666eb2236b47e9d350171d27502a29a4c39e03e698ba205ff3",
+  "subtitle": "Quick and simple timetable management",
   "tags": [
    "timetable",
-   "planner",
    "schedule",
-   "premium",
+   "planner",
    "organizer",
-   "app"
+   "time"
   ]
  },
  "fr.blaukke": {
@@ -83084,23 +83058,20 @@
   ]
  },
  "io.erna": {
-  "category": "other",
-  "date": "2026-11-06",
-  "description": "Supershift is a shift calendar app for iOS 17 and later. Version 2025.21 includes a patched build with free in\u2011app purchases. The tweak was created by @blatants. Users can tap Buy and cancel to access features.",
+  "category": "utilities",
+  "date": "2026-12-28",
+  "description": "Supershift is an application that features injected with IAP.",
   "features": [
-   "Free IAP",
-   "Patched"
+   "Injected with IAP"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "ef0bf7825f9f8d7384094b025287fa18e53f6140ac292def849cb14facf1360d",
-  "subtitle": "Shift Calendar with Free IAP",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "59bb64b748f2044e8e648429cdfb11062c383b75ea135ba2d71a0b2d661cb867",
+  "subtitle": "Injected with IAP",
   "tags": [
-   "shift",
-   "calendar",
-   "schedule",
-   "planner",
-   "free-iap",
-   "patched"
+   "supershift",
+   "iap",
+   "tool",
+   "app"
   ]
  },
  "io.fadel.Spiik": {
@@ -83308,21 +83279,18 @@
  "io.github.decryptu.pokerecomp": {
   "category": "games",
   "date": "2026-12-28",
-  "description": "Play classic Game Boy and Game Boy Advance Pok\u00e9mon titles natively using this Godot 4 reimplementation. Written entirely from scratch in GDScript, it is not an emulator, static recompilation or disassembly. Supported titles include Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed and LeafGreen, playable from start to credits. User-supplied cartridge dumps are SHA-1 verified, decoded into a cache, and then released. No game data is included, so you must provide your own ROMs. Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2 are currently in development.",
-  "features": [
-   "Native Godot 4 implementation",
-   "Written in GDScript",
-   "Bring your own ROM"
-  ],
+  "description": "A native Godot 4 reimplementation of Game Boy, Game Boy Advance and Nintendo DS Pokemon games. Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, LeafGreen, Diamond, Pearl, Platinum, HeartGold and SoulSilver are playable. It is written from scratch in GDScript, not an emulator, static recompilation or disassembly. A user-supplied cartridge dump is SHA-1 verified, decoded once into a cache, then released. No game data ships here: bring your own ROM. Black, White, Black 2 and White 2 are visible in settings but do not play yet.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "ca46b4c687b0cecd33ceaf37e91b403fae761c5ca294e96233fd25e502952ab3",
-  "subtitle": "Native reimplementation of classic Pok\u00e9mon games",
+  "src_hash": "cdc86647d830bf247541ac6c06f9c5bc45768458f3262e212e3bd88214687f6c",
+  "subtitle": "Native Godot 4 Pokemon reimplementation",
   "tags": [
    "pokemon",
-   "gameboy",
    "godot",
    "reimplementation",
-   "retro"
+   "gameboy",
+   "nds",
+   "gba"
   ]
  },
  "io.github.dynnx.harbor": {
@@ -83662,22 +83630,22 @@
  },
  "io.github.mdmrk.rosebed": {
   "category": "games",
-  "date": "2026-11-05",
-  "description": "Rosebed is Minecraft Beta 1.7.3 rewritten in Zig, featuring a client and a dedicated server. It is a port of the original game's decompiled source obtained with RetroMCP-Java, matching the same behavior, worlds from the same seed, and compatible multiplayer. Extras include a fullscreen option in Video Settings, optional mipmaps and anisotropic filtering, touch controls for mobile with fixed, floating, or d-pad movement and auto-jump, and gamepad support.",
+  "date": "2026-12-28",
+  "description": "Rosebed is a port of the decompiled Minecraft Beta 1.7.3 client and dedicated server, done method by method. A seed generates the same world as the original, and b1.7.3 saves and texture packs load properly. Play online with the original client or server. It runs natively on Linux, Windows, macOS, Android, iOS, and as WebAssembly in the browser. Mobile versions include touch controls. The client is a single file of about 10 MB and does not require Java.",
   "features": [
-   "Touch controls",
-   "Gamepad support",
-   "Dedicated server"
+   "Touch Controls",
+   "Cross-Platform",
+   "Java-Free"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a2ed21abf705262a4bd5b2f51ea03806db11b8964f95e3d3bd379dec45e5c0f4",
-  "subtitle": "Minecraft Beta 1.7.3 rewritten in Zig",
+  "src_hash": "ae142b1dacee4d2ea10b3188bc677f3a6f841402958b00b90017c3fac9ea0efd",
+  "subtitle": "Minecraft Beta 1.7.3 ported to Zig",
   "tags": [
    "minecraft",
-   "beta",
    "zig",
-   "retro",
-   "game"
+   "port",
+   "server",
+   "client"
   ]
  },
  "io.github.nikitasud.latentjam.kmp": {
@@ -84840,22 +84808,19 @@
   ]
  },
  "io.voodoo.paper2": {
-  "category": "other",
-  "date": "2026-11-02",
-  "description": "This tweak enables free in\u2011app purchases for Paper.io 2 version 4.18.0. It was created by riftysIPAlibrary and distributed via the riftysIPAlibrary repository.",
+  "category": "games",
+  "date": "2026-12-28",
+  "description": "Paperio2 is a game where players compete for territory.",
   "features": [
-   "Free In\u2011App Purchases"
+   "Injected with IAP"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "660a43ed8b17c2d5636a84f3cea0247b51c65df2e5cb45815c08e2548a7e53af",
-  "subtitle": "Free in\u2011app purchase tweak for Paper.io 2",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "70acac9391eb1aed2608c9449388e17549f189d3c98b5a1856a91efdac122d89",
+  "subtitle": "Play Paperio2",
   "tags": [
    "paperio2",
-   "tweak",
-   "freeiap",
-   "riftys",
-   "ipa",
-   "ios"
+   "game",
+   "arcade"
   ]
  },
  "io.whitesharx.moon": {
@@ -107915,23 +107880,21 @@
   ]
  },
  "wtf.riedel.one-sec": {
-  "category": "utilities",
-  "date": "2026-11-01",
-  "description": "one sec is a screen time and focus application. This version has pro features unlocked. It requires Trollstore to function. The tweak was created by \u041d\u0438\u043a\u0438\u0442\u0430. Minimum iOS version required is 15.0.",
+  "category": "lifestyle",
+  "date": "2026-12-28",
+  "description": "One Sec is an innovative screen time and focus app designed to revolutionize how you interact with your devices. This version includes pro features unlocked to help you manage your digital habits and improve daily productivity.",
   "features": [
-   "Pro features unlocked",
-   "Requires Trollstore"
+   "Pro Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "bce28db2113bc06ac44bd273dbd5295cfcbdc475a7c86714b66361fee71eba28",
-  "subtitle": "Screen time and focus tool with pro features unlocked",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "74bfef9731cd53cad99a0c1c85628a236cf6136357a5665f7003a69ef641cf99",
+  "subtitle": "Screen time and focus app",
   "tags": [
-   "screen-time",
    "focus",
-   "trollstore",
-   "tweak",
-   "pro",
-   "unlocked"
+   "screen time",
+   "productivity",
+   "habits",
+   "mod"
   ]
  },
  "xyz.cozylabs.cozywalk": {
@@ -108247,20 +108210,22 @@
  },
  "yuca.scanner": {
   "category": "utilities",
-  "date": "2026-11-11",
-  "description": "Scan food and cosmetic products to check their health impact. Premium features are unlocked in this version. Requires minimum operating system version 15.5.",
+  "date": "2026-12-28",
+  "description": "Yuka is a revolutionary tool designed to empower consumers with instant product information. Scan products to get detailed insights and make informed purchasing decisions based on product composition and quality.",
   "features": [
-   "Unlocked"
+   "Premium Unlocked",
+   "Instant Product Information"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "dc67db632b61af0d81ba1504d8bd451cdcf69b96d53941ec97d8b9fbd7a3b367",
-  "subtitle": "Food and cosmetic scanner",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b24a68a74f699e4139fc83baedcfb9e455cbccc4742a6819284ef6ceb8ba981f",
+  "subtitle": "Empower consumers with instant product information",
   "tags": [
+   "yuka",
    "scanner",
-   "food",
-   "cosmetics",
+   "products",
+   "shopping",
    "health",
-   "checker"
+   "tool"
   ]
  },
  "zachsim.one.Petty": {
