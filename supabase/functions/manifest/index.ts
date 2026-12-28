@@ -33,7 +33,7 @@ Deno.serve((req) => {
   const version = params.get("version") ?? "";
   const fetchURL = params.get("fetchurl") ?? "";
 
-  if (!/^[A-Za-z0-9.\-]{1,200}$/.test(bundleID)) return reply(400, "bundleid is missing or invalid.");
+  if (!/^[A-Za-z0-9._\-]{1,200}$/.test(bundleID)) return reply(400, "bundleid is missing or invalid.");
   if (!name || name.length > 200) return reply(400, "name is missing or too long.");
   if (!version || version.length > 64) return reply(400, "version is missing or too long.");
 

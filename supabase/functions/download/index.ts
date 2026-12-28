@@ -236,7 +236,7 @@ Deno.serve(async (req) => {
   const app = url.searchParams.get("app") ?? "";
   const key = url.searchParams.get("key") ?? "";
   const version = url.searchParams.get("version") ?? "";
-  if (!/^[A-Za-z0-9][A-Za-z0-9.-]*$/.test(app)) return reply(400, "Which app? Add ?app=<bundle id>.");
+  if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(app)) return reply(400, "Which app? Add ?app=<bundle id>.");
 
   // Accretion copies below the minimum may only fetch Accretion itself
   const appVersion = url.searchParams.get("av") ?? "";
