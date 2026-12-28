@@ -179,6 +179,41 @@ class VersionOrdering(unittest.TestCase):
         with mock.patch.object(check_links.urllib.request, "urlopen", page):
             self.assertEqual(check_links.status("https://host.io/download/1"), "dead")
 
+    def answer(self, head, get):
+        """check_links.check for a host whose HEAD and GET raise these errors"""
+        from unittest import mock
+
+        import check_links
+
+        def urlopen(req, timeout):
+            raise head if req.get_method() == "HEAD" else get
+
+        with mock.patch.object(check_links.urllib.request, "urlopen", urlopen):
+            return check_links.check("https://host.io/a.ipa")[1], check_links.REASONS.get(
+                "https://host.io/a.ipa"
+            )
+
+    def test_only_the_get_decides_when_a_host_mishandles_head(self):
+        from urllib.error import HTTPError
+
+        def http(code):
+            return HTTPError("https://host.io/a.ipa", code, "", {}, None)
+
+        for head in (400, 403, 404, 429, 500):
+            self.assertEqual(self.answer(http(head), http(404)), ("dead", None), head)
+        self.assertEqual(self.answer(http(404), http(403)), ("unknown", "HTTP 403"))
+        self.assertEqual(self.answer(http(500), http(522)), ("unknown", "down: HTTP 522"))
+
+    def test_a_host_that_no_longer_exists_is_dead(self):
+        import socket
+        from urllib.error import URLError
+
+        gone = URLError(socket.gaierror(socket.EAI_NONAME, "Name or service not known"))
+        self.assertEqual(self.answer(gone, gone), ("dead", None))
+        # the machine's own DNS failing must not empty the store
+        broken = URLError(socket.gaierror(socket.EAI_AGAIN, "Temporary failure in name resolution"))
+        self.assertEqual(self.answer(broken, broken), ("unknown", "DNS lookup failed"))
+
     def test_icons_are_hosted_by_accretion(self):
         import io
         import tempfile
@@ -406,6 +441,35 @@ class LinkChecks(unittest.TestCase):
         self.assertIn("https://gone.io/a.ipa", out)  # no clear answer from a confirmed-dead host
         self.assertNotIn("https://gone.io/b.ipa", out)  # a real file again: reinstated
         self.assertNotIn("https://ok.io/c.ipa", out)  # elsewhere, no clear answer changes nothing
+
+    def test_a_host_that_is_down_is_dropped_after_two_days(self):
+        from unittest import mock
+
+        import check_links
+
+        urls = [
+            "https://down.io/a.ipa",
+            "https://down.io/b.ipa",
+            "https://picky.io/c.ipa",
+            "https://mixed.io/d.ipa",
+        ]
+        res = {**dict.fromkeys(urls, "unknown"), "https://mixed.io/e.ipa": "alive"}
+        why = {
+            "https://down.io/a.ipa": "down: HTTP 522",
+            "https://down.io/b.ipa": "down: TimeoutError",
+            "https://picky.io/c.ipa": "HTTP 403",  # refuses the check, may well work for people
+            "https://mixed.io/d.ipa": "down: HTTP 500",  # the host itself works
+        }
+        state = {}
+        with mock.patch.dict(check_links.REASONS, why, clear=True):
+            for _ in range(check_links.DEAD_AFTER_SILENT):
+                self.assertFalse(any(v["fails"] >= check_links.dead_after(v) for v in state.values()))
+                state = self.run_check([*urls, "https://mixed.io/e.ipa"], state, res)
+            self.assertEqual(sorted(state), ["https://down.io/a.ipa", "https://down.io/b.ipa"])
+            self.assertTrue(all(v["fails"] >= check_links.dead_after(v) for v in state.values()))
+            # one link answers again: that one is back, and the rest start over
+            res["https://down.io/a.ipa"] = "alive"
+            self.assertEqual(self.run_check([*urls, "https://mixed.io/e.ipa"], state, res), {})
 
     def test_core_list_links_and_icons_are_checked_too(self):
         core = {
