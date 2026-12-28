@@ -2,10 +2,14 @@
 
 Runs with every build (every 6 hours). A link counts as dead only on a clear answer:
 HTTP 404/410, a host that no longer exists, or a redirect to plain http (iOS refuses those
-under App Transport Security). Timeouts, 403s and server errors are
-ignored, because they are often temporary or caused by bot protection. merge.py drops a
+under App Transport Security). Timeouts, 403s and server errors are "no clear answer", because
+they are often temporary or caused by bot protection. merge.py drops a
 version as soon as its link is dead, and the app falls back to an older working version or
 another source; a link that works again comes back on the next build.
+
+A host that is down altogether (every one of its links times out, can't connect or gets a server
+error) is given DEAD_AFTER_SILENT checks in a row, about two days, before its links are dropped.
+The log lists the hosts that gave no clear answer and why, so a broken host can't go unnoticed.
 
 A link that returns a web page (text/html) instead of a file counts as dead too: installers
 can't use it, and it's usually an error page behind a redirect.
@@ -17,29 +21,41 @@ once the check gets a real file from them; "no clear answer" isn't enough there.
 
 Dropped links are never forgotten: they stay in dead_links.json, are tested again on every
 build, and the version is reinstated as soon as its link works.
+
+`check_links.py --host <host>` only prints what the check gets from one host's published links.
 """
 
+import argparse
+import collections
 import email.utils
+import http.client
 import json
 import os
 import socket
+import string
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from common import USER_AGENT, load_json, path, plausible_day, read_list, today
+from common import load_json, path, plausible_day, read_list, today
 
 DEAD_AFTER = 1
 DEAD_AFTER_HOST_WIDE = 2
+DEAD_AFTER_SILENT = 8  # checks in a row without any answer from the whole host (four a day)
 HOST_WIDE_MIN_LINKS = 50
 HOST_WIDE_SHARE = 0.9
 DEAD_STATUS = {404, 410}
+# the name the download proxy asks with (workers/download-proxy/index.js): some hosts answer by name,
+# so asking with another one says nothing about the downloads people get
+DOWNLOAD_AGENT = "Accretion-Download/1.0"
 
 
 def dead_after(entry):
     """Consecutive failed checks before a link is removed."""
+    if entry.get("silent"):
+        return DEAD_AFTER_SILENT
     return DEAD_AFTER_HOST_WIDE if entry.get("host_wide") else DEAD_AFTER
 
 
@@ -56,12 +72,24 @@ def upload_day(headers):
 
 
 LAST_MODIFIED = {}  # url -> upload day, filled while checking
+REASONS = {}  # url -> why it got no clear answer, filled while checking
+DOWN = "down: "  # reasons that mean the host itself didn't answer, not that it refused this check
+NO_SUCH_HOST = {getattr(socket, n) for n in ("EAI_NONAME", "EAI_NODATA") if hasattr(socket, n)}
+
+
+def unclear(url, reason):
+    REASONS[url] = reason
+    return "unknown"
 
 
 def status(url):
     """'alive', 'dead' or 'unknown' for one download URL."""
+    # urllib can't send letters like "é" in a path; phones and browsers write them as %C3%A9
+    parts = urllib.parse.urlsplit(url)
+    path_on = url.split(parts.netloc, 1)[-1]
+    address = url.removesuffix(path_on) + urllib.parse.quote(path_on, safe=string.punctuation)
     for method, extra in (("HEAD", {}), ("GET", {"Range": "bytes=0-0"})):
-        req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT, **extra})
+        req = urllib.request.Request(address, method=method, headers={"User-Agent": DOWNLOAD_AGENT, **extra})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 r.read(1)
@@ -76,27 +104,31 @@ def status(url):
                     LAST_MODIFIED[url] = day
                 return "alive"
         except urllib.error.HTTPError as e:
+            if method == "HEAD":
+                continue  # some hosts refuse or mishandle HEAD: only the GET's answer counts
             if e.code in DEAD_STATUS:
-                if method == "GET":
-                    return "dead"
-                continue  # some hosts answer HEAD with 404; confirm with GET
-            if e.code in (405, 403, 501) and method == "HEAD":
-                continue
-            return "unknown"
+                return "dead"
+            return unclear(url, f"{DOWN if e.code >= 500 else ''}HTTP {e.code}")
         except urllib.error.URLError as e:
             if isinstance(e.reason, socket.gaierror):
-                return "dead" if method == "GET" else "unknown_retry"
-            return "unknown"
-        except Exception:
-            return "unknown"
-    return "unknown"
+                # only "no such host" counts as gone; a failing DNS lookup says nothing about the host
+                if e.reason.errno in NO_SUCH_HOST:
+                    return "no_host"
+                return unclear(url, "DNS lookup failed")
+            return unclear(url, f"{DOWN}{type(e.reason).__name__}")
+        except Exception as e:
+            # an address urllib can't use says nothing about the host
+            ours = isinstance(e, (UnicodeError, http.client.InvalidURL))
+            return unclear(url, f"{'' if ours else DOWN}{type(e).__name__}")
+    return unclear(url, "no usable answer")
 
 
 def check(url):
+    REASONS.pop(url, None)
     s = status(url)
-    if s == "unknown_retry":
-        s = status(url)
-    return url, "unknown" if s == "unknown_retry" else s
+    if s == "no_host":
+        s = status(url)  # ask once more before calling the host gone
+    return url, "dead" if s == "no_host" else s
 
 
 def check_many(urls):
@@ -108,6 +140,41 @@ def check_many(urls):
         if s != "alive" and host(url) in confirmed:
             results[url] = "dead"
     return results
+
+
+def silent_hosts(results):
+    """Hosts that answered none of their links: all timed out, couldn't connect or got a 5xx."""
+    down = {}
+    for url, s in results.items():
+        down[host(url)] = (
+            down.get(host(url), True) and s == "unknown" and REASONS.get(url, "").startswith(DOWN)
+        )
+    return {h for h, all_down in down.items() if all_down}
+
+
+def print_unclear(results, silent, most=20):
+    """The hosts with most links that gave no clear answer, and the reasons."""
+    hosts = {}
+    for url, s in results.items():
+        if s == "unknown":
+            hosts.setdefault(host(url), collections.Counter())[REASONS.get(url, "?").removeprefix(DOWN)] += 1
+    for h, why in sorted(hosts.items(), key=lambda x: (-x[1].total(), x[0]))[:most]:
+        reasons = ", ".join(f"{r} x{n}" for r, n in why.most_common(3))
+        note = f"; the whole host is down, dropped after {DEAD_AFTER_SILENT} checks" if h in silent else ""
+        print(f"  no clear answer: {h} ({why.total()} links: {reasons}{note})")
+
+
+def report_host(name):
+    """Print what one host answers for its published links; changes nothing."""
+    apps = load_json("source.json", {"apps": []})["apps"]
+    urls = {v["downloadURL"] for a in apps for v in a.get("versions", [])}
+    results = check_many({u for u in urls if host(u) == name.lower()})
+    counts = collections.Counter(results.values())
+    print(
+        f"{name}: {len(results)} published links: "
+        + (", ".join(f"{n} {s}" for s, n in counts.items()) or "none")
+    )
+    print_unclear(results, silent_hosts(results))
 
 
 def main():
@@ -136,6 +203,7 @@ def main():
         h = per_host.setdefault(host(url), [0, 0])
         h[0] += 1
         h[1] += s == "dead"
+    silent = silent_hosts(results)
     host_wide = {
         h
         for h, (total, dead) in per_host.items()
@@ -152,7 +220,14 @@ def main():
                 "last": now,
                 "host_wide": host(url) in host_wide,
             }
-        elif s == "unknown" and old:
+        elif s == "unknown" and host(url) in silent and (not old or old.get("silent")):
+            new_state[url] = {
+                "fails": old.get("fails", 0) + 1,
+                "first": old.get("first", now),
+                "last": now,
+                "silent": True,
+            }
+        elif s == "unknown" and old and not old.get("silent"):
             new_state[url] = old  # no clear answer: keep the old count, do not add to it
     with open(path("dead_links.json"), "w") as f:
         json.dump(dict(sorted(new_state.items())), f, indent=1)
@@ -177,7 +252,14 @@ def main():
     for h in sorted(host_wide):
         total, dead = per_host[h]
         print(f"  host-wide failure, on hold for {DEAD_AFTER_HOST_WIDE} checks: {h} ({dead}/{total} links)")
+    print_unclear(results, silent)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--host", help="only report on this host's published links")
+    only = parser.parse_args().host
+    if only:
+        report_host(only)
+    else:
+        main()

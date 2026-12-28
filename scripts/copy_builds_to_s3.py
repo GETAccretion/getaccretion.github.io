@@ -1,11 +1,13 @@
 """Keep hosted builds in both stores: every build in the S3 bucket of aws/builds-cdn.yaml, and each
 app's newest KEEP_IN_SUPABASE versions in the Supabase "builds" bucket as the fallback copy.
 
-Run by community-setup.yml before the download functions are deployed. Builds missing from S3 are
-copied there (so CloudFront can serve them); the newest versions missing from Supabase are copied
-back (so the download function can fall back to Supabase when AWS is unavailable). Older Supabase
-copies are only listed, and removed when PRUNE_SUPABASE=true (the workflow's Prune input), and only
-once S3 has them. Copies only what's missing; safe to run again.
+Run by community-setup.yml before the download functions are deployed, and every day by health.yml
+(with SKIP_SUPABASE_COPY=true: uploads already put new builds there, and one that is too large would
+be fetched from S3 again every day), so a new release has its backup copies within a day. Builds
+missing from S3 are copied there (so CloudFront can serve them); the newest versions missing from
+Supabase are copied back (so the download function can fall back to Supabase when AWS is
+unavailable). Older Supabase copies are only listed, and removed when PRUNE_SUPABASE=true (the
+workflow's Prune input), and only once S3 has them. Copies only what's missing; safe to run again.
 
 Needs SUPABASE_ACCESS_TOKEN, BUILDS_BUCKET, BUILDS_REGION, BUILDS_AWS_KEY_ID, BUILDS_AWS_SECRET.
 With OSS_BUCKET, OSS_REGION, OSS_KEY_ID and OSS_SECRET it also fills the Alibaba Cloud OSS backup
@@ -130,6 +132,7 @@ def main():
     rows = sql(ref, "select bundle_id, version, path from public.hosted_builds order by created_at") or []
     keep = mirrored(rows, KEEP_IN_SUPABASE)
     prune = os.environ.get("PRUNE_SUPABASE", "").strip().lower() == "true"
+    skip_supabase = os.environ.get("SKIP_SUPABASE_COPY", "").strip().lower() == "true"
     to_s3 = to_supabase = pruned = 0
     for row in rows:
         name = row["path"]
@@ -166,7 +169,7 @@ def main():
                     f"request {request}; skipping that copy for this run"
                 )
                 oss = None
-        if name in keep and not there_supabase:
+        if name in keep and not there_supabase and not skip_supabase:
             with tempfile.TemporaryFile() as tmp:
                 s3.download_fileobj(bucket, name, tmp)
                 tmp.seek(0)

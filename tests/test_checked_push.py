@@ -1,4 +1,6 @@
+import contextlib
 import importlib.util
+import io
 import json
 import os
 import subprocess
@@ -55,6 +57,9 @@ class CheckedPush(unittest.TestCase):
         self.status_api_error = False
         self.failed_workflow = ""
         self.delete_error = False
+        self.outages = {}  # {"gh workflow": 2}: that command gets no answer twice, then works
+        self.lost_reply = False  # the next dispatch starts a run, but its answer never arrives
+        self.attempts = []
 
     def git(self, *args, cwd=None):
         return subprocess.check_output(
@@ -72,6 +77,13 @@ class CheckedPush(unittest.TestCase):
         return commit
 
     def transport(self, args, **kwargs):
+        name = " ".join(args[:2])
+        self.attempts.append(name)
+        if self.outages.get(name):
+            self.outages[name] -= 1
+            if name == "git push":  # a hung connection, not an answer
+                raise subprocess.TimeoutExpired(args, 120)
+            return subprocess.CompletedProcess(args, 1, stdout="", stderr="connect timeout token=SECRET")
         if args[0] == "git":
             if self.push_race and args[1] == "push" and args[-1].endswith(":refs/heads/main"):
                 self.push_race = False
@@ -83,11 +95,14 @@ class CheckedPush(unittest.TestCase):
         if args[1:3] == ["workflow", "run"]:
             self.calls.append(("dispatch", args[3]))
             self.dispatched.append((args[3], args[args.index("--ref") + 1]))
+            if self.lost_reply:
+                self.lost_reply = False
+                return subprocess.CompletedProcess(args, 1, stdout="", stderr="connect timeout")
             data = ""
         elif args[1:3] == ["run", "list"]:
             workflow = args[args.index("--workflow") + 1]
-            identifier = next(i + 1 for i, item in enumerate(self.dispatched) if item[0] == workflow)
-            data = json.dumps([{"databaseId": identifier, "headSha": self.sha}])
+            runs = [i + 1 for i, item in enumerate(self.dispatched) if item[0] == workflow]
+            data = json.dumps([{"databaseId": identifier, "headSha": self.sha} for identifier in runs])
         elif args[1:3] == ["run", "view"]:
             identifier = int(args[3])
             workflow, branch = self.dispatched[identifier - 1]
@@ -118,7 +133,7 @@ class CheckedPush(unittest.TestCase):
             fields = dict(args[index + 1].split("=", 1) for index, value in enumerate(args) if value == "-f")
             self.statuses.append((args[4], fields))
             if self.status_api_error:
-                return subprocess.CompletedProcess(args, 1, stdout="", stderr="fictional denied")
+                return subprocess.CompletedProcess(args, 1, stdout="", stderr="fictional denied (HTTP 422)")
             data = "{}"
         else:
             self.fail(f"Unexpected gh operation: {args[1:3]}")
@@ -128,7 +143,13 @@ class CheckedPush(unittest.TestCase):
         self.profile = profile
         with mock.patch.dict(os.environ, {"GH_TOKEN": "FICTIONAL_GH_TOKEN"}):
             return self.module.publish(
-                profile, repo="Example/project", cwd=self.repo, runner=self.transport, timeout=0.2, poll=0.01
+                profile,
+                repo="Example/project",
+                cwd=self.repo,
+                runner=self.transport,
+                timeout=0.2,
+                poll=0.01,
+                waits=(0.001, 0.001),
             )
 
     def assert_retained(self):
@@ -254,6 +275,39 @@ class CheckedPush(unittest.TestCase):
         self.assertEqual(self.remote_main(), self.base)
         self.assertEqual(len(self.statuses), 1)
         self.assert_retained()
+
+    def test_a_short_outage_does_not_cost_the_publication(self):
+        for name in ("git push", "git fetch", "gh workflow", "gh run", "gh api"):
+            with self.subTest(name):
+                self.setUp()
+                self.outages = {name: 2}
+                with contextlib.redirect_stdout(io.StringIO()) as output:
+                    self.publish()
+                self.assertEqual(self.remote_main(), self.sha)
+                self.assertEqual(len(self.dispatched), 1)
+                self.assertIn("trying again", output.getvalue())
+                self.assertNotIn("SECRET", output.getvalue())
+
+    def test_a_lasting_outage_still_fails_and_retains_the_branch(self):
+        self.outages = {"gh workflow": 99}
+        with self.assertRaisesRegex(RuntimeError, "^gh workflow failed$"):
+            self.publish()
+        self.assertEqual(self.attempts.count("gh workflow"), 3)
+        self.assertEqual(self.remote_main(), self.base)
+        self.assert_retained()
+
+    def test_a_dispatch_whose_answer_was_lost_is_not_started_twice(self):
+        self.lost_reply = True
+        self.publish()
+        self.assertEqual(len(self.dispatched), 1)
+        self.assertEqual(self.remote_main(), self.sha)
+
+    def test_a_refused_push_is_not_repeated(self):
+        self.push_race = True
+        with self.assertRaises(RuntimeError):
+            self.publish()
+        # one push of the validation branch, then one of main
+        self.assertEqual(self.attempts.count("git push"), 2)
 
     def test_no_statuses_are_reported_if_later_app_validation_fails(self):
         self.failed_workflow = "tests.yml"

@@ -157,7 +157,7 @@ function manifest(url) {
   const bundleID = params.get("bundleid") ?? "";
   const name = params.get("name") ?? "";
   const version = params.get("version") ?? "";
-  if (!/^[A-Za-z0-9.-]{1,200}$/.test(bundleID)) return say(400, "bundleid is missing or invalid.");
+  if (!/^[A-Za-z0-9._-]{1,200}$/.test(bundleID)) return say(400, "bundleid is missing or invalid.");
   if (!name || name.length > 200) return say(400, "name is missing or too long.");
   if (!version || version.length > 64) return say(400, "version is missing or too long.");
   let target;
@@ -256,6 +256,12 @@ export default {
       return say(502, "The app's source didn't answer. Try again later.");
     }
     if (source.status !== 200 && source.status !== 206) return say(502, `The app's source answered ${source.status}. Try again later.`);
+    // a web page here is the host's error, sign-in or "file is gone" page: saved under the app's name
+    // it would only fail later as "not a valid app package"
+    if (request.method === "GET" && (source.headers.get("content-type") ?? "").toLowerCase().startsWith("text/html")) {
+      await source.body?.cancel();
+      return say(502, "The app's source sent a web page instead of the app. Try again later.");
+    }
 
     const out = new Headers({
       "Content-Type": "application/octet-stream",

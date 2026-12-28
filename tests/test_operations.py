@@ -103,12 +103,12 @@ class HealthReport(unittest.TestCase):
             self.assertEqual(copies.service_key("fixture"), "fictional")
         self.assertEqual(output.getvalue(), "")
 
-    def run_health(self, builds, settings=None):
+    def run_health(self, builds, settings=None, plan="free", storage=5):
         output = io.StringIO()
         with tempfile.TemporaryDirectory() as directory:
             config = Path(directory) / "project.json"
             config.write_text('{"url":"https://fictional.supabase.co"}', encoding="utf-8")
-            usage = [{"storage_mb": 5, "database_mb": 10}]
+            usage = [{"storage_mb": storage, "database_mb": 10}]
             with (
                 mock.patch.object(health, "path", return_value=config),
                 mock.patch.object(health, "sql", side_effect=[builds, usage]),
@@ -130,6 +130,10 @@ class HealthReport(unittest.TestCase):
                     "google_sign_in",
                     return_value="- ok: Google sign-in reaches Google's account page",
                 ),
+                mock.patch.object(health, "provider_sign_in", return_value="- ok: sign-in"),
+                mock.patch.object(health, "public_download", return_value="- ok: download"),
+                mock.patch.object(health, "mirror_age", return_value="- ok: mirror"),
+                mock.patch.object(health, "supabase_plan", return_value=plan),
                 mock.patch.object(health, "admob_week", return_value="- ok: AdMob checked"),
                 mock.patch.dict(os.environ, settings or {}, clear=True),
                 contextlib.redirect_stdout(output),
@@ -158,6 +162,49 @@ class HealthReport(unittest.TestCase):
         report = self.run_health([{"version": "1.0.30", "path": "app/stable.ipa"}])
         self.assertIn("FAIL: CloudFront", report)
         self.assertIn("FAIL: Oracle", report)
+
+    def test_room_is_judged_by_the_current_plan(self):
+        build = [{"version": "1.0.30", "path": "app/stable.ipa"}]
+        self.assertIn(
+            "WARN: Supabase storage (free plan) 886 MB of 1000 MB", self.run_health(build, storage=886)
+        )
+        pro = self.run_health(build, plan="pro", storage=886)
+        self.assertIn("- ok: Supabase storage (pro plan) 886 MB of 100000 MB", pro)
+        with mock.patch.object(health, "call", side_effect=SystemExit("refused")):
+            self.assertEqual(health.supabase_plan("fictional"), "free")
+
+    def test_sign_in_providers_must_reach_their_own_site(self):
+        def answer(location, code=302):
+            error = urllib.error.HTTPError("https://x.invalid", code, "", {"Location": location}, None)
+            opener = mock.Mock()
+            opener.open.side_effect = error
+            with mock.patch.object(health.urllib.request, "build_opener", return_value=opener):
+                return health.provider_sign_in("https://x.invalid", "GitHub", "github.com")
+
+        self.assertTrue(answer("https://github.com/login/oauth/authorize?client_id=abc").startswith("- ok"))
+        self.assertTrue(answer("https://github.com/login/oauth/authorize").startswith("FAIL"))
+        self.assertTrue(answer("https://getaccretion.app/?error=server_error").startswith("FAIL"))
+        self.assertTrue(answer("", 400).startswith("FAIL"))
+
+    def test_a_public_download_must_be_an_app_file(self):
+        for body, ok in ((b"PK\x03\x04", True), (b"<htm", False), (b"", False)):
+            reply = mock.MagicMock()
+            reply.__enter__.return_value.status = 206
+            reply.__enter__.return_value.read.return_value = body
+            with mock.patch.object(health.urllib.request, "urlopen", return_value=reply):
+                self.assertEqual(health.public_download().startswith("- ok"), ok, body)
+
+    def test_a_firebase_copy_that_stopped_updating_is_reported(self):
+        def age(copy):
+            reply = io.BytesIO(json.dumps({"built_at": copy}).encode())
+            with (
+                mock.patch.object(health.urllib.request, "urlopen", return_value=reply),
+                mock.patch.object(health, "load_json", return_value={"built_at": "2026-12-28T04:01:24Z"}),
+            ):
+                return health.mirror_age()
+
+        self.assertTrue(age("2026-12-27T22:00:00Z").startswith("- ok"))
+        self.assertIn("WARN: the Firebase copy of the store is 5 days behind", age("2026-12-23T04:00:00Z"))
 
 
 if __name__ == "__main__":

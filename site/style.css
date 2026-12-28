@@ -111,6 +111,7 @@ img { max-width: 100%; }
   padding: calc(10px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 10px max(16px, env(safe-area-inset-left, 0px));
   background: color-mix(in srgb, var(--bg) 66%, transparent);
   backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%);
+  overflow-x: clip; /* the glint travels out past the right edge: without this the whole page scrolls sideways */
 }
 /* the live motif (the same in the app, Mod Studio and Accretion Link): a violet-into-cyan hairline with a soft
    glint travelling along it every 6 s. The glint moves with transform only, so it never repaints the page;

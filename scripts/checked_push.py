@@ -12,6 +12,11 @@ import subprocess
 import time
 import uuid
 
+# Pauses before each new try when GitHub doesn't answer: a short outage must not cost a whole build
+RETRY_WAITS = (10, 30, 60, 120)
+# Answers that a second try can't change
+FINAL = re.compile(r"HTTP (400|401|404|422)|\[(remote )?rejected\]|non-fast-forward", re.IGNORECASE)
+
 PROFILES = {
     "store": {"ci.yml": {"test", "database", "edge"}},
     "mods": {"ci.yml": {"check"}},
@@ -19,29 +24,44 @@ PROFILES = {
 }
 
 
-def publish(profile, *, repo, cwd=None, runner=subprocess.run, timeout=2400, poll=10):
+def publish(profile, *, repo, cwd=None, runner=subprocess.run, timeout=2400, poll=10, waits=RETRY_WAITS):
     if profile not in PROFILES or not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
         raise ValueError("Choose a supported validation profile and repository")
     if timeout <= 0 or poll <= 0 or not os.environ.get("GH_TOKEN", "").strip():
         raise ValueError("A GitHub token and positive polling/timeout values are required")
 
-    def command(*arguments):
+    def attempt(*arguments):
+        """Run once: (output, None, _) or (None, what went wrong, whether another try could help)."""
         try:
             result = runner(
                 list(arguments), cwd=cwd, capture_output=True, text=True, check=False, timeout=120
             )
-        except (OSError, subprocess.TimeoutExpired) as error:
-            raise RuntimeError(f"{arguments[0]} {arguments[1]} unavailable") from error
+        except (OSError, subprocess.TimeoutExpired):
+            return None, f"{arguments[0]} {arguments[1]} unavailable", True
         if result.returncode:
             # Remote diagnostics can contain credential-bearing URLs; never echo their bodies.
-            raise RuntimeError(f"{arguments[0]} {arguments[1]} failed")
-        return result.stdout.strip()
+            return None, f"{arguments[0]} {arguments[1]} failed", not FINAL.search(result.stderr or "")
+        return result.stdout.strip(), None, False
+
+    def command(*arguments, landed=None):
+        """Run, and try again after a pause when GitHub doesn't answer. Every command here is safe to
+        repeat, except one given `landed`: that is asked first whether the failed try worked after all."""
+        for wait_time in (*waits, None):
+            output, problem, again = attempt(*arguments)
+            if problem is None:
+                return output
+            if wait_time is None or not again:
+                raise RuntimeError(problem)
+            print(f"{problem}; trying again in {wait_time} s", flush=True)
+            time.sleep(wait_time)
+            if landed and landed():
+                return ""
 
     def git(*arguments):
         return command("git", *arguments)
 
-    def gh(*arguments):
-        return command("gh", *arguments, "-R", repo)
+    def gh(*arguments, landed=None):
+        return command("gh", *arguments, "-R", repo, landed=landed)
 
     sha = git("rev-parse", "--verify", "HEAD^{commit}")
     parents = git("rev-list", "--parents", "-n", "1", sha).split()
@@ -72,9 +92,9 @@ def publish(profile, *, repo, cwd=None, runner=subprocess.run, timeout=2400, pol
     # the first is cancelled unstarted, so each run is dispatched only after the previous passed.
     runs = {}
     for workflow in PROFILES[profile]:
-        gh("workflow", "run", workflow, "--ref", branch)
-        while True:
-            listed = json.loads(
+
+        def started(workflow=workflow):
+            return json.loads(
                 gh(
                     "run",
                     "list",
@@ -90,6 +110,11 @@ def publish(profile, *, repo, cwd=None, runner=subprocess.run, timeout=2400, pol
                     "databaseId,headSha",
                 )
             )
+
+        # a second run of the same workflow would be ambiguous, so a repeat first looks for the first
+        gh("workflow", "run", workflow, "--ref", branch, landed=started)
+        while True:
+            listed = started()
             if listed:
                 if len(listed) != 1 or listed[0].get("headSha") != sha:
                     raise RuntimeError(f"Ambiguous or mismatched validation run for {workflow}")
@@ -154,6 +179,7 @@ def publish(profile, *, repo, cwd=None, runner=subprocess.run, timeout=2400, pol
                 f"target_url=https://github.com/{repo}/actions/runs/{identifier}",
             )
     # A concurrent update after the fetch is still rejected by the ordinary fast-forward push.
+    # Repeating it is safe: git refuses anything but a fast-forward, and says "up to date" if it had landed.
     git("push", "origin", sha + ":refs/heads/main")
     print(f"Published validated commit {sha[:12]} to main", flush=True)
     # main now holds this commit, so its validation branch has done its job. Failed or unverified

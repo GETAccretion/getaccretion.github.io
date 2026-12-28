@@ -164,6 +164,84 @@ class RouterTest(unittest.TestCase):
         self.assertEqual(group.call_count, 2)
 
 
+class ModerateTest(unittest.TestCase):
+    """The unsafe-post check keeps working when its safety model is retired (it answered 404 from
+    November to December 2026 and every run stopped at the same post)."""
+
+    SAFETY = ORDER["moderation"]
+
+    def setUp(self):
+        llm.busy.clear()
+        self.saved, self.reports = {}, []
+        now = ai_jobs.datetime.datetime.now(ai_jobs.datetime.timezone.utc)
+        self.new = now.isoformat()
+        self.old = (now - ai_jobs.datetime.timedelta(days=3)).isoformat()
+        copies = mock.Mock(service_key=lambda ref: "k")
+        mock.patch.dict(sys.modules, {"copy_builds_to_s3": copies}).start()
+        mock.patch.object(llm, "config", return_value=ORDER).start()
+        mock.patch.object(ai_jobs, "load", self.load).start()
+        mock.patch.object(ai_jobs, "save", self.saved.__setitem__).start()
+        mock.patch.object(ai_jobs, "rest", self.rest).start()
+
+    def tearDown(self):
+        mock.patch.stopall()
+        llm.busy.clear()
+
+    @staticmethod
+    def load(name, default):
+        return (
+            {"url": "https://ref.supabase.co"} if name.endswith("project.json") else {"moderate_last_id": 2}
+        )
+
+    def rest(self, url, key, route, body=None, method="GET"):
+        if method == "POST":
+            self.reports.append((body["p_post_id"], body["p_label"]))
+            return None
+        return self.posts
+
+    def run_with(self, answers, posts, gone=True):
+        """answers: task -> reply; the safety model answers 404 when gone"""
+        self.posts, self.asked = posts, []
+
+        def ask(task, system, user, schema=None, max_tokens=800):
+            self.asked.append(task)
+            if task == "moderate" and gone:
+                llm.busy.add(self.SAFETY)
+                return None
+            return answers.get(task)
+
+        with mock.patch.object(llm, "ask", ask), mock.patch("builtins.print"):
+            return ai_jobs.moderate(200)
+
+    def post(self, n, **more):
+        return {"id": n, "body": "text", "hidden": False, "created_at": self.new, **more}
+
+    def test_retired_safety_model_does_not_stop_the_checks(self):
+        answers = {"safety": {"unsafe": True, "category": "threat"}}
+        code = self.run_with(answers, [self.post(3), self.post(4)])
+        self.assertEqual(code, 0)
+        self.assertEqual(self.reports, [(3, "threat"), (4, "threat")])
+        self.assertEqual(self.saved["ai/state.json"]["moderate_last_id"], 4)
+        self.assertEqual(self.asked.count("moderate"), 1)  # the retired model is asked once a run
+
+    def test_safe_post_is_still_checked_for_spam(self):
+        answers = {"safety": {"unsafe": False, "category": ""}, "spam": {"spam": True, "reason": "ad"}}
+        self.run_with(answers, [self.post(3)])
+        self.assertEqual(self.reports, [(3, "Spam: ad")])
+
+    def test_working_safety_model_is_used_alone(self):
+        verdict = "User Safety: unsafe\nSafety Categories: Harassment"
+        self.run_with({"moderate": verdict}, [self.post(3)], gone=False)
+        self.assertEqual((self.asked, self.reports), (["moderate"], [(3, "Harassment")]))
+        self.run_with({}, [self.post(3)], gone=False)  # an empty reply means safe
+        self.assertEqual(self.asked, ["moderate", "spam"])
+
+    def test_waiting_posts_are_kept_and_fail_the_run_after_a_day(self):
+        self.assertEqual(self.run_with({}, [self.post(3)]), 0)
+        self.assertEqual(self.saved["ai/state.json"]["moderate_last_id"], 2)
+        self.assertEqual(self.run_with({}, [self.post(3, created_at=self.old)]), 1)
+
+
 class PacingTest(unittest.TestCase):
     def setUp(self):
         self.now = 100.0

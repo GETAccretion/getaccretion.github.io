@@ -142,6 +142,33 @@ test('a failing source becomes a short message, not its own page', async () => {
   }, () => new Response('secret page', { status: 404 }));
 });
 
+test('a web page from the source is never saved as the app', async () => {
+  const location = (await downloadFunction(LINKS).get('app=com.fixture')).headers.get('Location');
+  const proxy = await worker();
+  await withUpstream(async () => {
+    const r = await proxy.fetch(new Request(location), { DOWNLOAD_PROXY_KEY: KEY });
+    assert.equal(r.status, 502);
+    assert.equal(r.headers.get('Content-Disposition'), null);
+    assert.ok(!(await r.text()).includes('sign in'));
+    // some hosts label HEAD answers loosely: only the file itself is judged
+    const head = await proxy.fetch(new Request(location, { method: 'HEAD' }), { DOWNLOAD_PROXY_KEY: KEY });
+    assert.equal(head.status, 200);
+  }, () => new Response('<html>sign in first</html>', { headers: { 'Content-Type': 'Text/HTML; charset=utf-8' } }));
+});
+
+test('bundle IDs with an underscore download and install like any other', async () => {
+  const f = downloadFunction(LINKS);
+  const response = await f.get('app=cypwn.fixture_app_TS');
+  assert.equal(response.status, 302);
+  assert.equal(f.issued[0].bundle_id, 'cypwn.fixture_app_TS');
+  assert.equal((await downloadFunction(LINKS).get('app=_bad')).status, 400);
+  assert.equal((await downloadFunction(LINKS).get('app=bad/../id')).status, 400);
+  const proxy = await worker();
+  const plist = await proxy.fetch(new Request(`${ORIGIN}/manifest?bundleid=cypwn.fixture_app_TS&name=Fixture&version=1.0&fetchurl=${encodeURIComponent('http://127.0.0.1:8080/a.ipa')}`), {});
+  assert.equal(plist.status, 200);
+  assert.ok((await plist.text()).includes('<string>cypwn.fixture_app_TS</string>'));
+});
+
 test('our own builds go through the proxy too: only the proxy address is shown', async () => {
   const sha = 'a'.repeat(64);
   const f = downloadFunction([], [{ path: `com.fixture/1.2-${sha}.ipa`, version: '1.2', sha256: sha }]);

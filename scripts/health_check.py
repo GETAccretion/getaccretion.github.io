@@ -2,8 +2,11 @@
 
 1. Each download source answers for the newest Accretion build, the way the download function signs
    it: CloudFront (signed link), the Supabase copy (signed link) and the Oracle copy (nginx secure_link).
-2. Supabase free-plan room: storage and database size against the free limits.
-3. Dates to act on: the AWS free plan's end date.
+   Then a real visitor's download, from the public link through the download proxy to the file.
+2. Supabase room: storage and database size against the limits of the plan the project is on.
+3. Google, GitHub and Discord sign-in each reach the provider, and the Firebase copy of the store
+   is as fresh as the store.
+4. Dates to act on: the AWS free plan's end date.
 
 Prints Markdown. Lines that need action start with "FAIL" or "WARN"; the workflow opens or updates
 one issue when there are any.
@@ -30,13 +33,16 @@ from botocore.signers import CloudFrontSigner
 from cryptography.hazmat.primitives import hashes, serialization
 from cryptography.hazmat.primitives.asymmetric import padding
 
-from common import path, version_key
+from common import load_json, path, version_key
 from copy_builds_to_s3 import oss_client, service_key
-from supabase_setup import sql
+from supabase_setup import call, sql
 
 ACCRETION = "io.github.getaccretion.Accretion"
-STORAGE_LIMIT_MB = 1000  # Supabase free plan
-DATABASE_LIMIT_MB = 500
+# storage and database room in MB by Supabase plan; a plan that isn't listed is judged like the free one
+PLAN_LIMITS_MB = {"free": (1000, 500), "pro": (100_000, 8_000)}
+PUBLIC_DOWNLOAD = "https://dl.getaccretion.app/get/accretion"
+MIRROR_STATS = "https://accretion-72875.web.app/data/stats.json"
+MIRROR_STALE_DAYS = 2
 WARN_AT = 0.7
 AWS_FREE_PLAN_ENDS = datetime.date(2027, 4, 12)
 WARN_DAYS = 30
@@ -193,6 +199,77 @@ def google_sign_in(url):
     return "- ok: Google sign-in reaches Google's account page"
 
 
+class KeepRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args):
+        return None
+
+
+def provider_sign_in(url, provider, host):
+    """Supabase hands this provider's sign-in over to the provider's own site. Off, or without its
+    client ID, it answers with an error instead."""
+    start = f"{url}/auth/v1/authorize?provider={provider.lower()}&redirect_to=https://getaccretion.app/"
+    req = urllib.request.Request(start, headers={"User-Agent": "Mozilla/5.0 (accretion health check)"})
+    try:
+        with urllib.request.build_opener(KeepRedirect).open(req, timeout=30) as r:
+            status, target = r.status, ""
+    except urllib.error.HTTPError as e:
+        status, target = e.code, e.headers.get("Location") or ""
+    except OSError as e:
+        return f"FAIL: {provider} sign-in unreachable ({type(e).__name__})"
+    to = urllib.parse.urlsplit(target)
+    if to.netloc == host and urllib.parse.parse_qs(to.query).get("client_id"):
+        return f"- ok: {provider} sign-in goes to {host}"
+    return f"FAIL: {provider} sign-in didn't go to {host} (answered {status})"
+
+
+def public_download():
+    """What a visitor gets from the public download link: the first bytes of a real app file"""
+    headers = {"Range": "bytes=0-3", "User-Agent": "AccretionHealth/1.0 (+https://getaccretion.app)"}
+    try:
+        with urllib.request.urlopen(
+            urllib.request.Request(PUBLIC_DOWNLOAD, headers=headers), timeout=30
+        ) as r:
+            status, start = r.status, r.read(4)
+    except urllib.error.HTTPError as e:
+        status, start = e.code, b""
+    except OSError as e:
+        return f"FAIL: the public Accretion download is unreachable ({type(e).__name__})"
+    if start == b"PK\x03\x04":
+        return "- ok: the public Accretion download delivers an app file"
+    return f"FAIL: the public Accretion download answered {status} without an app file"
+
+
+def built_at(stats):
+    return datetime.datetime.fromisoformat(stats["built_at"].replace("Z", "+00:00"))
+
+
+def mirror_age():
+    """The Firebase copy's build against the store's. Its deploy never fails a store build, so a
+    copy that stopped updating shows only here."""
+    req = urllib.request.Request(MIRROR_STATS, headers={"User-Agent": "AccretionHealth/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            copy = built_at(json.load(r))
+        behind = (built_at(load_json("stats.json", {})) - copy).total_seconds() / 86400
+    except (OSError, KeyError, ValueError) as e:
+        return f"WARN: the Firebase copy of the store couldn't be checked ({type(e).__name__})"
+    if behind > MIRROR_STALE_DAYS:
+        return (
+            f"WARN: the Firebase copy of the store is {behind:.0f} days behind: read the "
+            '"Mirror to Firebase Hosting" step of the last store build'
+        )
+    return "- ok: the Firebase copy of the store is up to date"
+
+
+def supabase_plan(ref):
+    """The plan the project's organization is on, or "free" when Supabase doesn't say"""
+    try:
+        org = call("GET", f"/projects/{ref}")["organization_id"]
+        return call("GET", f"/organizations/{org}")["plan"]
+    except (SystemExit, KeyError, TypeError):
+        return "free"
+
+
 def main():
     with open(path("supabase/project.json"), encoding="utf-8") as f:
         url = json.load(f)["url"].rstrip("/")
@@ -235,19 +312,26 @@ def main():
             ok = status == 200
             lines.append(f"{'- ok' if ok else 'FAIL'}: {name} answered {status or 'nothing'}{note}")
 
+    lines.append(public_download())
+
     usage = sql(
         ref,
         "select coalesce(round(sum((metadata->>'size')::bigint) / 1e6, 1), 0) as storage_mb,"
         " round(pg_database_size(current_database()) / 1e6, 1) as database_mb from storage.objects",
     )[0]
+    plan = supabase_plan(ref)
+    storage_limit, database_limit = PLAN_LIMITS_MB.get(plan, PLAN_LIMITS_MB["free"])
     for label, used, limit in (
-        ("Supabase storage", float(usage["storage_mb"]), STORAGE_LIMIT_MB),
-        ("Supabase database", float(usage["database_mb"]), DATABASE_LIMIT_MB),
+        (f"Supabase storage ({plan} plan)", float(usage["storage_mb"]), storage_limit),
+        (f"Supabase database ({plan} plan)", float(usage["database_mb"]), database_limit),
     ):
         level = "WARN" if used >= WARN_AT * limit else "- ok"
         lines.append(f"{level}: {label} {used:.0f} MB of {limit} MB ({used / limit:.0%})")
 
     lines.append(google_sign_in(url))
+    lines.append(provider_sign_in(url, "GitHub", "github.com"))
+    lines.append(provider_sign_in(url, "Discord", "discord.com"))
+    lines.append(mirror_age())
     lines.append(admob_week())
 
     left = (AWS_FREE_PLAN_ENDS - datetime.datetime.now(datetime.timezone.utc).date()).days

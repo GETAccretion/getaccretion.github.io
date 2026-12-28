@@ -1,8 +1,8 @@
 name: "Store: health check"
 
 # Daily (or on demand): the three download sources answer for the newest Accretion build
-# (CloudFront, the Supabase copy, the Oracle copy), Supabase free-plan room, and the AWS free plan's
-# end date. Anything that needs action opens one "Health check" issue (or comments on the open one).
+# (CloudFront, the Supabase copy, the Oracle copy), a real public download, the three sign-in
+# providers, the Firebase copy's age, Supabase room on its current plan, and the AWS free plan's end date. Anything that needs action opens one "Health check" issue (or comments on the open one).
 on:
   schedule:
     - cron: "37 12 * * *"
@@ -25,6 +25,23 @@ jobs:
           python-version: "3.12"
       - name: Install tools
         run: pip install -q "boto3==1.43.111" "cryptography==46.0.3"
+      # A release is uploaded to S3 and Supabase; this adds it to the Alibaba Cloud copy, which otherwise
+      # waits for the monthly setup. If it can't, the check below says which copy is missing.
+      - name: Fill missing build copies
+        if: vars.BUILDS_BUCKET != ''
+        continue-on-error: true
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+          BUILDS_BUCKET: ${{ vars.BUILDS_BUCKET }}
+          BUILDS_REGION: ${{ vars.BUILDS_REGION }}
+          BUILDS_AWS_KEY_ID: ${{ secrets.BUILDS_AWS_KEY_ID }}
+          BUILDS_AWS_SECRET: ${{ secrets.BUILDS_AWS_SECRET }}
+          SKIP_SUPABASE_COPY: "true"
+          OSS_BUCKET: ${{ vars.OSS_BUCKET }}
+          OSS_REGION: ${{ vars.OSS_REGION }}
+          OSS_KEY_ID: ${{ secrets.OSS_KEY_ID }}
+          OSS_SECRET: ${{ secrets.OSS_SECRET }}
+        run: python scripts/copy_builds_to_s3.py
       - name: Run the health checks
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
