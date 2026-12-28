@@ -1,6 +1,6 @@
 # Source report
 
-Built 2026-12-28 05:08 UTC.
+Built 2026-12-28 05:21 UTC.
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ Built 2026-12-28 05:08 UTC.
 | Listings excluded (Patreon-only or AltStore PAL, cannot install here) | 4046 |
 | Dead download links held back (retested every build) | 13001 |
 | Links on hold (whole host failing, kept for now) | 420 |
-| Sources | 276: 257 ok, 19 from cache, 0 failed |
+| Sources | 276: 258 ok, 18 from cache, 0 failed |
 
 ## Sources
 
@@ -176,7 +176,7 @@ Built 2026-12-28 05:08 UTC.
 | [Quark Source Cracked](https://raw.githubusercontent.com/quarksources/quarksources.github.io/main/quarksource-cracked.json) | ok | 5 | 0 | 0 | 2020-12-18 | discovered |
 | [Quark Source](https://raw.githubusercontent.com/quarksources/quarksources.github.io/main/quarksource.json) | ok | 5 | 0 | 0 | 2022-10-17 | discovered |
 | [xN1ckuz's SideBox](https://raw.githubusercontent.com/xN1ckuz/xN1ckuz-Sidestore-Repo/main/repo.json) | ok | 5 | 0 | 0 | 2026-12-23 | discovered |
-| [Sidelix App Store](https://appstore.sidelix.vip/repos/altstore.php) | cached | 4 | 0 | 330 | 2026-12-20 | discovered |
+| [Sidelix App Store](https://appstore.sidelix.vip/repos/altstore.php) | ok | 4 | 0 | 330 | 2026-12-20 | discovered |
 | [MDC Essentials](https://raw.githubusercontent.com/TheResonanceTeam/.default-sources/main/essentials/mdc.essentials.json) | ok | 4 | 0 | 0 | 2023-06-29 | discovered |
 | [Qn_'s AltStore Repo](https://raw.githubusercontent.com/luh-99/SideStoreAndAltStore-Sources/main/Qn_%E2%80%99s%20AltStore%20Repo/source.json) | ok | 4 | 0 | 0 | 2024-02-27 | discovered |
 | [Sidelix App Store](https://repos.gabrx.eu.org/nabzclan.json) | ok | 4 | 0 | 329 | 2026-12-20 | curated |
@@ -303,7 +303,6 @@ Built 2026-12-28 05:08 UTC.
 - `https://raw.githubusercontent.com/Gliddd4/gliddd4-repo/refs/heads/main/app.json`: cached (HTTPError: HTTP Error 404: Not Found)
 - `https://altstore.ignitedemulator.com`: cached (URLError: <urlopen error [Errno -2] Name or service not known>)
 - `https://appfair.net/altstore.json`: cached (HTTPError: HTTP Error 404: Not Found)
-- `https://appstore.sidelix.vip/repos/altstore.php`: cached (HTTPError: HTTP Error 520: <none>)
 - `https://raw.githubusercontent.com/GhostuneApp/Ghostune-IOS/main/source.json`: cached (HTTPError: HTTP Error 404: Not Found)
 - `https://raw.githubusercontent.com/HollowHeavenXR/Lumisound/main/ios/altstore-source.json`: cached (HTTPError: HTTP Error 404: Not Found)
 - `https://raw.githubusercontent.com/NexSideloading/app-source/main/repo.json`: cached (JSONDecodeError: Expecting value: line 137 column 3 (char 7337))
