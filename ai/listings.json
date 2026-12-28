@@ -11035,22 +11035,22 @@
  },
  "com.arbelonson.ozen.Ozen": {
   "category": "utilities",
-  "date": "2026-11-11",
-  "description": "Ozen converts spoken words into large, steady captions on your phone as people speak. Words stay in place on screen and identify who is speaking. Designed for privacy, the app operates entirely on the device with no account or server required. It provides vibration and screen-flash alerts for sounds such as doorbells, smoke alarms, or a called name. Users can also type replies to be spoken aloud by the phone or displayed in large text.",
+  "date": "2026-12-28",
+  "description": "Ozen turns nearby speech into live captions on your device. Designed for families and conversations, you can place a microphone close to the speaker and keep your phone where you can read it. Once you download a speech model, the app works completely offline. Type a sentence to have the phone speak it aloud or show it in large letters on the screen.",
   "features": [
-   "No Account",
-   "Private"
+   "No Ads",
+   "Offline Mode",
+   "Open Source"
   ],
-  "model": "gemini:gemini-3.5-flash",
-  "src_hash": "95b5acb9fd5d6196c695e05430cfa27c88ff03cf6b5e583cb31a2fd3cfd25278",
-  "subtitle": "Live speech captions and sound alerts for hearing loss",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c9e84a322bc0166962fc8fbc7b47c465add7d1b99257f0e5d0f545e84123513d",
+  "subtitle": "Live speech captions for your device",
   "tags": [
    "captions",
-   "hearing",
-   "transcription",
    "speech",
-   "alerts",
-   "deaf"
+   "accessibility",
+   "offline",
+   "microphone"
   ]
  },
  "com.archery.go.bow.arrow.king.sports.game": {
@@ -14779,23 +14779,24 @@
  },
  "com.chino.rfvp": {
   "category": "games",
-  "date": "2026-11-04",
-  "description": "RFVPLauncher is a game engine and launcher for running RFVP titles. It supports console platforms, allows you to boot with the UEFI program, and includes a debug HUD available on desktop platforms such as Windows, Linux, and macOS by pressing the F2 hotkey. The engine uses a built-in font compatible with all original games, and also supports custom fonts by placing a ttf file in the font directory under the game data directory. See setsusmei for further details.",
+  "date": "2026-12-28",
+  "description": "RFVPLauncher is a non-official Rust cross-platform implementation of the FVP engine and IDE, allowing you to embed the engine. You can even use rfvp as an operating system by turning on your computer and booting with the UEFI program. Console support is included, and you can enable the debug HUD using the F2 hotkey on desktop platforms including Windows, Linux, and macOS. By default, the engine uses a built-in font compatible with all original games, but you can also use a custom font by placing a ttf file in the font directory under the game data directory.",
   "features": [
+   "Cross-platform",
    "Console support",
    "Debug HUD",
-   "Custom Font",
-   "UEFI boot"
+   "Custom font support"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b8a07ee0faffafe173215e30b598c6ce3e06023ccbc518acba27c2f7305a2c34",
-  "subtitle": "Game engine and launcher for RFVP titles",
+  "src_hash": "c046a47be4c714e8c96e16c8d6829bed95cb1b8a6a37c551c37471d379c4b990",
+  "subtitle": "Rust cross-platform implementation of the FVP engine",
   "tags": [
-   "launcher",
+   "rust",
+   "fvp",
    "engine",
-   "games",
-   "emulator",
-   "debug"
+   "ide",
+   "uefi",
+   "launcher"
   ]
  },
  "com.chiraitori.paperand.ios": {
@@ -21341,19 +21342,17 @@
   ]
  },
  "com.example.piliplus": {
-  "category": "entertainment",
-  "date": "2026-12-26",
-  "description": "PiliPlus is a third-party client for BiliBili developed using Flutter.",
+  "category": "other",
+  "date": "2026-12-28",
+  "description": "PiliPlus is an application built with nothing injected. It provides basic functionality according to the provided source details.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6e27ba21ebb992d29a6068440d89bb99a6b6212708b5cbe0a3d1d85c08f40474",
-  "subtitle": "BiliBili third-party client",
+  "src_hash": "d6863d7a44e911b93ed949cb2b278d19d5f6e85de791443d0bf536724f8d30ed",
+  "subtitle": "An injected application utility",
   "tags": [
-   "bilibili",
-   "client",
-   "flutter",
-   "video",
-   "streaming"
+   "piliplus",
+   "utility",
+   "tools"
   ]
  },
  "com.example.sqzd": {
@@ -79776,24 +79775,19 @@
  },
  "cz.kolbi.wqfiles": {
   "category": "utilities",
-  "date": "2026-12-27",
-  "description": "Explorador de archivos, gestor de datos de apps y limpiador de cach\u00e9 para iOS 15 a 27. Funciona sin jailbreak y sin exploit de kernel mediante las t\u00e9cnicas worse_query y hotd0g para acceder a los contenedores de otras aplicaciones. Permite explorar datos internos, App Groups y extensiones mostrando el nombre e icono real de cada app. Incluye editor plist, visor hexadecimal con respaldo autom\u00e1tico, compresi\u00f3n y extracci\u00f3n ZIP, visor SQLite, reproductor multimedia, gesti\u00f3n de respaldos y limpieza de cach\u00e9 para liberar espacio. Soporta acciones de Atajos desde iOS 16 y est\u00e1 disponible en varios idiomas.",
-  "features": [
-   "Sin jailbreak",
-   "Limpiador de cach\u00e9",
-   "Editor plist",
-   "Soporte de Atajos"
-  ],
+  "date": "2026-12-28",
+  "description": "File browser, app data manager and cache cleaner for iOS 26 and 27, built on the worse_query sandbox technique. Browse other apps containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "66a736dc4af5cfdf7032fbacfe075214cf30bb82ef0182edfe9ae3cd4bfcb812",
-  "subtitle": "Explorador de archivos, datos de apps y limpiador",
+  "src_hash": "b4f9499080aeb9721760b6f11ba60d78c4a4590752c67d0865fc0a556342ab1f",
+  "subtitle": "File browser and app data manager for iOS",
   "tags": [
-   "archivos",
-   "explorador",
-   "limpiador",
+   "files",
+   "manager",
+   "browser",
    "cache",
-   "gestor",
-   "utilidades"
+   "database",
+   "backup"
   ]
  },
  "dance.fitness.app": {
@@ -83313,22 +83307,20 @@
  },
  "io.github.decryptu.pokerecomp": {
   "category": "games",
-  "date": "2026-12-27",
-  "description": "Play Game Boy and Game Boy Advance Pok\u00e9mon games natively using a reimplementation written from scratch in GDScript. This is not an emulator, static recompilation, or disassembly. Play Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed, and LeafGreen from start to finish. Bring your own user-supplied ROM, which is SHA-1 verified and decoded once into a cache. Diamond, Pearl, Platinum, HeartGold, and SoulSilver are in development and accessible through advanced settings. No game data is included.",
+  "date": "2026-12-28",
+  "description": "Play classic Game Boy and Game Boy Advance Pok\u00e9mon titles natively using this Godot 4 reimplementation. Written entirely from scratch in GDScript, it is not an emulator, static recompilation or disassembly. Supported titles include Red, Blue, Yellow, Gold, Silver, Crystal, Ruby, Sapphire, Emerald, FireRed and LeafGreen, playable from start to credits. User-supplied cartridge dumps are SHA-1 verified, decoded into a cache, and then released. No game data is included, so you must provide your own ROMs. Diamond, Pearl, Platinum, HeartGold, SoulSilver, Black, White, Black 2 and White 2 are currently in development.",
   "features": [
-   "Native Godot 4 engine",
+   "Native Godot 4 implementation",
    "Written in GDScript",
-   "ROM verification",
-   "Cache decoding"
+   "Bring your own ROM"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "edf2c0aacf9e7fe90ba0828c7eeccc71004025977a824f890c4398f0cdca88ca",
-  "subtitle": "Native Godot 4 Pok\u00e9mon game reimplementation",
+  "src_hash": "ca46b4c687b0cecd33ceaf37e91b403fae761c5ca294e96233fd25e502952ab3",
+  "subtitle": "Native reimplementation of classic Pok\u00e9mon games",
   "tags": [
    "pokemon",
-   "godot",
    "gameboy",
-   "gba",
+   "godot",
    "reimplementation",
    "retro"
   ]
@@ -102837,23 +102829,17 @@
  },
  "net.yukh.xui.ios": {
   "category": "utilities",
-  "date": "2026-12-27",
-  "description": "Native mobile client for managing 3x-ui panels over the REST API. Access your dashboard, inbounds, clients with QR sharing, nodes, and Xray configuration from your mobile device. Multi-instance support allows you to connect to several panels and switch between them seamlessly from a single application.",
-  "features": [
-   "Dashboard access",
-   "Inbounds management",
-   "Client QR sharing",
-   "Node management",
-   "Multi-instance support"
-  ],
+  "date": "2026-12-28",
+  "description": "Native mobile clients for managing 3x-ui panels over the REST API on the go. Access the dashboard, inbounds, clients with QR sharing, nodes, and the Xray config. Multi-instance support allows you to connect to several panels and switch between them from a single app. Use on phones, tablets, or Android TVs. Provide feedback on GitHub regarding performance and bugs while keeping server addresses, tokens, and client details private.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7aff550e56a4e52adc9f65ad207d217b4f13bd6754b2a7af3c6e2d31aeb32b10",
-  "subtitle": "Manage 3x-ui panels over REST API on the go",
+  "src_hash": "e824e76cefc4fa87916729206fd34a90f0d6199b139d8f06bdb399ce6511495a",
+  "subtitle": "Manage 3x-ui panels over the REST API",
   "tags": [
-   "3x-ui",
    "manager",
+   "panels",
+   "rest",
    "api",
-   "server",
    "xray",
    "dashboard"
   ]
