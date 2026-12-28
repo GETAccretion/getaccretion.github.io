@@ -179,6 +179,24 @@ class VersionOrdering(unittest.TestCase):
         with mock.patch.object(check_links.urllib.request, "urlopen", page):
             self.assertEqual(check_links.status("https://host.io/download/1"), "dead")
 
+    def test_letters_outside_ascii_are_escaped_and_never_count_against_the_host(self):
+        from unittest import mock
+
+        import check_links
+
+        asked = []
+
+        def urlopen(req, timeout):
+            asked.append(req.full_url)
+            raise UnicodeEncodeError("ascii", "é", 0, 1, "ordinal not in range")
+
+        with mock.patch.object(check_links.urllib.request, "urlopen", urlopen):
+            url = "https://host.io/a%20b/é–1.jpg?v=é&n=1"
+            results = {url: check_links.check(url)[1]}
+        self.assertEqual(asked[0], "https://host.io/a%20b/%C3%A9%E2%80%931.jpg?v=%C3%A9&n=1")
+        self.assertEqual(results[url], "unknown")
+        self.assertEqual(check_links.silent_hosts(results), set())
+
     def answer(self, head, get):
         """check_links.check for a host whose HEAD and GET raise these errors"""
         from unittest import mock

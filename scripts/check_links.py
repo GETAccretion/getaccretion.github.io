@@ -28,9 +28,11 @@ build, and the version is reinstated as soon as its link works.
 import argparse
 import collections
 import email.utils
+import http.client
 import json
 import os
 import socket
+import string
 import sys
 import urllib.error
 import urllib.parse
@@ -82,8 +84,12 @@ def unclear(url, reason):
 
 def status(url):
     """'alive', 'dead' or 'unknown' for one download URL."""
+    # urllib can't send letters like "é" in a path; phones and browsers write them as %C3%A9
+    parts = urllib.parse.urlsplit(url)
+    path_on = url.split(parts.netloc, 1)[-1]
+    address = url.removesuffix(path_on) + urllib.parse.quote(path_on, safe=string.punctuation)
     for method, extra in (("HEAD", {}), ("GET", {"Range": "bytes=0-0"})):
-        req = urllib.request.Request(url, method=method, headers={"User-Agent": DOWNLOAD_AGENT, **extra})
+        req = urllib.request.Request(address, method=method, headers={"User-Agent": DOWNLOAD_AGENT, **extra})
         try:
             with urllib.request.urlopen(req, timeout=20) as r:
                 r.read(1)
@@ -111,7 +117,9 @@ def status(url):
                 return unclear(url, "DNS lookup failed")
             return unclear(url, f"{DOWN}{type(e.reason).__name__}")
         except Exception as e:
-            return unclear(url, f"{DOWN}{type(e).__name__}")
+            # an address urllib can't use says nothing about the host
+            ours = isinstance(e, (UnicodeError, http.client.InvalidURL))
+            return unclear(url, f"{'' if ours else DOWN}{type(e).__name__}")
     return unclear(url, "no usable answer")
 
 
