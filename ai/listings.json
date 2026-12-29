@@ -4646,20 +4646,19 @@
   ]
  },
  "co.appnation.geniechat": {
-  "category": "other",
-  "date": "2026-12-28",
-  "description": "Genie is an application that comes injected with Pro features.",
-  "features": [
-   "Pro"
-  ],
+  "category": "utilities",
+  "date": "2026-12-29",
+  "description": "Genie AI Chat Pro is an artificial intelligence chat application designed to assist users with various conversational tasks and queries.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d2d8db3b5bc406bd3b83f3028a2b773997995833542d5f710af80e68869aacdd",
-  "subtitle": "Pro version available",
+  "src_hash": "66aa4c80df95d344f556bff5cc03781f7f0ac6772237f7329df19dbd5d331f76",
+  "subtitle": "AI chat assistant application",
   "tags": [
+   "ai",
+   "chat",
+   "assistant",
    "genie",
-   "pro",
-   "app",
-   "utilities"
+   "utility"
   ]
  },
  "co.appnation.geniechat.watchapp": {
@@ -14127,22 +14126,19 @@
   ]
  },
  "com.bpmhealth.boostfitness": {
-  "category": "other",
-  "date": "2026-12-16",
-  "description": "Boostcamp is an iOS application described as injected with Pro.",
+  "category": "lifestyle",
+  "date": "2026-12-29",
+  "description": "Boostcamp with Subscription Unlocked.",
   "features": [
-   "Pro Injected"
+   "Subscription Unlocked"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d099bbc3ac86bb6b2e2fc4cd57847f5cd364ddea4ac6bc0205cead9a29da073d",
-  "subtitle": "Injected with Pro",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c09cb34c5f13f85dcf7917ebc9492cc1b0aa55bf095079bcc714b46299decd66",
+  "subtitle": "Boostcamp app",
   "tags": [
    "boostcamp",
-   "injected",
-   "pro",
-   "ios",
-   "app",
-   "other"
+   "subscription",
+   "unlocked"
   ]
  },
  "com.br.12min.mobile": {
@@ -22119,6 +22115,23 @@
    "usb"
   ]
  },
+ "com.example.CarLyrics": {
+  "category": "entertainment",
+  "date": "2026-12-29",
+  "description": "CarLyrics displays synchronized lyrics for Apple Music and Spotify on your iPhone and widgets. On iOS 26 and above, widgets also appear on the CarPlay widget screen. Lyrics are sourced from LRCLIB. This is an unsigned IPA file that requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a9f96db592198527593054d510a9b5b690390a3e08d6b4d195ac3c5afae6d27a",
+  "subtitle": "Apple Music and Spotify synchronized lyrics",
+  "tags": [
+   "lyrics",
+   "apple music",
+   "spotify",
+   "widgets",
+   "carplay",
+   "music"
+  ]
+ },
  "com.example.FlowDownload": {
   "category": "utilities",
   "date": "2026-11-25",
@@ -26399,23 +26412,20 @@
   ]
  },
  "com.goodnotesapp.x": {
-  "category": "other",
-  "date": "2026-10-26",
-  "description": "Goodnotes 6 tweak that unlocks premium features. Requires Trollstore installation. Created by Blatant. Minimum iOS version 17.5.",
-  "features": [
-   "Premium Unlocked",
-   "Trollstore Required"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "6df002357c398e8a0089c2aa136627d33158b10a9fe7925de98709a6ceb76401",
-  "subtitle": "Goodnotes 6 with premium features unlocked",
+  "category": "developer",
+  "date": "2026-12-29",
+  "description": "Note: Begin by installing it from the App Store, log in, then proceed to force install the TrollStore version. This should resolve any download problems.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0369c66e280e945c8ef2203675a2e1329c151843ceb99b6ebea5ec2874bfd7b0",
+  "subtitle": "Digital notebook and document management",
   "tags": [
-   "goodnotes",
-   "premium",
-   "trollstore",
-   "ios",
-   "tweak",
-   "notes"
+   "notes",
+   "document",
+   "notebook",
+   "reading",
+   "writing",
+   "files"
   ]
  },
  "com.goodturn.memorize": {
@@ -31602,6 +31612,22 @@
    "modification"
   ]
  },
+ "com.huami.awe": {
+  "category": "entertainment",
+  "date": "2026-12-29",
+  "description": "Awe is a third-party Douyin client compatible with iPhone Duo and standard iPhone models. It features recommendation, following, local and live video streams, comment playback speed control, clear screen picture-in-picture, Douyin playlist audio playback and direct message interaction. Users must log in with a Douyin account and the app requires iOS 26 or higher. This is an unsigned IPA file and requires signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "480205174fef3ce417e7b1da7f124f29f76b6a49e8fdb084faf492d48e9f590b",
+  "subtitle": "Third-party client for Douyin",
+  "tags": [
+   "douyin",
+   "video",
+   "streaming",
+   "client",
+   "entertainment"
+  ]
+ },
  "com.huami.battlab": {
   "category": "utilities",
   "date": "2026-12-28",
@@ -31648,22 +31674,19 @@
  },
  "com.huami.facet": {
   "category": "utilities",
-  "date": "2026-12-24",
-  "description": "Facet es una herramienta de personalizaci\u00f3n profunda para iPhone y iPad, de c\u00f3digo abierto bajo licencia GPL-3.0 y gratuita. Desbloquea ajustes ocultos del sistema sin necesidad de jailbreak. Permite configurar funciones avanzadas de la c\u00e1mara como Smart Framing, audio cinematogr\u00e1fico, TrueVideo y video dual. Modifica la interfaz con efectos Liquid Glass, iconos personalizados, barra de estado avanzada, fondos de CarPlay y temas del teclado. Activa AirDrop permanente, empareja Apple Watch entre versiones incompatibles y elimina el l\u00edmite de pesta\u00f1as en Safari. Incluye respaldos autom\u00e1ticos y restauraci\u00f3n con un toque. Requiere iOS 26.0 a 27.4 beta o TrollStore.",
-  "features": [
-   "Codigo abierto",
-   "Sin jailbreak",
-   "Respaldos automaticos"
-  ],
+  "date": "2026-12-29",
+  "description": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e22a5b49251f84acd60cf00befa45e28675ef5ca2421dcbf383184aa0de04044",
-  "subtitle": "Herramienta de personalizaci\u00f3n profunda para iPhone y iPad",
+  "src_hash": "d37668c32b86a93c6744067ee8653754d85acc72a0df7bef9efbf62e29afb51f",
+  "subtitle": "iOS customization utility for cards, icons and widgets",
   "tags": [
-   "personalizacion",
-   "sistema",
-   "ajustes",
-   "camara",
-   "herramientas"
+   "customization",
+   "wallet",
+   "icons",
+   "widgets",
+   "shortcuts",
+   "tweaks"
   ]
  },
  "com.huami.gestultx": {
@@ -33064,6 +33087,22 @@
    "angle",
    "calculator",
    "pv"
+  ]
+ },
+ "com.illixion.apparition": {
+  "category": "utilities",
+  "date": "2026-12-29",
+  "description": "Apparition is a utility tool for signing, renewing, and launching sideloaded applications with JIT on your device. It supports software sources, GitHub releases, and local IPA files. Using a free Apple ID requires a Mac to provide anisette. This is an unofficial third-party tool. Unsigned IPAs must be signed before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d7ca5a4eb78de589ed734bb73ecd0e3016bb13f85b1896d86fb334de2266347f",
+  "subtitle": "Sign, renew, and launch sideloaded apps with JIT",
+  "tags": [
+   "sideload",
+   "sign",
+   "jit",
+   "ipa",
+   "utilities"
   ]
  },
  "com.ilmfinity.evocreo2": {
@@ -39922,21 +39961,23 @@
   ]
  },
  "com.kimen.aptvpro": {
-  "category": "other",
-  "date": "2026-12-28",
-  "description": "Aptv application injected with Pro features.",
+  "category": "entertainment",
+  "date": "2026-12-29",
+  "description": "Stream IPTV content with support for IPv6 to access China mainland channels. Setup is done easily using playlist URLs from GitHub.",
   "features": [
-   "Pro"
+   "IPv6 support",
+   "China mainland channels",
+   "URL setup via GitHub"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c6c09f7cf33bbc9ccf3eab7750dfc2e21f4f32d10542155fc0cf22f953969529",
-  "subtitle": "Aptv application",
+  "src_hash": "c9eafc3c6681cd50b4cdc13f59310ed840ae17aecdf9b7f0153c2f7712ce5265",
+  "subtitle": "IPTV streamer with IPv6 and mainland China support",
   "tags": [
-   "aptv",
-   "pro",
-   "video",
-   "streaming",
-   "media"
+   "iptv",
+   "streamer",
+   "ipv6",
+   "channels",
+   "github"
   ]
  },
  "com.kinemaster.kios": {
@@ -42378,6 +42419,29 @@
    "\u7ec8\u7aef"
   ]
  },
+ "com.lisdass.ferrophone": {
+  "category": "utilities",
+  "date": "2026-12-29",
+  "description": "FerroOS \u8def\u7531\u5668\u7ba1\u7406\u5ba2\u6237\u7aef\uff0c\u8fde\u63a5\u8def\u7531\u5668\u7684\u63a5\u53e3\u770b\u6982\u89c8\u3001\u7ec8\u7aef\u3001Wi-Fi \u4e0e\u670d\u52a1\u72b6\u6001\u5e76\u91cd\u542f\u8bbe\u5907\uff0c\u9700\u81ea\u5907 FerroOS \u8def\u7531\u5668\u3002\u672a\u7b7e\u540d IPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [
+   "\u67e5\u770b\u6982\u89c8",
+   "\u7ec8\u7aef\u7ba1\u7406",
+   "Wi-Fi\u72b6\u6001",
+   "\u670d\u52a1\u72b6\u6001",
+   "\u91cd\u542f\u8bbe\u5907"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "dfc0d6e822294025ec7ae8342d59b55f4b177bffeb251ce3478ed215ccb0435a",
+  "subtitle": "FerroOS \u8def\u7531\u5668\u7ba1\u7406\u5ba2\u6237\u7aef",
+  "tags": [
+   "router",
+   "network",
+   "ferroos",
+   "management",
+   "utilities",
+   "admin"
+  ]
+ },
  "com.litchie.idosgames": {
   "category": "games",
   "date": "2026-10-27",
@@ -42693,24 +42757,24 @@
  },
  "com.local.STV": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "i\u77ed\u5267 is a free open-source iOS aggregated player to watch short dramas, videos, comics, and browse Telegram channel content in one app. Built with SwiftUI, it connects to various content sources using a QuickJS plugin sandbox. The playback core is AetherEngine, which includes built-in decoding components such as FFmpeg and dav1d. The project is open-sourced under the GPL-3.0 license.",
+  "date": "2026-12-29",
+  "description": "i\u77ed\u5267\u662f\u4e00\u6b3e\u9762\u5411 iOS \u4e0e iPadOS 16.0 \u53ca\u4ee5\u4e0a\u7248\u672c\u7684\u8de8\u7aef\u64ad\u653e\u4e0e\u9605\u8bfb\u6846\u67b6\u3002\u5e94\u7528\u672c\u8eab\u4e0d\u5185\u7f6e\u4efb\u4f55\u7247\u6e90\u3001\u4e66\u6e90\u3001\u6f2b\u753b\u6e90\u6216\u9891\u9053\uff0c\u652f\u6301\u901a\u8fc7\u63d2\u4ef6\u3001TVBox \u914d\u7f6e\u3001\u672c\u5730\u5c0f\u8bf4\u4e0e Telegram \u9891\u9053\u5bfc\u5165\u5185\u5bb9\u3002\u63d0\u4f9b\u89c6\u9891\u64ad\u653e\u3001\u6f2b\u753b\u9605\u8bfb\u4ee5\u53ca\u5c0f\u8bf4\u542c\u4e66\u7b49\u6838\u5fc3\u529f\u80fd\u3002",
   "features": [
-   "Open Source",
-   "Free",
-   "SwiftUI",
-   "Plugin Sandbox"
+   "\u8de8\u7aef\u64ad\u653e\u4e0e\u9605\u8bfb",
+   "\u652f\u6301\u63d2\u4ef6\u5bfc\u5165",
+   "\u652f\u6301TVBox\u914d\u7f6e",
+   "\u672c\u5730\u5c0f\u8bf4\u5bfc\u5165",
+   "Telegram\u9891\u9053\u5bfc\u5165"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f1c9d38255b3f9185cfbdd9c3e3e37c69c92e71d047a9ab6f44604f91f80d0db",
-  "subtitle": "Free open-source player for short dramas and media",
+  "src_hash": "cacfd507f11355eccd2a505883749acebd4a6370501d85bc4d93d50bcc05019a",
+  "subtitle": "\u8de8\u7aef\u64ad\u653e\u4e0e\u9605\u8bfb\u6846\u67b6",
   "tags": [
-   "player",
-   "drama",
-   "video",
-   "comics",
-   "telegram",
-   "opensource"
+   "\u64ad\u653e\u5668",
+   "\u9605\u8bfb\u5668",
+   "\u542c\u4e66",
+   "\u6f2b\u753b",
+   "\u89c6\u9891"
   ]
  },
  "com.local.ipadn": {
@@ -45548,22 +45612,20 @@
   ]
  },
  "com.mirazbakis.altload": {
-  "category": "utilities",
-  "date": "2026-12-28",
-  "description": "AltLoad is an open-source application that allows you to install sideloading tools such as AltStore and SideStore directly on your iPhone without needing a computer. This app requires iOS 17.4 or later.",
-  "features": [
-   "Open source",
-   "No computer required"
-  ],
+  "category": "developer",
+  "date": "2026-12-29",
+  "description": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9369d8ad49baf6899019d3091f85b297bf3835ace78a79b6dc6a0215e30c9255",
-  "subtitle": "Install sideloading tools directly on iPhone",
+  "src_hash": "fd7f9707d9ff092abd37612ef759f449d558d27b749ba57e00c2d5657d31fe66",
+  "subtitle": "Sign and install AltStore on your iPhone",
   "tags": [
+   "altload",
    "altstore",
    "sidestore",
-   "sideload",
-   "utilities",
-   "ios"
+   "livecontainer",
+   "signer",
+   "installer"
   ]
  },
  "com.mirazbakis.icontain": {
@@ -46845,23 +46907,24 @@
  },
  "com.music.bitchord": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "BitChord is an open source YouTube Music client ported from the Android version. Users can search, play, and manage playlists. The app features a native interface and supports background playback.",
+  "date": "2026-12-29",
+  "description": "BitChord is a native SwiftUI port of the Android app, offering access to the YouTube Music catalogue. Search, browse, and play music with synced lyrics from a dozen providers. Enjoy offline downloads, crossfade, Automix, and stream from SMB and WebDAV libraries. Features include Last.fm scrobbling and Listen Together. Requires iOS 17 or later.",
   "features": [
-   "Open Source",
-   "Background Playback",
-   "Playlist Management",
-   "Native Interface"
+   "Synced lyrics",
+   "Downloads",
+   "Last.fm scrobbling",
+   "Listen Together"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c5e0147f1695f5367ebc09a7bfa99665f944c018f8f8b49a4571f2f3f180bcbf",
-  "subtitle": "Open source YouTube Music client",
+  "src_hash": "c58e24b0d46ec174d283821a088f5badb5f28557940a81ce1306b3d85c4136c1",
+  "subtitle": "Native YouTube Music client with lyrics and downloads",
   "tags": [
    "music",
-   "youtube",
    "streaming",
-   "audio",
-   "client"
+   "lyrics",
+   "youtube",
+   "player",
+   "audio"
   ]
  },
  "com.music.bitchord.1.0.1": {
@@ -51512,6 +51575,29 @@
    "game"
   ]
  },
+ "com.pczmok.eloader": {
+  "category": "utilities",
+  "date": "2026-12-29",
+  "description": "A minimalist SideStore fork. Log in with your own Apple ID on your device, select an IPA file to directly sign and install. Connect using LocalDevVPN or a WireGuard tunnel with pairing files. Unsigned IPA files require signing before installation.",
+  "features": [
+   "Local IPA signing",
+   "Apple ID login",
+   "LocalDevVPN support",
+   "WireGuard tunnel",
+   "Pairing file support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b47fb83c6e31d3195449c91293d4b009390776854602205fd254248adf4e087f",
+  "subtitle": "SideStore fork for local IPA signing and installation",
+  "tags": [
+   "sidestore",
+   "ipa",
+   "signer",
+   "vpn",
+   "installer",
+   "utilities"
+  ]
+ },
  "com.peach.app": {
   "category": "utilities",
   "date": "2026-11-06",
@@ -54318,21 +54404,22 @@
   ]
  },
  "com.qianfan.aihomework": {
-  "category": "utilities",
-  "date": "2026-11-04",
-  "description": "Question.AI is an AI math calculator application designed to assist with mathematical problems. This version includes pro features unlocked and requires a minimum operating system version of 14.0.",
+  "category": "other",
+  "date": "2026-12-29",
+  "description": "This version is injected with Pro features. Original developer unknown. Functionality details not provided in source.",
   "features": [
-   "Pro features unlocked"
+   "Pro Features"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "4164e7235265cb8c5e43cca411f22f81c7b4ee67b7146b2565df8f7d8c904005",
-  "subtitle": "AI Math Calculator with pro features",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "30997f3858dcd85997f048b7700a089e69abd576e25392a66f165aa93d2e3eaf",
+  "subtitle": "AI question answering with Pro features",
   "tags": [
    "ai",
-   "math",
-   "calculator",
-   "education",
-   "study"
+   "question",
+   "pro",
+   "modified",
+   "injected",
+   "tools"
   ]
  },
  "com.qiaoborui.ledger.mobile": {
@@ -61931,21 +62018,19 @@
  },
  "com.shrubhub.moes.a1779293035.a1591": {
   "category": "entertainment",
-  "date": "2026-12-26",
-  "description": "MovieBoxPro is a patched streaming application modified by Moe's App Hub. This release features version 16.3 with custom patches applied.",
-  "features": [
-   "Patched version",
-   "Custom mod"
-  ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "060ed2aadf7f259f7dfcd7e7d5955550ac78b1f1e549d4b6bd39aec58f79f117",
-  "subtitle": "Patched movie streaming app",
+  "date": "2026-12-29",
+  "description": "MovieBoxPro 26.1224.20 Patched from Moe's App Hub.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "db2a8ddb86b7b40625586f9f16483358460abdce517f1df6f89f3a5cfa3bba5b",
+  "subtitle": "Patched MovieBoxPro version 26.1224.20",
   "tags": [
    "movieboxpro",
-   "streaming",
    "patched",
-   "moe",
-   "movies"
+   "streaming",
+   "movies",
+   "tv",
+   "moes-app-hub"
   ]
  },
  "com.shrubhub.moes.a1779734967.a5927": {
@@ -83758,23 +83843,23 @@
  },
  "dev.faizandurrani.moe.paperback.app": {
   "category": "entertainment",
-  "date": "2026-11-02",
-  "description": "Paperback is an ad-free manga reader for iOS 13 and iPadOS 13.4 or later. It offers a friendly layout with a double-spread chapter reader optimized for iPad. The app integrates with MangaDex to sync your manga library and settings across devices. No advertisements are shown. A Patreon link is provided for beta access.",
+  "date": "2026-12-29",
+  "description": "Paperback lets you add content sources through extensions, download chapters for offline reading, and synchronize your reading progress across devices. The app is based on the open-source Paperback-iOS project.",
   "features": [
-   "Ad-Free",
-   "iPad Support",
-   "MangaDex Sync"
+   "Extension Support",
+   "Offline Download",
+   "Progress Sync"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "c029894ea3675b45d2ccc12af0e9317adaa4416f265a5c81ea4d74ef6dcfc97f",
-  "subtitle": "Ad-free manga reader with MangaDex sync",
+  "src_hash": "2a0f6d56a545c1b887fdbb3c5685cad01fb7fd3199d8e03ee42eaa5be23bf102",
+  "subtitle": "Read with extensions, offline, sync",
   "tags": [
-   "manga",
-   "reader",
-   "ad-free",
-   "ipad",
-   "mangadex",
-   "sync"
+   "reading",
+   "extensions",
+   "offline",
+   "sync",
+   "open-source",
+   "ios"
   ]
  },
  "dev.fusionapp.Fusion": {
@@ -87199,22 +87284,18 @@
  "io.github.kyosee.venera": {
   "category": "entertainment",
   "date": "2026-12-29",
-  "description": "VeneraX is an enhanced personal maintenance branch of the original Venera app. It connects to multiple manga image sources through plugins and provides local favorites management along with reading progress synchronization.",
-  "features": [
-   "Plugin sources",
-   "Local favorites",
-   "Progress sync"
-  ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4495ca5d1818dcc409f7fb05aee7e9d5003f66209d5c51f6c46c964044760ac9",
-  "subtitle": "Manga reader with plugin sources and sync",
+  "description": "A personal maintenance fork of the original Venera, supporting multiple manga image sources via plugins, offering local favorites and reading progress synchronization. Open-source under GPL-3.0.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "129898c0b640c69bed7c197afd3f826ccf1b2b93827430d79c71bdf6005055a2",
+  "subtitle": "Enhanced manga reader with plugin sources",
   "tags": [
+   "venera",
    "manga",
    "reader",
-   "comics",
-   "plugins",
-   "sync",
-   "entertainment"
+   "plugin",
+   "open-source",
+   "gpl"
   ]
  },
  "io.github.larchk7.ios": {
@@ -87776,23 +87857,18 @@
  },
  "io.github.veigapunk.bluffharbour": {
   "category": "games",
-  "date": "2026-12-08",
-  "description": "Play liar's dice alone against computer players, or open a lobby and share the room code with friends on the website, Android, or iOS. The same game as the website and the Android app 1.1.2.",
-  "features": [
-   "Cross-platform",
-   "Single-player mode",
-   "Multiplayer lobby"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "488b6c82d77c2f6b8e351b3b3a41f696b9eaf509b073e62bc58112f74465f790",
-  "subtitle": "Play liar's dice solo or with friends",
+  "date": "2026-12-29",
+  "description": "Play liar's dice alone against computer players, or open a lobby and share the room code with friends on the website, Android or iOS. Enjoy the same game experience available on the web and Android app.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5ea514736b8e139c835a179dac05191599b863a989e51a6a21a0793a3c0ff3be",
+  "subtitle": "Play liar's dice with friends and computer players",
   "tags": [
-   "liar's dice",
    "dice",
-   "multiplayer",
-   "cross-platform",
+   "liars dice",
    "board game",
-   "party"
+   "multiplayer",
+   "strategy"
   ]
  },
  "io.github.vrcmteam.vrcm": {
@@ -107322,23 +107398,23 @@
  },
  "org.animeko.animeko": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "Animeko is a comprehensive anime tracking and viewing platform featuring Danmu comments. It supports Bangumi cloud collection synchronization, offline caching, BitTorrent downloads, and cloud Danmu filtering. The app is built using Kotlin and Compose Multiplatform.",
+  "date": "2026-12-29",
+  "description": "Animeko is a platform for finding, following, and watching anime with bullet comments. It supports Bangumi cloud collection synchronization, offline caching, BitTorrent playback, and cloud comment filtering. The app is built with 100 percent Kotlin and Compose Multiplatform.",
   "features": [
-   "Bangumi Sync",
-   "Offline Caching",
-   "Torrent Downloads",
-   "Danmu Filtering"
+   "Bangumi cloud sync",
+   "Offline caching",
+   "BitTorrent support",
+   "Bullet comment filtering"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5ca22fc1c9803d5c8d5dcadc3f2c690a0a1bdc34806d1de17f37a0dcc30400ca",
-  "subtitle": "Anime streaming platform with cloud sync and downloads",
+  "src_hash": "c1ccd91c6fb013c0fc3aae803b1bf780d1f2856fc3ccf22b382d1f708477be9f",
+  "subtitle": "Anime streaming platform with cloud sync",
   "tags": [
    "anime",
    "streaming",
-   "tracker",
-   "download",
-   "video"
+   "bittorrent",
+   "offline",
+   "bangumi"
   ]
  },
  "org.borrowedcache.ultimate531": {
@@ -111867,26 +111943,19 @@
   ]
  },
  "wiki.qaq.GhostRemote": {
-  "category": "developer",
+  "category": "utilities",
   "date": "2026-12-29",
-  "description": "Ghost Remote is the remote access companion for iGhostVT on iPhone and iPad. It opens terminals on your devices running iGhostVT and runs none of its own. Built using the Ghostty engine, it features GPU-drawn terminal rendering, the Ghostty theme catalog, and extra keys on the software keyboard.",
-  "features": [
-   "Ghostty engine",
-   "GPU-drawn terminal",
-   "Theme catalog",
-   "Extra keyboard keys",
-   "Remote terminal access"
-  ],
+  "description": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap plus in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f3758731ccdac2973bb4ca7647cb64a16826cb4d8abf78f677561f85f70c4db5",
-  "subtitle": "Remote terminal access for devices running iGhostVT",
+  "src_hash": "8c3070e1dab862136606316dbda3551ec2c72e8385460c7efec4d8d92c235bb4",
+  "subtitle": "Open and control terminals remotely",
   "tags": [
    "terminal",
    "remote",
-   "shell",
-   "developer",
-   "ghostty",
-   "ssh"
+   "network",
+   "relay",
+   "pair"
   ]
  },
  "wiki.qaq.TrollFools": {
