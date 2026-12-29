@@ -994,6 +994,11 @@
   "real": true,
   "reason": "Valid GitHub raw JSON source for AltStore/SideStore."
  },
+ "https://raw.githubusercontent.com/khaledwaled6060/loda-ipa/main/catalog/loda-master.json": {
+  "model": "gemini:gemini-3.5-flash-lite",
+  "real": true,
+  "reason": "This is a valid GitHub raw JSON URL serving as an AltStore/SideStore app source containing a catalogue of apps."
+ },
  "https://raw.githubusercontent.com/laincat/AltStore/main/apps-acg.json": {
   "model": "tokenlab:DeepSeek-V4-Flash",
   "real": true,
@@ -1119,6 +1124,11 @@
   "real": true,
   "reason": "This URL points to a raw JSON file hosted on GitHub, which is the standard and correct way to host an AltStore or SideStore source."
  },
+ "https://raw.githubusercontent.com/notdanna/metoo/main/source.json": {
+  "model": "gemini:gemini-3.5-flash-lite",
+  "real": false,
+  "reason": "The repository name 'metoo' and the single-app listing do not correspond to a recognized AltStore or SideStore community source or legitimate developer catalogue, appearing instead to be a personal or"
+ },
  "https://raw.githubusercontent.com/nquangdungg/LiveContainer-Extended/main/.github/apps.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
@@ -1179,6 +1189,11 @@
   "real": true,
   "reason": "The URL points to a raw JSON file on GitHub, which is a common and legitimate way to host an AltStore/SideStore app source. The file name 'source.json' follows the expected convention, and the source "
  },
+ "https://raw.githubusercontent.com/shotnine/3ddatum/main/altstore/source.json": {
+  "model": "gemini:gemini-3.5-flash-lite",
+  "real": true,
+  "reason": "This is a legitimate developer app source hosted on GitHub, serving a specific AltStore/SideStore JSON catalogue."
+ },
  "https://raw.githubusercontent.com/sieradni/pickup/main/source.json": {
   "model": "tokenlab:MiniCPM5-2B",
   "real": true,
@@ -1199,6 +1214,11 @@
   "real": true,
   "reason": "This is a legitimate AltStore source hosted on GitHub, serving a specific app catalogue JSON file."
  },
+ "https://raw.githubusercontent.com/suakitsu/harvestbill/main/ios/sidestore_source.json": {
+  "model": "gemini:gemini-3.5-flash-lite",
+  "real": true,
+  "reason": "This is a legitimate developer-hosted AltStore/SideStore JSON source file on GitHub for the HarvestBill iOS app."
+ },
  "https://raw.githubusercontent.com/suhaildee/sortshot-builds/main/source.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
@@ -1214,6 +1234,11 @@
   "real": true,
   "reason": "The URL points to a raw GitHub file (source.json) under a developer's public repository, which is a typical location for an app source catalogue."
  },
+ "https://raw.githubusercontent.com/tariktech7/mobileslicer/main/apps.json": {
+  "model": "gemini:gemini-3.5-flash-lite",
+  "real": true,
+  "reason": "The URL points to a valid JSON file hosted on GitHub, which is the standard method for distributing AltStore and SideStore app sources."
+ },
  "https://raw.githubusercontent.com/thenetaji/pawse-music/main/sources/sidestore.json": {
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
@@ -1223,6 +1248,11 @@
   "model": "gemini:gemini-3.5-flash-lite",
   "real": true,
   "reason": "Valid GitHub raw JSON link hosting a personal AltStore app source."
+ },
+ "https://raw.githubusercontent.com/tkuwill/podwalk-ios/master/source.json": {
+  "model": "gemini:gemini-3.5-flash-lite",
+  "real": true,
+  "reason": "The URL points directly to a raw JSON source file on GitHub for an open-source iOS app (PodWalk), which is the standard hosting method for AltStore and SideStore repositories."
  },
  "https://raw.githubusercontent.com/trikesh32/TikTokModIos/main/altstore/source.json": {
   "model": "gemini:gemini-3.5-flash-lite",
