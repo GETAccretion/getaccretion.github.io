@@ -2264,23 +2264,26 @@
   ]
  },
  "app.nicegram": {
-  "category": "utilities",
-  "date": "2026-11-26",
-  "description": "Nicegram is a Telegram client cracked for premium features, including a translate button next to messages in chats. To unlock Premium, tap Assist.",
+  "category": "social",
+  "date": "2026-12-30",
+  "description": "Nicegram is an independent, open-source messaging client built on the Telegram API. It lets you manage unlimited accounts on one device, hide accounts and chats using Double Bottom, and includes a built-in AI assistant with in-chat translation. The app supports voice-call recording saved to Saved Messages, quick replies and templates, pre-recorded video messages, and a non-custodial Web3 wallet with escrow tools. Official builds are distributed via the App Store, TestFlight, and signed GitHub-release IPAs.",
   "features": [
-   "Premium unlocked",
-   "Translate button in chats"
+   "Unlimited accounts",
+   "Hidden chats (Double Bottom)",
+   "AI assistant & translation",
+   "Voice call recording",
+   "Web3 wallet & escrow"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d1d31dda96c73dde863bfffa30e50a6348d6434b2893e97c1496551be9d44eef",
-  "subtitle": "Telegram client with premium features",
+  "src_hash": "1866bb1a4c388527049c325223f484ed4d3ce995c72cf6c3366aee42f95bbd38",
+  "subtitle": "Open-source Telegram client with AI & Web3",
   "tags": [
-   "nicegram",
    "telegram",
    "messaging",
-   "premium",
-   "translate",
-   "cracked"
+   "ai",
+   "web3",
+   "open-source",
+   "privacy"
   ]
  },
  "app.notes.Notes": {
@@ -3032,18 +3035,23 @@
  },
  "app.yorin.ios": {
   "category": "entertainment",
-  "date": "2026-12-08",
-  "description": "Yorin is an app for reading manga and watching anime. It brings together content for your nights, allowing you to read and watch in a single place. The app provides access to manga and anime content.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "2559316a9591d23d62117f2feb299026d81dffb391a936ec0956c5d9481ca43c",
-  "subtitle": "Manga and anime in one app",
+  "date": "2026-12-30",
+  "description": "Yorin aggregates comics, Korean comics, anime, and film/TV content in one app. Users must provide their own content sources. The app is distributed as an unsigned IPA and requires signing before installation on iOS devices.",
+  "features": [
+   "Requires own sources",
+   "Unsigned IPA",
+   "Multi-content aggregator"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "160eeb5e664a3239b1f8f16f9856f481d32c79a2d75f769e347440cf7bcbeaf9",
+  "subtitle": "Comics, anime & video aggregator",
   "tags": [
-   "manga",
+   "comics",
    "anime",
-   "read",
-   "watch",
-   "entertainment"
+   "korean-comics",
+   "video",
+   "aggregator",
+   "unsigned"
   ]
  },
  "app.yorin.ios.friends": {
@@ -4505,6 +4513,23 @@
    "self hosted",
    "open source",
    "social"
+  ]
+ },
+ "cn.zqbb.dopaRH": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Dopamine is a jailbreak tool supporting iOS 15 through 16.x. This package is the roothide version (bundle ID cn.zqbb.dopaRH) designed for the roothide boot environment. It is distributed as an unsigned IPA and must be re-signed with your own Apple ID certificate before installation.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2e63ac53beb3bb9e98ef495192416a2ac3ce360b86ec95c60d73e5056f4c2bdb",
+  "subtitle": "Jailbreak tool for iOS 15\u201316.x (roothide)",
+  "tags": [
+   "jailbreak",
+   "ios",
+   "roothide",
+   "unsigned",
+   "ipa",
+   "tool"
   ]
  },
  "co.airapps.dictionary": {
@@ -6641,6 +6666,23 @@
    "rpg",
    "story",
    "ios"
+  ]
+ },
+ "com.KaraWilson.JellyBook": {
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "JellyBook streams EPUB, CBZ, and PDF books and comics from your Jellyfin server to iPhone and iPad with a clean reading interface.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9365d98c87b98ec3b8349437ac3eb790f5800b9eb04ec4ca869c6b863613e653",
+  "subtitle": "Read books & comics from Jellyfin",
+  "tags": [
+   "jellyfin",
+   "ebook",
+   "comic",
+   "reader",
+   "epub",
+   "pdf"
   ]
  },
  "com.KaueRosa.CityTakeover": {
@@ -9613,6 +9655,29 @@
    "amethyst"
   ]
  },
+ "com.airbridge.ios.n6p67629k6": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Forward SMS, verification codes, app notifications and missed calls from an Android backup device to an iPhone, another Android phone or a computer. The iOS sideloaded client acts as a sender, includes a built-in ntfy receiver, and supports local network file transfer and cross-device screen casting. Requires use with the Android app. Unsigned IPA requires signing before installation.",
+  "features": [
+   "SMS forwarding",
+   "Notification sync",
+   "Missed call alerts",
+   "File transfer",
+   "Screen casting"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c8b55f3e1f823cf57c60b8fb31be31b2b14dc03baad9d99f534042831d9afb9f",
+  "subtitle": "Forward SMS, calls and notifications to your devices",
+  "tags": [
+   "forward",
+   "sms",
+   "notifications",
+   "transfer",
+   "utilities",
+   "sync"
+  ]
+ },
  "com.airdash.ios": {
   "category": "utilities",
   "date": "2026-10-24",
@@ -10849,6 +10914,28 @@
    "search"
   ]
  },
+ "com.anxcye.anxReader": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Anx Reader is a free and open-source e-book reader for iPhone and iPad. Read EPUB, MOBI and other formats with a polished reader engine, AI-powered summaries and translations using your own key, and text-to-speech. Manage highlights and notes, track reading statistics, and sync across devices using WebDAV.",
+  "features": [
+   "Open Source",
+   "Text-to-Speech",
+   "WebDAV Sync",
+   "Reading Statistics"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d3c7a8b7e8732e155ac3cc650069498dd45ee38aef112e0de12fa14353ac91a2",
+  "subtitle": "Open-source e-book reader for iPhone and iPad",
+  "tags": [
+   "reader",
+   "ebook",
+   "epub",
+   "mobi",
+   "books",
+   "sync"
+  ]
+ },
  "com.aoklab.fewerphotos": {
   "category": "other",
   "date": "2026-11-06",
@@ -11439,25 +11526,20 @@
   ]
  },
  "com.apple.mobile.MobileHouseArrest": {
-  "category": "developer",
-  "date": "2026-12-28",
-  "description": "DeviceToolbox is a side-loading privilege utility for iOS built with Swift 6 and SwiftUI. It includes features for kernel escape, system containers, full device file access, wallpaper management, AI feature activation, model spoofing, and operation logs. Logs can be uploaded manually, and the app does not collect personal data. It supports unsigned IPAs and enterprise-signed side-load installation.",
-  "features": [
-   "Kernel Escape",
-   "System Containers",
-   "Full Device Files",
-   "Model Spoofing",
-   "Operation Logs"
-  ],
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "3105 is a native iOS app-data browser, portable patch manager, limited cleaner and Poster Board wallpaper lab. It intentionally ships under the com.apple.mobile.MobileHouseArrest bundle identifier. Upstream documents confirm that changing this identifier breaks the MHA-C2 app-container workflow.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c74b4e1e41a8516b4e11bb57f83d2c6481ad71820d0aa96f07cbeadf280ed44f",
-  "subtitle": "iOS side-loading and system utility toolkit",
+  "src_hash": "914b03f7829162c651002748dc31937f600510044d160bc262d0c700235bb6d0",
+  "subtitle": "Native iOS app-data browser and patch manager",
   "tags": [
-   "developer",
-   "toolbox",
-   "system",
-   "files",
-   "sideload"
+   "browser",
+   "patch manager",
+   "cleaner",
+   "wallpaper",
+   "ios",
+   "utility"
   ]
  },
  "com.apple.mobilephone-call": {
@@ -13851,6 +13933,23 @@
    "game"
   ]
  },
+ "com.bluematter.qbitconnect": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "qBitConnect is an open-source remote client for qBittorrent WebUI on iPhone and iPad. Built with Flutter, it lets you add, manage, and monitor torrents through a clean adaptive interface. Features include push notifications for completed downloads, RSS feed support, and quick actions.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "17d66efc9a2eb48df52fd06d53b8e896467676e5598b621f92bc408c139e26e7",
+  "subtitle": "Remote client for qBittorrent WebUI",
+  "tags": [
+   "qbittorrent",
+   "remote",
+   "torrent",
+   "flutter",
+   "open-source",
+   "notifications"
+  ]
+ },
  "com.bodyplan.bittimer": {
   "category": "lifestyle",
   "date": "2026-10-27",
@@ -14141,19 +14240,22 @@
   ]
  },
  "com.bpmhealth.boostfitness": {
-  "category": "lifestyle",
-  "date": "2026-12-29",
-  "description": "Boostcamp with Subscription Unlocked.",
+  "category": "other",
+  "date": "2026-12-30",
+  "description": "Boostcamp is an iOS application described as injected with Pro. No further details about functionality or purpose are provided in the source data.",
   "features": [
-   "Subscription Unlocked"
+   "Injected",
+   "Pro"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c09cb34c5f13f85dcf7917ebc9492cc1b0aa55bf095079bcc714b46299decd66",
-  "subtitle": "Boostcamp app",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d099bbc3ac86bb6b2e2fc4cd57847f5cd364ddea4ac6bc0205cead9a29da073d",
+  "subtitle": "Pro version injected",
   "tags": [
    "boostcamp",
-   "subscription",
-   "unlocked"
+   "injected",
+   "pro",
+   "ios",
+   "app"
   ]
  },
  "com.br.12min.mobile": {
@@ -15238,26 +15340,23 @@
   ]
  },
  "com.certlium.crumb": {
-  "category": "utilities",
-  "date": "2026-11-24",
-  "description": "Crumb lets you find App Store apps, choose a version and download its IPA on your iPhone or iPad. It runs as a normally sideloaded app, without jailbreak, TrollStore or external JIT. Features: Sign in with your Apple ID and two-factor authentication. Sessions are stored in Keychain; passwords and verification codes are not saved. Search by app name, App Store link, app ID or bundle ID, and save favourites. App availability, licenses and installation remain subject to Apple's account and device restrictions. Browsing another region does not guarantee a download. App Group decryption: Crumb attempts on-device decryption using an authorized App Group, without a helper, VPN or pairing. Sign wit\u2026",
+  "category": "other",
+  "date": "2026-12-30",
+  "description": "Crumb is an open-source tool that lets you sign in with your own Apple ID, search the App Store, choose a specific app version, and export the IPA file without requiring a jailbreak.",
   "features": [
-   "Sign in with Apple ID",
-   "Two-factor authentication",
-   "Search by app name, link, ID o",
-   "Save favourites",
-   "App Group decryption"
+   "Open Source",
+   "No Jailbreak"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "3e93418613c2a26f235d768557d6bf7a3ba1877777ea4439e087257af9223047",
-  "subtitle": "Find and download IPA files from the App Store",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a079cdecba76028750a3a8798e28dce246c1eac3fb074b3c8c6bdcc7d64c820b",
+  "subtitle": "Open-source App Store IPA downloader",
   "tags": [
-   "app store",
+   "opensource",
+   "appstore",
    "ipa",
-   "download",
-   "decrypt",
-   "sideload",
-   "apple"
+   "downloader",
+   "appleid",
+   "nojailbreak"
   ]
  },
  "com.chachirie.FlycastiOS": {
@@ -15468,6 +15567,23 @@
    "chatgpt",
    "assistant",
    "chat"
+  ]
+ },
+ "com.chatsen.chatsen": {
+  "category": "social",
+  "date": "2026-12-30",
+  "description": "Chatsen is a cross\u2011platform Twitch chat application that lets users follow chat in real time. It includes third\u2011party addon support and displays BetterTTV, FrankerFaceZ, and 7TV emotes and themes.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ecca593d4d0565255360dbb6e29a246ed0be6484e38b9ce1b516e7123dfe2483",
+  "subtitle": "Cross\u2011platform Twitch chat with emote support",
+  "tags": [
+   "twitch",
+   "chat",
+   "emotes",
+   "addons",
+   "cross-platform",
+   "real-time"
   ]
  },
  "com.check.appgroup": {
@@ -18802,18 +18918,24 @@
  },
  "com.developlab.BatteryInfo": {
   "category": "utilities",
-  "date": "2026-10-15",
-  "description": "TS app to check battery information",
-  "features": [],
+  "date": "2026-12-30",
+  "description": "Battery Info is a TrollStore utility that provides live charge voltage and current, full capacity, cycle count, and temperature. It includes a persistent charging-history database that tracks QMax and limit voltage per charge.",
+  "features": [
+   "Live charge voltage",
+   "Current tracking",
+   "Full capacity",
+   "Cycle count",
+   "Charging history"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a047ea9296424dbc86b35bba3408fac4733a58a9e47c950f3b9505cb43413962",
-  "subtitle": "Check battery information",
+  "src_hash": "da1e90361ad4fe4f97530877a74de93094d74fa8848a518872c50ea760b0f63e",
+  "subtitle": "Live battery statistics and charging history",
   "tags": [
    "battery",
-   "info",
-   "utilities",
+   "utility",
+   "trollstore",
    "power",
-   "status"
+   "monitor"
   ]
  },
  "com.developlab.ExtractApp": {
@@ -21670,18 +21792,19 @@
  },
  "com.ephone.app": {
   "category": "utilities",
-  "date": "2026-12-26",
-  "description": "Experimental virtual phone simulator capable of running supported system images. Some platforms are not yet fully supported, and users must obtain system images legally on their own. This build matches the upstream 2026-12-25 historical Build 73 release package in SHA-256 hash, Git objects, and file size. Subsequent rebuilds of the same version will have different hashes. Ad hoc packages require re-signing. Real device installation has not been verified.",
+  "date": "2026-12-30",
+  "description": "ePhone runs virtual phones on your iPhone or iPad. Choose from 16 phones, including iPhone OS 3.1.3 on a virtual iPhone 3G, Android, Linux, Windows Phone, and more. Requires iOS 15.0 or later.",
   "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "82cb67d393d992e729776c81225e08aaba6f3c445abc299907c311343e0795e8",
-  "subtitle": "Experimental virtual phone simulator for iOS",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "19a2f6bfa11850218f73bf417dd54ffdf975b548291ac9b0f0cc7b65450d450a",
+  "subtitle": "Run virtual phones on iPhone and iPad",
   "tags": [
-   "simulator",
    "virtual",
-   "system",
-   "emulator",
-   "utilities"
+   "phones",
+   "ios",
+   "ipad",
+   "android",
+   "linux"
   ]
  },
  "com.epiboly.legado": {
@@ -23957,17 +24080,21 @@
   ]
  },
  "com.floatcamellia.prettyup": {
-  "category": "other",
-  "date": "2026-12-28",
-  "description": "PrettyUp is an application that comes injected with in-app purchases. It provides functionality as described in the source data without additional features or modifications.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b8fa022e0a9765f6e96bc48fff0e1a4f03380edde0b0c73c3a7974fda22e615c",
-  "subtitle": "App utility with injected IAP",
+  "category": "photo-video",
+  "date": "2026-12-30",
+  "description": "PrettyUp is an AI-powered body editor for video. Minimum iOS version 15.0 required.",
+  "features": [
+   "AI body editing"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d94eb9374cbf9f7aa5eed25608b6df0adc575cbaba7c9f361c5c0a13f6429e2e",
+  "subtitle": "AI body editor for video",
   "tags": [
-   "prettyup",
-   "utility",
-   "iap"
+   "ai",
+   "body",
+   "editor",
+   "video",
+   "ios"
   ]
  },
  "com.flowind.shae": {
@@ -24868,24 +24995,19 @@
  },
  "com.g8row.photosbackup": {
   "category": "photo-video",
-  "date": "2026-11-27",
-  "description": "Photos Backup is an experimental iPhone app that backs up selected photos, videos, and albums to Google Photos. All processing is on-device: Google account setup happens in an in-app web view, and the authentication flow is completed entirely on the phone. No desktop companion or hosted service is required.\n\nThe app uses Google's private, undocumented Photos endpoints and an Android-style authentication flow. It is not affiliated with or endorsed by Google, and the integration may stop working without notice. Use it at your own risk.\n\nFeatures: Connect a Google account through Google's EmbeddedSetup flow in an in-app web view. Capture the single-use oauth_token from the web view's cookie st\u2026",
-  "features": [
-   "On-device processing",
-   "In-app web view for account se",
-   "No desktop companion required",
-   "No hosted service"
-  ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "355e4c49ce414db57f966dd63e586bc81570d154d1b94594ac0d1edc413e98fa",
-  "subtitle": "On-device backup of photos and videos to Google Photos",
+  "date": "2026-12-30",
+  "description": "An experimental, fully on-device iPhone app for backing up selected photos, videos, and albums to Google Photos.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "28fea3cffa86dce89a5586ec3e9d4052736f2e65a6ac643f1fd5a2474a069ea3",
+  "subtitle": "Backup photos and videos to Google Photos",
   "tags": [
    "backup",
-   "google photos",
    "photos",
    "videos",
-   "albums",
-   "on-device"
+   "google",
+   "ondevice",
+   "experimental"
   ]
  },
  "com.gabrieleforghieri.ygmusic": {
@@ -31288,6 +31410,29 @@
    "unlocked"
   ]
  },
+ "com.hjiangsu.thunder": {
+  "category": "social",
+  "date": "2026-12-30",
+  "description": "Thunder is an open-source, cross-platform client for Lemmy and PieFed on iOS and Android, built with Flutter. It supports multiple accounts, customizable feeds, and gesture-based navigation for any Lemmy or PieFed instance.",
+  "features": [
+   "Open Source",
+   "Cross-Platform",
+   "Multiple Accounts",
+   "Customizable Feeds",
+   "Gesture Navigation"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1cda4c98dda7765c7979ec4de78518870087cbe9ec1000bdaa1a104895c0a289",
+  "subtitle": "Open-source Lemmy & PieFed client",
+  "tags": [
+   "lemmy",
+   "piefed",
+   "client",
+   "flutter",
+   "open-source",
+   "social"
+  ]
+ },
  "com.hltek.ZouZou": {
   "category": "other",
   "date": "2026-11-08",
@@ -31689,19 +31834,25 @@
  },
  "com.huami.facet": {
   "category": "utilities",
-  "date": "2026-12-29",
-  "description": "Facet is an iOS customization utility for Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. Requires iOS 16.0 or later.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d37668c32b86a93c6744067ee8653754d85acc72a0df7bef9efbf62e29afb51f",
-  "subtitle": "iOS customization utility for cards, icons and widgets",
+  "date": "2026-12-30",
+  "description": "Facet is an iPhone system customization tool. It lets you replace wallet card faces, overlay the status bar, change app icons, toggle global preferences, and mute the call recording prompt tone. The app includes automatic backup and one-click restore. It supports iOS 16.0 through 27.3.",
+  "features": [
+   "Wallet Card Replace",
+   "Status Bar Overlay",
+   "Custom App Icons",
+   "Global Preferences",
+   "Auto Backup & Restore"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0dc90d2b5b28eaa720266d8b774151647c2b1a02a0200c718cbfbe8379f7c95e",
+  "subtitle": "iPhone system customization with backup & restore",
   "tags": [
    "customization",
    "wallet",
+   "statusbar",
    "icons",
-   "widgets",
-   "shortcuts",
-   "tweaks"
+   "backup",
+   "ios"
   ]
  },
  "com.huami.gestultx": {
@@ -39090,6 +39241,29 @@
    "unlocked"
   ]
  },
+ "com.jondie.resset27": {
+  "category": "other",
+  "date": "2026-12-30",
+  "description": "Based on hotd0g, this tool lets you modify the display resolution on iOS 27. You can choose from presets or set a custom width and height. After applying the change a respring is performed. A one\u2011click reset restores the original settings. The tool is experimental and has only been tested on iPhone 17e running iOS 27.0.1.",
+  "features": [
+   "Preset resolutions",
+   "Custom resolution",
+   "Respring after apply",
+   "One\u2011click reset",
+   "Experimental"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4cf12f2398dff8046c6aca44663592c9df8788b2565c605337f28137f90bc5d7",
+  "subtitle": "Change iOS 27 display resolution",
+  "tags": [
+   "resolution",
+   "ios27",
+   "respring",
+   "custom",
+   "experimental",
+   "iphone17e"
+  ]
+ },
  "com.jonny.spring": {
   "category": "social",
   "date": "2026-11-06",
@@ -41301,20 +41475,23 @@
   ]
  },
  "com.leemin.SecondHand": {
-  "category": "developer",
-  "date": "2026-11-05",
-  "description": "SecondHand adds seconds and the date to the status bar clock on devices using TrollStore. It works on iOS 14.0 through 15.4.1. Last updated on November 28, 2023.",
-  "features": [],
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "SecondHand adds seconds to the status bar clock on TrollStore devices. It supports customizable date and time formats.",
+  "features": [
+   "TrollStore support",
+   "Custom date/time formats"
+  ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "928f4c9366dbb169e56fa46f245b3b4faa62d4ecda30368ce2ce7fb5352f491d",
-  "subtitle": "Add seconds and date to status bar",
+  "src_hash": "c110d27f5182081cdae56fc20d005b00c8dc030ad460407c2cfe638dfa720450",
+  "subtitle": "Adds seconds to status bar clock",
   "tags": [
-   "status",
-   "bar",
-   "seconds",
-   "date",
    "trollstore",
-   "ios"
+   "status bar",
+   "clock",
+   "seconds",
+   "customize",
+   "utility"
   ]
  },
  "com.leemin.helium": {
@@ -45610,37 +45787,39 @@
   ]
  },
  "com.mirazbakis.Odysseus": {
-  "category": "utilities",
-  "date": "2026-12-23",
-  "description": "Odysseus combines every app from your sources into one catalog, signs apps on your iPhone with your own certificate or your Apple ID, and installs them. Based on Feather and FreeSign under the GPL-3.0 license, these are nightly builds.",
+  "category": "developer",
+  "date": "2026-12-30",
+  "description": "A native signing store based on Feather that lets you sign and install apps using your own certificate or Apple ID.",
   "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "917f512d5793e284ba4a4d825d1fa71e6e0f1b127e75df700bc01a5e3c7f97b8",
-  "subtitle": "Catalog, sign, and install apps on your iPhone",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "595ba9f362dfac93d21f88f24999d195cc01de3ac71ccc2a4be6989909c297c4",
+  "subtitle": "Feather-based native signing store",
   "tags": [
-   "installer",
+   "feather",
    "signing",
-   "catalog",
-   "developer",
+   "ipa",
    "certificate",
-   "apps"
+   "apple-id",
+   "native"
   ]
  },
  "com.mirazbakis.altload": {
-  "category": "developer",
-  "date": "2026-12-29",
-  "description": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription.",
-  "features": [],
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "AltLoad is an open source application that allows you to directly install sideloading tools such as AltStore and SideStore on your iPhone without the need for a computer. Requires iOS 17.4 or later.",
+  "features": [
+   "Open source"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "fd7f9707d9ff092abd37612ef759f449d558d27b749ba57e00c2d5657d31fe66",
-  "subtitle": "Sign and install AltStore on your iPhone",
+  "src_hash": "9369d8ad49baf6899019d3091f85b297bf3835ace78a79b6dc6a0215e30c9255",
+  "subtitle": "Install sideloading tools directly on iPhone",
   "tags": [
    "altload",
+   "sideload",
    "altstore",
    "sidestore",
-   "livecontainer",
-   "signer",
-   "installer"
+   "utilities",
+   "ios"
   ]
  },
  "com.mirazbakis.icontain": {
@@ -45679,6 +45858,23 @@
    "client",
    "social",
    "community"
+  ]
+ },
+ "com.mistj.v2ex": {
+  "category": "other",
+  "date": "2026-12-30",
+  "description": "R\u00f6am is a third\u2011party iOS client for the V2EX community forum.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "65f09d4b64f7c829c1dfd53d2b140db0d48ce04ea001cb0c5cb96942d56feeca",
+  "subtitle": "Third\u2011party V2EX client for iOS",
+  "tags": [
+   "v2ex",
+   "client",
+   "ios",
+   "forum",
+   "community",
+   "third-party"
   ]
  },
  "com.miyagames.happycitizen.ios": {
@@ -49867,6 +50063,29 @@
    "ios",
    "version",
    "update"
+  ]
+ },
+ "com.oaife.radio": {
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "A configurable iOS internet radio app that supports remote radio sources, browsing by region, search, favorites, and background playback.",
+  "features": [
+   "Remote Sources",
+   "Region Browse",
+   "Search",
+   "Favorites",
+   "Background Playback"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "31851ae198817204b56e4971c676ece8949ea6e0a87d736728b96d6d85b98dca",
+  "subtitle": "Configurable iOS internet radio with background playback",
+  "tags": [
+   "radio",
+   "internet",
+   "background",
+   "favorites",
+   "search",
+   "region"
   ]
  },
  "com.oatmealdome.dolphinios-njb": {
@@ -56499,21 +56718,19 @@
  },
  "com.rileytestut.AltStore.Beta": {
   "category": "developer",
-  "date": "2026-10-14",
-  "description": "AltStore is an alternative app store for non-jailbroken iOS devices. This beta release of AltStore adds support for third-party sources, allowing you to download apps from other developers directly through AltStore.",
-  "features": [
-   "Beta release",
-   "Third-party source support"
-  ],
+  "date": "2026-12-30",
+  "description": "AltStore Classic is the official sideloading store created by Riley Testut. Starting from version 2.3, the application includes support for remote AltServer connections. Manage and install apps directly on your device using this official sideloading tool.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "cf897dc877a59b701b85a335c1e1fae47067c2394fe5c0eceafe5f7159713d3c",
-  "subtitle": "Alternative app store for non-jailbroken devices",
+  "src_hash": "f5c2c322d9833601706bc1589cf07c2f1cc644d16d6987bddb8bb1a9f11e2765",
+  "subtitle": "Official sideloading store with remote AltServer support",
   "tags": [
    "altstore",
-   "app store",
-   "beta",
-   "developer",
-   "sources"
+   "sideload",
+   "altserver",
+   "riley testut",
+   "store",
+   "utilities"
   ]
  },
  "com.rileytestut.Clip": {
@@ -57585,20 +57802,26 @@
   ]
  },
  "com.ryan.anymex": {
-  "category": "entertainment",
-  "date": "2026-10-15",
-  "description": "AnymeX is a multiservice tracking client designed for anime and manga fans. It features built-in support for AniList, MyAnimeList and Simkl, allowing you to manage and track your watchlist across multiple platforms from one application.",
-  "features": [],
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "AnymeX is an open-source cross-platform anime and manga tracking client. It provides support for tracking your progress across popular platforms including AniList, MyAnimeList, and Simkl. Keep your reading and viewing lists synchronized in one place with this lightweight and versatile application designed for anime and manga enthusiasts.",
+  "features": [
+   "Open Source",
+   "Cross-platform",
+   "AniList Support",
+   "MyAnimeList Support",
+   "Simkl Support"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8473bac22707eba86b887832f3bb9d1925bc341c6ddd9084d4c74921570f0e84",
-  "subtitle": "Multiservice anime tracking client",
+  "src_hash": "bde97bf4c3313ccaa4cb462352c9dbf7789728b5c0ebc8036535dd3cf81d7acc",
+  "subtitle": "Open-source anime and manga tracking client",
   "tags": [
    "anime",
+   "manga",
    "tracker",
    "anilist",
    "myanimelist",
-   "simkl",
-   "manga"
+   "client"
   ]
  },
  "com.ryki.fps.zombie": {
@@ -63757,6 +63980,27 @@
    "odyssey",
    "telegram",
    "library"
+  ]
+ },
+ "com.snowrush.game": {
+  "category": "games",
+  "date": "2026-12-30",
+  "description": "Original 3D open-world snow mountain extreme sports game featuring five vehicles: single board, double board, sled, skateboard, and snowmobile. Includes offline built-in content and is distributed as an unsigned IPA that must be signed before installation.",
+  "features": [
+   "Offline Content",
+   "Five Vehicles",
+   "Unsigned IPA"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "05283fc048cfdedb1c810577d4757cd2acd7cfae52ae7bcbaf3d9be0798e6954",
+  "subtitle": "3D Open Snow Mountain Extreme Sports",
+  "tags": [
+   "snow",
+   "extreme",
+   "sports",
+   "3d",
+   "offline",
+   "ipa"
   ]
  },
  "com.soccerFitYou.App": {
@@ -84451,6 +84695,23 @@
    "github"
   ]
  },
+ "dev.portquarry.ios": {
+  "category": "other",
+  "date": "2026-12-30",
+  "description": "PortQuarry runs the original iOS 6 on modern iPhone and iPad using an ARMv7 interpreter, without requiring JIT compilation.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "14a7c660c12368e28dad72ad1c8563d7dddc39d6d59310d15b94cfbb01c3c679",
+  "subtitle": "Run iOS 6 on modern devices via ARMv7 interpreter",
+  "tags": [
+   "ios6",
+   "armv7",
+   "interpreter",
+   "emulator",
+   "portquarry",
+   "atomsprout"
+  ]
+ },
  "dev.ragoose.gramx": {
   "category": "social",
   "date": "2026-10-26",
@@ -87005,6 +87266,27 @@
    "cartouche"
   ]
  },
+ "io.github.d1ngtalk.iap2loc": {
+  "category": "developer",
+  "date": "2026-12-30",
+  "description": "Cross-platform iOS virtual location client that sends location data directly from iPhone using iAP2 protocol. No computer required for operation.",
+  "features": [
+   "Cross-platform",
+   "iAP2 protocol",
+   "No computer needed"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "760d6d0bbdee104430b3b1129ffdb3f150067ed3cefb5b1e142ab90c94e0bf9c",
+  "subtitle": "Virtual location via iAP2 on iPhone",
+  "tags": [
+   "location",
+   "spoofing",
+   "virtual-location",
+   "iap2",
+   "ios",
+   "developer-tools"
+  ]
+ },
  "io.github.danielnoam.waypage": {
   "category": "photo-video",
   "date": "2026-11-27",
@@ -87378,19 +87660,19 @@
  },
  "io.github.kyosee.venera": {
   "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "A personal maintenance fork of the original Venera, supporting multiple manga image sources via plugins, offering local favorites and reading progress synchronization. Open-source under GPL-3.0.",
+  "date": "2026-12-30",
+  "description": "VeneraX is a personal maintenance fork of the original Venera app. It adds plugin support to connect multiple manga image sources and includes local favorites and reading progress synchronization.",
   "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "129898c0b640c69bed7c197afd3f826ccf1b2b93827430d79c71bdf6005055a2",
-  "subtitle": "Enhanced manga reader with plugin sources",
+  "src_hash": "4495ca5d1818dcc409f7fb05aee7e9d5003f66209d5c51f6c46c964044760ac9",
+  "subtitle": "Personal fork of Venera with plugin manga sources",
   "tags": [
    "venera",
    "manga",
-   "reader",
    "plugin",
-   "open-source",
-   "gpl"
+   "fork",
+   "sync",
+   "favorites"
   ]
  },
  "io.github.larchk7.ios": {
@@ -105244,6 +105526,29 @@
    "lidar"
   ]
  },
+ "me.oatmealdome.DolphiniOS-njb": {
+  "category": "games",
+  "date": "2026-12-30",
+  "description": "DolphiniOS is the Dolphin GameCube and Wii emulator ported to iOS by OatmealDome. It requires no jailbreak and runs the full Dolphin core with Metal rendering via MoltenVK. The app supports controllers, save states, and high-resolution rendering. It plays legally dumped GameCube and Wii games.",
+  "features": [
+   "No Jailbreak",
+   "Metal Rendering",
+   "Controller Support",
+   "Save States",
+   "High-Resolution"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "8c82dc22553fe051b93d7a9a5e8ca8b3b61edeaa1197cb3efff35aa0d2ec2d13",
+  "subtitle": "GameCube & Wii Emulator for iOS",
+  "tags": [
+   "emulator",
+   "gamecube",
+   "wii",
+   "dolphin",
+   "ios",
+   "gaming"
+  ]
+ },
  "me.oatmealdome.DolphiniOS-njb-patreon-beta": {
   "category": "games",
   "date": "2026-12-28",
@@ -105673,6 +105978,29 @@
    "anilist",
    "tracking",
    "video"
+  ]
+ },
+ "moe.mkpwnz.Hanami": {
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "Hanami lets you read and save manga on iOS and iPadOS. It connects to self-hosted Komga and Kavita servers, supports offline downloads, tracks your library, and provides a fast native reader.",
+  "features": [
+   "Offline downloads",
+   "Library tracking",
+   "Fast native reader",
+   "Komga support",
+   "Kavita support"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "543651eded62550e4811903d06179fd0faef0701ba7a2d2e247542b09ecc7205",
+  "subtitle": "Read manga from self-hosted servers",
+  "tags": [
+   "manga",
+   "reader",
+   "komga",
+   "kavita",
+   "offline",
+   "ios"
   ]
  },
  "moe.ouom.neriplayer": {
@@ -106966,26 +107294,20 @@
   ]
  },
  "nl.jknaapen.fladder": {
-  "category": "utilities",
-  "date": "2026-11-19",
-  "description": "Fladder lets you stream or sync media locally, manage your library, support multiple profiles, direct, transcode and offline playback, skip intro/credits, scrub timeline, dark/light modes, read comic books (CBZ/CBR), sync across platforms, keyboard shortcuts, adaptive layout, next-up queue, server management, Seerr/Jellyseerr integration, works on Android and TV.",
-  "features": [
-   "Local streaming",
-   "Offline playback",
-   "Multiple profiles",
-   "Transcode support",
-   "Comic reading"
-  ],
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "A cross-platform Jellyfin frontend built with Flutter for iOS. Stream or sync media locally, switch between multiple servers and profiles, and download items with progress kept in sync.",
+  "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "f3554033bdf5b83e66d76806aa7d36f126e7b082ba9984731b53b680eb897d65",
-  "subtitle": "Stream & manage media locally",
+  "src_hash": "0d2b2c1462db97c444415ed8700ecbea96e9ae867b76ff621de294fabef4d821",
+  "subtitle": "Cross-platform Jellyfin frontend for iOS",
   "tags": [
+   "jellyfin",
+   "flutter",
    "media",
    "streaming",
-   "offline",
-   "profiles",
-   "comics",
-   "android"
+   "sync",
+   "client"
   ]
  },
  "nl.madebypatrick.apps2samsung": {
@@ -108908,17 +109230,23 @@
  },
  "org.xbmc.kodi-ios": {
   "category": "entertainment",
-  "date": "2026-10-28",
-  "description": "Kodi is a multi-featured media player and streamer. Note that version 18.9 is the final version compatible with TrollStore on iOS 15 and below, as newer updates require different system requirements.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "dd6f8ebfb083ed533c255ccc3e0af52c532e1746cc57bb70f2779573f015330b",
-  "subtitle": "Multi-featured media player and streamer",
+  "date": "2026-12-30",
+  "description": "This is a community-built iOS IPA of Kodi Media Center. It is an automatic build released under the GPL open source license. The package is not signed and must be installed via sideloading. Kodi is a media player and entertainment hub for organizing and playing videos, music, podcasts, and other digital media files from local storage, network shares, or the internet.",
+  "features": [
+   "GPL Open Source",
+   "Automatic Build",
+   "Community Build",
+   "Unsigned Package"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "72c82b420e52b8b761061ad6080f9f847d75bec4e5ea0b0f9dd16392cf356a52",
+  "subtitle": "Community iOS build of Kodi Media Center",
   "tags": [
-   "media player",
-   "streamer",
-   "video",
-   "music",
+   "kodi",
+   "media center",
+   "player",
+   "streaming",
+   "open source",
    "entertainment"
   ]
  },
@@ -110149,19 +110477,19 @@
  },
  "sh.celia.novella": {
   "category": "other",
-  "date": "2026-11-01",
-  "description": "Novella is a third-party bookshelf client built with React Native for iOS and iPadOS. It provides a lightweight interface for managing and reading books on Apple mobile devices.",
+  "date": "2026-12-30",
+  "description": "Novella is a third\u2011party client for the Light Shelf reading platform, built with React Native for iOS and iPadOS. The upstream project has been archived; the source code retains version 2.7.0.",
   "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "fbf7a0796ff901ba8f1b9aa9dc9c8e5ac28219e3364b269cde9588d66fbed339",
-  "subtitle": "Lightweight bookshelf client for iOS and iPadOS",
+  "src_hash": "d521fff5625770a68dfaaf678f32481a44fe903bff1198410c276765e61de6f8",
+  "subtitle": "Third\u2011party Light Shelf client for iOS",
   "tags": [
-   "bookshelf",
-   "reader",
+   "light-shelf",
    "react-native",
    "ios",
    "ipados",
-   "lightweight"
+   "third-party",
+   "client"
   ]
  },
  "sh.fhs.ksre": {
@@ -112490,6 +112818,23 @@
    "background",
    "iphone",
    "ios"
+  ]
+ },
+ "xyz.squair.Flake": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Flake is a wallpaper applier for PosterBoard that lets users browse and apply wallpapers. It supports iOS versions 17.0 through 27.3. The developer recommends installation using a free certificate or via LiveContainer.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "88f1428a9cd03312fc0c5a52ce7f0210ddf88b778e4025e9a5c8cf6bb955d70c",
+  "subtitle": "Browse and apply PosterBoard wallpapers",
+  "tags": [
+   "wallpaper",
+   "posterboard",
+   "utility",
+   "customization",
+   "ios",
+   "theming"
   ]
  },
  "xyz987612345": {
