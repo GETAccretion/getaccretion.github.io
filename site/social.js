@@ -49,6 +49,7 @@
   // Supabase only signs in the browser that asked for the email, and mail apps often open another one.
   const MAIL = "mail"; // signup, signin or reset
   let signInNote = ""; // why the last sign-in failed, shown once on the sign-in page
+  let signInTitle = ""; // that page's heading for the same visit, when it isn't "Sign in"
   // This page's address without them. If an old error went along with the next try, supabase-js
   // would reject that sign-in as well, however well it went.
   function cleanAddress() {
@@ -68,13 +69,16 @@
     new URLSearchParams(location.search).forEach((value, name) => found.set(name, value));
     return RETURN_PARAMS.some((name) => found.has(name)) ? found : null;
   }
-  // Why nobody is signed in after that. A code with no error means Supabase accepted the email link itself.
+  // A code with no error means Supabase accepted the link, whether or not this browser could use the code
+  const linkAccepted = (found) => found.has("code") && !found.has("error") && !found.has("error_code");
+  const confirmed = (found) => found.get(MAIL) === "signup" && linkAccepted(found);
+  // Why nobody is signed in after that
   function whyNot(found) {
     const mail = found.get(MAIL);
-    const accepted = found.has("code") && !found.has("error") && !found.has("error_code");
+    const accepted = linkAccepted(found);
     if (mail === "signup") {
-      return accepted
-        ? "Your email is confirmed. Sign in below to finish."
+      return confirmed(found)
+        ? "Your account is ready. Sign in below with the email and password you signed up with."
         : "That link has expired or was already used. Your email may be confirmed already, so try signing in below.";
     }
     if (accepted && (mail === "signin" || mail === "reset")) {
@@ -110,7 +114,12 @@
   function supabaseApi() {
     let client;
     const sb = () => (client ||= window.supabase.createClient(cfg.supabaseUrl, cfg.supabaseKey, {
-      auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "pkce" }, // tokens never in the URL
+      auth: {
+        persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "pkce", // tokens never in the URL
+        // Each link carries the number of the request it answers (sb_flow_id). Without it supabase-js only
+        // remembers the newest request, and pressing Create account twice broke the link in the email.
+        experimental: { appendPkceFlowIdToRedirects: true },
+      },
     }));
     const ok = ({ data, error, count }) => {
       if (error) throw new Error(error.message || "Something went wrong");
@@ -1052,8 +1061,9 @@
       tick();
     }
     const social = h("div", { class: "oauth", hidden: true });
+    const title = signInTitle || "Sign in";
     const note = signInNote ? h("p", { class: "form-msg", role: "status" }, signInNote) : null;
-    signInNote = "";
+    signInNote = signInTitle = "";
     const form = h("form", { class: "card-form auth" }, h("h1", { class: "view-title" }), note, social, h("label", { for: "au-email" }, "Email"), email, h("label", { for: "au-pass" }, "Password"), pass, fields, submit, msg, resendBox, extra, switcher);
     api.providers().then((ids) => {
       if (!ids.length) return;
@@ -1069,7 +1079,7 @@
       social.hidden = false;
     }).catch(() => {});
     const paint = () => {
-      form.querySelector("h1").textContent = mode === "signup" ? "Create your account" : "Sign in";
+      form.querySelector("h1").textContent = mode === "signup" ? "Create your account" : title;
       submit.textContent = mode === "signup" ? "Create account" : "Sign in";
       fields.hidden = mode !== "signup";
       extra.hidden = mode === "signup";
@@ -1205,6 +1215,7 @@
         history.replaceState(null, "", cleanAddress()); // so a reload or the next try starts fresh
         if (!me.user) {
           signInNote = whyNot(failed);
+          if (confirmed(failed)) signInTitle = "Your email is confirmed";
           location.hash = "#/signin";
         } else if (!location.hash.startsWith("#/me")) goBack(); // already signed in from before
       } else {
