@@ -2117,24 +2117,19 @@
  },
  "app.mangatan.mangatan": {
   "category": "developer",
-  "date": "2026-12-29",
-  "description": "Choose an SDK for media, flashcards, or audio changes. Build and share projects with Cargo. Create an installable Flashcards panel from the repository root using stable Rust. Your project gets a store page automatically, and you can publish multiple projects from all three SDKs in one store. Preview optional artwork, screenshots, sample cards, and audio. Sign a media extension and share audio packs with one update link. The build script compiles WebAssembly components, verifies exported interfaces, and writes them to target. Place WebM files beside clips.json and add the audio SDK to your Rust project.",
-  "features": [
-   "Rust SDKs",
-   "WebAssembly support",
-   "Automatic store pages",
-   "Audio packs sharing"
-  ],
+  "date": "2026-12-30",
+  "description": "Choose an SDK for media, flashcards, and audio changes. Build and share projects with Cargo. From the repository root, create an installable flashcards panel using stable Rust. Your project receives an automatic store page, allowing you to share a dictionary or publish multiple projects in a single store. Run cargo manatan store preview to check optional artwork, screenshots, sample cards, and audio. Sign a media extension and share audio packs with a single update link. The build script compiles WebAssembly components, verifies exported interfaces, and writes them to target components. Place WebM files beside a recording manifest named clips.json and add the audio SDK to your Rust project.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c3e0fbc97fb5142cffa6a4daff4c31294e104863a011f33f502aae731cc215cb",
+  "src_hash": "e79bacec96ddc164e58537b11794a3fa9855744768f17739e20fa0f8b91c50ca",
   "subtitle": "Build and share flashcards and media with Rust",
   "tags": [
    "rust",
-   "sdk",
    "flashcards",
-   "media",
    "cargo",
-   "webassembly"
+   "sdk",
+   "audio",
+   "media"
   ]
  },
  "app.mmap.mobile": {
@@ -12305,6 +12300,26 @@
    "gps",
    "transit",
    "location"
+  ]
+ },
+ "com.autoskip.adskip.ios": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "A tool for non-jailbroken iPhones that provides a Safari web advertisement filtering extension and cleans tracking parameters from shared links. All processing takes place locally on the device. It cannot skip splash screen advertisements inside other applications. This is an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "Safari Ad Blocker",
+   "Link Parameter Cleaner",
+   "Local Processing"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f821da690d0db2f1312775672be31051c8b3608f6f4da5423bcf1dcefdca2596",
+  "subtitle": "Safari ad blocker and tracking link cleaner",
+  "tags": [
+   "safari",
+   "adblock",
+   "privacy",
+   "utility",
+   "ipa"
   ]
  },
  "com.auxbrain.zh2": {
@@ -46642,17 +46657,17 @@
  },
  "com.moviepilot.app": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "MoviePilot client for iOS using native system navigation, search, and shortcut panels. Business pages, pop-up content, and plugin interfaces reuse MoviePilot-Frontend. This app connects directly to the official GitHub release assets and requires manual signing and installation.",
+  "date": "2026-12-30",
+  "description": "iOS client for MoviePilot utilizing native system navigation, search, and shortcut panels. Business pages, popup content, and plugin interfaces reuse MoviePilot-Frontend. This version includes standard iOS IPA. For older systems that do not meet the minimum requirements, check the upstream releases for legacy compatibility packages if available. The IPA links directly to official GitHub release assets and requires manual signing for installation.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "590ee0c3b075593c85c4ab72d0195bd004e02015d33d4017694d8fc64a2656b2",
-  "subtitle": "MoviePilot client for iOS",
+  "src_hash": "c83bde0044d2f30199c455ca51b93ae8a0135553e3995b97b114c1f69f8a1671",
+  "subtitle": "iOS client for MoviePilot",
   "tags": [
    "moviepilot",
    "client",
    "media",
-   "frontend",
+   "management",
    "utility"
   ]
  },
@@ -56034,6 +56049,27 @@
    "addictive"
   ]
  },
+ "com.remotedesk.viewer": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "RemoteDesk is a minimalist remote screen display utility. Enter your computer address and password to view your computer screen in full screen. Control your computer with simple taps for left click, long press for right click, and drag to move the mouse. Requires your own Windows server. Unsigned IPA requiring signature before installation.",
+  "features": [
+   "Full screen display",
+   "Left and right click",
+   "Drag to move mouse"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "70dea0fcf8216418d032f2a78d93220a9d60cc6ef0795553d2ae2713e97e5512",
+  "subtitle": "Minimalist remote desktop screen viewer",
+  "tags": [
+   "remotedesk",
+   "remote",
+   "desktop",
+   "viewer",
+   "windows",
+   "utilities"
+  ]
+ },
  "com.remotemouse.remotemouse4free": {
   "category": "utilities",
   "date": "2026-11-04",
@@ -63454,6 +63490,27 @@
    "utilities"
   ]
  },
+ "com.smartreminder.app": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Create to-do items using natural Chinese input. Turn pickup codes, meetings, and bills from text messages and chats into reminder cards. Supports recurring reminders, batch import preview, and preference filtering. Text processing is performed locally by default. Unsigned IPA requiring signature before installation.",
+  "features": [
+   "Natural language input",
+   "Recurring reminders",
+   "Batch import preview",
+   "Local text processing"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8cd265fc0a048c58322103b55dde20b56cc86cc987f6408b1ae40a0ea39d8385",
+  "subtitle": "Create reminders with a single sentence",
+  "tags": [
+   "reminder",
+   "todo",
+   "tasks",
+   "productivity",
+   "utilities"
+  ]
+ },
  "com.smule.sing": {
   "category": "entertainment",
   "date": "2026-11-05",
@@ -67313,23 +67370,19 @@
  },
  "com.suversal.wrappin": {
   "category": "utilities",
-  "date": "2026-12-28",
-  "description": "WrapPin \u662f Sean Howarth \u539f\u9879\u76ee Roam Control \u7684\u975e\u5b98\u65b9\u793e\u533a\u4e2d\u6587\u5206\u652f\u3002\u901a\u8fc7\u8bbe\u5907\u914d\u5bf9\uff0c\u7528\u6237\u53ef\u4ee5\u5728 iPhone \u4e0a\u9009\u62e9\u56fa\u5b9a\u4f4d\u7f6e\u3001\u6a21\u62df\u6b65\u884c\u6216\u9a7e\u8f66\u8def\u7ebf\uff0c\u5e76\u5728\u505c\u6b62\u65f6\u6062\u590d\u771f\u5b9e\u4f4d\u7f6e\u3002",
-  "features": [
-   "\u56fa\u5b9a\u4f4d\u7f6e",
-   "\u6a21\u62df\u6b65\u884c",
-   "\u6a21\u62df\u9a7e\u8f66",
-   "\u6062\u590d\u771f\u5b9e\u4f4d\u7f6e"
-  ],
+  "date": "2026-12-30",
+  "description": "WrapPin lets you select, test, and move the location your iPhone reports to the system using a map interface. It is suitable for testing location-based applications and walking navigation features. For iOS 18 to 26, a computer is required to generate a pairing file. For iOS 27 and above, pairing can be done directly on the device using a six-digit code.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "567c5886568e84c697bd7d0d7f13f110754786fa896f5ec78ec7afd4927444df",
-  "subtitle": "\u6a21\u62dfiPhone\u4f4d\u7f6e\u4e0e\u79fb\u52a8\u8def\u7ebf",
+  "src_hash": "ef0ef5b0d0ebec39ad7b9e3bbc862cf846bdebad1ccc588072afdaa6b39c6cb6",
+  "subtitle": "Simulate and test iPhone GPS locations",
   "tags": [
-   "\u5b9a\u4f4d",
-   "\u6a21\u62df",
-   "\u8def\u7ebf",
-   "\u5bfc\u822a",
-   "\u5de5\u5177"
+   "gps",
+   "location",
+   "map",
+   "simulation",
+   "testing",
+   "developer"
   ]
  },
  "com.suversal.wrappin.selfsigned": {
@@ -79756,6 +79809,22 @@
    "games"
   ]
  },
+ "com.yu.tinggenengtan": {
+  "category": "lifestyle",
+  "date": "2026-12-30",
+  "description": "ear training application with pitch identification, note recognition, double and triple tone training, and short melody dictation. features a chinese song melody library and authentic piano samples. training content originates from an open source project. this is an unsigned ipa file and requires signing prior to installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4cafccaddeaa5d38cb22f1f8bbe070cb456d3df1af89ad8710ab48741b31a61f",
+  "subtitle": "ear training app for pitch and melody practice",
+  "tags": [
+   "ear training",
+   "music",
+   "piano",
+   "pitch",
+   "melody"
+  ]
+ },
  "com.yuabe.blureffectapp": {
   "category": "photo-video",
   "date": "2026-10-24",
@@ -79899,17 +79968,22 @@
  },
  "com.zanzibarr.zanzibarr": {
   "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds with no download queue, no waiting for the full file, and no disk space sacrificed. Scrub to the final scene of a 4K remux before the first act would have finished downloading. Version 2.6 introduces browser-aware web settings where the editor follows Accept-Language instead of the TV app locale, featuring English fallback, quality-weighted English and Turkish selection, and an independent language selector. Switching languages preserves unsaved form values and leaves the app language unchanged.",
-  "features": [],
+  "date": "2026-12-30",
+  "description": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds without a download queue, waiting for the full file, or sacrificing disk space. Scrub to the final scene of a 4K remux before the first act would have finished downloading.\n\nVersion 2.5 introduces browser-aware, live web settings with an independent English and Turkish selector. Successful mobile saves immediately refresh visible TV settings and current search configuration, even while the player covers Search, so newly added NNTP and indexer accounts are reflected without reopening the app.",
+  "features": [
+   "Instant streaming",
+   "No download queue",
+   "Live web settings",
+   "Multi-language support"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d95316c04535f88f44fff2d34b198bcb8ef929df975b392dddab983b76ee5963",
-  "subtitle": "Stream Usenet content instantly without waiting",
+  "src_hash": "b2747b3c5136b81a5d9b5e665e7a9e0513bfcabfe63190e955e8fe164cda4670",
+  "subtitle": "Stream Usenet content instantly without downloading",
   "tags": [
    "usenet",
    "streaming",
-   "video",
    "nzb",
+   "video",
    "media"
   ]
  },
@@ -83118,25 +83192,24 @@
  },
  "cz.kolbi.wqfiles": {
   "category": "utilities",
-  "date": "2026-12-29",
-  "description": "Explorador de archivos, gestor de datos de apps y limpiador de cach\u00e9 para iOS. Funciona sin jailbreak y sin exploit de kernel utilizando las t\u00e9cnicas worse_query y hotd0g para acceder a contenedores de datos. Explora datos internos, App Groups y extensiones con nombres e iconos reales. Incluye editor plist, visor y editor hexadecimal con respaldo autom\u00e1tico, compresi\u00f3n ZIP, visor SQLite, reproductor multimedia y respaldo o restauraci\u00f3n de datos. Permite limpiar cach\u00e9 para liberar espacio y cuenta con acciones de Atajos para iOS 16 y versiones posteriores. Disponible en espa\u00f1ol y otros idiomas. En determinadas versiones de iOS requiere firma con SideStore o AltStore.",
+  "date": "2026-12-30",
+  "description": "File browser, application data manager and cache cleaning tool for iOS. Based on worse_query sandbox technology, it works without jailbreak and without kernel exploits. Browse data containers, app groups, extensions and daemon directories for every application.",
   "features": [
-   "Sin jailbreak",
-   "Limpiador de cach\u00e9",
-   "Editor plist y hexadecimal",
-   "Soporte de Atajos",
-   "Visor SQLite"
+   "No jailbreak required",
+   "App data manager",
+   "Cache cleaner",
+   "Sandbox file browser"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "66a736dc4af5cfdf7032fbacfe075214cf30bb82ef0182edfe9ae3cd4bfcb812",
-  "subtitle": "Explorador de archivos, datos de apps y limpiador",
+  "src_hash": "dff89f12d4ebba093fec7291febcd65e90afe9085b7d34d613117f03926dd7da",
+  "subtitle": "File browser and app data manager for iOS",
   "tags": [
-   "archivos",
-   "explorador",
-   "limpiador",
-   "datos",
+   "files",
+   "manager",
    "cache",
-   "utilidades"
+   "sandbox",
+   "utility",
+   "storage"
   ]
  },
  "cz.radys.impostor": {
@@ -83476,23 +83549,18 @@
  },
  "de.vito0912.yaabsa": {
   "category": "entertainment",
-  "date": "2026-11-11",
-  "description": "Yaabsa is an unofficial cross-platform application designed for Audiobookshelf. It provides unique functionality not commonly found in other clients, making your listening and reading experience seamless. Enjoy built-in support for Android Automotive, allowing you to access your media on the go. The app also includes basic ebook and pdf support with syncable annotations, as well as subtitle support featuring karaoke-style text highlighting.",
-  "features": [
-   "Android Automotive support",
-   "eBook and PDF support",
-   "Syncable annotations",
-   "Karaoke-style subtitles"
-  ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "9fee6d3ede81785e159efd381c9b8beb6990a045b6145133ff0d20fa8ac370b3",
-  "subtitle": "An unofficial cross-platform client for Audiobookshelf",
+  "date": "2026-12-30",
+  "description": "Yaabsa is an unofficial cross-platform client app for Audiobookshelf, AudioSilo, and Storyteller backends. Browse and discover your media with support for pagination, sorting, and filtering options tailored to each backend. View server-backed content, local device items, and server-configured features. On AudioSilo, latest podcast episodes are aggregated client-side across shows when podcasts are enabled.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "fc46910035f2e033fe67ad3f7e4be6726792f85242d1ef1ec319d6fb3f5c06ca",
+  "subtitle": "Unofficial app for Audiobookshelf, AudioSilo & Storyteller",
   "tags": [
    "audiobooks",
-   "audiobookshelf",
-   "ebooks",
    "podcasts",
-   "reader"
+   "audiobookshelf",
+   "client",
+   "media"
   ]
  },
  "de.wetteronline.WetterApppro": {
@@ -83934,19 +84002,25 @@
  },
  "dev.infinityf4p.tiebapure": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "TiebaPure is a third\u2011party Baidu Tieba client built with SwiftUI. It requires iOS 16.4 or later. The app is sourced from the upstream GitHub project and the IPA file links directly to the official GitHub Release assets; users must sign and install it themselves.",
-  "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "afa9e8e9f05385058eaa75fbf21f33338d8e4b4deba706f83f71ce2f1fde3c80",
-  "subtitle": "Third\u2011party Baidu Tieba client built with SwiftUI",
+  "date": "2026-12-30",
+  "description": "TiebaPure is an unofficial Tieba client built natively with SwiftUI for iOS. It supports browsing without logging in, interacting after logging in, keyword filtering, and a dual-column layout on iPad.",
+  "features": [
+   "SwiftUI native",
+   "Browse without login",
+   "Login for interaction",
+   "Keyword filtering",
+   "iPad dual-column"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "10cb47707404567b9377eba21f84623c69e6a47be9ee88d6ef0876a9292bfe60",
+  "subtitle": "An unofficial Tieba client built with SwiftUI",
   "tags": [
    "tieba",
-   "baidu",
    "client",
    "swiftui",
-   "ios",
-   "third-party"
+   "forum",
+   "social",
+   "reader"
   ]
  },
  "dev.ismaeltech.kickunblock": {
@@ -84275,27 +84349,48 @@
    "songs"
   ]
  },
- "dev.nori.music": {
+ "dev.nhshelf.reader": {
   "category": "entertainment",
-  "date": "2026-12-26",
-  "description": "Play albums gaplessly or use AutoMix to match beats between songs. Save equalizer settings for each output or use AutoEQ presets for headphones. Follow along with word by word lyrics from your server or online sources, with automatic listening for missing timestamps. Control playback remotely from another device or invite friends to a jam session using a link or QR code. Each profile supports scrobbling to ListenBrainz, Libre.fm, and Last.fm. The application is free and contains no analytics.",
+  "date": "2026-12-30",
+  "description": "NHShelf is a cross-platform comic reader designed for local reading of CBZ files and image ZIP archives. The app remembers your last read page automatically. It includes an online catalog that may contain adult content and is strictly restricted to adults. Requires iOS 27 or higher. This is an unsigned IPA file and must be signed before installation.",
   "features": [
-   "Gapless playback",
-   "AutoEQ presets",
-   "Synced lyrics",
-   "Remote control",
-   "Scrobbling support"
+   "CBZ and ZIP support",
+   "Remembers last page",
+   "Online catalog",
+   "Cross-platform"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5eeccd05eec4016e1b44ef04554439965e91d20be79c8f3f1301a139e60dad39",
-  "subtitle": "Stream and sync music with advanced playback controls",
+  "src_hash": "a1cdb3e1be3c6d288e1dca3e21a13727ebc7fc82e7116e55f64a2a6c4c023fd0",
+  "subtitle": "Cross-platform comic reader for local files",
+  "tags": [
+   "comic",
+   "reader",
+   "cbz",
+   "zip",
+   "manga",
+   "books"
+  ]
+ },
+ "dev.nori.music": {
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "nori is a free music player with no analytics. Play albums gaplessly or use AutoMix to match beats between songs. Save equalizer settings for each output or use AutoEQ presets for headphones. Follow word-by-word lyrics from your server or online sources, with the app listening for missing timing data. Control playback remotely from another device or invite friends to a jam session via link or QR code. Each profile supports scrobbling to ListenBrainz, Libre.fm and Last.fm.",
+  "features": [
+   "Gapless playback",
+   "AutoMix beat matching",
+   "AutoEQ presets",
+   "Word-by-word lyrics",
+   "Remote playback control"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "6d117244304c17703be0ee43ea65c539983e4479bc258062087b7f43497dc0f3",
+  "subtitle": "Music player with gapless playback and sync lyrics",
   "tags": [
    "music",
-   "audio",
-   "streaming",
-   "equalizer",
+   "player",
    "lyrics",
-   "player"
+   "equalizer",
+   "scrobble"
   ]
  },
  "dev.objcmsgsend.Climax": {
@@ -87681,16 +87776,20 @@
  },
  "io.github.speedbreakerproject.SpeedBreaker": {
   "category": "games",
-  "date": "2026-11-06",
-  "description": "SpeedBreaker is an unofficial static recompilation and native port of the Xbox 360 version of Need for Speed Most Wanted 2005, running as a native app rather than an emulator. It features a quick start option and a bug reporting tool. No game files are included or distributed with the app. To play, you must provide your own legally obtained disc image backup of the Xbox 360 game disc, which the built-in installer will verify and install.",
-  "features": [],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "c7b28e1e63c520de1589344ce9a9fa75dcefcf6b819f24f49e6658b18756658d",
-  "subtitle": "Native port of NFS Most Wanted 2005",
+  "date": "2026-12-30",
+  "description": "This is an unofficial static recompilation native port of Need for Speed Most Wanted for Xbox 360. It is not an emulator. The application does not contain game files, and users must provide and import their own legitimate game backup. This is an unsigned IPA file and requires signing prior to installation.",
+  "features": [
+   "Native port",
+   "Not an emulator",
+   "Requires game backup"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5b5a24c9393e3c09f56f163b3bb16bdd6228d19ca040104dc02a9f1aa78d34e0",
+  "subtitle": "Native static recompilation port of Need for Speed",
   "tags": [
    "racing",
    "port",
-   "recompilation",
+   "xbox",
    "car",
    "game"
   ]
