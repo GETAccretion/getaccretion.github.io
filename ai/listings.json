@@ -1205,6 +1205,29 @@
    "video"
   ]
  },
+ "app.Eclipse.Soupy": {
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "Discover anime, movies, and shows, organize your library, watch with in-app playback, and read manga and light novels. Eclipse supports user-installed services, Stremio add-ons, SkyStream packages, Nuvio providers, and Reader extensions. Keep track of progress with AniList, MyAnimeList, Trakt, and Simkl, download media for offline use, and back up your settings and library. Cloud sync is optional and off by default. Eclipse does not include media, content sources, or bundled provider add-ons. Install and configure your own sources to watch or read.",
+  "features": [
+   "Library organization",
+   "In-app playback",
+   "Offline downloads",
+   "Progress tracking",
+   "Cloud sync"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "26ada04f795feb87c465bf0022ecd918dd0353de0f2938fdeb389f45ad1f0d87",
+  "subtitle": "Discover, track, and stream your media library",
+  "tags": [
+   "anime",
+   "movies",
+   "shows",
+   "manga",
+   "streaming",
+   "tracker"
+  ]
+ },
  "app.aidoku.Aidoku": {
   "category": "entertainment",
   "date": "2026-12-24",
@@ -1538,23 +1561,24 @@
  },
  "app.cogwheel.conduit": {
   "category": "utilities",
-  "date": "2026-12-22",
-  "description": "Connect to your own AI server including Open WebUI, LibreChat, Ollama, Hermes agents, or any OpenAI-compatible API. Get real-time responses and full chat history from your server. Features include voice dictation and voice call mode with the AI, image and file support in conversations, notes, folders, model selection, and formatted responses. Please note that this app requires your own server or a compatible API and does not include built-in AI.",
+  "date": "2026-12-30",
+  "description": "Conduit is a native, open-source client for Open WebUI, direct OpenAI-compatible endpoints, Ollama and Hermes. Chat with your own self-hosted local models or API-backed ones with a polished SwiftUI interface. Conversations stay in sync, code blocks render properly, and your data never touches a third-party server.",
   "features": [
-   "Real-time responses",
-   "Voice chat mode",
-   "File and image support",
-   "Model selection"
+   "Open-source",
+   "OpenAI compatible",
+   "Local models",
+   "SwiftUI interface"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4a200a939569067617c61e1e9b85ae3d76c2aa3f3c1818834f0ef558eb758ded",
-  "subtitle": "Native client for Open WebUI, LibreChat and Ollama",
+  "src_hash": "b3221cca0813adc4733285be05c15c1a3a58f5c6e302395711da6b4176b060d1",
+  "subtitle": "Open-source client for self-hosted AI models",
   "tags": [
    "ai",
    "chat",
    "ollama",
    "client",
-   "server"
+   "utility",
+   "self-hosted"
   ]
  },
  "app.concat.editor": {
@@ -19855,6 +19879,23 @@
    "factory"
   ]
  },
+ "com.dotsbridge.client": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "This is an unofficial independent client based on the open-source dots-bridge project. It does not rely on the ChatGPT website and communicates directly with your authorized OpenAI Dot. Requires a host computer running dots-bridge. Distributed as an unsigned IPA file which must be signed before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8375870e2b6133ed2a901fb40cba93f5934dbc936025067f0d76af934716ddfe",
+  "subtitle": "Independent client for OpenAI Dot",
+  "tags": [
+   "client",
+   "openai",
+   "dot",
+   "utilities",
+   "bridge",
+   "chat"
+  ]
+ },
  "com.douban.frodo.dddd": {
   "category": "social",
   "date": "2026-12-29",
@@ -21523,19 +21564,19 @@
  },
  "com.emp0ry.mirushin": {
   "category": "entertainment",
-  "date": "2026-12-23",
-  "description": "MiruShin is an independent application for browsing anime, manga, and movies. Get started by choosing your language and catalog, or browse as a guest. You can sign in to AniList, MyAnimeList, or Shikimori, or import a data file. MiruShin does not include video or manga content by default; you can add sources by pasting a manifest address from trusted authors, including Stremio addons. Easily switch between AniList and TMDB from the main menu.",
+  "date": "2026-12-30",
+  "description": "Download MiruShin across multiple platforms including Windows, macOS, Android, and Android TV. For Windows, use independent unsigned packages or open the web version in your browser. The macOS application features an ad hoc signature. For Android and Android TV, select the correct APK for your device architecture. Verify system compatibility using adb commands if needed. When updating from older universal APKs, install the newer matching package directly over the existing build to preserve your local data.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "91967358d32507c901b7a326eac083f2b00f4f8a94e4729758c9b178db1e128a",
-  "subtitle": "Stream anime, manga, and movies in one app",
+  "src_hash": "ff6f906f5965d1ddd2e3420a43e3827621b0326298edb68daf0a828657ee322b",
+  "subtitle": "Multi-platform client for Windows, macOS, Android and TV",
   "tags": [
-   "anime",
-   "manga",
-   "movies",
-   "streaming",
-   "anilist",
-   "stremio"
+   "client",
+   "cross-platform",
+   "android",
+   "windows",
+   "macos",
+   "tv"
   ]
  },
  "com.emrecanacer.AILanguage": {
@@ -22469,6 +22510,22 @@
    "ipa",
    "utilities",
    "smartwatch"
+  ]
+ },
+ "com.example.joycomic": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "JoyComic is a comic reader application for iOS that supports dual sources for browsing and reading comics.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b6bfca820fbeac6039e3bc6148dff0b4f7deda0de07d1ad7809df913e2dd46bd",
+  "subtitle": "iOS comic reader with dual sources",
+  "tags": [
+   "comic",
+   "reader",
+   "manga",
+   "books",
+   "viewer"
   ]
  },
  "com.example.kazumi": {
@@ -24495,6 +24552,28 @@
    "vision"
   ]
  },
+ "com.fredrikburmester.streamyfin": {
+  "category": "photo-video",
+  "date": "2026-12-30",
+  "description": "Streamyfin is an open-source Jellyfin client for iPhone and iPad built with Expo and React Native. It streams your Jellyfin server library and supports offline downloads, background audio playback, Picture in Picture, Chromecast casting, intro skipping, live TV, and an optional MPV-based player. No server plugins are required.",
+  "features": [
+   "Offline Downloads",
+   "Background Audio",
+   "Picture in Picture",
+   "Chromecast",
+   "Intro Skipping"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "eb107564a32a725cb55e78bbc3f65cbe379dad9e9693d79c4771828623856bde",
+  "subtitle": "Open-source Jellyfin client for iOS",
+  "tags": [
+   "jellyfin",
+   "ios",
+   "streaming",
+   "offline",
+   "open-source"
+  ]
+ },
  "com.freenotes.freenotes": {
   "category": "utilities",
   "date": "2026-11-12",
@@ -26122,25 +26201,25 @@
  },
  "com.github.wgh136.venera.prime": {
   "category": "entertainment",
-  "date": "2026-11-09",
-  "description": "Venera Prime is a next-generation rewrite of the original Venera app, built with Flutter and Rust. It supports reading local comics and online sources, writing custom comic sources using JavaScript, collection management, downloads, comments, and tag viewing. Chinese tag translations are powered by the EhTagTranslation project. Note that this is an independent application with its own bundle ID and features highly overlapping with other Venera series readers.",
+  "date": "2026-12-30",
+  "description": "A rewrite of the original Venera app built with Flutter and Rust. It supports reading local comics and network image sources, allows creating custom comic sources using JavaScript, provides favorites management, downloading, comments, and tag viewing. Chinese tag translations are sourced from the EhTagTranslation project.",
   "features": [
-   "Local and web sources",
-   "Custom JS sources",
-   "Collection management",
-   "Downloads support",
-   "Tag translation"
+   "Local Comics",
+   "Network Sources",
+   "Custom JS Sources",
+   "Favorites",
+   "Download"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8f7023bcc9d0bd8b971d1837692f9d589538890951553c0d1c85e0c8876243d0",
-  "subtitle": "Next-generation comic reader for local and web sources",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "de85b6a7dced2f761d3cf396b1bce6a6dbfd2ae5ea27fbfb1a5edfde2b0b193d",
+  "subtitle": "Flutter & Rust comic reader with custom sources",
   "tags": [
    "comic",
    "reader",
-   "manga",
    "flutter",
    "rust",
-   "source"
+   "custom sources",
+   "offline"
   ]
  },
  "com.glaze.glazeFlutter": {
@@ -39148,6 +39227,23 @@
    "local"
   ]
  },
+ "com.johnil.vvebo": {
+  "category": "social",
+  "date": "2026-12-30",
+  "description": "VVebo is a discontinued third-party client for the Weibo social platform. This version 3.3.31 is an adaptation release and is no longer receiving updates.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "eb16c32314d3ade1138d4b8e9ac96dc6ce60e3925b12fa1049ad275e6afd211a",
+  "subtitle": "Discontinued third-party Weibo client",
+  "tags": [
+   "weibo",
+   "client",
+   "third-party",
+   "discontinued",
+   "china",
+   "social"
+  ]
+ },
  "com.joincarbon.nutrition": {
   "category": "other",
   "date": "2026-11-07",
@@ -42949,23 +43045,23 @@
  },
  "com.local.STV": {
   "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "i\u77ed\u5267\u662f\u4e00\u6b3e\u9762\u5411 iOS \u4e0e iPadOS 16.0 \u53ca\u4ee5\u4e0a\u7248\u672c\u7684\u8de8\u7aef\u64ad\u653e\u4e0e\u9605\u8bfb\u6846\u67b6\u3002\u5e94\u7528\u672c\u8eab\u4e0d\u5185\u7f6e\u4efb\u4f55\u7247\u6e90\u3001\u4e66\u6e90\u3001\u6f2b\u753b\u6e90\u6216\u9891\u9053\uff0c\u652f\u6301\u901a\u8fc7\u63d2\u4ef6\u3001TVBox \u914d\u7f6e\u3001\u672c\u5730\u5c0f\u8bf4\u4e0e Telegram \u9891\u9053\u5bfc\u5165\u5185\u5bb9\u3002\u63d0\u4f9b\u89c6\u9891\u64ad\u653e\u3001\u6f2b\u753b\u9605\u8bfb\u4ee5\u53ca\u5c0f\u8bf4\u542c\u4e66\u7b49\u6838\u5fc3\u529f\u80fd\u3002",
+  "date": "2026-12-30",
+  "description": "i\u77ed\u5267 \u662f\u4e00\u6b3e\u514d\u8d39\u5f00\u6e90\u7684 iOS \u805a\u5408\u64ad\u653e\u5668\u3002\u901a\u8fc7\u8be5\u5e94\u7528\u53ef\u4ee5\u89c2\u770b\u77ed\u5267\u3001\u89c6\u9891\u3001\u6f2b\u753b\uff0c\u4ee5\u53ca\u6d4f\u89c8 Telegram \u9891\u9053\u5185\u5bb9\u3002\u8f6f\u4ef6\u91c7\u7528 SwiftUI \u7f16\u5199\uff0c\u4f7f\u7528 QuickJS \u63d2\u4ef6\u6c99\u7bb1\u63a5\u5165\u5404\u7c7b\u5185\u5bb9\u6e90\uff0c\u64ad\u653e\u5185\u6838\u4e3a AetherEngine\uff0c\u81ea\u5e26 FFmpeg \u548c dav1d \u7b49\u89e3\u7801\u7ec4\u4ef6\u3002\u9879\u76ee\u57fa\u4e8e GPL-3.0 \u534f\u8bae\u5f00\u6e90\u3002",
   "features": [
-   "\u8de8\u7aef\u64ad\u653e\u4e0e\u9605\u8bfb",
-   "\u652f\u6301\u63d2\u4ef6\u5bfc\u5165",
-   "\u652f\u6301TVBox\u914d\u7f6e",
-   "\u672c\u5730\u5c0f\u8bf4\u5bfc\u5165",
-   "Telegram\u9891\u9053\u5bfc\u5165"
+   "\u514d\u8d39\u5f00\u6e90",
+   "\u77ed\u5267\u89c6\u9891",
+   "\u6f2b\u753b\u6d4f\u89c8",
+   "Telegram\u5185\u5bb9",
+   "\u63d2\u4ef6\u6c99\u7bb1"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "cacfd507f11355eccd2a505883749acebd4a6370501d85bc4d93d50bcc05019a",
-  "subtitle": "\u8de8\u7aef\u64ad\u653e\u4e0e\u9605\u8bfb\u6846\u67b6",
+  "src_hash": "f1c9d38255b3f9185cfbdd9c3e3e37c69c92e71d047a9ab6f44604f91f80d0db",
+  "subtitle": "\u5f00\u6e90\u805a\u5408\u64ad\u653e\u5668",
   "tags": [
    "\u64ad\u653e\u5668",
-   "\u9605\u8bfb\u5668",
-   "\u542c\u4e66",
+   "\u77ed\u5267",
    "\u6f2b\u753b",
+   "\u5f00\u6e90",
    "\u89c6\u9891"
   ]
  },
@@ -47118,23 +47214,24 @@
  },
  "com.music.bitchord": {
   "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "BitChord is a native SwiftUI port of the Android app, offering access to the YouTube Music catalogue. Search, browse, and play music with synced lyrics from a dozen providers. Enjoy offline downloads, crossfade, Automix, and stream from SMB and WebDAV libraries. Features include Last.fm scrobbling and Listen Together. Requires iOS 17 or later.",
+  "date": "2026-12-30",
+  "description": "BitChord is an open source YouTube Music client ported from the Android version. It allows you to search, play, and manage playlists. The app features a native interface and supports background playback.",
   "features": [
-   "Synced lyrics",
-   "Downloads",
-   "Last.fm scrobbling",
-   "Listen Together"
+   "Open source",
+   "Search music",
+   "Manage playlists",
+   "Background playback",
+   "Native interface"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c58e24b0d46ec174d283821a088f5badb5f28557940a81ce1306b3d85c4136c1",
-  "subtitle": "Native YouTube Music client with lyrics and downloads",
+  "src_hash": "c5e0147f1695f5367ebc09a7bfa99665f944c018f8f8b49a4571f2f3f180bcbf",
+  "subtitle": "Open source YouTube Music client",
   "tags": [
    "music",
-   "streaming",
-   "lyrics",
+   "client",
    "youtube",
    "player",
+   "playlist",
    "audio"
   ]
  },
@@ -50592,24 +50689,25 @@
  },
  "com.ooiua.hongguo.ios": {
   "category": "entertainment",
-  "date": "2026-12-04",
-  "description": "Red Fruit Standalone is a native iOS short drama client built with SwiftUI and AVFoundation. Request signing, media decryption, caching, and playback are all performed locally on the device. No server deployment or API key configuration is required.",
+  "date": "2026-12-30",
+  "description": "A native SwiftUI client for \u7ea2\u679c\u77ed\u5267. Supports account login, playback history, favorites, variable playback speed, automatic sequential playback, and on-screen comments. The app is lightweight with a minimal install size.",
   "features": [
-   "Local media decryption",
-   "On-device caching",
-   "No server required",
-   "No API key setup"
+   "Account Login",
+   "Playback History",
+   "Favorites",
+   "Speed Control",
+   "Auto Play"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "7927081dbd66b0b5f01a3fd86f381cee0f1086b670115953b80264c5b05137a6",
-  "subtitle": "Native iOS short drama client with local processing",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9ac30d2b0a7c485993039a790d33c6b21f36a2ea3ee7f75ef67d6d58b5673258",
+  "subtitle": "Native SwiftUI short-video client",
   "tags": [
-   "short drama",
-   "video player",
+   "shortvideo",
    "swiftui",
-   "avfoundation",
-   "offline",
-   "media"
+   "videoplayer",
+   "danmaku",
+   "minimal",
+   "login"
   ]
  },
  "com.ookla.speedtest": {
@@ -53743,6 +53841,29 @@
    "ipad",
    "free up space",
    "optimize"
+  ]
+ },
+ "com.pocket.autoledger.ios": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "HarvestBill is the iOS native companion version of an open-source cross-platform bookkeeping app. It is local-first, contains no ads, and requires no self-built server. The app supports multi-user shared ledgers, AA expense splitting, end-to-end encrypted synchronization via Nutstore or WebDAV, offline Chinese OCR, and scheduled bookkeeping. It requires iOS 17 or higher. Note that this is an unsigned IPA and must be signed before installation.",
+  "features": [
+   "Local-first",
+   "No Ads",
+   "Shared ledgers",
+   "WebDAV sync",
+   "Offline OCR"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "87dbb3988506023301bfa9b6cb699c946ca7314a683a3459b5ebaafd9f87b5e5",
+  "subtitle": "Native companion app for HarvestBill open-source bookkeeping",
+  "tags": [
+   "bookkeeping",
+   "finance",
+   "expense",
+   "sync",
+   "budget",
+   "utilities"
   ]
  },
  "com.pocketchamps.game": {
@@ -57780,21 +57901,20 @@
  },
  "com.ry0.ryP0": {
   "category": "utilities",
-  "date": "2026-11-05",
-  "description": "Discover, download, and keep supported iOS apps automatically up to date. Installer integrations allow direct one-tap installation via LiveContainer, zContainer, AltStore, SideStore, or Zeus. Custom repositories let you add external HTTPS JSON repos with full offline browsing and caching.",
+  "date": "2026-12-30",
+  "description": "Discover, download, and keep supported iOS apps automatically up to date. Features installer integrations for LiveContainer, zContainer, AltStore, SideStore, Zeus, and Feather. Supports custom HTTPS JSON repositories with offline browsing and caching.",
   "features": [
    "Installer Integrations",
-   "1-tap Installation",
    "Custom Repositories",
    "Offline Browsing",
-   "Caching"
+   "Auto Updates"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "657d2a21af602c7090a38acfe6a54d3d352ba1f7ac5bc6415078aa65cce61eec",
-  "subtitle": "Discover, download, and auto-update iOS apps",
+  "src_hash": "8770a066f74344fabd3ad8853ed3b2c6fbf12941cf64c414e7fd1e704cf3d9e0",
+  "subtitle": "Discover, download, and update iOS apps",
   "tags": [
    "ios",
-   "app",
+   "apps",
    "installer",
    "repository",
    "offline",
@@ -67130,17 +67250,23 @@
  },
  "com.stremiox.app.native": {
   "category": "entertainment",
-  "date": "2026-12-19",
-  "description": "What's new in Beta 3:\n\n- Next episode can start loading the video with six minutes left. Press Play Next or let the countdown finish to use the same prepared episode.\n\n- Skip Intro responds across the whole button. Player controls have more space and stronger contrast.\n\nWatch Party:\n\nSign in with an adult profile and open Watch Party to start a room or join with a private invitation. On TV, look beside Surprise me on Home or after Settings in the menu. On a phone, tap the two-person icon in the top bar. You can also open Watch Party in the player.\n\n- Invite friends. Share the link privately. It contains the room key and lasts up to 30 minutes. On TV, Pair by phone lets you enter a friend's\u2026",
-  "features": [],
-  "model": "tokenlab:MiniCPM5-2B",
-  "src_hash": "64980134f391a889a8c006b8481937ecf503d868193e2bf1a89d2b99e515bd6e",
-  "subtitle": "VortX Beta 3 Watch Party",
+  "date": "2026-12-30",
+  "description": "VortX is a GPL-3.0 licensed native Stremio client built on stremio-core and libmpv. It provides access to Stremio's media aggregation platform on iOS devices.",
+  "features": [
+   "Open Source",
+   "GPL-3.0",
+   "Native Stremio Client"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "27d0919fb5ad95342893589b29cbd14364b41e34af6c02510458254b9daf5ab9",
+  "subtitle": "Open-source Stremio client for iOS",
   "tags": [
-   "watchparty",
-   "beta",
+   "stremio",
+   "open-source",
+   "gpl",
+   "media-player",
    "video",
-   "app"
+   "streaming"
   ]
  },
  "com.stromming.Plants": {
@@ -69784,6 +69910,29 @@
    "responsive",
    "entertainment",
    "app"
+  ]
+ },
+ "com.torrekie.Battman": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Battman is a battery manager designed for TrollStore and jailbroken iOS devices. Monitor your battery health, cycle count, and temperature. Set charging limits and view a live gas gauge. Includes a plugin SDK for extra cards.",
+  "features": [
+   "Battery health",
+   "Cycle count",
+   "Temperature",
+   "Charging limits",
+   "Plugin SDK"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b591664bbd5bcfdcd21c75564b5eb4fcc18386c793d8b19a99afcdaf5e3f86ff",
+  "subtitle": "Battery manager for TrollStore and jailbroken iOS",
+  "tags": [
+   "battery",
+   "manager",
+   "health",
+   "charging",
+   "jailbreak",
+   "trollstore"
   ]
  },
  "com.totoventures.blend": {
@@ -77168,6 +77317,26 @@
    "manager"
   ]
  },
+ "com.vct.glassforslabs": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Enable liquid glass effect for WeChat, QQ, Xiaohongshu, Bilibili and other apps on flat iPhones, individually or in batches. Includes status check and restore functions. Based on hotd0g and requires iOS 26.0 or later.",
+  "features": [
+   "Batch processing",
+   "Status check",
+   "Restore support"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8716a21bceee0079b9e392d3ae514e1b64698c574759ebaf29ab7473cfb3bbf6",
+  "subtitle": "Enable liquid glass effect for flat iPhones",
+  "tags": [
+   "iphone",
+   "glass",
+   "effect",
+   "wechat",
+   "apps"
+  ]
+ },
  "com.vdugnist.timezones": {
   "category": "utilities",
   "date": "2026-11-08",
@@ -84109,6 +84278,22 @@
    "navigation"
   ]
  },
+ "dev.clq.Cosmos-Music-Player": {
+  "category": "entertainment",
+  "date": "2026-12-30",
+  "description": "Cosmos Music Player is a premium music player for iOS built on iCloud Drive and local storage. It gives you a clean, modern player for the music you keep on your device and in iCloud.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "c5e9384077d4f668c3d1ab14264168c3d9e8b9bc2746991b7f96231ee832a85c",
+  "subtitle": "Modern music player for iCloud and local storage",
+  "tags": [
+   "music",
+   "player",
+   "icloud",
+   "audio",
+   "local"
+  ]
+ },
  "dev.dragonfly.app": {
   "category": "entertainment",
   "date": "2026-12-28",
@@ -84186,6 +84371,28 @@
    "fusion",
    "developer",
    "tool"
+  ]
+ },
+ "dev.gholts.Sphere": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "Sphere is a native iOS application that provides a local network proxy control panel. It manages and controls Mihomo and Sing-box backend services directly on the device. The app offers a user interface for configuring and monitoring proxy connections within a local network environment.",
+  "features": [
+   "Native iOS",
+   "LAN Proxy Panel",
+   "Mihomo Backend",
+   "Sing-box Backend"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2b120d9c5029463208de7972e5ccae38e8d26d9180c3024662bd4da5ab46e015",
+  "subtitle": "Native iOS LAN proxy panel for Mihomo and Sing-box",
+  "tags": [
+   "proxy",
+   "network",
+   "mihomo",
+   "sing-box",
+   "lan",
+   "backend"
   ]
  },
  "dev.hitwh.toolbox.ios": {
@@ -86936,6 +87143,29 @@
    "eternia",
    "action",
    "game"
+  ]
+ },
+ "io.bluewallet.bluewallet": {
+  "category": "utilities",
+  "date": "2026-12-30",
+  "description": "BlueWallet is a free and open-source Bitcoin wallet focused on simplicity and power. Create standard on-chain wallets, watch-only wallets with full PSBT and hardware-wallet support, and Lightning wallets backed by the built-in LNDHUB or your own node, featuring fee control, multisig Vault support, and Tor connectivity.",
+  "features": [
+   "Open-source",
+   "Hardware-wallet support",
+   "Lightning support",
+   "Multisig Vault",
+   "Tor connectivity"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4e06582c044a7d303d7bc0a543668aae99fae9bc1cb416841fb5617efe1746dc",
+  "subtitle": "Bitcoin wallet focused on simplicity and power",
+  "tags": [
+   "bitcoin",
+   "wallet",
+   "lightning",
+   "crypto",
+   "finance",
+   "multisig"
   ]
  },
  "io.bubbleapps.yawn": {
