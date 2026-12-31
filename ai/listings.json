@@ -3059,23 +3059,19 @@
  },
  "app.yorin.ios": {
   "category": "entertainment",
-  "date": "2026-12-30",
-  "description": "Yorin aggregates comics, Korean comics, anime, and film/TV content in one app. Users must provide their own content sources. The app is distributed as an unsigned IPA and requires signing before installation on iOS devices.",
-  "features": [
-   "Requires own sources",
-   "Unsigned IPA",
-   "Multi-content aggregator"
-  ],
+  "date": "2026-12-31",
+  "description": "Read manga and watch anime in a single app. Access multiple content types in one place.",
+  "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "160eeb5e664a3239b1f8f16f9856f481d32c79a2d75f769e347440cf7bcbeaf9",
-  "subtitle": "Comics, anime & video aggregator",
+  "src_hash": "2559316a9591d23d62117f2feb299026d81dffb391a936ec0956c5d9481ca43c",
+  "subtitle": "Manga and anime in one app",
   "tags": [
-   "comics",
+   "manga",
    "anime",
-   "korean-comics",
-   "video",
-   "aggregator",
-   "unsigned"
+   "reading",
+   "watching",
+   "entertainment",
+   "content"
   ]
  },
  "app.yorin.ios.friends": {
@@ -5834,18 +5830,24 @@
  },
  "com.Autumn.RamBench": {
   "category": "utilities",
-  "date": "2026-11-04",
-  "description": "RAMBench is an iOS app designed to benchmark the RAM limits of your iOS device. With recent iOS updates introducing changes to memory management, this app helps you test and evaluate memory performance on your device.",
-  "features": [],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "21ea6ce8c73db3e25f31a974c1e087446c7b4fb680413e0b678eea6fe0559722",
-  "subtitle": "Benchmark the RAM limits of your iOS device",
+  "date": "2026-12-31",
+  "description": "RAMBench measures the maximum memory an iOS app can allocate before the system terminates it. It increments allocation until the process is killed, then records the peak amount together with the iOS version for cross\u2011update comparison. The app also displays real\u2011time memory statistics updated each second, including total device RAM, used RAM, the app\u2019s own RAM usage, and free RAM. Results are saved per iOS version. Limitations noted: sandboxing restricts per\u2011process detail, and iOS memory compression means reported allocations may not match physical RAM usage.",
+  "features": [
+   "Memory Benchmarking",
+   "iOS Version Tracking",
+   "Real\u2011time Memory Stats",
+   "Detailed Results"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "5db557c76f2ebb4b37a6c55ed4e8ba696b4d3cd498738d001e747fed7f176dab",
+  "subtitle": "Benchmark RAM limits on iOS",
   "tags": [
    "ram",
    "benchmark",
    "memory",
-   "device",
-   "utilities"
+   "ios",
+   "testing",
+   "performance"
   ]
  },
  "com.Bodly": {
@@ -11916,22 +11918,21 @@
  },
  "com.armsx2.ios": {
   "category": "games",
-  "date": "2026-12-28",
-  "description": "ARMSX2 is an open-source PlayStation 2 emulator based on PCSX2. It features a native ARM64 JIT recompiler, allowing you to run PS2 games on mobile phones, PCs, and handheld devices.",
+  "date": "2026-12-31",
+  "description": "ARMSX2 is a free and open-source PlayStation 2 emulator based on PCSX2. It features native ARM64 JIT recompilers, allowing users to play PS2 games on phones, PCs, or gaming handhelds.",
   "features": [
-   "Open Source",
-   "ARM64 JIT Recompiler",
-   "Cross Platform"
+   "Open-source",
+   "ARM64 JIT recompilers"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5ed36666b6909081760ca6a6fecf90ad178e7bc386faff5f95b2b1d1106c04bd",
-  "subtitle": "Open-source PlayStation 2 emulator",
+  "src_hash": "9f5e1707676c63fb3d9abf5ceeda9f0c66c9ee9673d0866fdc96ccc7f0d2977e",
+  "subtitle": "Play PlayStation 2 games on mobile devices and PC",
   "tags": [
-   "emulator",
    "ps2",
+   "emulator",
+   "playstation",
    "pcsx2",
-   "gaming",
-   "arm64"
+   "gaming"
   ]
  },
  "com.armsx2.ios.nightly": {
@@ -13136,6 +13137,28 @@
    "pro unlocked",
    "habits",
    "daily planner"
+  ]
+ },
+ "com.beaconemergency.app": {
+  "category": "utilities",
+  "date": "2026-12-31",
+  "description": "\u767e\u5206\u767e\u79bb\u7ebf\u7684\u5e94\u6025\u6c42\u751f\u5e94\u7528\uff0c\u5305\u542bSOS\u8b66\u62a5\u4e0e\u6469\u65af\u6c42\u6551\u3001\u79bb\u7ebf\u5bfc\u822a\u3001\u533b\u7597\u4e0e\u751f\u5b58\u6307\u5357\u3001\u79bb\u7ebf\u4fe1\u53f7\u5de5\u5177\u7b4985\u4e2a\u4ee5\u4e0a\u5de5\u5177\u3002\u65e0\u9700\u8d26\u53f7\uff0c\u65e0\u5e7f\u544a\uff0c\u65e0\u8ffd\u8e2a\u3002\u672a\u7b7e\u540dIPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [
+   "\u65e0\u5e7f\u544a",
+   "\u79bb\u7ebf\u4f7f\u7528",
+   "\u65e0\u8d26\u53f7",
+   "\u65e0\u8ffd\u8e2a"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "210f538ba3cf4bde8574be41bcdc3a7c1f550cbe3ce5c341d25f80424be85114",
+  "subtitle": "\u79bb\u7ebf\u5e94\u6025\u6c42\u751f\u4e0e\u5b9e\u7528\u5de5\u5177\u96c6",
+  "tags": [
+   "\u6c42\u751f",
+   "\u5e94\u6025",
+   "\u79bb\u7ebf",
+   "\u5de5\u5177",
+   "\u5bfc\u822a",
+   "sos"
   ]
  },
  "com.beans.app": {
@@ -20383,6 +20406,27 @@
    "premium",
    "unlocked",
    "modified"
+  ]
+ },
+ "com.duckyisc00l.apklab": {
+  "category": "utilities",
+  "date": "2026-12-31",
+  "description": "Experimental tool to convert Android APK files into sideloadable IPA files. This mobile client requires your own GitHub repository and token. Conversion runs on GitHub Actions rather than locally on your device. This is an early preview version, and real device performance is not fully verified. Users should only convert applications they have the right to use. The output is an unsigned IPA that requires signing before installation.",
+  "features": [
+   "Experimental tool",
+   "GitHub Actions integration",
+   "Unsigned IPA output"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "298fd3edc86c4022f470dc3c12394945ebd49d4c25017e9c9b5963e0f86cbf0c",
+  "subtitle": "Convert Android APK to sideloadable IPA files",
+  "tags": [
+   "apk",
+   "ipa",
+   "converter",
+   "github",
+   "developer",
+   "utility"
   ]
  },
  "com.duke486.pixez.ipad": {
@@ -29807,6 +29851,29 @@
    "tactical"
   ]
  },
+ "com.green.tunyung": {
+  "category": "utilities",
+  "date": "2026-12-31",
+  "description": "Tunyung is an early build of an AI agent app for iPhone that integrates Codex and Coze capabilities. The app is distributed as an unsigned IPA file and must be signed before installation. Features are still under rapid iteration.",
+  "features": [
+   "Early build",
+   "Integrates Codex",
+   "Integrates Coze",
+   "Unsigned IPA",
+   "Requires signing"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "26452419110c0e51bba489046045ac89249d72cfc15fea700b5d4d76bfaa3247",
+  "subtitle": "Early AI agent build integrating Codex & Coze",
+  "tags": [
+   "ai",
+   "codex",
+   "coze",
+   "ipa",
+   "unsigned",
+   "early"
+  ]
+ },
  "com.greenbuttongames.FishIdle": {
   "category": "games",
   "date": "2026-10-24",
@@ -31975,25 +32042,19 @@
  },
  "com.huami.facet": {
   "category": "utilities",
-  "date": "2026-12-30",
-  "description": "Facet is an iPhone system customization tool. It lets you replace wallet card faces, overlay the status bar, change app icons, toggle global preferences, and mute the call recording prompt tone. The app includes automatic backup and one-click restore. It supports iOS 16.0 through 27.3.",
-  "features": [
-   "Wallet Card Replace",
-   "Status Bar Overlay",
-   "Custom App Icons",
-   "Global Preferences",
-   "Auto Backup & Restore"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "0dc90d2b5b28eaa720266d8b774151647c2b1a02a0200c718cbfbe8379f7c95e",
-  "subtitle": "iPhone system customization with backup & restore",
+  "date": "2026-12-31",
+  "description": "Facet is an iOS customization utility that lets you personalize Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. The application requires iOS 16.0 or later to function.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d37668c32b86a93c6744067ee8653754d85acc72a0df7bef9efbf62e29afb51f",
+  "subtitle": "Customize Apple Wallet, icons, and system tweaks",
   "tags": [
    "customization",
-   "wallet",
-   "statusbar",
    "icons",
-   "backup",
-   "ios"
+   "wallet",
+   "widgets",
+   "shortcuts",
+   "tweaks"
   ]
  },
  "com.huami.gestultx": {
@@ -39015,20 +39076,23 @@
  },
  "com.jerkgram.ios": {
   "category": "social",
-  "date": "2026-10-28",
-  "description": "Jerkgram is a modified Telegram client that offers extended features. Please note that notifications do not work in this version, and it includes a ghost mode.",
+  "date": "2026-12-31",
+  "description": "Jerkgram is an unofficial Telegram client for iOS. It features local chat folders, message edit history, and optional backup encryption. Please note that push notifications are currently unavailable in this client.",
   "features": [
-   "Ghost mode"
+   "Local chat folders",
+   "Message edit history",
+   "Optional backup encryption"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "02b03a210a94c480ac15915b005884318aa205feb4f259ebef28dab1470838b9",
-  "subtitle": "Telegram client with extended functionality",
+  "src_hash": "ac67e0c34e63a859312b3c95e427fdbd412e0d7f58116b4263b7eb9a8d29a918",
+  "subtitle": "An unofficial Telegram client for iOS",
   "tags": [
    "telegram",
-   "mod",
+   "messenger",
+   "chat",
    "client",
-   "messaging",
-   "social"
+   "encryption",
+   "folders"
   ]
  },
  "com.jettoast.aero": {
@@ -39102,19 +39166,25 @@
  },
  "com.jimdude.SimpleFrontend": {
   "category": "utilities",
-  "date": "2026-11-05",
-  "description": "SimpleFrontend is an easy to use and lightweight frontend for native and web-based applications, emulators, and more. Paste a link to any site or app URL scheme to launch it.",
-  "features": [],
+  "date": "2026-12-31",
+  "description": "SimpleFrontend is a lightweight frontend for native and web\u2011based applications and emulators. Paste a URL or app URL scheme, add details, and launch instantly in a clean native interface. It supports web apps, a wide range of emulators via URL schemes, requires no configuration, and offers fast performance.",
+  "features": [
+   "Launch URLs",
+   "Clean UI",
+   "Fast & Lightweight",
+   "Emulator URL Schemes",
+   "No Config"
+  ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "3b12e8790079d614b88ce5ed75d28cb68fd60e59e98ad53a0d8a519bf59640ee",
-  "subtitle": "Lightweight frontend for apps & emulators",
+  "src_hash": "3e855ce9ebab60c6899145b869061b25c03ec7bb16be3fac2322da252f200c88",
+  "subtitle": "Launch web apps & emulators from one tap",
   "tags": [
    "frontend",
-   "lightweight",
-   "urlscheme",
-   "applications",
+   "launcher",
+   "webapps",
    "emulators",
-   "simple"
+   "urlscheme",
+   "lightweight"
   ]
  },
  "com.jingchuang.ios": {
@@ -43726,16 +43796,23 @@
  },
  "com.lunime.gachaclub": {
   "category": "games",
-  "date": "2026-10-25",
-  "description": "Welcome to Gacha Club. Get the party started and create your own anime styled characters and dress them up in your favorite fashion outfits. Choose from thousands of dresses, shirts, hairstyles, weapons, and much more. After designing your characters, enter the Studio and create any scene you can imagine. Add pets, objects, and choose your favorite background. Choose from over a hundred backgrounds to create the perfect story. Enter new Studio Mode to enable multiple characters to the scene on the screen. Collect over 100 pets and use them in Gacha to collect rare pets. Gacha more than 180 units to use in battles. Choose from four different modes, such as Story mode, Tower mode, and more.",
-  "features": [],
+  "date": "2026-12-31",
+  "description": "Welcome to Gacha Club. Create your own anime styled characters and dress them up in your favorite fashion outfits. Choose from thousands of dresses, shirts, hairstyles, weapons, and more. Enter the Studio and create any scene you can imagine by adding pets, objects, and backgrounds. Customization is 100 percent free with no in-app purchases. Gacha over 180 units to use in battle across four different modes, including Story mode and Tower mode. Collect gems, gold, and materials to enhance, awaken, and increase your skill levels. Play mini-games to collect gems and bytes to gacha for more units.",
+  "features": [
+   "No In-App Purchases",
+   "100 Percent Free Customization",
+   "Over 180 Units",
+   "Four Battle Modes",
+   "Mini-Games"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6fa1787d1a723e5dade6ee45befbcddafe982a4a93e7741166b02e478258556c",
-  "subtitle": "Create anime characters and dress them up",
+  "src_hash": "8d81c34fd71ba6389fb5772cd6c8e8f7b6f22bd2d71014f710d56be22a86a190",
+  "subtitle": "Create anime characters and battle in four modes",
   "tags": [
    "gacha",
    "anime",
-   "dress up",
+   "dressup",
+   "battle",
    "studio",
    "rpg"
   ]
@@ -44660,22 +44737,22 @@
  },
  "com.matthwlabs.cupola": {
   "category": "utilities",
-  "date": "2026-11-18",
-  "description": "Cupola is a native app for your self-hosted media stack and the box it runs on, supporting 19 services. There is no cloud, no account, and no middleman. The app speaks directly to the hosts you own, and your credentials live securely in the device keychain. Background search hands a request to the OS with your API key included. Designed to replace managing a dozen unusable web UIs on your phone with a single unified application.",
+  "date": "2026-12-31",
+  "description": "Cupola is a native app for your self-hosted media stack and server, supporting 25 services. Instead of using multiple web UIs that are difficult to use on a phone, Cupola combines them into one app. It operates without a cloud server, relay, sign-up, or telemetry, communicating directly with your hosts. Your credentials are stored securely in your device keychain. Background search sends requests directly to the OS with your API key included.",
   "features": [
-   "No Cloud",
-   "No Account",
-   "No Middleman",
-   "Keychain Storage"
+   "No cloud",
+   "No account",
+   "No middleman"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7f49e58c238b99c9c165714557c55d7f6b54e95fd3bb6dd85dbdb5738b754dc9",
-  "subtitle": "Control your self-hosted media stack from one native app",
+  "src_hash": "22db6ef5146d2a3910ae09e5b6c6518db82b705a6558bda797ee5dbd944b4a02",
+  "subtitle": "Control your self-hosted media stack in one app",
   "tags": [
-   "media",
    "server",
-   "selfhosted",
+   "media",
+   "self-hosted",
    "stack",
+   "native",
    "utilities"
   ]
  },
@@ -55276,17 +55353,20 @@
  },
  "com.randomityguy.mbuhaxe": {
   "category": "games",
-  "date": "2026-12-28",
-  "description": "MBHaxe is a Haxe port of Marble Blast Gold, Ultra, Platinum and PlatinumQuest. The marble physics code was taken from OpenMBU.",
-  "features": [],
+  "date": "2026-12-31",
+  "description": "Play Marble Blast Ultra, Gold, Platinum and PlatinumQuest ported using Haxe. This version features marble physics from OpenMBU and collision detection, with game logic partially built from scratch and adapted from the Marble Blast Web Port. The web browser version includes touch controls for mobile devices. Desktop versions are available for Windows, Mac and Linux, with the Linux port supporting Steam Deck. Mac users must place the app file in the Applications folder and bypass Gatekeeper to run it.",
+  "features": [
+   "Touch Controls",
+   "Steam Deck Support"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c6a35f45836a1f7ddca3b5f8f19bf17cb0006c00008ed2f564a17c9f7d1bdf4a",
-  "subtitle": "A Haxe port of classic marble games",
+  "src_hash": "564df91bc89068da1074f56f1c0b96087373e98e9e9f3bd661f2d1b6e242e529",
+  "subtitle": "A Haxe port of classic Marble Blast games",
   "tags": [
    "marble",
-   "port",
+   "blast",
    "physics",
-   "game",
+   "platformer",
    "retro"
   ]
  },
@@ -55445,19 +55525,18 @@
  },
  "com.rayc.cilicili": {
   "category": "entertainment",
-  "date": "2026-12-16",
-  "description": "A third\u2011party iOS client for Bilibili built with SwiftUI. It is an experimental project aimed at providing a lighter experience for browsing, viewing dynamics, playing videos, and displaying danmaku.",
+  "date": "2026-12-31",
+  "description": "An experimental third-party client for Bilibili developed using SwiftUI. It focuses on exploring a more lightweight experience for browsing, checking feeds, watching videos, and viewing bullet comments.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8ac6531b201307fcd85079c0f5f08851695715d8e07d8a296775bf0941a06f09",
-  "subtitle": "SwiftUI Bilibili client experiment",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "945f0044fe57cb20c9f62bdcf000a724cc3009e9fed841a2de0d9a6103ca00d3",
+  "subtitle": "Bilibili third-party client",
   "tags": [
-   "swiftui",
    "bilibili",
-   "ios",
+   "video",
    "client",
-   "experiment",
-   "danmaku"
+   "swiftui",
+   "streaming"
   ]
  },
  "com.rbc33.fretline": {
@@ -57647,6 +57726,22 @@
    "game",
    "tweak",
    "discord"
+  ]
+ },
+ "com.roooot.lara": {
+  "category": "utilities",
+  "date": "2026-12-31",
+  "description": "lara-f2 is a profile-driven customization toolbox for sideloaded iPhones. It utilizes an ANE F2 kernel read/write chain and remotely served, signed device-offset profiles. The application is intended for authorized research on owned hardware. It performs data-only post-exploit operations with no kernel code execution or persistence.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "ad8d6e13e516a92b1347a537fa123eb8e6a9be195c87a752c2bade1f3584ef64",
+  "subtitle": "Customization toolbox for sideloaded iPhones",
+  "tags": [
+   "toolbox",
+   "profiles",
+   "customization",
+   "research",
+   "utility"
   ]
  },
  "com.roostersoftstudios.notesonastaff": {
@@ -68630,19 +68725,22 @@
  },
  "com.telltalegames.BAT100": {
   "category": "games",
-  "date": "2026-10-24",
-  "description": "Enter the fractured psyche of Bruce Wayne and discover the powerful and far-reaching consequences of your choices as the Dark Knight. In this gritty and violent new story from the award-winning creators of The Walking Dead - A Telltale Games Series, you will make discoveries that will shatter Bruce Wayne's world, and the already fragile stability of Gotham City. The main app provides access to free content. Additional episode data must be extracted and copied into the app documents folder in your files.",
-  "features": [],
+  "date": "2026-12-31",
+  "description": "Enter the fractured psyche of Bruce Wayne and discover the powerful and far-reaching consequences of your choices as the Dark Knight. Make discoveries that will shatter Bruce Wayne's world and the stability of a corrupt Gotham City. Your actions and choices determine the fate of the Batman. Includes Episode 1 for free, with all episodes available to download via in-app purchase.",
+  "features": [
+   "Includes Episode 1 Free",
+   "All Episodes Available"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "4f203853a241ed05614d0db4f3b75ae29df49d4c1ec8bd0edd4008aa56cb392f",
-  "subtitle": "An episodic graphic adventure series",
+  "src_hash": "2b8b988d3a050d8a3e2ddd3e2a909790fe08411064781a5dfba8fe06eb171b3b",
+  "subtitle": "Enter the fractured psyche of Bruce Wayne",
   "tags": [
    "batman",
-   "adventure",
    "telltale",
    "action",
-   "story",
-   "games"
+   "adventure",
+   "gotham",
+   "choices"
   ]
  },
  "com.temperology.app": {
@@ -68892,19 +68990,19 @@
   ]
  },
  "com.theboisclub.gen1recompplusplus": {
-  "category": "games",
-  "date": "2026-10-25",
-  "description": "Gen1Recomp is a native L\u00c3\u0096VE2D recreation of classic monster role-playing games including Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire, and Emerald. The engine and map behavior feature hand-written Lua ported from disassemblies and C. Game data, graphics, and audio programs are decoded on first launch from a ROM supplied by the player.",
+  "category": "other",
+  "date": "2026-12-31",
+  "description": "Gen1Recomp is a native L\u00d6VE2D recreation of Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire, Emerald, HeartGold, SoulSilver, Black, and White. The engine and map behavior are hand-written Lua, while game data and graphics are decoded from a ROM supplied by the player. The launcher includes four DS games, and each has its own save slots. Press F6 to switch between one screen and two stacked screens. HeartGold runs from New Bark Town through the Pokemon League, Kanto and Red on Mt. Silver. SoulSilver follows the same route through Red with its own encounters, the Tidal Bell and Lugia in the Whirl Islands.",
   "features": [],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "bea19492e495b7830e3e188c1c1541738459a557134dcae8c79ec3f2cbf138cd",
-  "subtitle": "Native recreation of classic monster RPGs",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "9e66a6614631fab10bbc8e93e315571abbbdcd046da7d148f3f4b1f82bdc4671",
+  "subtitle": "Native recreation of classic Pokemon games",
   "tags": [
-   "rpg",
-   "lua",
+   "pokemon",
    "recreation",
-   "engine",
-   "classic"
+   "emulator",
+   "games",
+   "lua"
   ]
  },
  "com.theclashsoft.tvsofa3": {
@@ -69087,23 +69185,24 @@
  },
  "com.therenery.ipafetch": {
   "category": "utilities",
-  "date": "2026-12-28",
-  "description": "Aggregate multiple AltStore and SideStore format software sources and track new versions of sideloadable apps. Import sources instantly by extracting links from shared text. The app does not host installation packages. It handles unsigned IPAs which require signing before installation.",
+  "date": "2026-12-31",
+  "description": "IPAFetch is an open-source IPA tracking and multi-ecosystem software source aggregation tool designed for iDroid, TrollStore, SideStore, and PlayCover users. It supports native cross-domain direct connections, deep link importing, and pull-down detail updates for checking new content.",
   "features": [
-   "Source aggregation",
-   "Version tracking",
-   "One-click import"
+   "Open Source",
+   "Direct Connections",
+   "Deep Link Import",
+   "Source Aggregation"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7a8740ed089c540cad1637a4a9362a702020e215aa251f296feb98998dad4d3a",
-  "subtitle": "Track sideloaded apps and aggregate software sources",
+  "src_hash": "1c9ad2345a797dfeaeb5ec36d025b87b6bc6c69be93a057659d1976b61fa1600",
+  "subtitle": "IPA tracker and software source aggregator",
   "tags": [
-   "altstore",
+   "ipafetch",
+   "trollstore",
    "sidestore",
-   "ipa",
-   "repository",
-   "sideload",
-   "utilities"
+   "playcover",
+   "utilities",
+   "ipa"
   ]
  },
  "com.thewayapp.mobile": {
@@ -77525,6 +77624,29 @@
    "streaming",
    "spotify",
    "youtube"
+  ]
+ },
+ "com.vela.player": {
+  "category": "entertainment",
+  "date": "2026-12-31",
+  "description": "Vela is a native SwiftUI third-party YouTube client for iPhone and iPad. It plays videos without ads, supports background audio, picture-in-picture, and a floating window. Playback quality and speed can be adjusted. A pure audio mode and sleep timer are included. The app is distributed as an unsigned IPA and must be signed before installation.",
+  "features": [
+   "No Ads",
+   "Background Audio",
+   "Picture-in-Picture",
+   "Sleep Timer",
+   "Pure Audio Mode"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "605c555814c502cddd9c281916a5c6da02851fc2231c0d9f087ebc6ae130339f",
+  "subtitle": "Unofficial YouTube client with no ads",
+  "tags": [
+   "youtube",
+   "client",
+   "swiftui",
+   "video",
+   "audio",
+   "player"
   ]
  },
  "com.verback.YTLite": {
@@ -87372,19 +87494,22 @@
  },
  "io.erna": {
   "category": "utilities",
-  "date": "2026-12-28",
-  "description": "Supershift is an application that features injected with IAP.",
+  "date": "2026-12-31",
+  "description": "Supershift is a shift calendar application designed for tracking work schedules. The app requires iOS 17 or later. This version has been modified with free in-app purchases unlocked. Bundle identifier: io.erna. Updated to version 2025.21.",
   "features": [
-   "Injected with IAP"
+   "Shift Calendar",
+   "Free IAP"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "59bb64b748f2044e8e648429cdfb11062c383b75ea135ba2d71a0b2d661cb867",
-  "subtitle": "Injected with IAP",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ef0bf7825f9f8d7384094b025287fa18e53f6140ac292def849cb14facf1360d",
+  "subtitle": "Shift calendar for work scheduling",
   "tags": [
-   "supershift",
-   "iap",
-   "tool",
-   "app"
+   "shift",
+   "calendar",
+   "schedule",
+   "work",
+   "planner",
+   "ios"
   ]
  },
  "io.fadel.Spiik": {
@@ -107954,6 +108079,22 @@
    "tools"
   ]
  },
+ "nz.owo.FlareDNS": {
+  "category": "utilities",
+  "date": "2026-12-31",
+  "description": "FlareDNS is a utility application. It has been injected with nothing. Use this app to manage your DNS settings efficiently without unnecessary bloat or hidden features.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "eb97ee375f186adf38241675f700b99fbfc04b93bde83e4c2163b7cd3f8ff48e",
+  "subtitle": "DNS management utility",
+  "tags": [
+   "flaredns",
+   "dns",
+   "network",
+   "utility",
+   "tools"
+  ]
+ },
  "om.devjash-Capp-App": {
   "category": "other",
   "date": "2026-11-12",
@@ -110648,6 +110789,20 @@
    "ipa"
   ]
  },
+ "sb.moe.mitmcat": {
+  "category": "other",
+  "date": "2026-12-31",
+  "description": "Injected with Nothing.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f9c19a6a946d9e23a4abc00e38eed3784198eb4488b946c95682d9a90925eff1",
+  "subtitle": "Injected with Nothing",
+  "tags": [
+   "mitmcat",
+   "injected",
+   "nothing"
+  ]
+ },
  "sb.moe.tamio": {
   "category": "utilities",
   "date": "2026-12-29",
@@ -110975,6 +111130,28 @@
    "maritime",
    "vessel",
    "captain"
+  ]
+ },
+ "site.angelstudio.bookorbit": {
+  "category": "entertainment",
+  "date": "2026-12-31",
+  "description": "BookOrbit is an iOS wrapper app for your self-hosted book library. Enter your own NAS BookOrbit address to use the service in full screen. Features include pull-to-refresh, gesture navigation, and persistent login sessions. You must provide your own BookOrbit service. This is an unsigned IPA file and requires signing before installation.",
+  "features": [
+   "Full screen view",
+   "Pull to refresh",
+   "Gesture navigation",
+   "Persistent login"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "aa4b1f4a8d170ac10adb84b0ebd0e42dd4c93a213d4ebc0dbcbe3949921dc4c1",
+  "subtitle": "iOS wrapper for self-hosted BookOrbit libraries",
+  "tags": [
+   "bookorbit",
+   "nas",
+   "library",
+   "reader",
+   "wrapper",
+   "books"
   ]
  },
  "sk.inlogic.hillzombieracingearntodie": {
@@ -112762,18 +112939,22 @@
  },
  "wiki.qaq.GhostRemote": {
   "category": "utilities",
-  "date": "2026-12-29",
-  "description": "Ghost Remote opens terminals on your iPhone, iPad or Mac running iGhostVT, from an iPhone or iPad without custom firmware. Turn on remote access on the device running iGhostVT, then tap plus in Ghost Remote and pair with the six-digit code it shows. Terminals open over your local network, or from anywhere through a relay you run yourself.",
-  "features": [],
+  "date": "2026-12-31",
+  "description": "iGhostVT is a real terminal for iPhone, iPad and Mac with a rendering engine identical to the desktop version of Ghostty. Commands continue to run in the background so you can return to them later. The app also supports connecting to other devices.",
+  "features": [
+   "Background execution",
+   "Multi-device support"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "8c3070e1dab862136606316dbda3551ec2c72e8385460c7efec4d8d92c235bb4",
-  "subtitle": "Open and control terminals remotely",
+  "src_hash": "6a3b616b2ec8c704ac5b81439f75d483c84e391caa7abea0c85fc9b07f4597fc",
+  "subtitle": "Real terminal for iPhone, iPad and Mac",
   "tags": [
    "terminal",
-   "remote",
-   "network",
-   "relay",
-   "pair"
+   "ghostty",
+   "ssh",
+   "command",
+   "developer",
+   "shell"
   ]
  },
  "wiki.qaq.TrollFools": {
@@ -113012,25 +113193,23 @@
  },
  "xyz.flixor.mobile": {
   "category": "entertainment",
-  "date": "2026-10-24",
-  "description": "Flixor is a modern, cross-platform Plex client that brings a Netflix-like experience to your media library. Browse beautiful rows, view rich metadata with ratings from multiple sources, and enjoy powerful playback on any device. The core experience features a Netflix-style user interface with continue watching, trending, collections, and a watchlist. View trailers, cast info, and tech badges for 4K, HDR, Atmos, and DTS-X. Use smart search across Plex and TMDB with intelligent filtering, navigate ultra-fast grids optimized for thousands of items, and keep watch progress synced across all devices.",
+  "date": "2026-12-31",
+  "description": "Flixor is a cross-platform Plex client that provides a Netflix-style experience for your media library. Browse organized rows such as Continue Watching, Trending, Collections, and Watchlist. View rich metadata including trailers, cast information, and technical badges for 4K, HDR, Atmos, and DTS-X. Use smart search to find content across Plex and TMDB with intelligent filtering. Enjoy optimized performance for large libraries and keep watch progress synchronized across all your devices. Playback features include a built-in web player with Picture-in-Picture and subtitles, macOS playback with HDR and Dolby Atmos support, and native mobile players with background playback and streaming qualit\u2026",
   "features": [
-   "Netflix style UI",
-   "Rich metadata",
+   "Cross-platform sync",
    "Smart search",
-   "Ultra fast grids",
-   "Cross platform sync"
+   "Rich metadata"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7f3de2b433354bb76e2fe6542be7afe82af69311b3cc61c2e43cfbd5c2676b1f",
-  "subtitle": "Modern cross platform Plex client",
+  "src_hash": "afaf570d09c1e40397e6fc07716b4e426efc5e87feb96b85e4a4aa0203578352",
+  "subtitle": "A modern Plex client with a Netflix-style interface",
   "tags": [
    "plex",
-   "client",
    "media",
    "streaming",
-   "player",
-   "library"
+   "video",
+   "client",
+   "player"
   ]
  },
  "xyz.gingertech.fitnotes": {
