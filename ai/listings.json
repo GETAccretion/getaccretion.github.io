@@ -2234,11 +2234,11 @@
  },
  "app.naviamp.ios": {
   "category": "entertainment",
-  "date": "2026-12-27",
-  "description": "Naviamp is a music player for Navidrome, Subsonic, OpenSubsonic servers, Jellyfin, and Bandcamp. It is an independent third party client that runs on macOS, Windows, Linux, Android, and iOS. Access your self hosted music libraries and streaming servers through a dedicated client application designed to play your music collection across multiple operating systems.",
+  "date": "2026-12-31",
+  "description": "Naviamp is a music player for Navidrome, Subsonic and OpenSubsonic servers, Jellyfin, and Bandcamp. It is an independent third-party client that runs across macOS, Windows, Linux, Android, and iOS. Beta builds are available through TestFlight, and Linux installation is supported via a signed Flatpak package.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7f4054077cbde2787112704750a81f37597be45220e68df74b08219f3ca93a94",
+  "src_hash": "e6b7d8cdedd5127afe024fa1681b4a16744fbc54784a686c2a40107565a55bed",
   "subtitle": "Music player for Navidrome and Subsonic servers",
   "tags": [
    "music",
@@ -2246,7 +2246,7 @@
    "navidrome",
    "subsonic",
    "jellyfin",
-   "streaming"
+   "bandcamp"
   ]
  },
  "app.netcatty.ios": {
@@ -2394,21 +2394,22 @@
  },
  "app.polaris.ios": {
   "category": "utilities",
-  "date": "2026-12-29",
-  "description": "Search curated open-source apps, custom AltSource and TeleStore feeds, and GitHub Releases, then hand off to LCSign, Feather, SideStore, AltStore, or TrollStore. Update tracking stays local and no account or backend is required.",
+  "date": "2026-12-31",
+  "description": "Polaris is an open source app and sideload radar that aggregates GitHub open source iOS apps and sideloadable projects. It helps you easily discover and track new applications and new versions. The app deals with unsigned IPA files, which require signing before installation.",
   "features": [
-   "No Account Required",
-   "Local Update Tracking"
+   "Open Source",
+   "Track New Versions"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "55e30ba94afb0cd8f090d77c6da11325ceea83b94a11ed38fc28feece6118cfe",
-  "subtitle": "Search and manage open-source app feeds",
+  "src_hash": "2185b10869c0daec86853c90e5dd15cbfdbdc6bc37f434ed34790cacc23348d7",
+  "subtitle": "Discover open source iOS apps and sideloading projects",
   "tags": [
-   "apps",
-   "search",
+   "polaris",
    "github",
-   "tracker",
-   "open-source"
+   "ipa",
+   "sideload",
+   "opensource",
+   "radar"
   ]
  },
  "app.pomidor.project": {
@@ -24223,21 +24224,18 @@
   ]
  },
  "com.floatcamellia.prettyup": {
-  "category": "photo-video",
-  "date": "2026-12-30",
-  "description": "PrettyUp is an AI-powered body editor for video. Minimum iOS version 15.0 required.",
+  "category": "other",
+  "date": "2026-12-31",
+  "description": "Prettyup is an application that features injected IAP functionality.",
   "features": [
-   "AI body editing"
+   "Injected IAP"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "d94eb9374cbf9f7aa5eed25608b6df0adc575cbaba7c9f361c5c0a13f6429e2e",
-  "subtitle": "AI body editor for video",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "63c0f0186e1d5d0a3fb50f0e9db1d508afa1310ee060a3c7bd179aa1fcf27734",
+  "subtitle": "App with injected IAP",
   "tags": [
-   "ai",
-   "body",
-   "editor",
-   "video",
-   "ios"
+   "prettyup",
+   "iap"
   ]
  },
  "com.flowind.shae": {
@@ -26286,23 +26284,24 @@
  },
  "com.github.pacalini.picaComic": {
   "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "Multi-source comic reader built with multiple picture sources including picacg, E-Hentai, JM, hitomi, and nhentai. Supports online reading, offline downloading, local and network favorites, reading history, and WebDAV data synchronization.",
+  "date": "2026-12-31",
+  "description": "PicaComic is a multi-source manga reader built with Flutter. It includes built-in manga sources such as picacg, E-Hentai, JM, hitomi, and nhentai. The app supports online reading, offline downloading, local and network favorites, reading history, and WebDAV data synchronization. This is an unsigned iOS build that requires self-signing for installation.",
   "features": [
-   "Online reading",
+   "Multiple sources",
    "Offline downloads",
    "Reading history",
-   "WebDAV sync"
+   "WebDAV sync",
+   "Favorites"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "2de80cc8a92513c884927e80aae3c9e926172e9170983b37d7dc90406a78dbca",
-  "subtitle": "Multi-source comic reader with offline downloads",
+  "src_hash": "f987404caf6456f8565ea82f88d4a2d96c4db312f2c0b47c8966b3e9c747a230",
+  "subtitle": "Multi-source manga reader for iOS",
   "tags": [
-   "comic",
-   "reader",
    "manga",
-   "offline",
-   "sync"
+   "reader",
+   "comics",
+   "flutter",
+   "webdav"
   ]
  },
  "com.github.wgh136.venera.prime": {
@@ -32043,18 +32042,22 @@
  "com.huami.facet": {
   "category": "utilities",
   "date": "2026-12-31",
-  "description": "Facet is an iOS customization utility that lets you personalize Apple Wallet card artwork, custom app icons, app badges, status bar overrides, Camera switches, system tweaks, call-recording tones, Shortcuts, and Control Center widgets. The application requires iOS 16.0 or later to function.",
-  "features": [],
+  "description": "Facet es una herramienta de personalizaci\u00f3n profunda para iPhone y iPad. Desbloquea ajustes ocultos del sistema sin necesidad de jailbreak. Permite configurar opciones avanzadas de c\u00e1mara como Smart Framing, audio cinematogr\u00e1fico, video dual y histograma en vivo. Modifica elementos visuales de la interfaz como Liquid Glass, el dock, iconos, barra de estado y fondos de CarPlay. Habilita AirDrop permanente en modo Todos, empareja Apple Watch entre versiones incompatibles sin perder datos, elimina el l\u00edmite de pesta\u00f1as en Safari y gestiona respaldos autom\u00e1ticos con restauraci\u00f3n con un toque. Es una aplicaci\u00f3n de c\u00f3digo abierto bajo licencia GPL-3.0 y gratuita.",
+  "features": [
+   "Codigo abierto",
+   "Gratis",
+   "Sin jailbreak",
+   "Respaldos automaticos"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "d37668c32b86a93c6744067ee8653754d85acc72a0df7bef9efbf62e29afb51f",
-  "subtitle": "Customize Apple Wallet, icons, and system tweaks",
+  "src_hash": "e22a5b49251f84acd60cf00befa45e28675ef5ca2421dcbf383184aa0de04044",
+  "subtitle": "Personalizaci\u00f3n profunda y ajustes ocultos para iOS",
   "tags": [
-   "customization",
-   "icons",
-   "wallet",
-   "widgets",
-   "shortcuts",
-   "tweaks"
+   "personalizacion",
+   "ajustes",
+   "sistema",
+   "camara",
+   "herramientas"
   ]
  },
  "com.huami.gestultx": {
@@ -50593,6 +50596,29 @@
    "textai"
   ]
  },
+ "com.omnibox.aio": {
+  "category": "utilities",
+  "date": "2026-12-31",
+  "description": "Native SwiftUI all-in-one toolbox featuring 50 built-in tools across productivity, calculation, finance, security, media files, sensors, and development categories, plus 7 offline mini-games. Completely free of ads and tracking. Requires iOS 17 or later. Supplied as an unsigned IPA file that requires signing before installation.",
+  "features": [
+   "No Ads",
+   "50 Built-in Tools",
+   "7 Offline Mini-Games",
+   "No Tracking",
+   "Native SwiftUI"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "55c53a8d569b5dbb6c17912ebf6b6290d7c3de7b0ed6b6a807c762fc2245c553",
+  "subtitle": "Native SwiftUI multi-tool box with 50 tools and games",
+  "tags": [
+   "toolbox",
+   "utilities",
+   "swiftui",
+   "offline",
+   "developer",
+   "productivity"
+  ]
+ },
  "com.omnipad.iosclient": {
   "category": "games",
   "date": "2026-11-02",
@@ -51037,25 +51063,23 @@
  },
  "com.opentune.ios": {
   "category": "entertainment",
-  "date": "2026-12-09",
-  "description": "NepTune is a web player that checks for updates daily and notifies you when a new version is ready. It is extensible: you can connect addons to add audio sources, including lossless. The official addon, AerTune, provides lossless audio for free without an account. No ads, no account, no tracking of what you play. Anonymous usage counting sends a random installation ID, app version, and daily play totals, and can be turned off in Settings \u203a About. NepTune is built by an independent community of contributors and is not affiliated with Google or YouTube.",
+  "date": "2026-12-31",
+  "description": "NepTune is a web player with addon support for audio sources, including lossless audio. Every release includes SHA-256 checksums, and the app checks for updates daily. You can connect addons on your terms, such as the official AerTune addon which provides free lossless audio without requiring an account. The app features no ads, no accounts, and no tracking of playback history. Anonymous usage counting sends a random installation ID, app version, and daily play totals, and this can be disabled in the settings. NepTune is built by an independent community of contributors and is not affiliated with Google or YouTube.",
   "features": [
    "No Ads",
-   "No Account",
-   "No Tracking",
+   "No Account Required",
    "Addon Support",
-   "Daily Update Checks"
+   "Daily Updates"
   ],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "eb2d5af8a4fff16d4a719bfd32a049a31f268b7c6741ad2b63714d7db09fb64a",
-  "subtitle": "Web player with lossless audio via addons",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "0aa5c4ff867b3ff6ddae52e7157f389c881e887a2992d179b40c9e9889b28829",
+  "subtitle": "Web player and extensible audio addon support",
   "tags": [
-   "audio",
-   "player",
-   "lossless",
-   "addon",
    "music",
-   "web"
+   "player",
+   "addons",
+   "audio",
+   "lossless"
   ]
  },
  "com.oppanagames.car.simulator": {
@@ -51364,20 +51388,19 @@
   ]
  },
  "com.otraku.app": {
-  "category": "other",
-  "date": "2026-11-01",
-  "description": "Unofficial AniList viewer with a better UI and stats than MyAniList or other apps on the App Store. Last updated 07-01-2024.",
+  "category": "entertainment",
+  "date": "2026-12-31",
+  "description": "Otraku is an unofficial AniList app.",
   "features": [],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8043f0600309cdcd662c1471ac8b349a9959c1a15ce81879f2df9783a11b9ab4",
-  "subtitle": "Unofficial AniList viewer with better UI",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a69405b9e4b481466a6f2cadadc44a5781fb7e810fdf2bbac419b5c8c8a8bcc9",
+  "subtitle": "An unofficial AniList app",
   "tags": [
+   "otraku",
    "anilist",
-   "viewer",
    "anime",
-   "tracker",
-   "unofficial",
-   "ui"
+   "manga",
+   "client"
   ]
  },
  "com.oubplayer.tivi": {
@@ -58078,24 +58101,25 @@
  },
  "com.ry0.ryP0": {
   "category": "utilities",
-  "date": "2026-12-30",
-  "description": "Discover, download, and keep supported iOS apps automatically up to date. Features installer integrations for LiveContainer, zContainer, AltStore, SideStore, Zeus, and Feather. Supports custom HTTPS JSON repositories with offline browsing and caching.",
+  "date": "2026-12-31",
+  "description": "An app store designed for sideload users to discover indie iOS apps by category, download IPAs directly, and automatically track updates. Install apps with one click using LiveContainer, AltStore, SideStore, or other installers. You can also add external software sources for offline browsing. Note that IPAs are unsigned and require signing before installation.",
   "features": [
-   "Installer Integrations",
-   "Custom Repositories",
-   "Offline Browsing",
-   "Auto Updates"
+   "Discover indie iOS apps",
+   "Direct IPA downloads",
+   "Automatic updates",
+   "One-click installer handoff",
+   "Add external software sources"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "8770a066f74344fabd3ad8853ed3b2c6fbf12941cf64c414e7fd1e704cf3d9e0",
-  "subtitle": "Discover, download, and update iOS apps",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1a20f2bdaa0308e3c288bb80dba6c9ef2602f5f33bc59da953bbb3cc9a6dc862",
+  "subtitle": "App store for sideloaded iOS apps",
   "tags": [
-   "ios",
-   "apps",
-   "installer",
-   "repository",
-   "offline",
-   "update"
+   "sideload",
+   "ipa",
+   "appstore",
+   "utilities",
+   "altstore",
+   "livecontainer"
   ]
  },
  "com.ryan.anymex": {
@@ -58340,20 +58364,25 @@
  },
  "com.sanobld.laststats": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "LastStats shows what you really listen to by reading your Last.fm and ListenBrainz history, along with files exported from your music services. It turns your listening data into stats, rankings, recaps and animated artist pages. View a dashboard featuring your now playing status, recent tracks, friends activity, an activity card and a calendar of recent weeks. Connect Last.fm, ListenBrainz or both to merge your history, and add data from Spotify, Deezer, Apple Music, YouTube Music, Amazon Music or any CSV file.",
+  "date": "2026-12-31",
+  "description": "LastStats shows what you really listen to by reading your history from Last.fm, ListenBrainz, Sonosphere and teal.fm, alongside exported music service files. It turns your data into statistics, rankings, recaps and animated artist pages. View a dashboard featuring your now playing status, recent tracks, friends activity, an activity card and a calendar of recent weeks. Connect multiple history sources to merge them, and add data from Spotify, Deezer, Apple Music, YouTube Music, Amazon Music or custom CSV files.",
   "features": [
-   "No Ads"
+   "Free app",
+   "History merger",
+   "Dashboard view",
+   "Animated artist pages",
+   "Multiple service support"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "c4340353ec1de221474b42c2cc78eac1f29565f01f106298d55c1da9e4b1750d",
-  "subtitle": "View stats, rankings and history from your music services",
+  "src_hash": "1d92bbd3d9728f0ca6672b123917dd2880192e6289da94e09d41079b3b5b5609",
+  "subtitle": "Music listening stats and history manager",
   "tags": [
    "music",
    "stats",
+   "lastfm",
    "history",
    "dashboard",
-   "rankings"
+   "analytics"
   ]
  },
  "com.saturdaytechnologies.Pause-Camera": {
@@ -84351,19 +84380,24 @@
  },
  "dev.akash.skystream": {
   "category": "entertainment",
-  "date": "2026-11-05",
-  "description": "SkyStream is a modern, cross-platform media streaming client built with Flutter. It draws inspiration from the versatile architecture of CloudStream and implements a custom JavaScript engine for extensions, enabling support across Android, iOS, and Desktop from a single codebase. By default, the app does not provide any video sources; you have to install extensions to add functionality. This project is an independent application and is not a direct clone or fork of the official client.",
-  "features": [],
+  "date": "2026-12-31",
+  "description": "SkyStream functions as a media player and library that requires user-added extensions to stream content, as it comes without any pre-loaded films, series, or channels. Inspired by CloudStream and built independently with Flutter, the app features a dedicated player for each system that consolidates quality, sound, subtitles, episodes, and sources into a single panel. It automatically resumes playback after a lost connection and cues the next episode before the current one finishes. Users are advised not to use extensions that offer copyrighted media without permission.",
+  "features": [
+   "Integrated media player",
+   "Source management",
+   "Episode queueing",
+   "Automatic playback resume"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "123b18d2f94c67a9a74cf00f6cf173771c3426cd6bebf2f652bf160513f9f472",
-  "subtitle": "Modern cross-platform media streaming application",
+  "src_hash": "2f6ee3871f9368a6ff6e9d532c078b13879bbaf221b3ee0f600afc6ccf7a2405",
+  "subtitle": "A media player and library built with Flutter",
   "tags": [
-   "streaming",
+   "player",
    "media",
+   "library",
    "flutter",
-   "cross-platform",
    "extensions",
-   "video"
+   "streaming"
   ]
  },
  "dev.audaro.runemobile": {
@@ -87287,20 +87321,19 @@
  },
  "io.anuke.mindustry": {
   "category": "games",
-  "date": "2026-10-30",
-  "description": "Mindustry is a strategy game with tower defense elements. Players build defensive structures and manage resources. It is a paid application available on the App Store. Version 7.146.0.",
-  "features": [
-   "Paid"
-  ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "7ef6594e9ec14bcf40e7bd5907b10576390b71807c9f8f0cf84ec0c89904a1d7",
-  "subtitle": "Strategy tower defense game with resource management",
+  "date": "2026-12-31",
+  "description": "Third party iOS build of the open source automation tower defense real time strategy game Mindustry, unofficial release. Supports Java mods, though mods requiring JIT may crash. Package size is approximately 100MB. Unsigned IPA requiring manual signing before installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "269c0b8164f7e4db95506dbcade2f15b81d5fbe33b54c36f60e59858ab2786ef",
+  "subtitle": "Open source tower defense RTS third party build",
   "tags": [
+   "mindustry",
    "strategy",
    "tower defense",
-   "resource management",
-   "game",
-   "paid"
+   "automation",
+   "rts",
+   "open source"
   ]
  },
  "io.anuke.mindustry.be": {
@@ -88558,22 +88591,18 @@
  },
  "io.github.speedbreakerproject.SpeedBreaker": {
   "category": "games",
-  "date": "2026-12-30",
-  "description": "This is an unofficial static recompilation native port of Need for Speed Most Wanted for Xbox 360. It is not an emulator. The application does not contain game files, and users must provide and import their own legitimate game backup. This is an unsigned IPA file and requires signing prior to installation.",
-  "features": [
-   "Native port",
-   "Not an emulator",
-   "Requires game backup"
-  ],
+  "date": "2026-12-31",
+  "description": "SpeedBreaker is an unofficial static recompilation of the Xbox 360 version of Need for Speed Most Wanted from 2005. It runs as a native port on your device, not as an emulator. The app features a quick start option and a bug reporting tool. No game files are included or distributed with this application. To play, you must provide your own legally obtained backup or disc image of the Xbox 360 game disc. The built-in installer verifies and installs your game files. This is an independent fan project and is not affiliated with, endorsed by, or sponsored by Electronic Arts Inc., the Need for Speed brand, or Valve Corporation.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5b5a24c9393e3c09f56f163b3bb16bdd6228d19ca040104dc02a9f1aa78d34e0",
-  "subtitle": "Native static recompilation port of Need for Speed",
+  "src_hash": "c7b28e1e63c520de1589344ce9a9fa75dcefcf6b819f24f49e6658b18756658d",
+  "subtitle": "Native port of NFS Most Wanted 2005 for Xbox 360",
   "tags": [
    "racing",
    "port",
-   "xbox",
-   "car",
-   "game"
+   "recompilation",
+   "fan project",
+   "xbox 360"
   ]
  },
  "io.github.stivengjekaj.asabunko": {
@@ -111858,6 +111887,22 @@
    "audio",
    "streaming",
    "playlists"
+  ]
+ },
+ "top.jtmonster.jhentai": {
+  "category": "entertainment",
+  "date": "2026-12-31",
+  "description": "JHenTai is a cross-platform manga application built with Flutter specifically designed for E-Hentai and ExHentai. The IPA links directly to the official GitHub Release assets of the project and requires manual signing and installation.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1802dd8b87788644a2f2f71932e947c1ba728f3f161c3a4d0044d3a916a2be96",
+  "subtitle": "Cross-platform manga client for E-Hentai and ExHentai",
+  "tags": [
+   "manga",
+   "reader",
+   "comic",
+   "flutter",
+   "client"
   ]
  },
  "top.sushuheng.seekdeck": {
