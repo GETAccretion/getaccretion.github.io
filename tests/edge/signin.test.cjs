@@ -1,7 +1,7 @@
 // Signing in on the store: site/social.js with the real supabase-js, in a small stand-in browser.
 // A failed return (?error=…) must not travel along with the next try, or that one is rejected too.
 const assert = require('node:assert/strict');
-const { webcrypto } = require('node:crypto');
+const { createHash, webcrypto } = require('node:crypto');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
@@ -150,11 +150,19 @@ async function open(address, { disk = storage(), session = storage(), badCode = 
 }
 const FAILURE = /That sign-in didn't go through/;
 
+// a return address without the number supabase-js adds to tell its requests apart
+function plain(address) {
+  const url = new URL(address);
+  assert.match(url.searchParams.get('sb_flow_id') || '', /^[\w-]{16,}$/);
+  url.searchParams.delete('sb_flow_id');
+  return url.href;
+}
+
 // press "Continue with Google", and come back to the address the page asked for plus `result`
 async function google(page, result) {
   await page.press('Continue with Google');
   const back = new URL(page.left().searchParams.get('redirect_to'));
-  const asked = back.href;
+  const asked = plain(back);
   new URLSearchParams(result).forEach((value, key) => back.searchParams.set(key, value));
   return { asked, back: back.href };
 }
@@ -219,7 +227,7 @@ test('a failed return keeps someone who is already signed in signed in', async (
 });
 
 test('email links never carry an old error either', async () => {
-  const redirect = (page, end) => page.sent.find(request => request.path === `/auth/v1/${end}`).query.get('redirect_to');
+  const redirect = (page, end) => plain(page.sent.find(request => request.path === `/auth/v1/${end}`).query.get('redirect_to'));
   const failed = await open(`${HOME}?ref=friend&code=old&${FAILED}`);
   failed.fillEmail();
   await failed.press('Email me a sign-in link');
@@ -231,7 +239,7 @@ test('email links never carry an old error either', async () => {
   assert.equal(redirect(failed, 'signup'), `${HOME}?ref=friend&mail=signup`);
   assert.match(failed.text(), /check your email and tap the confirmation link/);
   // the confirmation, sign-in or reset link opened in the same browser signs in
-  const page = await open(`${HOME}?ref=friend&mail=signup&code=good`, failed);
+  const page = await open(emailed(failed, 'signup'), failed);
   assert.equal(page.signedIn(), true);
   assert.equal(page.address(), `${HOME}?ref=friend`);
 });
@@ -310,11 +318,46 @@ test('an email link opened in another browser says what to do next', async () =>
     assert.match(page.text(), expected);
     assert.doesNotMatch(page.text(), FAILURE);
   };
-  await elsewhere('mail=signup&code=x', /Your email is confirmed\. Sign in below/);
+  await elsewhere('mail=signup&code=x', /Your email is confirmed Your account is ready\. Sign in below/);
+  // so does one that carries the number of a request made elsewhere
+  await elsewhere(`mail=signup&sb_flow_id=${'a'.repeat(32)}&code=x`, /Your email is confirmed Your account is ready/);
   await elsewhere('mail=signup&error=access_denied&error_code=otp_expired', /may be confirmed already, so try signing in/);
   await elsewhere('mail=signin&code=x', /couldn't sign you in here\. It only works in the browser you asked from/);
   await elsewhere('mail=reset&code=x', /couldn't reset your password here/);
   await elsewhere('mail=reset&error=access_denied&error_code=otp_expired', /expired or was already used/);
+});
+
+// the address in a confirmation, sign-in or reset email, once Supabase has accepted it
+const emailed = (page, end, nth = 0) => {
+  const back = new URL(page.sent.filter(request => request.path === `/auth/v1/${end}`)[nth].query.get('redirect_to'));
+  back.searchParams.set('code', 'good');
+  return back.href;
+};
+
+test('pressing Create account again does not break the link in the first email', async () => {
+  const answers = {};
+  const page = await open(`${HOME}#/signin?mode=signup`, { answers });
+  await page.signUp();
+  answers['/auth/v1/signup'] = LIMIT(40); // refused: the first email is on its way
+  await page.signUp();
+  await page.signUp();
+  const confirmed = await open(emailed(page, 'signup'), page);
+  assert.equal(confirmed.signedIn(), true);
+  assert.equal(confirmed.address(), HOME);
+});
+
+test('after asking for a second email, the link in the first one still signs in', async () => {
+  const page = await open(`${HOME}#/signin`);
+  page.fillEmail();
+  await page.press('Email me a sign-in link');
+  await page.press('Email me a sign-in link');
+  const verifiers = [0, 1].map(nth => new URL(emailed(page, 'otp', nth)));
+  const first = await open(verifiers[0].href, page);
+  assert.equal(first.signedIn(), true);
+  // each link is redeemed with the secret made for that email, not with the newest one
+  const challenge = page.sent.filter(request => request.path === '/auth/v1/otp')[0].body.code_challenge;
+  const { code_verifier: verifier } = first.sent.find(request => request.path === '/auth/v1/token').body;
+  assert.equal(createHash('sha256').update(verifier).digest('base64url'), challenge);
 });
 
 const LIMIT = seconds => [429, { code: 'over_email_send_rate_limit', message: `For security purposes, you can only request this after ${seconds} seconds.` }];
@@ -349,7 +392,7 @@ test('signing in before confirming offers the email again, with a link this brow
   assert.equal(resends(page).length, 1);
   assert.equal(resends(page)[0].body.type, 'signup');
   assert.ok(resends(page)[0].body.code_challenge);
-  assert.equal(resends(page)[0].query.get('redirect_to'), `${HOME}?mail=signup`);
+  assert.equal(plain(resends(page)[0].query.get('redirect_to')), `${HOME}?mail=signup`);
   assert.equal(button.disabled, true); // a minute until the next one
   answers['/auth/v1/resend'] = LIMIT(30);
   await button.onclick();
