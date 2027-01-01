@@ -26219,24 +26219,18 @@
  },
  "com.github.cyrilpeng.veneranext": {
   "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "Venera fork manga reader built with Flutter. Read long series with continuous vertical scrolling across chapters. Supports bookmarks, series tracking, offline downloads, and WebDAV multi-device synchronization.",
-  "features": [
-   "Continuous reading",
-   "Offline downloads",
-   "WebDAV sync",
-   "Series tracking",
-   "Cross-platform"
-  ],
+  "date": "2027-01-01",
+  "description": "VeneraNext is a cross-platform manga reader built with Flutter, supporting both local manga and web sources. Designed to minimize reading interruptions, it features a continuous waterfall flow for long works across chapters. Users can bookmark titles, track updates, download content for offline reading, and synchronize data across multiple devices using WebDAV. This application is released under the GPL-3.0 open source license.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a4c1a3241863387ae2276a4a6324dcf9550900cb9e85f4fc58e6c2664f04bae8",
-  "subtitle": "Cross-platform manga reader",
+  "src_hash": "e82749c2b12ce17b743a2175670b542d358b951f59a53ce6f0f48a209b0f56fa",
+  "subtitle": "Cross-platform manga reader for local and web sources",
   "tags": [
    "manga",
    "reader",
    "comics",
-   "flutter",
-   "webdav"
+   "webdav",
+   "offline"
   ]
  },
  "com.github.kiastr.venera-ssr": {
@@ -78574,6 +78568,24 @@
    "player"
   ]
  },
+ "com.wanshicheng.pvzios": {
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "\u6a2a\u7248\u4e94\u8def\u5854\u9632\u5c0f\u6e38\u620f\uff0c\u5305\u542b 10 \u6ce2\u8fdb\u653b\u30016 \u79cd\u690d\u7269\u30014 \u79cd\u654c\u4eba\u548c\u4e09\u6863\u96be\u5ea6\u3002\u6e38\u620f\u91c7\u7528\u7eaf\u77e2\u91cf\u539f\u521b\u7ed8\u5236\uff0c\u65e0\u7248\u6743\u7d20\u6750\uff0c\u5b8c\u5168\u79bb\u7ebf\u8fd0\u884c\uff0c\u91c7\u7528\u6a2a\u5c4f\u6e38\u73a9\u3002\u672c\u5e94\u7528\u4e3a\u672a\u7b7e\u540d IPA\uff0c\u9700\u7b7e\u540d\u540e\u5b89\u88c5\u3002",
+  "features": [
+   "\u5b8c\u5168\u79bb\u7ebf",
+   "\u77e2\u91cf\u539f\u521b"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "3e6f07c814a1d86103c19c1b2af0efae3008639872a638139fa25c21a74dfed7",
+  "subtitle": "\u6a2a\u7248\u4e94\u8def\u5854\u9632\u5c0f\u6e38\u620f",
+  "tags": [
+   "\u5854\u9632",
+   "\u7b56\u7565",
+   "\u5355\u673a",
+   "\u4f11\u95f2"
+  ]
+ },
  "com.wasteland.heart": {
   "category": "other",
   "date": "2026-11-10",
@@ -80244,6 +80256,28 @@
    "backup"
   ]
  },
+ "com.yl.com.fengyue.reader": {
+  "category": "entertainment",
+  "date": "2027-01-01",
+  "description": "\u67ab\u9605 Fengyue \u662f\u81ea\u5efa\u5c0f\u8bf4\u9605\u8bfb\u5668\u7684\u539f\u751f iOS \u7248\u672c\u3002\u5e94\u7528\u5305\u542b\u4e66\u57ce\u3001\u641c\u7d22\u3001\u4e66\u67b6\u548c\u6211\u7684\u56db\u4e2a\u4e3b\u8981\u9875\u7b7e\u3002\u652f\u6301\u539f\u751f\u5206\u9875\u9605\u8bfb\u3001\u5b57\u53f7\u8c03\u8282\u3001\u884c\u8ddd\u8bbe\u7f6e\u3001\u591c\u95f4\u6a21\u5f0f\u3001\u6574\u672c\u4e66\u79bb\u7ebf\u7f13\u5b58\u4ee5\u53ca\u9605\u8bfb\u8fdb\u5ea6\u8bb0\u5fc6\u529f\u80fd\u3002\u670d\u52a1\u5668\u5730\u5740\u53ef\u7075\u6d3b\u914d\u7f6e\u3002\u6b64\u7248\u672c\u4e3a\u672a\u7b7e\u540d IPA \u6587\u4ef6\uff0c\u9700\u8981\u7b7e\u540d\u540e\u624d\u80fd\u5b89\u88c5\u4f7f\u7528\u3002",
+  "features": [
+   "\u539f\u751f\u5206\u9875\u9605\u8bfb",
+   "\u591c\u95f4\u6a21\u5f0f",
+   "\u79bb\u7ebf\u7f13\u5b58",
+   "\u8fdb\u5ea6\u8bb0\u5fc6",
+   "\u53ef\u914d\u7f6e\u670d\u52a1\u5668"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "1911896978bfee6f148d840c244e8290b43260a674bfc04fce59af412e033ff0",
+  "subtitle": "\u81ea\u5efa\u5c0f\u8bf4\u9605\u8bfb\u5668\u7684\u539f\u751f iOS \u7248",
+  "tags": [
+   "\u5c0f\u8bf4",
+   "\u9605\u8bfb\u5668",
+   "\u4e66\u57ce",
+   "\u79bb\u7ebf\u7f13\u5b58",
+   "\u56fe\u4e66"
+  ]
+ },
  "com.yoc.Steps.watchkitapp": {
   "category": "lifestyle",
   "date": "2026-11-06",
@@ -80614,17 +80648,12 @@
  },
  "com.zanzibarr.zanzibarr": {
   "category": "entertainment",
-  "date": "2026-12-30",
-  "description": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb and the video starts playing in seconds without a download queue, waiting for the full file, or sacrificing disk space. Scrub to the final scene of a 4K remux before the first act would have finished downloading.\n\nVersion 2.5 introduces browser-aware, live web settings with an independent English and Turkish selector. Successful mobile saves immediately refresh visible TV settings and current search configuration, even while the player covers Search, so newly added NNTP and indexer accounts are reflected without reopening the app.",
-  "features": [
-   "Instant streaming",
-   "No download queue",
-   "Live web settings",
-   "Multi-language support"
-  ],
+  "date": "2027-01-01",
+  "description": "Zanzibarr turns Usenet into your personal streaming library. Point it at any .nzb file and video playback starts in seconds without a download queue, waiting for the full file, or sacrificing disk space. Scrub to the final scene of a 4K remux before the first act would have finished downloading. Powered by a disciplined engine.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b2747b3c5136b81a5d9b5e665e7a9e0513bfcabfe63190e955e8fe164cda4670",
-  "subtitle": "Stream Usenet content instantly without downloading",
+  "src_hash": "4d3ccc52826e473331e5f24a1cfbadbe75db5a4b6beb6f4b80a6da8335645bb5",
+  "subtitle": "Stream Usenet content instantly",
   "tags": [
    "usenet",
    "streaming",
@@ -84235,18 +84264,19 @@
  },
  "de.vito0912.yaabsa": {
   "category": "entertainment",
-  "date": "2026-12-30",
-  "description": "Yaabsa is an unofficial cross-platform client app for Audiobookshelf, AudioSilo, and Storyteller backends. Browse and discover your media with support for pagination, sorting, and filtering options tailored to each backend. View server-backed content, local device items, and server-configured features. On AudioSilo, latest podcast episodes are aggregated client-side across shows when podcasts are enabled.",
+  "date": "2027-01-01",
+  "description": "Yaabsa is an unofficial cross-platform app for Audiobookshelf, AudioSilo and Storyteller. Starting version 1.21.0, the app supports multiple backends including AudioSilo and Storyteller in alpha. Features include browse and discovery tools tailored to each backend. Audiobookshelf uses offset pagination with multiple sorts and filter groups. AudioSilo uses cursor pagination with server sorts and filter groups. Storyteller uses offset pagination with server-side search, sorts, facet filtering, and dynamic shelves. On AudioSilo, latest podcast episodes are aggregated client-side.",
   "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "fc46910035f2e033fe67ad3f7e4be6726792f85242d1ef1ec319d6fb3f5c06ca",
-  "subtitle": "Unofficial app for Audiobookshelf, AudioSilo & Storyteller",
+  "src_hash": "8bb0ef82534264ac0e1bbd0b7e427b6bd6d8487781308068754907d7cd9a35a5",
+  "subtitle": "Cross-platform app for audiobook servers",
   "tags": [
    "audiobooks",
-   "podcasts",
    "audiobookshelf",
-   "client",
-   "media"
+   "audiosilo",
+   "storyteller",
+   "podcasts",
+   "streaming"
   ]
  },
  "de.wetteronline.WetterApppro": {
@@ -84754,25 +84784,21 @@
  },
  "dev.infinityf4p.tiebapure": {
   "category": "entertainment",
-  "date": "2026-12-30",
-  "description": "TiebaPure is an unofficial Tieba client built natively with SwiftUI for iOS. It supports browsing without logging in, interacting after logging in, keyword filtering, and a dual-column layout on iPad.",
+  "date": "2027-01-01",
+  "description": "\u57fa\u4e8e SwiftUI \u5f00\u53d1\u7684\u7b2c\u4e09\u65b9\u767e\u5ea6\u8d34\u5427\u5ba2\u6237\u7aef\uff0c\u652f\u6301 iOS 16.4 \u53ca\u66f4\u9ad8\u7248\u672c\u3002\u672c\u5e94\u7528\u4e3a\u4e0a\u6e38\u5f00\u6e90\u9879\u76ee\u7684\u5ba2\u6237\u7aef\u5de5\u5177\uff0cIPA \u6587\u4ef6\u76f4\u63a5\u94fe\u63a5\u81ea\u5b98\u65b9\u53d1\u5e03\u8d44\u4ea7\uff0c\u9700\u8981\u7528\u6237\u81ea\u884c\u7b7e\u540d\u5b89\u88c5\u3002",
   "features": [
-   "SwiftUI native",
-   "Browse without login",
-   "Login for interaction",
-   "Keyword filtering",
-   "iPad dual-column"
+   "SwiftUI \u5f00\u53d1",
+   "iOS 16.4+",
+   "\u5f00\u6e90\u9879\u76ee"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "10cb47707404567b9377eba21f84623c69e6a47be9ee88d6ef0876a9292bfe60",
-  "subtitle": "An unofficial Tieba client built with SwiftUI",
+  "src_hash": "afa9e8e9f05385058eaa75fbf21f33338d8e4b4deba706f83f71ce2f1fde3c80",
+  "subtitle": "\u7b2c\u4e09\u65b9\u767e\u5ea6\u8d34\u5427\u5ba2\u6237\u7aef",
   "tags": [
    "tieba",
    "client",
    "swiftui",
-   "forum",
-   "social",
-   "reader"
+   "forum"
   ]
  },
  "dev.ismaeltech.kickunblock": {
@@ -84820,23 +84846,24 @@
  },
  "dev.jemsoftware.tanukistash": {
   "category": "entertainment",
-  "date": "2026-11-07",
-  "description": "The Tanuki's Stash is an e621 client built with SwiftUI for iOS, iPadOS, and macOS. Browse posts with infinite scrolling, view detailed post pages, and search for tags. The application supports most media formats. The project is inspired by The Wolf's Stash, an e621 client for Android.",
+  "date": "2027-01-01",
+  "description": "The Tanuki's Stash is a client for e621 and e926 built with SwiftUI for iOS, iPadOS, and macOS. Browse content with infinite scrolling, view post details, and search for specific tags. Sign in to your account to vote and favorite posts directly from your device.",
   "features": [
    "Infinite scrolling",
    "Post details page",
    "Search for tags",
-   "Supports most media formats"
+   "Account Sign In",
+   "Voting and Favoriting"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "bcbac65d9c458b61b835911f9b6afb3ed9fb6618bce6f927401b39e940c1439f",
-  "subtitle": "An e621 client for iOS, iPadOS, and macOS",
+  "src_hash": "815ff98155e52d2d90acb7226994cc65afb2121593602e1d16c42f11578f8652",
+  "subtitle": "e621 and e926 client for iOS, iPadOS, and macOS",
   "tags": [
    "client",
-   "e621",
-   "media",
    "swiftui",
-   "search"
+   "browser",
+   "media",
+   "viewer"
   ]
  },
  "dev.jjtech.experiments.ValidationRelay": {
@@ -85384,17 +85411,23 @@
  },
  "dev.voxline.ios": {
   "category": "utilities",
-  "date": "2026-12-26",
-  "description": "Voxline is a subtitle tool built natively with SwiftUI for macOS and iOS. It supports an end-to-end on-device workflow, including local media and link import, WhisperKit Core ML and Apple Speech recognition, Apple Translation, bilingual proofreading, and native subtitle and video export. It also includes optional cloud ASR, API translation, and iCloud folder sync.",
-  "features": [],
+  "date": "2027-01-01",
+  "description": "Voxline is a native subtitle tool for macOS and iOS built with SwiftUI. It provides an end-to-end on-device workflow supporting local media and link import, WhisperKit Core ML, TinyASR, and Apple Speech recognition. It includes Apple Translation, bilingual proofreading, and native subtitle and video export options. Additional features include optional cloud ASR, API translation, and iCloud folder sync.",
+  "features": [
+   "Native SwiftUI",
+   "WhisperKit",
+   "Apple Translation",
+   "iCloud Sync",
+   "Hard & Soft Subtitle Export"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "1f7660e53310399f7869d0d851257afc3a0c9e7393489db686864a4830fd5132",
+  "src_hash": "1958ef412783e2a3b79b44b8cdf27f82975794794e45cb3d87af26ff58e0f6ec",
   "subtitle": "Subtitle transcription, translation, and proofreading",
   "tags": [
    "subtitles",
    "transcription",
    "translation",
-   "whisperkit",
+   "proofreading",
    "macos",
    "ios"
   ]
@@ -89616,6 +89649,29 @@
    "gold",
    "freeze",
    "adventure"
+  ]
+ },
+ "io.wirelens.sideload": {
+  "category": "developer",
+  "date": "2027-01-01",
+  "description": "Native HTTP and HTTPS debugging proxy and traffic viewing tool. Features manual proxy packet capture on device, local root certificate, request and response inspection, interface client, and developer toolbox. Data is stored locally. This is a sideloaded version without network extensions, compatible with free Apple IDs. Unsigned IPA requiring signature before installation.",
+  "features": [
+   "Local Storage",
+   "Packet Capture",
+   "Request Viewer",
+   "Developer Toolbox",
+   "Free Apple ID"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "677fb383e88b8f41f23fc4185f9df24a44ead30ee2bca16f843981393c48305f",
+  "subtitle": "Native HTTP/HTTPS debugging proxy and traffic viewer",
+  "tags": [
+   "proxy",
+   "debugger",
+   "http",
+   "https",
+   "network",
+   "developer"
   ]
  },
  "io.yogger.Yogger": {
