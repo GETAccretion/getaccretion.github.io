@@ -917,24 +917,25 @@
  },
  "ai.nikcli.mobile": {
   "category": "developer",
-  "date": "2026-11-02",
-  "description": "Nikcli is a fork of OpenCode, the open source coding agent. It is an AI-powered development tool that functions as a CLI, TUI, server, web application, mobile app, and bot. Nikcli is built upon the original OpenCode project repository and maintains continuity with the original work while continuing as an open source utility.",
+  "date": "2027-01-02",
+  "description": "Nikcli is a fork of OpenCode, the open-source coding agent previously hosted at sst/opencode. It is an AI-powered development tool that provides a command-line interface (CLI), text-based user interface (TUI), server, web, mobile, and bot interfaces. All credit for the original project goes to the OpenCode authors and community.",
   "features": [
-   "Open Source",
-   "AI Powered",
-   "Multi Interface",
-   "Developer Tool"
+   "CLI",
+   "TUI",
+   "Server",
+   "Web",
+   "Mobile"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f8cd1628637b5fd17f89cd75667b7afa724efaf08a8b4a699dfe6e5d7a198e9c",
-  "subtitle": "AI-powered open source coding agent and development tool",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "4d875078918de92850ef08267bf8acecf7f3c5fe80d1e6b6bf8e380e373ba836",
+  "subtitle": "Open-source AI coding agent fork of OpenCode",
   "tags": [
    "coding",
-   "agent",
-   "development",
-   "cli",
    "ai",
-   "opensource"
+   "open-source",
+   "cli",
+   "development",
+   "agent"
   ]
  },
  "ai.opencode.mobilecode": {
@@ -1472,6 +1473,28 @@
    "utility"
   ]
  },
+ "app.bitchord.BitChord": {
+  "category": "entertainment",
+  "date": "2027-01-01",
+  "description": "BitChord is an open-source YouTube Music client for iPhone and iPad. Search, browse, and play YouTube Music, and keep downloads, local files, and WebDAV libraries in a single app. Enjoy synced lyrics when timing is available from the lyrics provider. Customize your listening experience with gapless playback, crossfade, and optional AutoMix. The audio pipeline displays the source format and output route, with lossless support requiring a compatible source. Control playback using system controls and scrobble your listening history to Last.fm or ListenBrainz with optional Google sign-in.",
+  "features": [
+   "Open-source",
+   "Synced lyrics",
+   "Gapless playback",
+   "WebDAV support",
+   "Last.fm scrobbling"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "cadd2bf3a9b767076d0a34cf9e440fcb1c8b971aa96c409825ea6f912816c77e",
+  "subtitle": "Open-source YouTube Music client for iOS and iPadOS",
+  "tags": [
+   "music",
+   "player",
+   "streaming",
+   "youtube",
+   "audio"
+  ]
+ },
  "app.bluebox.Bluebox": {
   "category": "entertainment",
   "date": "2026-11-03",
@@ -1688,25 +1711,19 @@
  },
  "app.eroko.reader": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "Eroko is a native multi-site adult content client that allows you to read manga, watch videos, and listen to audio within a single library. This application is restricted to adults only and includes an explicit content warning along with an app lock feature for privacy. Please note that this is an unsigned IPA file and must be signed prior to installation.",
-  "features": [
-   "Multi-site content",
-   "Manga reader",
-   "Video player",
-   "Audio player",
-   "App lock"
-  ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "7352f0b91c87aaa2e361c7679e83f88d18a71a3ea1d412530ca4ee2c31cb132a",
-  "subtitle": "Adult content client for manga, video and audio",
+  "date": "2027-01-01",
+  "description": "Eroko is an open-source app for iPhone and iPad. Search multiple sites for adult videos, galleries, comics, novels and audio, then manage favorites, subscriptions and reading progress in one library. You must be at least 18 and of legal age where you live. Third-party sites provide and host the content. Follow local laws and each site's terms of use. Requires iOS 18 or iPadOS 18 or later. Updates can be checked in the app and installed via Polaris, AltStore Classic or SideStore.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "b723bbdcf6500a0f577e91a586ac8a7159960d3a2e255eb5a38a73ab3e36557e",
+  "subtitle": "Open-source adult media search and library",
   "tags": [
+   "open-source",
    "adult",
-   "manga",
    "video",
-   "audio",
-   "client",
-   "reader"
+   "comics",
+   "library",
+   "ios"
   ]
  },
  "app.eyad.HorizonCamera": {
@@ -1846,6 +1863,29 @@
    "extension",
    "library",
    "keyboard"
+  ]
+ },
+ "app.grail.player": {
+  "category": "entertainment",
+  "date": "2027-01-01",
+  "description": "Grail is a self\u2011hosted music server that searches Soulseek for tracks, downloads them in high quality, and organizes files with MusicBrainz and AcoustID tags, cover art, and lyrics into an Artist/Year\u2011Album/Track structure. It provides a web player with queue, radio, and synced lyrics, native iPhone and Android apps that work offline, and multi\u2011room playback to UPnP/DLNA speakers, Bluetooth speakers, or the server\u2019s sound card. Each track is analysed once on the server for sound and mood, enabling mood\u2011consistent radio and similar\u2011track lists.",
+  "features": [
+   "Self\u2011hosted",
+   "Soulseek download",
+   "Offline mobile apps",
+   "Multi\u2011room audio",
+   "Mood\u2011based radio"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "dc348e6feb4474c776c92515d0f4d4cc3eaec927d3fa3509c2ed3a397bb015b8",
+  "subtitle": "Self\u2011hosted music server with Soulseek",
+  "tags": [
+   "music",
+   "server",
+   "selfhosted",
+   "soulseek",
+   "offline",
+   "multiroom"
   ]
  },
  "app.habitloop.habitloop": {
@@ -2311,25 +2351,26 @@
   ]
  },
  "app.notes.Notes": {
-  "category": "developer",
-  "date": "2026-11-02",
-  "description": "Apple Notes meets GitHub. A native SwiftUI iPhone app for local-first notes that can be linked to files in GitHub repositories, with real commits, history, diffs, offline editing and conflict resolution. Requires iOS 26 and newer, and targets iOS 27 automatically once the build machine has the iOS 27 SDK. The source was written without access to Xcode, so it has not yet been compiled or run on a device. The first CI run on a macOS runner is the first real build. The bundle is always named nbwsc-vX.Y.Z.ipa plus a sha256. Compute the next version from the latest vX.Y.Z tag, run unit tests, and archive the app to package an ipa.",
+  "category": "utilities",
+  "date": "2027-01-02",
+  "description": "Native SwiftUI iPhone app for iOS 26 and later that stores notes locally and links them to files in GitHub repositories. Supports real commits, history, diffs, offline editing, and conflict resolution. The project has not yet been compiled or run on a device; the first CI build on a macOS runner will be the first real build. Distribution is via versioned .ipa bundles.",
   "features": [
-   "Local-first notes",
-   "GitHub repository linking",
-   "Real commits and history",
    "Offline editing",
-   "Conflict resolution"
+   "Conflict resolution",
+   "GitHub sync",
+   "Real commits",
+   "History & diffs"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "93a7e58c0bb284a19ad4de5833243a956243116a4fc85de77e7743bad12baeb9",
-  "subtitle": "Apple Notes meets GitHub for local-first notes",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9e90bd59b06321386c2c1f8ecb3546ade7a8d08e232b1a0a6f329b2180ca73fe",
+  "subtitle": "Local notes synced to GitHub",
   "tags": [
    "notes",
    "github",
+   "sync",
+   "offline",
    "swiftui",
-   "developer",
-   "git"
+   "ios"
   ]
  },
  "app.opencodemob.ios": {
@@ -3444,23 +3485,24 @@
  },
  "au.ingo.betterattend": {
   "category": "utilities",
-  "date": "2026-10-19",
-  "description": "BetterAttend is an unofficial native rewrite of Hack Club's Attend app for Android and iOS. The Android version uses Kotlin, Jetpack Compose, and Material 3 Expressive. The iOS version uses Swift, SwiftUI (iOS 18+, Liquid Glass on iOS 26), and includes WidgetKit widgets. Both apps share the same backend (hackclub/attend) and sign in with the same Hack Club OAuth client as the official app, so existing accounts work. They appear as BetterAttend and can be installed alongside the official app. The apps are faster, native, and offline-first.",
+  "date": "2027-01-01",
+  "description": "BetterAttend is an unofficial native client for Hack Club Attend, designed to be faster and work offline-first. Built with Swift and SwiftUI, it connects to the official Hack Club backend and supports sign-in using your existing Hack Club OAuth account. The app installs alongside the official version and shows up as BetterAttend, offering dedicated tools for event organizers.",
   "features": [
-   "Offline-first",
+   "Offline first",
    "WidgetKit widgets",
-   "Native rewrite"
+   "Existing account support",
+   "Organizer tools"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "160879f29ac480d4549fa4c7c66dc9883b4fc26107d2350c0ff387fd7ef90565",
-  "subtitle": "Native Hack Club Attend client",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "d3e8d4c1495099ce7c3028a77409f135bbd91fac8b754c91e564ba0b5637ad20",
+  "subtitle": "Native client for Hack Club Attend",
   "tags": [
-   "attend",
    "hackclub",
-   "android",
-   "ios",
+   "attend",
+   "organizer",
    "offline",
-   "widget"
+   "events",
+   "utilities"
   ]
  },
  "azurgames.kingdom.clash": {
@@ -11022,20 +11064,26 @@
   ]
  },
  "com.aoshuang.manicemu": {
-  "category": "entertainment",
-  "date": "2026-12-17",
-  "description": "Manic EMU is an all-in-one retro game emulator for iOS. It brings console emulation to your device. The app is based on an upstream project available on GitHub. The IPA file is linked directly to the official release assets from that project, and requires manual signing to install.",
-  "features": [],
-  "model": "tokenlab:DeepSeek-V4-Flash",
-  "src_hash": "f53cf6e656c15195bca2707334af0cdd2688a75d020e73109668b60de5992f25",
-  "subtitle": "All-in-one retro game emulator for iOS",
+  "category": "games",
+  "date": "2027-01-02",
+  "description": "Manic EMU emulates a wide range of classic systems: Nintendo 3DS, N64, DS, GBA, GBC, GB, NES, SNES, Virtual Boy, PokeMini; Sony PlayStation and PSP; Sega Dreamcast, Saturn, Master System, Game Gear, SG-1000, Genesis/32X, Sega CD; Atari 2600, 5200, 7800, Jaguar, Lynx; Arcade MAME and DOOM; MS\u2011DOS; and Java J2ME. Key features include RetroAchievements integration, unlimited manual saves plus 50 auto\u2011save slots, adjustable speed up to 5\u00d7, cheat code support, retro visual filters, custom skin compatibility, screenshot capture, and landscape orientation.",
+  "features": [
+   "RetroAchievements",
+   "Unlimited Saves",
+   "5x Speed",
+   "Cheat Codes",
+   "Retro Filters"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f5f2a2ebb57948f85bc0ecf1360fc04d4cd760712bf374153ccc97d3cec9fe45",
+  "subtitle": "All-in-one retro emulator for many consoles",
   "tags": [
    "emulator",
    "retro",
-   "games",
-   "ios",
-   "console",
-   "ipa"
+   "multi-platform",
+   "cheats",
+   "saves",
+   "achievements"
   ]
  },
  "com.ap-dev.bday-reminder": {
@@ -11922,23 +11970,20 @@
  "com.armsx2.ios": {
   "category": "games",
   "date": "2027-01-01",
-  "description": "Play your PS2 games on iPhone and iPad. You need your own PS2 BIOS and game files, and JIT for full speed. None of it is included. ARMSX2 is a native ARM64 build of PCSX2. The recompilers run on your device instead of translating x86 code. Features include customizable on-screen controls, controller skin support, per-game settings, RetroAchievements integration with notifications, save states and virtual memory cards. Save states from AetherSX2 and NetherSX2 builds load directly.",
+  "description": "Play PlayStation 2 games on your phone, PC, or gaming handheld using this free and open-source emulator. Based on PCSX2, it features native ARM64 JIT recompilers for performance across compatible devices.",
   "features": [
-   "On-screen controls",
-   "Controller skins",
-   "Per-game settings",
-   "RetroAchievements",
-   "Save states"
+   "Open-source",
+   "Free"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "18693ebf9373f9078625ad3f769b6c60a60c90bfc680d5e2452df37acebdeef1",
-  "subtitle": "Play PS2 games on iPhone and iPad",
+  "src_hash": "9f5e1707676c63fb3d9abf5ceeda9f0c66c9ee9673d0866fdc96ccc7f0d2977e",
+  "subtitle": "Open-source PlayStation 2 emulator",
   "tags": [
-   "ps2",
    "emulator",
-   "gaming",
-   "retro",
-   "arm64"
+   "ps2",
+   "playstation",
+   "pcsx2",
+   "gaming"
   ]
  },
  "com.armsx2.ios.nightly": {
@@ -12321,25 +12366,24 @@
  },
  "com.audionplayer.audion": {
   "category": "entertainment",
-  "date": "2026-12-28",
-  "description": "Audion is an open source local music player designed to help you manage your local music library. It supports synchronized lyrics, custom themes, and plugins. It is a cross-platform application. Please note that this is an unsigned IPA file and requires signing before installation.",
+  "date": "2027-01-01",
+  "description": "Audion is a desktop, mobile, and TV player for the music you already own. Index your folders once, then get synced lyrics, AutoMix crossfading, custom skins, plugins, and self-hosted streaming, all without an account, tracking, or a permanent internet connection. First run involves launching the app, clicking add music folder, selecting your music directory, waiting for the scan to complete, and pressing play. Audion uses GPU hardware acceleration on Linux by default and automatically detects virtual machines and sandbox restrictions.",
   "features": [
-   "Local music library",
-   "Synchronized lyrics",
-   "Custom themes",
-   "Plugin support",
-   "Cross-platform"
+   "Self-Hosted Streaming",
+   "Synced Lyrics",
+   "AutoMix Crossfading",
+   "Custom Skins",
+   "No Account Required"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "0ddaf78d44270224501849b43af5244e94f3421aa435fde1a2ea315a907bca6d",
-  "subtitle": "Open source local music player",
+  "src_hash": "e74d515c4a08608136b157cc0531528ee815b646ac97b5a527d827ff24104bd7",
+  "subtitle": "Desktop, mobile and TV player for your music",
   "tags": [
    "music",
    "player",
-   "audio",
+   "streaming",
    "lyrics",
-   "offline",
-   "opensource"
+   "audio"
   ]
  },
  "com.aura.goldian": {
@@ -14301,23 +14345,21 @@
  },
  "com.box.hd.flix.drama.hub": {
   "category": "entertainment",
-  "date": "2026-11-19",
-  "description": "HD Flix helps you manage TV shows and movies on iPhone or iPad. It provides season lists, episode details, cast information, and more. On first launch the app may open briefly then wait a few seconds before loading.",
+  "date": "2027-01-01",
+  "description": "When first opened, the app appears as a different app then changes to the movie app. HD Flix for iOS lets you watch movies.",
   "features": [
-   "Season tracking",
-   "Episode details",
-   "Cast information"
+   "No Ads"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "644a86f9a9303e56fea1f4cdd34c8c10a05243caf274cbf2abcdfa3b65c89c19",
-  "subtitle": "Track TV shows and movies on iOS",
+  "src_hash": "70c78eac9e192faff877adcd7c9f04578c2d23211fa49161ca891145f0d4644c",
+  "subtitle": "HD movie streaming without ads",
   "tags": [
-   "tv",
+   "hd",
+   "flix",
    "movies",
-   "tracker",
-   "seasons",
-   "cast",
-   "guide"
+   "streaming",
+   "no ads",
+   "ios"
   ]
  },
  "com.bpawnzz.yatseremote": {
@@ -14371,6 +14413,28 @@
    "ideas",
    "reading",
    "audio"
+  ]
+ },
+ "com.bradytachy.annoyingnoise": {
+  "category": "utilities",
+  "date": "2027-01-01",
+  "description": "A pocket tone generator for iPhone. Swipe up to raise the pitch and down to lower it. Save the frequencies you use, give them names and bring them back with one tap. No ads, in-app purchases, sign-in or tracking. Play a tone with your device volume low. Sound plays even in Silent Mode. Swipe the dial in Sweep mode or choose Fine for small changes. The range is 20 to 18,000 Hz where the audio output supports it. Tap the number to type an exact frequency. The step buttons change by 1 Hz in Sweep and 0.1 Hz in Fine. Tap Save to name a preset. Tap Presets to manage saved tones. Swiping left deletes one. Frequencies are stored on your device.",
+  "features": [
+   "No Ads",
+   "No In-App Purchases",
+   "No Sign-In",
+   "No Tracking"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "a805f6e42ff670ea79aa65df244798ec33c61f568294d0ff461b5135137d378c",
+  "subtitle": "A pocket tone generator for iPhone",
+  "tags": [
+   "tone generator",
+   "frequency",
+   "audio",
+   "sound",
+   "pitch",
+   "utility"
   ]
  },
  "com.brainy.flashcard.studystack": {
@@ -14499,19 +14563,24 @@
  },
  "com.brewlog.app": {
   "category": "lifestyle",
-  "date": "2026-12-26",
-  "description": "BrewCurve is a pour-over and espresso companion that guides your brew, records data, and suggests adjustments for next time. It connects to select smart scales and espresso machines, while manual machines work with just a scale. Features include bean weighing with scalable recipes, an automatic timer, and audio prompts, spoken cues, and start lights for pour-over steps. View a live graph of weight and flow against your recipe with full-screen support, and follow pouring animations.",
-  "features": [],
+  "date": "2027-01-01",
+  "description": "BrewCurve is a pour-over and espresso companion that guides your brew, records it, and suggests adjustments for next time. It weighs your beans and scales the recipe accordingly. The timer starts automatically with your first pour. Sounds, spoken prompts, and visual lights announce pour-over steps. A live graph shows weight and flow against your recipe, and an animation indicates whether to pour in circles or straight. It connects to specific Bluetooth scales and espresso machines, or works with manual machines using just a scale. The app supports English and German.",
+  "features": [
+   "Recipe scaling",
+   "Live weight graph",
+   "Spoken prompts",
+   "Smart scale support"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6121dabcb9d67ffc1f1b63ab6d2593475f884ec05ee6f06ffabbd08620053cad",
-  "subtitle": "Pour-over and espresso companion for brewing",
+  "src_hash": "3f488b8cec4987221cc7fa6b8ade7204e1756d1f9e9772ff67d429ac1841d256",
+  "subtitle": "Pour-over and espresso companion and guide",
   "tags": [
    "coffee",
    "espresso",
-   "pour-over",
-   "brew",
+   "pour over",
    "timer",
-   "scale"
+   "scale",
+   "brew"
   ]
  },
  "com.bridgetech.WhiteNoise": {
@@ -14571,25 +14640,19 @@
  },
  "com.brownbear.app": {
   "category": "utilities",
-  "date": "2026-10-20",
-  "description": "BrownBear is an iOS browser designed for advanced userscripts and extensions. It features background script execution, crontab scheduling, a sandboxed GM API, and support for real Chrome Web Store extensions. Enjoy a Chromium-inspired interface built to handle power userscript runtimes on mobile devices, allowing scripts to continue working in the background on a schedule without keeping a tab open.",
-  "features": [
-   "Background execution",
-   "Crontab scheduling",
-   "Sandboxed GM API",
-   "Chrome Web Store extensions",
-   "Chromium-inspired interface"
-  ],
+  "date": "2027-01-01",
+  "description": "The first iOS browser to bring ScriptCat-class power to userscripts with background execution, crontab scheduling, and a sandboxed GM API. Run real Chrome Web Store extensions inside a Chromium-inspired interface. iOS has never had a true power userscript runtime. While other browsers brought Greasemonkey-style injection to mobile, this browser delivers what desktop users rely on: scripts that keep working in the background on a schedule without keeping a tab open.",
+  "features": [],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a7eb2e382e69396c548dc4f8cc80689f4b64b373a5f1cfee0a165b4b5e93e4cb",
-  "subtitle": "Chromium-inspired browser with advanced userscripts",
+  "src_hash": "4b503d5cf60afb95d411e1e3b2edf179387a5d708181c25c507df0297cd54b1e",
+  "subtitle": "Bring desktop-class power userscripts to iOS",
   "tags": [
    "browser",
    "userscripts",
    "extensions",
-   "chromium",
    "automation",
-   "tools"
+   "developer",
+   "web"
   ]
  },
  "com.bubble.buster.rescue": {
@@ -15546,19 +15609,19 @@
  },
  "com.chairentertainment.birthright": {
   "category": "games",
-  "date": "2026-11-13",
-  "description": "Infinity Blade is an action roleplay game developed by Chair Entertainment and Epic Games.",
+  "date": "2027-01-01",
+  "description": "A chosen knight, the Sacrifice, battles the Deathless God King in the Dark Citadel. After generations of failure, Siris slays the God King and claims the Infinity Blade, which also serves as a key to a hidden dungeon. He defeats three immortal Deathless, discovers tanks of inactive God King bodies, and finally confronts a mechanized warrior named Zero, who warns that others will seek the blade.",
   "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "078fb4ef8b77a2e66a57ae1e9dcb1b69d186205938e899a99afb75f04e36e5a1",
-  "subtitle": "Action RPG from Epic Games",
+  "src_hash": "5b302e89cd72143d0db1401595ad017e30fa9db25eeba542f381524052d20c52",
+  "subtitle": "Epic sword adventure against immortal foes",
   "tags": [
+   "infinity",
+   "blade",
    "action",
    "rpg",
-   "epic games",
-   "chair entertainment",
-   "infinity blade",
-   "mobile"
+   "sword",
+   "adventure"
   ]
  },
  "com.chaninicholas.chaniapp": {
@@ -16122,22 +16185,25 @@
   ]
  },
  "com.christianselig.Apollo": {
-  "category": "entertainment",
+  "category": "social",
   "date": "2027-01-01",
-  "description": "iOS tweak for the Apollo for Reddit app that lets you continue using Apollo with your own API keys after its shutdown in June 2023. The tweak also unlocks several Ultra features and includes several enhancements and fixes.",
+  "description": "Apollo is a Reddit app built for customizability, smoothness, gestures, and iOS design guidelines. It features fast navigation, a Jump Bar for hopping between subreddits, a super-charged Media Viewer for images, GIFs, and videos, a tabbed interface, and a powerful Markdown composer. Additional features include inline Imgur uploading, customizable post sizes, dark mode, fully customizable gestures, Safari View Controller integration, inline media previews, 3D Touch support, and an organized inbox.",
   "features": [
-   "Unlocked Ultra Features",
-   "Enhancements And Fixes"
+   "Jump Bar",
+   "Media Viewer",
+   "Dark Mode",
+   "Customizable Gestures",
+   "Markdown Composer"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e0868316e81ea7c8bcceea3fba5fba03577407897792f66112866dc9839452c6",
-  "subtitle": "Continue using Apollo for Reddit with your own API keys",
+  "src_hash": "37ec9aedfe58fcae9dc7bfb9533a4480aad77f77a38c968fc00ec74aefc2da33",
+  "subtitle": "A powerful and fast Reddit client for iOS",
   "tags": [
-   "apollo",
    "reddit",
-   "tweak",
-   "api",
-   "client"
+   "social",
+   "forums",
+   "browser",
+   "community"
   ]
  },
  "com.chromanoir.Zeit": {
@@ -17430,24 +17496,25 @@
  },
  "com.crispstrobe.crisperweaver": {
   "category": "utilities",
-  "date": "2026-12-21",
-  "description": "CrisperWeaver provides on-device speech recognition and text-to-speech with no cloud required and over 40 model families supported. Transcribe audio files including WAV, MP3, and FLAC directly on your device without needing ffmpeg. Batch-process multiple files by dropping them onto the window or batch queue to transcribe them serially into your history. Record from the microphone and transcribe live. Drag and drop files onto the transcription screen or batch queue, receive shared audio from the system share sheet on Android, iOS, and macOS, and dictate into other Android apps using the offline keyboard.",
+  "date": "2027-01-01",
+  "description": "CrisperWeaver performs speech recognition and text-to-speech entirely on device with no cloud connection. It includes over 40 model families. The app transcribes WAV, MP3, and FLAC files without requiring ffmpeg. It supports batch processing of multiple files with a queue that runs sequentially and saves each result to history. Live microphone recording and transcription is available. Files can be dragged onto the transcription screen or batch queue. The app receives shared audio from the OS share sheet. An offline keyboard lets users dictate into other apps.",
   "features": [
-   "No cloud required",
-   "On-device transcription",
-   "Batch processing",
-   "Live microphone recording",
-   "Offline keyboard"
+   "Offline",
+   "No Cloud",
+   "Batch Transcription",
+   "Live Recording",
+   "Share Sheet Support"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "e6a7e4fb0411a9205ffcc8980b3b5aae269ce4b136b76e53d36f1f88d9e9c858",
-  "subtitle": "On-device speech recognition and text-to-speech",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "c1e145f29265a15a02af7d4e7af3a15bfa2512d8d99223a45d0e6b2554d8db41",
+  "subtitle": "On-device speech recognition and TTS",
   "tags": [
-   "speech",
+   "speech recognition",
+   "text to speech",
+   "offline",
    "transcription",
-   "audio",
-   "tts",
-   "offline"
+   "dictation",
+   "audio"
   ]
  },
  "com.crossforward.WidgetSmith": {
@@ -18815,26 +18882,23 @@
   ]
  },
  "com.degenk.boorusama": {
-  "category": "photo-video",
-  "date": "2026-11-03",
-  "description": "Boorusama is an unofficial client for major booru imageboards. It supports Gelbooru 0.2.5, Gelbooru 0.1, Gelbooru 0.2, and Hydrus Network. Core features include bulk downloads, favorite tags, advanced blacklisting, and full control over the browsing experience.",
+  "category": "entertainment",
+  "date": "2027-01-01",
+  "description": "Boorusama is an unofficial, cross-platform client for major booru imageboards. It covers all core functionality and gives you total control over your experience with extra features like bulk downloads, favorite tags, advanced blacklisting, and more. Supported imageboards include Gelbooru 0.2.5, Gelbooru 0.1, Gelbooru 0.2, and Hydrus Network.",
   "features": [
-   "Bulk Downloads",
-   "Favorite Tags",
-   "Advanced Blacklisting",
-   "Cross-Platform",
-   "Multiple Booru Support"
+   "Bulk downloads",
+   "Favorite tags",
+   "Advanced blacklisting"
   ],
-  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "a614d9eab178efe521feed2b953d43ccf649046454d7de92ddab29112fc4ecf7",
-  "subtitle": "Unofficial cross-platform booru client",
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "f9d47eba22bd8fb9bc0347ffc295e22baac6226767b729a8e0cb82027f46c969",
+  "subtitle": "Cross-platform client for major booru imageboards",
   "tags": [
    "booru",
    "gelbooru",
    "hydrus",
-   "imageboard",
-   "client",
-   "downloader"
+   "images",
+   "client"
   ]
  },
  "com.degisner.fivecents": {
@@ -19187,6 +19251,28 @@
    "touch"
   ]
  },
+ "com.devz.berserk": {
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "Berserk for iOS brings Berserk Millennium Falcon Hen Seima Senki no Shou to iPhone and iPad as a native app. Built with PS2Apple's static recompiler, the game code is translated and compiled for ARM64 with no emulator, interpreter, or JIT required. Graphics are rendered using Metal. Note that no game files are included and users must provide their own game ISO. Features include native ARM64 execution, widescreen 16:9 support, adjustable internal resolution up to 3x at 30 FPS, customizable on-screen controls, Bluetooth controller support, and built-in cheats.",
+  "features": [
+   "Native ARM64 code",
+   "Metal graphics",
+   "Widescreen 16:9",
+   "Bluetooth controllers",
+   "Cheats"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "8548e0ccc91d725ee7f10d5b4a471af0e3f70eaed4da94a6298d91b5b6800f67",
+  "subtitle": "Play Berserk natively on iPhone and iPad",
+  "tags": [
+   "berserk",
+   "ps2",
+   "action",
+   "gaming",
+   "native"
+  ]
+ },
  "com.devz.cod4ios": {
   "category": "games",
   "date": "2026-12-19",
@@ -19271,26 +19357,44 @@
    "retro"
   ]
  },
+ "com.devz.mcsm": {
+  "category": "games",
+  "date": "2027-01-02",
+  "description": "MCSM is a static recompilation of Minecraft: Story Mode - The Complete Adventure (Nintendo Switch) into a native iPhone and iPad app. The game's AArch64 code is lifted to C ahead of time and compiled for iOS; its NVN graphics run on Metal and its services on a small Horizon runtime. It is not an emulator. No game files are included. You must provide your own copy of the Switch version (1.0.0, title 010059C002AC2000) and your console keys. The recompiled code is built on your Mac from your files, and the resulting IPA is for your own device only.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "673febedccadda15a67452ef3518bb69865262c5ca5ab2ec7511d4096acf72b9",
+  "subtitle": "Native recompilation of Minecraft Story Mode for iOS",
+  "tags": [
+   "minecraft",
+   "story mode",
+   "recompilation",
+   "native",
+   "ios",
+   "switch"
+  ]
+ },
  "com.devz.megaman64": {
   "category": "games",
-  "date": "2026-10-31",
-  "description": "Mega Man 64: Recompiled is an unofficial community port for mobile devices, built with N64ModernRuntime and RT64, and is not affiliated with Capcom. The app includes editable gameplay and menu touch layouts, a movement stick, controller support, ROM import, and persistent saves. Use the edit feature to move buttons or adjust their size, opacity, and colors. Switch between menu and game pads easily. To play, import your ROM using the launcher file picker from the iOS Files app or the shared Documents ROM drop folder.",
+  "date": "2027-01-02",
+  "description": "Unofficial community port of Mega Man 64 recompiled using N64ModernRuntime and RT64 for Android and iOS. Includes editable touch layouts for menus and gameplay, a movement stick, controller support, ROM import via file picker, and persistent saves. On Android the ROM can be kept in Downloads; on iOS the ROM can be selected from Files or the app's shared Documents folder.",
   "features": [
-   "Controller support",
-   "Persistent saves",
-   "Editable touch layouts",
-   "ROM import"
+   "Editable Touch Layouts",
+   "Movement Stick",
+   "Controller Support",
+   "ROM Import",
+   "Persistent Saves"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a66c688ab89c612b7baf218227fe9b3e1a8f9be87a5f45d835ad849707153e2c",
-  "subtitle": "Mega Man 64 mobile port with customizable touch controls",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "22c886413ed282d6ebb751e530e3417e54a932a1ca9bf3b3ca604c3017cd9df6",
+  "subtitle": "N64 Mega Man recompiled for mobile",
   "tags": [
-   "mega",
-   "man",
+   "mega-man",
    "n64",
-   "emulator",
-   "gaming",
-   "retro"
+   "port",
+   "mobile",
+   "community",
+   "unofficial"
   ]
  },
  "com.devz.nbahangtime": {
@@ -22902,6 +23006,23 @@
    "video"
   ]
  },
+ "com.excelano.checkin": {
+  "category": "utilities",
+  "date": "2027-01-01",
+  "description": "Blick is a Microsoft 365 status panel for iPhone, iPad and Apple Watch. View your next meeting, the rest of the day calendar, unread Outlook email, Teams chats with new activity and Teams presence on one screen. From there you can RSVP, reply, triage mail, and set presence and Out of Office. Use the Home Screen widget, Control Center controls, Siri and Shortcuts, and the Apple Watch to handle quick tasks without opening the app.",
+  "features": [],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "b744fd099e576f940f7072db6634cf493a4a6d25774a9761c34618e48cee764d",
+  "subtitle": "Microsoft 365 status panel for your devices",
+  "tags": [
+   "microsoft",
+   "teams",
+   "outlook",
+   "calendar",
+   "widget",
+   "watch"
+  ]
+ },
  "com.extbel.RoqueTD": {
   "category": "games",
   "date": "2026-11-05",
@@ -26412,25 +26533,25 @@
  },
  "com.glaze.glazeFlutter": {
   "category": "social",
-  "date": "2026-10-26",
-  "description": "Glaze is a local AI roleplay chat client that works with any OpenAI-compatible LLM provider. It keeps all data on your device. The app is under heavy development and may contain bugs. Features include native reasoning model support with separate reasoning blocks, customizable theming with color, font, and background image options plus theme export as JSON, and Material 3 design with separate desktop and mobile layouts.",
+  "date": "2027-01-01",
+  "description": "Glaze is a local AI roleplay chat client that works with any OpenAI-compatible LLM provider and stores all data on the device. The app is still under heavy development and may contain bugs. Key features include native reasoning model support with separate reasoning blocks, customizable theming (colors, fonts, background images) with exportable JSON themes, Material 3 design, and separate desktop and mobile layouts.",
   "features": [
-   "Native Reasoning Support",
-   "Customizable Theming",
-   "Local Data Storage",
-   "OpenAI-Compatible",
-   "Material 3 UI"
+   "Native Reasoning",
+   "Custom Themes",
+   "OpenAI Compatible",
+   "Local Storage",
+   "Theme Export"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "6e5fa8b0d82a1b5af16921d80aa929c7874b8d060e9d5bcb1fe7294a70611756",
+  "src_hash": "9f5f9c63b9a47d96ca14df9589d1e19c96bbec00faaf1e3c11a065e2c899eef7",
   "subtitle": "Local AI roleplay chat client",
   "tags": [
    "ai",
    "roleplay",
    "chat",
    "llm",
-   "local",
-   "theming"
+   "openai",
+   "theme"
   ]
  },
  "com.gliddd4.realmzer.mysign": {
@@ -29728,6 +29849,29 @@
    "photography",
    "rumi",
    "cam"
+  ]
+ },
+ "com.gr3nskydragon.novelsurgeon.mobile": {
+  "category": "utilities",
+  "date": "2027-01-01",
+  "description": "Plan, write, edit, and publish a novel in one app. No account and no cloud: your book is a folder of Markdown chapters on your computer. Plan with outline and scene cards, over 60 story structures, a Story Bible with relationships and maps, idea boards, Plot Grid, Plotlines, a custom calendar Timeline, and Story Graph. Keep links, pictures, and files in a research library. Share a series across a shelf of books. Write one chapter at a time or the whole book as one page, using notes, footnotes, a thesaurus, dictation, writing sprints, goals, and minimal mode. Search and navigate everything with a quick command prompt.",
+  "features": [
+   "No account needed",
+   "No cloud storage",
+   "Markdown chapters",
+   "Research library",
+   "Story structures"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "5d451de7d02f92a786184c2dc694bd58f4b3f0dd563320e0cb2c69c97fe1fe9c",
+  "subtitle": "Plan, write, edit, and publish novels locally",
+  "tags": [
+   "novel",
+   "writing",
+   "author",
+   "outline",
+   "markdown",
+   "editor"
   ]
  },
  "com.grailr.CARROTweather": {
@@ -33043,24 +33187,26 @@
   ]
  },
  "com.icsm.client": {
-  "category": "games",
-  "date": "2026-10-27",
-  "description": "iCSM is a personal CSGO port for iPhone and iPad, running natively on ARM64 with a Metal rendering backend. The game modules, SDL, and Metal backend are built from source. This version includes MetalFX spatial upscaling to render the scene at a lower internal resolution and upscale it to the output resolution using graphics presets. It also includes MetalFX frame interpolation targeting 60 rendered frames to 120 displayed frames with low-latency scheduling, weapon animation protection, and adaptive behavior under load on supported hardware.",
+  "category": "entertainment",
+  "date": "2027-01-01",
+  "description": "iCSM is a personal CSGO port by BILIBILI @SU_ZeShin for iPhone and iPad. It runs natively on ARM64 with a Metal rendering backend. Game modules, SDL, and the Metal backend are built from source. Current version 0.7.2 (Build 200). Includes MetalFX spatial upscaling to render at lower internal resolution and upscale to output resolution. Includes MetalFX frame interpolation targeting 60 rendered frames to 120 displayed frames with low-latency scheduling, weapon animation protection, and adaptive behavior under load. Requires a supported GPU and 120 Hz display; actual frame rates depend on device and scene.",
   "features": [
-   "ARM64 native",
-   "Metal rendering",
    "MetalFX upscaling",
-   "MetalFX interpolation"
+   "MetalFX frame interpolation",
+   "Low-latency scheduling",
+   "Weapon animation protection",
+   "Adaptive performance"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "0fea75d047b80eb501cdd278856241e4a87bda3248999b9d4eb50407d6eba67b",
-  "subtitle": "A personal CSGO port for iPhone and iPad",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2a8e7a64114cfad4497e9ff9b460423f18b576d7df12a0cce3e03012e8389098",
+  "subtitle": "CSGO port for iOS with Metal rendering",
   "tags": [
-   "shooter",
-   "fps",
+   "csgo",
    "port",
-   "action",
-   "gaming"
+   "metal",
+   "gaming",
+   "arm64",
+   "ios"
   ]
  },
  "com.ideas67.courtsix": {
@@ -44113,6 +44259,26 @@
    "game"
   ]
  },
+ "com.macrohardtodo.app": {
+  "category": "other",
+  "date": "2027-01-02",
+  "description": "MacroHard Todo is a task manager created after Microsoft announced the retirement of its To Do apps. It lets you keep your existing lists and daily planning routine, and adds a weekly calendar view and desktop widgets for quick access.",
+  "features": [
+   "Weekly Calendar",
+   "Desktop Widgets"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "93a75d66c70356f4483b2a1fff3b02d571c3a7ecb1eaea10a2cb40cf0cc2896c",
+  "subtitle": "Task manager with weekly calendar and widgets",
+  "tags": [
+   "todo",
+   "tasks",
+   "calendar",
+   "widgets",
+   "productivity",
+   "planner"
+  ]
+ },
  "com.macxk.KMusic": {
   "category": "entertainment",
   "date": "2026-12-04",
@@ -45283,6 +45449,29 @@
    "video"
   ]
  },
+ "com.meow.player.ios": {
+  "category": "entertainment",
+  "date": "2027-01-02",
+  "description": "Meow provides a single Vue frontend that runs on iOS, Android TV, Windows, macOS, and web browsers. The same interface, feature set, and source configuration work across every platform. Features include danmaku subtitles, live TV streaming, cloud-drive library access, music playback with KTV mode, and an AI assistant. Library cache and playback progress sync between phone, desktop, TV, and NAS devices. All clients share one spider jar and source pack with identical config semantics.",
+  "features": [
+   "Cross-platform sync",
+   "Danmaku support",
+   "Live TV streaming",
+   "Cloud library access",
+   "AI assistant included"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "0fced0b0301b4287da7d4d283534b772789ca65e0b1d9f92fd76329e5578fc53",
+  "subtitle": "Unified media player across all your devices",
+  "tags": [
+   "media player",
+   "streaming",
+   "danmaku",
+   "live tv",
+   "cross platform",
+   "unified ui"
+  ]
+ },
  "com.merekdavis.vellum": {
   "category": "other",
   "date": "2026-11-09",
@@ -46177,22 +46366,23 @@
   ]
  },
  "com.mirazbakis.altload": {
-  "category": "utilities",
-  "date": "2026-12-30",
-  "description": "AltLoad is an open source application that allows you to directly install sideloading tools such as AltStore and SideStore on your iPhone without the need for a computer. Requires iOS 17.4 or later.",
+  "category": "developer",
+  "date": "2027-01-01",
+  "description": "AltLoad pairs your iPhone with itself, signs AltStore, SideStore or LiveContainer with your Apple ID, and installs it. No Mac, no PC, no subscription required.",
   "features": [
-   "Open source"
+   "No Mac",
+   "No PC",
+   "No subscription"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9369d8ad49baf6899019d3091f85b297bf3835ace78a79b6dc6a0215e30c9255",
-  "subtitle": "Install sideloading tools directly on iPhone",
+  "src_hash": "fd7f9707d9ff092abd37612ef759f449d558d27b749ba57e00c2d5657d31fe66",
+  "subtitle": "Sign and install AltStore on your iPhone without a PC",
   "tags": [
-   "altload",
-   "sideload",
    "altstore",
    "sidestore",
-   "utilities",
-   "ios"
+   "livecontainer",
+   "sideload",
+   "developer"
   ]
  },
  "com.mirazbakis.icontain": {
@@ -49599,6 +49789,29 @@
    "management"
   ]
  },
+ "com.nickalie.ngterm.ios": {
+  "category": "developer",
+  "date": "2027-01-02",
+  "description": "ngterm runs named sessions for coding agents including Claude Code, Codex, Pi, Oh My Pi, OpenCode, Antigravity CLI (agy) and GitHub Copilot CLI. Sessions are grouped into workspaces and shown in a sidebar that reports each agent as working, blocked or done. A dashboard lets you watch several sessions at once. Sessions persist when you quit or update the app and can be resumed from another computer or phone.",
+  "features": [
+   "Named sessions",
+   "Workspace groups",
+   "Agent status sidebar",
+   "Multi-session dashboard",
+   "Cross-device sync"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "cc008af3f6e483bb01bd4d95c3fa6deb010e3d1972f3491f248b47eae67a26fe",
+  "subtitle": "Manage multiple coding agents in one view",
+  "tags": [
+   "coding",
+   "agents",
+   "terminal",
+   "session",
+   "workspace",
+   "cli"
+  ]
+ },
  "com.niclasjeppsson.LinearAlgebraVisualiser": {
   "category": "utilities",
   "date": "2026-10-28",
@@ -50070,23 +50283,23 @@
  },
  "com.northcutt.PicStrip": {
   "category": "photo-video",
-  "date": "2026-11-03",
-  "description": "PicStrip removes EXIF location data, camera metadata, and visually redacts personally identifiable information from photos and videos before sharing. All scanning and processing run on the device using Apple frameworks. The app has no developer photo server, analytics, or advertising SDK. Imports, saves, and shares follow the chosen service settings; optional Apple models may require a download. Available in English and 16 additional localizations, including separate Spanish for Spain and Latin America.",
+  "date": "2027-01-02",
+  "description": "PicStrip removes EXIF location data, camera metadata, and visually redacts personally identifiable information from photos and videos before sharing. All scanning and image processing runs on the device using Apple frameworks. The app has no developer photo server, analytics, or advertising SDK. User-selected imports, saves, and shares follow the chosen service settings; optional Apple models may require a download. Available in English and 16 additional localizations, including separate Spanish for Spain and Latin America.",
   "features": [
-   "No Ads",
-   "No Analytics",
-   "On-Device Processing",
-   "Metadata Removal",
-   "PII Redaction"
+   "On-device processing",
+   "No ads",
+   "No analytics",
+   "Metadata removal",
+   "PII redaction"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "3bef1b1ee56c8f9e949bb707698485c02af4c94ba68a91945a2059a83cbdb295",
-  "subtitle": "Remove metadata & redact PII on device",
+  "src_hash": "e2956872f4658c6c8d38e3d0ae0aeaa95d3746cf7752ca1cc9fd1825b34f1287",
+  "subtitle": "Strip metadata and redact PII from photos on device",
   "tags": [
    "metadata",
    "privacy",
-   "redact",
    "exif",
+   "redaction",
    "photos",
    "videos"
   ]
@@ -52474,6 +52687,23 @@
    "effects"
   ]
  },
+ "com.phequals7.muesli.ios": {
+  "category": "utilities",
+  "date": "2027-01-02",
+  "description": "Muesli for iOS is a companion to the macOS app. It records speech and transcribes it on device using CoreML/ANE models, keeping audio and transcripts local unless a cloud summary provider is chosen. The app includes a dictation tool for recording, transcribing, copying, and sharing speech; a custom keyboard extension that sends dictation from any text field to the main app and inserts the transcript back; and a meeting recorder for offline conversations with local transcription, saved transcripts, optional speaker formatting, and structured notes. Early access is available by emailing the developer.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "23e68b36d9edb28045237708dab8e2935089fee56ea280bba09e941aa3a92690",
+  "subtitle": "Local dictation, transcription, meeting recorder",
+  "tags": [
+   "dictation",
+   "transcription",
+   "meeting",
+   "local",
+   "keyboard",
+   "offline"
+  ]
+ },
  "com.phoenix.motivationapp": {
   "category": "other",
   "date": "2026-11-02",
@@ -54511,6 +54741,23 @@
    "sync"
   ]
  },
+ "com.portcaligo.emberline.native": {
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "Emberline is an original open-world crime game for iPhone featuring a fictional harbor city with original story, vehicles, map, and assets. It contains no GTA assets. A native remake is still in development. The provided IPA is unsigned and requires signing before installation.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "aa4d96d3769334f52ee0478ca29e43cede67ee4964335e8a1e0874a229f1e155",
+  "subtitle": "Original open-world crime game in fictional harbor city",
+  "tags": [
+   "open-world",
+   "crime",
+   "game",
+   "harbor",
+   "city",
+   "unsigned"
+  ]
+ },
  "com.powen.ModMyIPA": {
   "category": "developer",
   "date": "2027-01-01",
@@ -56175,25 +56422,25 @@
  },
  "com.rebelancap.lighthouse": {
   "category": "games",
-  "date": "2026-10-30",
-  "description": "Play the full Banjo-Kazooie adventure on your iPhone and Apple Vision Pro with the Lighthouse enhancements menu, the randomizer, online co-op, game controllers, and a tunable touch layout. On Vision Pro, enjoy a stereoscopic 3D mode that puts Spiral Mountain on a world-locked panel floating in your room with real depth, or in a freely resizable window rendering at true 4K. Built on Lighthouse and libultraship, rendering natively on Metal with no translation layer.",
+  "date": "2027-01-02",
+  "description": "Lighthouse brings the full Banjo-Kazooie adventure to iPhone and Apple Vision Pro. Built on Harbour Masters' native port and libultraship, it renders natively on Metal with no translation layer. Features include an enhancements menu, randomizer, online co-op, game controller support, and a tunable touch layout. On Vision Pro, play in a freely resizable window at true 4K with stereoscopic 3D that places Spiral Mountain on a world-locked panel floating in your room with real depth. The same build runs in both windowed and stereoscopic modes.",
   "features": [
+   "Native Metal Rendering",
    "Online Co-op",
    "Randomizer",
-   "Game Controllers",
-   "Stereoscopic 3D Mode",
-   "Enhancements Menu"
+   "Controller Support",
+   "Vision Pro Stereoscopic 3D"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "676704c6d72dd67caa546fe0de2017e961f5dbfbcfc8bfa3bb915ce4d5e14a36",
-  "subtitle": "Play Banjo-Kazooie on iPhone and Apple Vision Pro",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "60259a3066e0300e70666a9b69b31b176e3429d71e7a58386a40d3759c4e07ce",
+  "subtitle": "Native Banjo-Kazooie port with co-op and Vision Pro 3D",
   "tags": [
    "banjo-kazooie",
-   "lighthouse",
-   "vision pro",
-   "nintendo 64",
+   "vision-pro",
    "port",
-   "gaming"
+   "co-op",
+   "randomizer",
+   "metal"
   ]
  },
  "com.rebelancap.openq4": {
@@ -56617,6 +56864,23 @@
    "iap",
    "modified",
    "ipa"
+  ]
+ },
+ "com.reikashiway.nwemuji.sideload": {
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "Emuji (NW-Emuji) is an emulator that includes no games, BIOS, or firmware and does not assist in obtaining them. Users must provide their own legally obtained game copies. The app contains no console keys or decryption code; games for PS Vita, Nintendo 3DS, Wii, Wii U, Nintendo Switch, and Xbox 360 must be unencrypted. Rights holders may contact legal@nihongowayfinder.com for infringement concerns.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "2443fb54b1f840ad8ba772ba86d5fcd77cb213b45d594bf2ef9409fe21bb2363",
+  "subtitle": "Legal emulator for owned game copies",
+  "tags": [
+   "emulator",
+   "legal",
+   "games",
+   "console",
+   "retro",
+   "ownership"
   ]
  },
  "com.releaseradar.ios": {
@@ -62711,20 +62975,20 @@
   ]
  },
  "com.shrubhub.moes.a1779293035.a1591": {
-  "category": "entertainment",
-  "date": "2026-12-29",
-  "description": "MovieBoxPro 26.1224.20 Patched from Moe's App Hub.",
+  "category": "other",
+  "date": "2027-01-02",
+  "description": "MovieBoxPro version 26.1230.20 from Moe's App Hub.",
   "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "db2a8ddb86b7b40625586f9f16483358460abdce517f1df6f89f3a5cfa3bba5b",
-  "subtitle": "Patched MovieBoxPro version 26.1224.20",
+  "src_hash": "ceacd06b34b5d6c818835bed7ec99ce9a8b6b08ef5d7399ab0b269e33e2fcad8",
+  "subtitle": "MovieBoxPro version 26.1230.20",
   "tags": [
    "movieboxpro",
-   "patched",
    "streaming",
    "movies",
    "tv",
-   "moes-app-hub"
+   "app",
+   "moes"
   ]
  },
  "com.shrubhub.moes.a1779734967.a5927": {
@@ -63229,17 +63493,18 @@
  },
  "com.shrubhub.moes.a1790613010.a6710": {
   "category": "other",
-  "date": "2026-12-22",
-  "description": "nuvio version 1.1.0 beta.10 developed by Moe's App Hub. No additional details about functionality or features are provided in the source information.",
+  "date": "2027-01-02",
+  "description": "nuvio version 1.1.0 beta.12 is a full release. It includes a patch by Moe.",
   "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "07dd56d057dd28b639674ed86d5f0d1cf14a2b763b1a354480fb6f1ecedecf07",
-  "subtitle": "Beta release from Moe's App Hub",
+  "src_hash": "43a9f1c38a587cf9029a804c6c9e8c7d63ab88ed589f7f0961b3d81ccfdfdad8",
+  "subtitle": "Version 1.1.0 beta.12 full release",
   "tags": [
    "nuvio",
    "beta",
-   "moes-app-hub",
-   "ios",
+   "release",
+   "patch",
+   "moe",
    "app"
   ]
  },
@@ -64593,24 +64858,23 @@
   ]
  },
  "com.soltheman.pocketlab": {
-  "category": "other",
-  "date": "2026-10-20",
-  "description": "Bo1ZPocket is a port of the open-source IW4L engine for iOS. The app does not contain the game and reads the game files you already own on PC, functioning as a player for files you have. It runs natively on iPhone using Rust, Bevy, and Metal. It reaches the main menu, supports touch as a click, and works with a PS4 controller. On an iPhone 17 Pro Max with 6 GB granted to the app, full matches with bots can run.",
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "Bo1ZPocket is a port of the open-source IW4L engine to iOS. It does not contain the game and reads the game files you already own on PC, acting as a new player for your files. The app runs natively on iPhone using Rust, Bevy, and Metal. It reaches the main menu, with touch working as a click and support for PS4 controllers. On supported devices with adequate memory granted to the app, full matches with bots can run.",
   "features": [
-   "Runs natively on iPhone",
-   "Supports touch and PS4 control",
-   "Runs matches with bots"
+   "Native iPhone support",
+   "PS4 controller support",
+   "Runs with bots"
   ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "f11c4352a3fef7ba883cec10e4953bcb4af6cd52b9b1a3d53abb882d2dad52ba",
+  "src_hash": "d7b3d843d05f430dc67a456d2c05fba9a0154eca43f928bcd77f874658aed1b8",
   "subtitle": "Port of the open-source IW4L engine to iOS",
   "tags": [
    "engine",
    "port",
+   "controller",
    "gaming",
-   "rust",
-   "metal",
-   "controller"
+   "native"
   ]
  },
  "com.solveit.lut-studio": {
@@ -69128,19 +69392,47 @@
   ]
  },
  "com.theboisclub.gen1recompplusplus": {
-  "category": "other",
-  "date": "2026-12-31",
-  "description": "Gen1Recomp is a native L\u00d6VE2D recreation of Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire, Emerald, HeartGold, SoulSilver, Black, and White. The engine and map behavior are hand-written Lua, while game data and graphics are decoded from a ROM supplied by the player. The launcher includes four DS games, and each has its own save slots. Press F6 to switch between one screen and two stacked screens. HeartGold runs from New Bark Town through the Pokemon League, Kanto and Red on Mt. Silver. SoulSilver follows the same route through Red with its own encounters, the Tidal Bell and Lugia in the Whirl Islands.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "9e66a6614631fab10bbc8e93e315571abbbdcd046da7d148f3f4b1f82bdc4671",
-  "subtitle": "Native recreation of classic Pokemon games",
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "A native L\u00d6VE2D recreation of Pok\u00e9mon Red, Blue, Yellow, Gold, Silver, Crystal, FireRed, LeafGreen, Ruby, Sapphire, Emerald, HeartGold, SoulSilver, Black, and White. The engine and map behavior are hand\u2011written in Lua; game data and graphics are decoded from a ROM supplied by the player. The launcher includes four DS games, each with its own save slots. Press F6 to switch between one screen and two stacked screens. HeartGold runs from New Bark Town through the Pok\u00e9mon League, Kanto, and Red on Mt. Silver. SoulSilver follows the same route with its own encounters, the Tidal Bell, and Lugia in the Whirl Islands.",
+  "features": [
+   "Screen toggle (F6)",
+   "Multiple save slots",
+   "Four DS games included"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "f5e9420e0d5c2547b4281fb8ba127c45cb9bd9fb172e1a78628b4ec064d04482",
+  "subtitle": "Native L\u00d6VE2D Pok\u00e9mon recreation",
   "tags": [
    "pokemon",
+   "love2d",
    "recreation",
-   "emulator",
-   "games",
+   "ds",
+   "rom",
    "lua"
+  ]
+ },
+ "com.thebothyt.bloxstudio": {
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "BloxStudio is a free, open-source editor for Roblox places that runs on Android phones and tablets. You can open a place, build in it, write scripts, test it and save it. It also builds on desktop computers. BloxStudio is not made or endorsed by Roblox. The Android app has been tried on a real device. The app checks releases for a newer version and links you to it. Send Report uploads a diagnostic log only when you press it, to the website the build was made for, while builds without one offer Copy Report and Save to File.",
+  "features": [
+   "Open and save places",
+   "Build in places",
+   "Write scripts",
+   "Test places",
+   "Free and open-source"
+  ],
+  "model": "gemini:gemini-3.5-flash-lite",
+  "src_hash": "4f2efc44dabcb1ae1937bcbe4e31dc1eaf324ab24be5bfd19e0aa34f3c7d10d2",
+  "subtitle": "Open-source Roblox place editor for Android",
+  "tags": [
+   "editor",
+   "roblox",
+   "script",
+   "build",
+   "game",
+   "development"
   ]
  },
  "com.theclashsoft.tvsofa3": {
@@ -79639,6 +79931,23 @@
    "iphone"
   ]
  },
+ "com.xarion.cineaniplex": {
+  "category": "entertainment",
+  "date": "2027-01-01",
+  "description": "CineAniPlex is a cross-platform entertainment application available for Windows, Android, macOS, and Linux. The builds are maintained in a separate project with links always pointing to the newest version. On Windows, the unsigned installer may trigger a protection prompt requiring 'Run anyway.' Android requires permission to install apps from the browser or file manager. On macOS, drag the app to Applications; if unverified, right-click and choose Open twice. Linux uses an AppImage format \u2014 make it executable with chmod +x and run, installing FUSE (libfuse2) or using --appimage-extract-and-run if needed.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7665863134a8cfc073a9b3806b26f5509b0997a8353f6fc5b46b52e0ca40173b",
+  "subtitle": "Cross-platform entertainment app for multiple devices",
+  "tags": [
+   "cross-platform",
+   "entertainment",
+   "windows",
+   "android",
+   "macos",
+   "linux"
+  ]
+ },
  "com.xcvzaq.imagejoin": {
   "category": "other",
   "date": "2026-11-06",
@@ -80024,6 +80333,29 @@
    "trophies",
    "news",
    "entertainment"
+  ]
+ },
+ "com.xtube.com": {
+  "category": "entertainment",
+  "date": "2027-01-02",
+  "description": "Native iOS client for Local Mytube, a self-hosted media library running on a Mac. Plays audio with the screen off, a capability browsers lack. The web app remains the primary desktop client; this app serves mobile and TV use from the same codebase. Includes a short-video feed with swipe navigation, profile-based country and genre filtering, channel following, and recommendation logic driven by watch and skip behavior.",
+  "features": [
+   "Self-hosted",
+   "Background audio",
+   "TV support",
+   "Short videos",
+   "Profile filters"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "796ff54087f3ef29ffc21a20fb1e49b0a28e164ab81260dfd54b8e345b6e58f8",
+  "subtitle": "Self-hosted media client for Local Mytube",
+  "tags": [
+   "self-hosted",
+   "media player",
+   "local mytube",
+   "background audio",
+   "tv app",
+   "short videos"
   ]
  },
  "com.xu.applock": {
@@ -80905,6 +81237,23 @@
    "ios",
    "app",
    "test"
+  ]
+ },
+ "com.zeroxjf.ios-cyanide1": {
+  "category": "utilities",
+  "date": "2027-01-01",
+  "description": "Cyanide Terminus provides tweaks and system tools for supported devices on iOS and iPadOS 27.0 through 27.2.1. For older systems, use the separate Cyanide 1.x release.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "a0ecd0a3a7d3ef6dd8be03dee72685f96bd1099b151ddb9f704199a3670c19ad",
+  "subtitle": "Tweaks and system tools for iOS 27.0\u201127.2.1",
+  "tags": [
+   "tweaks",
+   "system-tools",
+   "ios",
+   "ipados",
+   "cyanide",
+   "terminus"
   ]
  },
  "com.zeus.EasyCopy": {
@@ -85095,25 +85444,25 @@
  },
  "dev.lyra.app": {
   "category": "developer",
-  "date": "2026-10-29",
-  "description": "Lyra is a standalone AI agent with its own model settings, agent loop, tools, skills, and MCP implementation. The desktop app runs on Electron and the mobile app on React Native, sharing sessions across devices. It is not a wrapper around Claude Code or Codex. Users provide their own models, plugins, and skills. Available as AppImage for any Linux distribution or .deb for Debian and Ubuntu.",
+  "date": "2027-01-02",
+  "description": "Lyra is a standalone AI agent with its own model settings. The desktop app uses Electron and the mobile app uses React Native, sharing sessions across devices. It implements its own agent loop, tools, skills, and MCP \u2014 not a wrapper around Claude Code or Codex. Users provide their own models, plugins, and skills. Available as AppImage or .deb for Linux, with builds for macOS and Windows.",
   "features": [
-   "Cross-Platform",
-   "Shared Sessions",
-   "Custom Models",
-   "Local Agent",
-   "MCP Support"
+   "Standalone Agent",
+   "Cross-Device Sessions",
+   "Bring Your Own Models",
+   "Built-in MCP",
+   "Independent Implementation"
   ],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "50e00b2fbdc763633c77899eeb670a92f75344e1bbed79963f5df665f190425b",
+  "src_hash": "f55f64866fc007d82dc9e2e6bb940463af7ec968a8614ac566fba359de3a058d",
   "subtitle": "Standalone AI agent with cross-device sessions",
   "tags": [
-   "ai-agent",
-   "electron",
-   "react-native",
-   "mcp",
+   "ai",
+   "agent",
+   "developer",
    "cross-platform",
-   "developer-tools"
+   "mcp",
+   "electron"
   ]
  },
  "dev.maestromobile.app": {
@@ -85444,25 +85793,25 @@
  },
  "dev.sparkison.tv": {
   "category": "entertainment",
-  "date": "2026-10-30",
-  "description": "M3U TV is a cross-platform TV front-end player for the M3U Editor web app. Browse and watch live TV channels, on-demand movies, and TV series with category filtering and season or episode navigation. View electronic program guides with a timeline view, search across all content, save favorites, and resume playback with continue watching. Configure Xtream API connections with secure credential storage and select from English, German, Spanish, French, and Simplified Chinese localization.",
+  "date": "2027-01-02",
+  "description": "M3U TV is a cross-platform front-end player for the M3U Editor web app. It lets you browse and watch live TV channels, on-demand movies, and TV series with category filtering. Includes an electronic program guide with timeline view, search across all content, favorites management, continue watching, and settings for Xtream API connection with secure credential storage. UI supports English, German, Spanish, French, and Simplified Chinese, selectable in settings and persisted across sessions.",
   "features": [
-   "Live TV and VOD",
-   "TV Series navigation",
-   "Electronic Program Guide",
-   "Favorites and search",
-   "Secure Xtream API"
+   "Live TV",
+   "Movies",
+   "TV Series",
+   "EPG",
+   "Search"
   ],
-  "model": "gemini:gemini-flash-lite-latest",
-  "src_hash": "31e071996ad0becd0e1775055d36320de58130f004ab923353405750ddd84fc1",
-  "subtitle": "Cross-platform TV player for M3U Editor",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "d8eb1e07b041f8a158c4c904188231db7c1283e20281fa848f43f1dcd534d7a1",
+  "subtitle": "Cross-platform M3U TV player",
   "tags": [
-   "tv",
-   "player",
    "m3u",
-   "streaming",
+   "tv",
+   "live",
+   "vod",
    "epg",
-   "vod"
+   "player"
   ]
  },
  "dev.twilitrealm.dusk": {
@@ -86922,21 +87271,26 @@
   ]
  },
  "gitlab.httpanimations.newtube": {
-  "category": "utilities",
-  "date": "2026-11-02",
-  "description": "Watch YouTube videos without ads, tracking, or clutter. Your subscriptions and history stay on your device instead of the cloud. Enjoy a real video player with quality selection, audio-only mode, and proper fullscreen. Subscribe to channels without an account, search for videos and channels, browse channel uploads, and keep a local watch history.",
+  "category": "entertainment",
+  "date": "2027-01-02",
+  "description": "Newtube is a privacy-focused YouTube client for desktop and mobile. Watch videos without ads, tracking, or clutter. Subscriptions and watch history stay on your device. Features include quality selection, audio-only mode, fullscreen playback, channel search, and local subscriptions without an account. Available on Android, iOS, Linux, Windows, macOS, and web.",
   "features": [
-   "No Ads"
+   "No Ads",
+   "No Tracking",
+   "Local Subscriptions",
+   "Audio-Only Mode",
+   "Cross-Platform"
   ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "6b8249a83e08cbf1824a11f92e140f7dca9eca16c2d97cfc1b65a43a208a0e9b",
-  "subtitle": "A privacy-friendly YouTube client",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "7d4ac5462afcca04f1dcc746171e5a7e5a1c235cd90701b7cd47392f435da356",
+  "subtitle": "Privacy-friendly YouTube client, no ads or tracking",
   "tags": [
    "youtube",
    "privacy",
-   "client",
    "video",
-   "subscriptions"
+   "player",
+   "ad-free",
+   "cross-platform"
   ]
  },
  "gronda.gmbh": {
@@ -87462,6 +87816,29 @@
    "currency"
   ]
  },
+ "io.ankidesk.kioku": {
+  "category": "other",
+  "date": "2027-01-01",
+  "description": "Kioku runs the real Anki desktop application on a phone, including add\u2011ons. This build adds a phone\u2011friendly layer that adapts the deck list, review screen, settings, browse view, menus and alerts for thumb navigation. Features include an iPhone\u2011style deck list showing today\u2019s counts, a searchable deck list, a filter for decks with due cards, hold\u2011to\u2011preview with menu, swipe actions on rows, and drag\u2011and\u2011drop to reorganize decks.",
+  "features": [
+   "Real Anki Engine",
+   "Phone\u2011Optimized UI",
+   "Deck Search",
+   "Due Filter",
+   "Drag\u2011Drop Decks"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1fc531978d6b5881d497e099652dd3d31d714e46034e9087c488a8cd0589e824",
+  "subtitle": "Run Anki on iPhone with add\u2011ons",
+  "tags": [
+   "anki",
+   "flashcards",
+   "deck",
+   "review",
+   "mobile",
+   "kioku"
+  ]
+ },
  "io.anuke.mindustry": {
   "category": "games",
   "date": "2026-12-31",
@@ -87921,26 +88298,20 @@
   ]
  },
  "io.github.ccch1mneyyy.dshgo": {
-  "category": "developer",
-  "date": "2026-12-28",
-  "description": "dsh-go brings DeepSeek Harness to your mobile device. You can run it locally or remotely connect and control DSH sessions on your computer. Key capabilities include viewing task progress, switching sessions, sharing extensions, and home screen widgets. Built with Flutter, the iOS version is currently in active development, and user feedback is welcome for any issues encountered.",
-  "features": [
-   "Run locally",
-   "Remote control",
-   "Task progress",
-   "Session switching",
-   "Widgets"
-  ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "a1adb5ee6a88e808f0ac3e3aa84b04bfc1ceb94eec694a5c55e113ab017467dc",
-  "subtitle": "Run and remote control DeepSeek Harness on mobile",
+  "category": "utilities",
+  "date": "2027-01-01",
+  "description": "A community iOS app distributed as a stable upstream IPA. It has 61838 GitHub repository stars at the time of discovery. The app was found automatically using GitHub popularity and recent activity signals. The package has not been security-audited or endorsed; review the upstream project before installing.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "331006a930302c8221cc0c60c5424c1bc57c420ab3f388fe5f7b2280a1a3e4e8",
+  "subtitle": "Community iOS app via stable IPA",
   "tags": [
-   "deepseek",
-   "harness",
-   "remote",
-   "developer",
-   "flutter",
-   "utility"
+   "community",
+   "ios",
+   "app",
+   "ipa",
+   "github",
+   "stable"
   ]
  },
  "io.github.clabeuhtegrite.cartouche": {
@@ -88418,6 +88789,23 @@
    "vt"
   ]
  },
+ "io.github.maksim-katafalk.MangaLibApp": {
+  "category": "entertainment",
+  "date": "2027-01-02",
+  "description": "Unofficial MangaLib client for iOS. Sign in via LibSocial.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "257df8a62222a3b3676156f25476a76ca8a52e22ec0a69d81cc88842f1378831",
+  "subtitle": "Unofficial MangaLib client for iOS",
+  "tags": [
+   "manga",
+   "reader",
+   "unofficial",
+   "libsocial",
+   "ios",
+   "client"
+  ]
+ },
  "io.github.maniac75.tbox": {
   "category": "utilities",
   "date": "2026-12-08",
@@ -88716,6 +89104,27 @@
    "community"
   ]
  },
+ "io.github.saschb2b.beyond": {
+  "category": "games",
+  "date": "2027-01-01",
+  "description": "Dungeons of Infinity and Beyond is an HD-2D roguelike where each run generates a new dungeon. You begin outside a castle in a storm and descend through levels. Halfway down lies a village with a pub and an arcade. The game is based on Dungeons of Infinity by Justin Bohemier, used with permission. It is an unofficial fan project not affiliated with Nintendo. The game is free and will remain free.",
+  "features": [
+   "Free",
+   "Procedural Dungeons",
+   "HD-2D Graphics"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "9d81553d1083de18e41d36d78fb1a7f3c788a475b82afc8ffdaaed67ec180c73",
+  "subtitle": "HD-2D roguelike with endless dungeons",
+  "tags": [
+   "roguelike",
+   "hd-2d",
+   "dungeon",
+   "procedural",
+   "free",
+   "fan-project"
+  ]
+ },
  "io.github.saschb2b.cyberworldendless": {
   "category": "games",
   "date": "2026-12-26",
@@ -88933,18 +89342,22 @@
  },
  "io.github.veigapunk.bluffharbour": {
   "category": "games",
-  "date": "2026-12-29",
-  "description": "Play liar's dice alone against computer players, or open a lobby and share the room code with friends on the website, Android or iOS. Enjoy the same game experience available on the web and Android app.",
-  "features": [],
+  "date": "2027-01-01",
+  "description": "Bluff Harbour is a bluffing dice game. Play offline against one to five computer players, or host a room to invite friends using a link or a six-digit room code. The web and Android versions support cross-platform play. Requires iOS 16. This is an unsigned IPA file and must be signed before installation.",
+  "features": [
+   "Offline play",
+   "Multiplayer rooms",
+   "Cross-platform play"
+  ],
   "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "5ea514736b8e139c835a179dac05191599b863a989e51a6a21a0793a3c0ff3be",
-  "subtitle": "Play liar's dice with friends and computer players",
+  "src_hash": "1e4826b1d7ba7c472680f426a0303e2ec3087e135473bf37ac57eaeec37276bc",
+  "subtitle": "Bluff dice game for offline and online play",
   "tags": [
    "dice",
-   "liars dice",
-   "board game",
+   "game",
+   "bluff",
    "multiplayer",
-   "strategy"
+   "offline"
   ]
  },
  "io.github.vrcmteam.vrcm": {
@@ -89014,6 +89427,29 @@
    "minimal",
    "interface",
    "video"
+  ]
+ },
+ "io.github.yello4.banana": {
+  "category": "developer",
+  "date": "2027-01-01",
+  "description": "GB4iOS is an unofficial, fan\u2011made app that loads content live from GameBanana. It presents a home screen similar to the mobile GameBanana site but without ads, including a search bar, a featured slider (Best of the Banana, Best of Yesterday, Today's Pick), and a grid of game banners for Trending, Classics, New and Search Games. Below the grid it shows Featured, New and Updated mod lists and a combined Best Of list for the ten most\u2011modded games.",
+  "features": [
+   "No Ads",
+   "Live Mod Loading",
+   "Search",
+   "Trending Games Grid",
+   "Featured Mod Lists"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "ce80083f353c4245b50366dfec0320d2843b543a13d21d31ab3b496994d10757",
+  "subtitle": "Fan-made GameBanana browser for iOS",
+  "tags": [
+   "gamebanana",
+   "mods",
+   "browser",
+   "fan-made",
+   "ios",
+   "games"
   ]
  },
  "io.github.zasaonsk.pinna": {
@@ -90801,25 +91237,19 @@
  },
  "kr.co.donghyun.flamelauncher": {
   "category": "games",
-  "date": "2026-10-24",
-  "description": "Run Minecraft Java Edition on iPhone and iPad. This is Java Edition, not Bedrock, allowing you to join standard servers and run mods. A real OpenJDK boots inside the app process without emulation. Graphics feature a per-instance renderer, with shaders requiring MobileGlues. Controls include customizable on-screen buttons, hardware keyboard support, gamepad support, and an in-game menu to adjust resolution and hotbar size. For multiplayer, connect to ordinary servers or use Online LAN to play with friends using a shared code.",
-  "features": [
-   "Java Edition",
-   "Real OpenJDK",
-   "Customizable controls",
-   "Gamepad support",
-   "Online LAN"
-  ],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "dd455ddab2eff7e08fe86580b7f0995272a9259713d4fefdf463672ae468f8f7",
+  "date": "2027-01-01",
+  "description": "FlameLauncher runs Minecraft: Java Edition on iPhone and iPad using a real OpenJDK inside the app process, not an emulator. The per-instance renderer supports shaders via MobileGlues. Controls include customizable on-screen buttons, hardware keyboard detection, gamepad support with sticks and triggers, and an in-game menu to adjust resolution and hotbar size. Multiplayer works with standard servers and an Online LAN mode that lets you create a room, share a code, and play with a friend without a dedicated server.",
+  "features": [],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "eaac74b117d086c10fdddb0a83ec57d5353db267e75d663fddd7135e3d876ff7",
   "subtitle": "Run Minecraft Java Edition on iOS",
   "tags": [
    "minecraft",
    "java",
-   "launcher",
-   "gaming",
+   "edition",
+   "ios",
    "multiplayer",
-   "mods"
+   "launcher"
   ]
  },
  "kr.co.questgames.druwadungeonig": {
@@ -107097,6 +107527,29 @@
    "tool"
   ]
  },
+ "net.forwardemail.mail": {
+  "category": "utilities",
+  "date": "2027-01-01",
+  "description": "Forward Email is the official open-source, end-to-end encrypted webmail client. It runs as a web app, a cross\u2011platform desktop app for Windows, macOS and Linux, and a native mobile app for iOS and Android. Distribution includes Snap and Flatpak packages.",
+  "features": [
+   "Open Source",
+   "End-to-End Encryption",
+   "Cross-Platform",
+   "Web App",
+   "Native Mobile App"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "de6bcf6eb46177d84260f892c1a97ba96ac7ad04ea2715a14bb0fe8b5508f650",
+  "subtitle": "Open-source encrypted webmail client",
+  "tags": [
+   "email",
+   "webmail",
+   "encryption",
+   "open-source",
+   "cross-platform",
+   "mobile"
+  ]
+ },
  "net.gameduo.bbc": {
   "category": "utilities",
   "date": "2026-11-22",
@@ -108153,17 +108606,24 @@
  },
  "novadev.iram-plus": {
   "category": "utilities",
-  "date": "2026-12-28",
-  "description": "iRAM+ is designed to grant the Increased Memory Limit permission to your sideloaded applications. This allows apps that are normally restricted by system memory limits to utilize more RAM. It is well suited for running memory-intensive tools such as emulators and virtual machines.",
-  "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "1e5898bc46785695c84d6648f5aedadb2facdf05a2f486efc7bf08c52ef2f529",
-  "subtitle": "Enable increased memory limit for sideloaded apps",
+  "date": "2027-01-01",
+  "description": "iRAM+ lets you add the Increased Memory Limit and Extended Virtual Addressing entitlements to sideloaded apps directly on your device. Sign in with the Apple Account that signed the app, select the app, add the entitlement, then reinstall the app. This only works with apps signed by an Apple account, not with enterprise certificates.",
+  "features": [
+   "Increased Memory Limit",
+   "Extended Virtual Addressing",
+   "On-device entitlement granting",
+   "Apple Account sign-in",
+   "Reinstall required"
+  ],
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "07468b3cf6004de86cffcb20e5f34cb97314165463ea38680143a9814501a1fe",
+  "subtitle": "Grant memory entitlements to sideloaded apps on device",
   "tags": [
-   "memory",
-   "ram",
    "sideload",
-   "emulator",
+   "entitlements",
+   "memory",
+   "apple-account",
+   "reinstall",
    "utility"
   ]
  },
@@ -108824,18 +109284,19 @@
  },
  "org.epicgames.FortniteGame": {
   "category": "games",
-  "date": "2026-10-25",
-  "description": "Sideloading allows for this to be played outside of the EU. Requires special entitlements to run, which include Extended Virtual Addressing and Increased Memory Limit.",
+  "date": "2027-01-01",
+  "description": "This version of Fortnite by Epic Games runs on iOS via sideloading outside the European Union. It requires special entitlements including Extended Virtual Addressing and Increased Memory Limit. Distributed through FastSign, operated by CertFish. Status: verified.",
   "features": [],
-  "model": "gemini:gemini-3.5-flash-lite",
-  "src_hash": "b2fd2443695c46412fdfa60980dda4e078909528c3e542f7e09fd681a64de9fc",
-  "subtitle": "Play Fortnite outside of the EU via sideloading",
+  "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
+  "src_hash": "1a3d134abf9c988f10cf4d4618e8ab7d1e7308e5b70008ad292cb3d41a53c36b",
+  "subtitle": "Sideloaded Fortnite for iOS outside EU",
   "tags": [
    "fortnite",
    "epic games",
    "sideloading",
-   "games",
-   "action"
+   "ios",
+   "eu",
+   "certfish"
   ]
  },
  "org.ericbetts.CattleGrid": {
@@ -109744,24 +110205,19 @@
  },
  "org.rigbyfoundation.kage": {
   "category": "utilities",
-  "date": "2026-11-19",
-  "description": "Kage is a VPN and proxy client for macOS, Windows, Linux, Android, and iOS. It runs Xray directly in the app and provides a visual editor to route traffic through the tunnel, direct connection, or block it. Previously known as NuggetVPN with app ID org.rigbyfoundation.kage. Desktop versions migrate previous app data on first launch. On Android and iOS, export a backup from the old app and import it to transfer profiles and settings.",
-  "features": [
-   "Visual traffic routing",
-   "Built-in Xray core",
-   "Cross-platform support",
-   "Profile migration"
-  ],
+  "date": "2027-01-01",
+  "description": "Kage is a VPN and proxy client for macOS, Windows, Linux, Android, and iOS. It runs Xray directly in the app and provides a visual editor to route traffic through the tunnel, send it direct, or block it. The app was formerly known as NuggetVPN and uses the bundle identifier org.rigbyfoundation.kage. On desktop, existing data is migrated on first launch; on Android and iOS you can export a backup from the old app and import it into Kage to transfer profiles and settings.",
+  "features": [],
   "model": "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free",
-  "src_hash": "460cc2bf3c51dc097fc5d347d229bd129688ad7d3ca2b4f0b38ba0398b98cda5",
-  "subtitle": "VPN and proxy client with visual traffic routing",
+  "src_hash": "6be1b81321885b67a4a92f6cd7971cfeb0c1e6d1194e4611180dea4e71ffeb00",
+  "subtitle": "VPN & proxy client with visual routing",
   "tags": [
    "vpn",
    "proxy",
    "xray",
-   "networking",
-   "privacy",
-   "cross-platform"
+   "cross-platform",
+   "network",
+   "privacy"
   ]
  },
  "org.rigbyfoundation.nuggetvpn": {
